@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/owler
+Run folder: /root/offpage-runner/out/signup/roshan/owler-20261116-204047
+8f63216d549c0f91a72e748b9de5f65417ea8d56553041603e0ff38b54c31b8f
+agent=agent-03dc59f3-613c-48f7-8367-4c78f67fa1cf run=run-8e3e681c-a753-4c08-8303-981bf5d8b5ae
+(node:2569633) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshan  url=https://www.owler.com/company/roshan
+Signed up on Owler Community (free $0 forever) via Google as r.osha.n.187323@gmail.com. Roshan already had an Owler company profile at /company/roshan; updated Company Name & URL (legal name Telecom Development Company Afghanistan LLC, short name Roshan, primary website https://www.roshan.af/) and submitted a factual Company Description with roshan.af as source. Followed the listing while logged in. Public sidebar shows the website link as roshan.af (http://roshan.af/). Initial onboarding modal errored on employer OTHER after setting name/function, but account session works. No paid plan or card required.

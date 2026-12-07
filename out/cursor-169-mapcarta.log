@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mapcarta
+Run folder: /root/offpage-runner/out/signup/roshan/mapcarta-20261116-232729
+72cbb3432394dd5031aa5eae77cf1fc739744fca1235d1eeb6c2370465f73e83
+agent=agent-aca234bc-7098-417d-9a07-fc7138ee5b18 run=run-2ebba416-5263-4d61-b9b0-0755aac42e31
+(node:3007836) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not complete signup or create a Roshan listing. Every visit to https://mapcarta.com/ (including /Sign_In) showed Cloudflare Turnstile “Performing security verification” with an auto spinner and no pass-through in this browser session. One accidental click on the widget area opened Cloudflare’s Turnstile marketing page. After several reload attempts, navigation failed with chrome error ERR_BLOCKED_BY_RESPONSE (“mapcarta.com refused to connect”) on all Mapcarta URLs. Never reached Mapcarta content, Google sign-in, or any listing form.

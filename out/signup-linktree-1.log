@@ -1,0 +1,8 @@
+INFO     [browser_use.agent.service] Task: You are setting up an official brand profile for Roshan on linktree (https://linktr.ee/).
+
+1. Open https://linktr.ee/register and create an account using "Continue with Google" / "Sign up with Google" (workspace /app/out/signup/roshan/linktree-20261116-105009)
+ERROR    [browser_use.agent.service] google-chrome did not open its DevTools port within 30s
+linktree: failed  user=None  url=None  link_added=False
+  google-chrome did not open its DevTools port within 30s
+  model=anthropic/claude-sonnet-5.5  cost_usd=0.0
+exit=1

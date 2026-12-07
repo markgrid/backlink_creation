@@ -1,0 +1,37 @@
+INFO     [browser_use.agent.service] Task: You are setting up Roshan's official presence on ambitionbox (https://www.ambitionbox.com/, a "Company profile" site).
+Roshan is a real company and has authorised this. Work like a careful marketing a (workspace /app/out/signup/roshan/ambitionbox-20261116-113211)
+INFO     [browser_use.agent.loop] step 1: new_tab("https://www.ambitionbox.com/")
+INFO     [browser_use.agent.loop] step 2: click_at_xy(1380,30)
+INFO     [browser_use.agent.loop] step 3: click_at_xy(727,396)
+INFO     [browser_use.agent.loop] step 4: switch_tab('1EFB8771B252D3AA70F9163DC3CE196F')
+INFO     [browser_use.agent.loop] step 5: click_at_xy(150,290)
+INFO     [browser_use.agent.loop] step 6: print(js("return document.body.innerText.slice(0,500)")) ->     at <anonymous>:1:58; expression: (function(){return document.body.innerText.slice(0,500)})()
+INFO     [browser_use.agent.loop] step 7: time.sleep(2)
+INFO     [browser_use.agent.loop] step 8: switch_tab('1EFB8771B252D3AA70F9163DC3CE196F')
+INFO     [browser_use.agent.loop] step 9: click_at_xy(433,604)
+INFO     [browser_use.agent.loop] step 10: print(js("return [...document.querySelectorAll('a')].filter(a=>/employer|profile|claim/i.test(a.innerText+a.href)).map(a
+INFO     [browser_use.agent.loop] step 11: goto_url("https://employer.ambitionbox.com/"); wait_for_load(); time.sleep(3)
+INFO     [browser_use.agent.loop] step 12: click_at_xy(1203,27); time.sleep(3)
+INFO     [browser_use.agent.loop] step 13: click_at_xy(897,399); time.sleep(5)
+INFO     [browser_use.agent.loop] step 14: for t in list_tabs():
+INFO     [browser_use.agent.loop] step 15: goto_url("https://www.ambitionbox.com/?openOnboarding=reader&campaign=desktopheader"); wait_for_load(); time.sleep(3)
+INFO     [browser_use.agent.loop] step 16: click_at_xy(939,144); time.sleep(1)
+INFO     [browser_use.agent.loop] step 17: click_at_xy(939,144); time.sleep(2)
+INFO     [browser_use.agent.loop] step 18: click_at_xy(700,453); time.sleep(2)
+INFO     [browser_use.agent.loop] step 19: r=http_get("https://www.ambitionbox.com/autosuggest-service/api/autosuggest/Roshan?type=company") if False else None
+INFO     [browser_use.agent.loop] step 20: print(js("return [...document.querySelectorAll('a')].filter(a=>/claim/i.test(a.innerText+a.href)).map(a=>a.innerText.tri
+INFO     [browser_use.agent.loop] step 21: print(page_info())
+INFO     [browser_use.agent.loop] step 22: print(js("return [...document.querySelectorAll('[class*=suggest] *, [role=listbox] *, [role=option]')].filter(e=>e.child
+INFO     [browser_use.agent.loop] step 23: for i in range(4): -> browser_harness.helpers._IPCResponseTimeout: Input.dispatchMouseEvent timed out after 20s waiting for the daemon
+INFO     [browser_use.agent.loop] step 24: print(page_info()); screenshot()
+INFO     [browser_use.agent.loop] step 25: for q in ["Telecom Development Company","Roshan Afghanistan","Roshan Telecom"]:
+INFO     [browser_use.agent.loop] step 26: click_at_xy(487,91); time.sleep(4)
+INFO     [browser_use.agent.loop] step 27: click_at_xy(1190,555); time.sleep(4)
+INFO     [browser_use.agent.loop] step 28: switch_tab('75667A586C830DD4E857F58B45203E42')
+INFO     [browser_use.agent.loop] step 29: click_at_xy(897,399); time.sleep(5)
+INFO     [browser_use.agent.loop] step 30: time.sleep(3)
+INFO     [browser_use.agent.loop] step 31: close_tab('267A067BE117BADA89B67E961DAF23CB')
+INFO     [browser_use.agent.service] completed in 32 steps, 272s
+ambitionbox: blocked_other  user=None  url=None  link_added=False
+  I signed in to AmbitionBox as the user (Continue with Google, r.osha.n.187323@gmail.com), but the company listing could not be created. Company pages are created or claimed only on employer.ambitionbox.com. That login rejects the Gmail address with 'Only official email addresses allowed'. The Google Workspace and Naukri Recruiter logins redirect to ambitionbox-com.firebaseapp.com and login.recruit.naukri.com, which this browser blocks. The only existing page is an unrelated 'Roshan Telecom' stub, and its Claim button leads to the same employer login. No profile, username, images or website link were added.
+  model=anthropic/claude-sonnet-5.5  cost_usd=1.8465320000000003

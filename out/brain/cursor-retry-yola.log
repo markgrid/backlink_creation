@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yola
+Run folder: /root/offpage-runner/out/signup/roshan/yola-20261117-003023
+be1492a52ca9702e549bef00283a45ddfe8067a6f32cafc90889b0078846d764
+agent=agent-7eda6d55-faea-4e55-b974-963466121843 run=run-a2621baf-01b2-4182-a809-336d908467f0
+(node:3162046) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=Roshan Team  url=
+Yola account for r.osha.n.187323@gmail.com was already signed in. A free-tier site "Roshan Team's site" exists in the dashboard (not published). In the Sitebuilder, Publish always opens "Find Your Perfect Domain" with only paid TLDs (annual plan required; no visible Skip / free yolasite publish path after many tries). Editor content is still mostly placeholders (Superscript / Block title / default description); typed/AI edits did not reliably stick in the WYSIWYG fields. Logo upload failed: file missing at /app/out/signup/roshan/yola-20261117-003023/roshan-logo-square-512.png. No https://www.roshan.af/ link with anchor "Roshan" was added. Probable free URL slug appears to be roshan-teams-site.yolasite.com but the site is not published and that URL showed a Cloudflare bot check, not live content.

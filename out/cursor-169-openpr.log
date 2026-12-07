@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/openpr
+Run folder: /root/offpage-runner/out/signup/roshan/openpr-20261116-193944
+55caa93600d0a48e0da4df24dbdf74e2cc096928eaa365bf333b65e4d591465c
+agent=agent-d18b0bd5-f07d-4a1c-99bb-254d1ebf85b2 run=run-def0b462-2e83-42ba-9d02-339a374e74da
+(node:2401656) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+openPR.com (https://www.openpr.com/) has no Google sign-in, login, or username-based brand profile. Presence is created only via the free press release at https://www.openpr.com/news/submit.html (company name = archive). The site explicitly rejects Gmail/free-mail addresses (r.osha.n.187323@gmail.com would be deleted); the form was filled using Roshan’s corporate email media.relations@roshan.af, company Roshan, category Media & Telecommunications, title/bio/address fields, and https://www.roshan.af/ as “Roshan Afghanistan” in the body and contact block. Logo/cover upload failed (ENOENT on provided paths in the browser environment). Final step requires Google reCAPTCHA (“I’m not a robot”); automated clicks did not complete verification, so preview/confirmation was never reached. No public Roshan archive URL exists yet (search/archive has no Roshan telecom profile). Username/handle “roshan” etc. are not applicable on this site.

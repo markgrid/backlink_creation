@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/vk
+Run folder: /root/offpage-runner/out/signup/roshan/vk-20261116-235556
+9e27388e8c1b76d822708aa80d975a4bfa531e1a6a27ce785e8cb36dfa7e5a8e
+agent=agent-1dc219f7-4de3-4682-bb9d-16f03e6aa85a run=run-b85cd26b-66d8-49a1-aa61-fb7f129daea1
+(node:3088732) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+VK redirected every access path (vk.com/, vk.ru/, /join, and id.vk.ru/auth) to an anti-bot human verification page titled "Проверяем, что вы не робот" (Checking that you are not a robot). Clicking "Продолжить" (Continue) multiple times did not advance past the check—the button disappears and the page remains on the challenge with only terms text and a session id. Never reached login/sign-up with Google/email options, so profile setup could not start.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wattpad
+Run folder: /root/offpage-runner/out/signup/roshan/wattpad-20261116-160626
+b739c45d08b71b21f4b09bd433ef08e70b77408ae6cc11cf84d4e9f63093a4cd
+agent=agent-1c35c83c-f03a-4c43-898b-3727573e0ffe run=run-7c981908-227d-46f6-bb49-2262b5c0523e
+(node:1938664) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=  url=
+Wattpad account roshanaf verified; profile Roshan with bio and www.roshan.af link; nonfiction article Mobile connectivity: how Roshan keeps Afghanistan connected saved (~297 words) with roshan.af URL in closing line; story at /story/419797393-...; profile /user/roshanaf. Logo/cover upload paths missing; story still labeled Draft in UI though readable.

@@ -1,0 +1,7 @@
+buttondown: PROBLEM rel=dofollow noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/buttondown-20261116-070604.png
+gitbook: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/gitbook-20261116-070611.png
+hackmd: PROBLEM rel=nofollow ugc noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/hackmd-20261116-070627.png
+netlify: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/netlify-20261116-070636.png
+raindrop-io: PROBLEM rel=- noindex=False http=404 0 link(s) to www.roshan.af -> out/evidence/roshan/raindrop-io-20261116-070641.png
+tumblr: PROBLEM rel=- noindex=False http=403 0 link(s) to www.roshan.af (visible-browser pass) -> out/evidence/roshan/tumblr-20261116-070646.png
+tumblr: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/tumblr-20261116-070753.png

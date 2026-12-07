@@ -1,0 +1,27 @@
+{
+  "platform": "dailyhunt",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:34:23.815Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Dailyhunt (m.dailyhunt.in) is a news-reader site. It has no public signup, sign-in, profile or article-submission feature on the mobile web. No account was created, no article was published, and no website link is visible. Steps tried: 1) Opened https://m.dailyhunt.in/ and found only the news feed. The header has News/Video/Viral, Home, News, Trending Topics, Sports, a More menu, a theme toggle and an app-download icon. 2) Tried clicking \"Sign In\" and the click timed out because no such control exists. 3) Opened the More menu (Politics, SIR In States, News and Featured, Daily Share, Her Tribe, All Hashtags) and then Daily Share. Both are read-only content feeds with no create/post option. Content on the site comes only from approved publisher partners, so there is no self-serve path for the GOAL.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/dailyhunt-20261118-203323",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

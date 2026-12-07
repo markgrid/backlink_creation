@@ -1,0 +1,64 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/designer-news
+Run folder: /root/offpage-runner/out/signup/roshan/designer-news-20261118-132523
+0310f45595d82502f76bdfaf1489401fd4c9ae7d75e9264a3f65e03eccaba3b6
+Opened https://designernews.co/
+model=claude-sonnet-5-5 effort=medium
+page-text 1109
+page-text 610
+page-text 1699
+page-text 1530
+page-text 1666
+page-text 1512
+page-text 1660
+page-text 664
+page-text 721
+page-text 664
+page-text 1037
+page-text 161
+page-text 165
+page-text 161
+page-text 161
+page-text 156
+page-text 160
+page-text 154
+page-text 160
+page-text 162
+page-shot 230
+page-text 161
+page-text 1105
+page-text 1105
+page-text 1173
+page-shot 149
+page-text 1178
+page-text 1105
+page-text 1100
+page-text 1124
+page-text 161
+page-text 1121
+page-shot 148
+page-text 491
+page-text 959
+page-text 161
+page-text 165
+page-text 161
+page-text 161
+page-text 156
+page-text 160
+page-text 154
+page-text 160
+page-text 162
+page-text 956
+page-text 93
+page-text 544
+page-text 705
+recipe saved → /root/offpage-runner/out/recipes/designer-news
+done  user=roshan  url=https://designernews.co/u/roshan
+Profile is live at https://designernews.co/u/roshan (username roshan). The "roshan.af" website link is visible on it, and the display name, headline, bio, location, avatar and cover are set. X, YouTube and Instagram handles were also filled in. LinkedIn was left blank because the site only accepts /in/ personal handles, and the company/roshan URL was rejected. The account is still waiting on an invite code (the site is invite-only), but profile editing works without one.
+
+Recipe:
+1. Open the site and click "Join community", then "Sign up with Google". Pick {brand.email}, type the Google password if asked, and click Continue. This lands on /welcome, which asks for an invite code. Skip it.
+2. Go to https://designernews.co/settings.
+3. Fill Username {brand.handle}, Display name {brand.name}, Headline {brand.tagline}, Location {brand.city}, Bio {brand.bio}, Website {brand.url}, and the X, YouTube and Instagram handles only.
+4. Upload the cover banner into the first file input and click Save in the crop dialog. Upload the logo into the second file input and click Save in the crop dialog.
+5. Click "Save profile". The form fields reset visually, so check the result. If the first save fails, retype the fields and save again.
+6. Open /u/{username} and confirm the website link shows.

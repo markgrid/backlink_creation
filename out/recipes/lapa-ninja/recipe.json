@@ -1,0 +1,25 @@
+{
+  "platform": "lapa-ninja",
+  "client": "roshan",
+  "saved_at": "2026-11-18T13:27:23.928Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Cloudflare blocked access to lapa.ninja. The site could not be used from this IP. No account, profile or link was created. Steps tried: 1) Opened https://www.lapa.ninja/. It first showed \"This page couldn't load\". 2) Reloaded https://www.lapa.ninja/. It showed \"Sorry, you have been blocked. You are unable to access lapa.ninja\" (Cloudflare Attention Required). 3) Opened https://www.lapa.ninja/submit/. It showed the same Cloudflare block page. There was no captcha to interact with. Needs a different IP or proxy (see LOCAL-HANDOFF.md).",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/lapa-ninja-20261118-132654",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

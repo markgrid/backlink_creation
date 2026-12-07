@@ -1,0 +1,35 @@
+{
+  "platform": "maven-central",
+  "client": "roshan",
+  "saved_at": "2026-11-19T04:21:54.820Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "The account was created and signed in, but I could not put the Roshan website link on a public page. Maven Central has no public profile or listing page with a website field. The script's fill failed because the \"website\" label matched a \"Copy PURL\" button on a component page, not a form field. No public URL exists and the website link is not visible anywhere. Username: none (the account is tied to the Google login r.osha.n.187323@gmail.com).\n\nWhat I did:\n1. Opened https://central.sonatype.com/ and clicked Sign In.\n2. Clicked \"Continue with Google\" and chose r.osha.n.187323@gmail.com.\n3. Typed the Google password when asked, pressed Enter, then clicked Continue on the consent screen. This signed me into Central Portal.\n4. Opened /publishing/namespaces. The page showed \"No Namespace(s) Found\" and a \"No verified namespaces\" modal. The Close and Register New Namespace clicks timed out because the modal kept covering the page.\n\nWhat the site offers: the only account-level item is a namespace, such as af.roshan. Registering one requires DNS TXT verification on the roshan.af domain, which I cannot do from the browser. A namespace page does not show a website link publicly either. A component POM could carry a URL, but that needs a verified namespace and a published artifact, which was not part of this task.\n\nReusable recipe:\n1. Go to the signup URL and click Sign In.\n2. Click Continue with Google and pick {brand.email}.\n3. Enter the Google password if asked, then click Continue.\n4. Open /publishing/namespaces. Expect no profile or website field, only namespace registration that needs domain DNS verification of {brand.url}.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/maven-central-20261119-041928",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

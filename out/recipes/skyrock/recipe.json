@@ -1,0 +1,26 @@
+{
+  "platform": "skyrock",
+  "client": "roshan",
+  "saved_at": "2026-11-17T21:44:19.661Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No signup or blog platform is reachable. 1) Opened https://skyrock.com/signup.php. It redirected to https://skyrock.fm/?orig=skyrock.com, a French radio site (menu: Accueil, Radios, Podcasts, Vidéos, Actus, and so on). 2) Tried https://skyrock.com/m/account/signup and https://www.skyrock.com/signup.php. Both redirected to the same radio homepage. 3) The page has no login, account creation or blog publishing feature, only a newsletter signup. No account, profile or article was created and no website link was placed.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/skyrock-20261117-214352",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

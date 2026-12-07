@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/here-wego
+Run folder: /root/offpage-runner/out/signup/roshan/here-wego-20261118-144233
+5fc35cb536b500d8a2d79e6f6f32277713f9be44b8019c472f76c50f872d45df
+Opened https://wego.here.com/
+model=claude-sonnet-5-5 effort=medium
+page-shot 89
+page-shot 89
+page-shot 89
+page-shot 106
+recipe saved → /root/offpage-runner/out/recipes/here-wego
+blocked_other  user=  url=
+No listing or profile was created. https://wego.here.com/ stayed completely blank (title "HERE WeGo", no visible text, no buttons) after 4 tries: look, goto the same URL, look again, and goto with a ?map= parameter. I could not see a sign-in, signup or listing form. HERE WeGo is a consumer map and navigation app, and I know of no public brand profile or website-link field on it. The task said to continue from this page, so I did not try other URLs. 1. Opened https://wego.here.com/ and read the page: blank. 2. Reloaded it: blank. 3. Read it again: blank. 4. Opened https://wego.here.com/?map=0,0,3,normal: blank. No account was made and no website link was added.

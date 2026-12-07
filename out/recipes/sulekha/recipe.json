@@ -1,0 +1,29 @@
+{
+  "platform": "sulekha",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:26:20.020Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Sulekha's listing signup could not be reached, so no account, profile or website link was created. 1. Opened https://www.sulekha.com/free-listing. It redirected to /404?ref=/free-listing (\"The page you were looking for could not be found.\"). 2. Opened the homepage, where a country picker showed. I clicked \"Stay in Sulekha India\", then the \"List Your Business FREE\" button. That led to https://www.sulekha.com/403?ref=list-your-business&country=US with \"403 Forbidden – you are not authorized to access this page\". The country=US in that URL suggests the block is based on the client's location. 3. Opened /list-your-business directly and got the same 403. 4. Opened /business-listing and got a 404. No other listing path was visible on the site. No public URL and no username.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/sulekha-20261118-142510",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

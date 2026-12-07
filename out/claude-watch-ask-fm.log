@@ -1,0 +1,13 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ask-fm
+Run folder: /root/offpage-runner/out/signup/roshan/ask-fm-20261118-194129
+49058c88c29fb32b57c2e5da774b8ceccc684112f94281c9684344b08439ede8
+page.goto: net::ERR_NAME_NOT_RESOLVED at https://ask.fm/
+Call log:
+  - navigating to "https://ask.fm/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-shot 219
+page-shot 231
+recipe saved → /root/offpage-runner/out/recipes/ask-fm
+failed  user=  url=
+ask.fm does not load. I tried https://ask.fm/ and https://www.ask.fm/ in the browser, and both returned Chrome's "This site can't be reached" page with DNS_PROBE_FINISHED_NXDOMAIN. This is the same DNS failure the script hit. No account, profile or website link was created, so there is no public URL or username. Recipe if the site becomes reachable: 1. Open {signup_url}. 2. Choose Google sign-in with {brand.email}, or fill the signup form. 3. Set the username to {brand.handle} and the display name to {brand.name}. 4. Upload {logo} and add {brand.bio}. 5. Put {brand.url} with the anchor text roshan.af in the website field. 6. Open the public profile and confirm the link shows.

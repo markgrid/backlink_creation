@@ -1,0 +1,71 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/codeberg-pages
+Run folder: /root/offpage-runner/out/signup/roshan/codeberg-pages-20261117-203453
+eb7e0eb19d18b64da08b0cfe50c1d1c341704e6c82303c54940c62a2123022d4
+Opened https://codeberg.org/user/sign_up.
+model=claude-sonnet-5-5 effort=medium
+page-text 730
+page-text 792
+page-text 292
+page-text 455
+page-text 1062
+page-text 913
+page-text 489
+page-text 489
+page-text 137
+page-text 1092
+page-text 222
+page-text 154
+page-text 154
+page-text 489
+page-text 778
+page-text 965
+page-shot 1390
+page-text 1339
+page-text 200
+page-shot 189
+page-text 133
+page-text 133
+page-text 1339
+page-text 262
+page-text 292
+page-text 489
+page-shot 193
+page-text 1092
+page-shot 210
+page-text 297
+page-text 967
+page-text 1336
+page-text 134
+page-text 1336
+page-text 134
+page-text 292
+page-text 795
+page-text 1336
+page-text 134
+page-text 134
+page-text 967
+page-text 134
+page-text 519
+page-text 292
+page-text 489
+page-shot 193
+page-text 292
+page-shot 112
+page-text 80
+recipe saved → /root/offpage-runner/out/recipes/codeberg-pages
+blocked_other  user=roshanafghanistan  url=https://roshanafghanistan.codeberg.page/
+The Codeberg account exists, but the public page is not serving, so I could not confirm the website link is visible there. Username: roshanafghanistan (already logged in). Repo https://codeberg.org/roshanafghanistan/pages holds index.html with an h1 and one link <a href="https://www.roshan.af/">Roshan</a>. The link is visible in the raw file: https://codeberg.org/roshanafghanistan/pages/raw/branch/main/index.html. I did not add the logo, 2-4 paragraphs or cover image, and I did not edit the profile. The editor showed richer text than the raw file did. The target public URL is https://roshanafghanistan.codeberg.page/.
+
+What happened:
+1. The signup URL redirected to the dashboard because the account was already logged in.
+2. https://roshanafghanistan.codeberg.page/ returned 400: "new users/orgs are not allowed to use the old pages server… use git-pages".
+3. I added a git-pages webhook (Site URL https://roshanafghanistan.codeberg.page/, deploy server codeberg.page). It shows green on the webhook list.
+4. I created a `pages` branch from main and pushed two commits to it. The second was a whitespace/comment edit made to trigger a deploy.
+5. The root URL still returns 400. https://roshanafghanistan.codeberg.page/index.html?x=1 loaded a blank page.
+
+Recipe for another brand:
+1. Log in at https://codeberg.org/user/sign_up.
+2. Create the repo {brand.username}/pages with an index.html containing the title, paragraphs and <a href="{brand.url}">{brand.name}</a>.
+3. Open Settings > Webhooks > Add webhook > git-pages. Set Site URL to https://{username}.codeberg.page/, leave the password empty, and click Add webhook.
+4. Create the `pages` branch with the content, then push a new commit to it.
+5. Open https://{username}.codeberg.page/.

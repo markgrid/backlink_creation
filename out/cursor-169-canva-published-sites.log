@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/canva-published-sites
+Run folder: /root/offpage-runner/out/signup/roshan/canva-published-sites-20261116-213418
+00d6c5ec320ecad7c59d7ae3f0001f33e0c24fa3878b79f5f1c829b6a4d030b7
+agent=agent-f2fde9a6-ff4b-4fa9-86b5-ac823c9730e1 run=run-3186e8b1-edac-4a9a-8af0-1d31f5f237a8
+(node:2706410) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Cannot access Canva: every navigation to https://www.canva.com/, /signup, and /login stays on Cloudflare's "Just a moment..." interstitial (title "Just a moment...", message "We'll have you designing again soon") for 90+ seconds with no visible buttons or form fields to interact with. Waited multiple times, pressed Enter, and clicked the viewport; page never progressed to signup/login. No account creation or site publishing was possible.

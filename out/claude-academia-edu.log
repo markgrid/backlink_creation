@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/academia-edu
+Run folder: /root/offpage-runner/out/signup/roshan/academia-edu-20261116-122750
+d5f18594c7f4183c06e60d92aa13c190fae374e6577649798e96756b4ac51748
+blocked_challenge  user=  url=
+No account or profile was created, so there is no public URL, no username, and no website link. On the first attempt I went through Continue with Google and picked r.osha.n.187323@gmail.com. Google showed its consent screen and I clicked Continue. Academia then showed "Sorry, something went wrong! ... try again in a few minutes", and a second Google attempt gave the same error. After that, every academia.edu page (/login and the homepage) sat on a Cloudflare "Just a moment... Performing security verification" page. I clicked the "Verify you are human" checkbox several times and reloaded. Each time it went to "Verifying you are human" and then restarted, and the site never loaded. I did not use any captcha-solving tools or workarounds.
+./claude-signup.sh: line 71: unexpected EOF while looking for matching `"'

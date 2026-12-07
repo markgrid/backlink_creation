@@ -1,0 +1,23 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/comparably
+Run folder: /root/offpage-runner/out/signup/roshan/comparably-20261118-143459
+3b364be0c0033877e6a5f6a68ab3df99cf048ca8da3613157da65b8f4dedd5f9
+Opened https://www.comparably.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a tabindex="-1" target="_blank" rel="noopener noreferrer" class="ot-cookie-policy-link" href="https://www.comparably.com/info/privacy-policy" aria-label="More information about your privacy, opens in a new tab">Privacy Policy</a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1002
+page-text 108
+page-shot 126
+page-text 217
+page-text 183
+page-shot 147
+page-text 91
+recipe saved → /root/offpage-runner/out/recipes/comparably
+blocked_challenge  user=  url=
+Comparably now shows "Access to this page has been denied" with a "Press & Hold to confirm you are a human" check on both the home page and /signup. My tools can only click and cannot hold, so single clicks on the button (3 tries, plus reloads) did not pass it. No account, profile or website link was created. Public URL: none. Username: none. Link visible: no. Steps tried: 1) Opened https://www.comparably.com/ and clicked Sign Up; nothing changed. 2) Went to /signup and hit the Press & Hold check. 3) Clicked the button at its centre and reloaded; the check stayed. Reusable recipe if the check can be passed: 1) Open {brand.url_signup}. 2) Choose Sign Up, then Google sign-in with {brand.email}. 3) Set the display name {brand.name} and a username. 4) Choose the free plan. 5) Add the company/brand listing with {brand.bio} and the link {brand.url} as "Roshan Afghanistan". 6) Check the public page.

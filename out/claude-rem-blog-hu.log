@@ -1,0 +1,22 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/blog-hu
+Run folder: /root/offpage-runner/out/signup/roshan/blog-hu-20261117-214421
+1696889dde387cf5189f105fffe1aed74ba97c5dd4b3038adfd918af05cd36e6
+page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.blog.hu/regisztracio.
+Call log:
+  - navigating to "https://www.blog.hu/regisztracio.", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-text 2246
+page-text 2246
+page-text 152
+page-text 152
+page-text 114
+recipe saved → /root/offpage-runner/out/recipes/blog-hu
+blocked_other  user=  url=
+Signup is blocked. https://www.blog.hu/regisztracio redirects to the homepage. The "Kezdd el!" / "Regisztrálok!" button leads to https://indapass.hu/regisztracio/bloghu/?redirect_to=http%3A%2F%2Fblog.hu%2Fadmin. That page, and the www.indapass.hu variant, return "403 Forbidden – Request forbidden by administrative rules" on 3 tries. No account, article or link was created.
+Steps tried:
+1. Open {signup_url}.
+2. Click "Kezdd el!".
+3. Click "Regisztrálok!".
+4. Reload the indapass registration URL directly.
+The login page offers only Facebook and Indapass logins, so there was no Google sign-in path.

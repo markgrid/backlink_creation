@@ -1,0 +1,75 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/microsoft-tech-community
+Run folder: /root/offpage-runner/out/signup/roshan/microsoft-tech-community-20261118-163624
+ab22c71ea261f5bb911598ab0a5832e7b2a157458f5014269ffcfd9ca316efa4
+Opened https://techcommunity.microsoft.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a aria-label="About Microsoft Company" href="https://www.microsoft.com/about" class="custom_widget_MicrosoftFooter_c-uhff-link_1vlph_23" data-m="{"cN":"Footer_Company_AboutMicrosoft_nav","id":"n2c6c1c1m1r1a2","sN":2,"aN":"c6c1c1m1r1a2"}">About Microsoft</a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 2334
+page-text 2821
+page-text 2793
+page-text 2914
+page-text 919
+page-text 699
+page-text 131
+page-text 467
+page-text 615
+page-text 505
+page-text 454
+page-text 454
+page-shot 674
+page-shot 171
+page-text 2020
+page-text 1402
+page-text 623
+page-text 718
+page-text 731
+page-text 535
+page-text 721
+page-text 590
+page-text 523
+page-text 523
+page-shot 579
+page-text 523
+page-text 523
+page-text 523
+page-text 523
+page-text 723
+page-text 905
+page-text 991
+page-text 911
+page-text 996
+page-text 914
+page-text 522
+page-text 522
+page-text 589
+page-text 909
+page-text 890
+page-text 589
+page-text 588
+page-text 519
+page-text 519
+page-text 519
+page-text 519
+page-shot 575
+page-text 519
+page-text 792
+recipe saved → /root/offpage-runner/out/recipes/microsoft-tech-community
+blocked_challenge  user=  url=
+Microsoft blocked creation of the account, so no profile or link was made. The Tech Community site only allows sign-in through a Microsoft account, and r.osha.n.187323@gmail.com did not have one.
+
+What I tried:
+1. Opened {brand.url_signup} (https://techcommunity.microsoft.com/) and clicked Sign In.
+2. Typed {brand.email} on login.microsoftonline.com. The page said "We couldn't find an account with that username".
+3. Clicked "Create one!" and then Next on signup.live.com. Microsoft emailed a verification code.
+4. Signed into Gmail with the provided Google password and read the code from the "Verify your email address" mail. I went back and redid steps 1-3, which sent a new code, but the first code (387072) was still accepted.
+5. Entered the code. On the next page I set country India (the default), birthdate 15 March 1988, first name "Roshan" and last name "Afghanistan". I unticked the marketing box and clicked Next.
+6. The page then showed "Account creation has been blocked. We have detected some unusual activity and have blocked the creation of this account."
+
+I did not retry. The block is on Microsoft's side, and there is no phone or paid step to work around it. Username, public profile URL and website link: none, because the account was never created.

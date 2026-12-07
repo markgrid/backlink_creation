@@ -1,0 +1,9 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/looker-studio-public-reports
+Run folder: /root/offpage-runner/out/signup/roshan/looker-studio-public-reports-20261117-204400
+c7b8091d3a3f5ed2577a84f09be950b4253d66ce2cbdd4a26f7820b09fd56faa
+Opened https://datastudio.google.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 340
+recipe saved → /root/offpage-runner/out/recipes/looker-studio-public-reports
+blocked_other  user=  url=
+Looker Studio has no public profile, bio, logo or website-link fields. I did not create a report to hold the link. The Google account was already signed in, and the page at https://datastudio.google.com/navigation/reporting loaded as the Data Studio home. It showed Create, Recent, Shared with me, Owned by me, Trash, Templates and Conversational Analytics, plus a "Create a report" option. No onboarding, username or category step appeared. No public URL exists, no username was set, and the website link is not visible. Steps tried: 1. Opened the page and read it. 2. Checked it for profile or account-settings fields and found none.

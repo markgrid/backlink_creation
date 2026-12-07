@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pubhtml5
+Run folder: /root/offpage-runner/out/signup/roshan/pubhtml5-20261116-225418
+be35fc7ffe8e29dfe40562cf958624b0a6ac8e857421cf6088600cf42c4d1b1e
+[unknown] <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+</body>
+</html>
+ retryable
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

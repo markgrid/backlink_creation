@@ -1,0 +1,21 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/hubpages
+Run folder: /root/offpage-runner/out/signup/roshan/hubpages-20261117-210835
+1cb0623fd44d72460d7623e4bcf3275e71dad541e092c125bf0e10e0fa495d5d
+page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://hubpages.com/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+Bright Data / CDP connect failed (try 1/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9302
+  - <ws connecting> ws://127.0.0.1:9302/devtools/browser/70dc05db-5619-4d80-9f29-b72bcd036758
+  - <ws connected> ws://127.0.0.1:9302/devtools/browser/70dc05db-5619-4d80-9f29-b72bcd036758
+
+page-shot 96
+page-shot 307
+page-shot 96
+recipe saved → /root/offpage-runner/out/recipes/hubpages
+failed  user=  url=
+HubPages never loaded, so no account, profile or article was created and there is no public URL, username or website link. I tried 3 times: (1) goto https://hubpages.com/ (the script's own attempt timed out after 90s); (2) goto https://hubpages.com/ again, which gave Chrome ERR_CONNECTION_TIMED_OUT ("hubpages.com took too long to respond"); (3) goto https://www.hubpages.com/, which also timed out. Every attempt ended on the Chrome error page. This looks like a network or proxy block or a site outage rather than a step I could work around. Recipe for retry once the site is reachable: 1. Open {site.signup_url}. 2. Choose Google sign-in with {brand.email}, or fill the signup form with {brand.email} and {brand.name}. 3. Confirm the email through Gmail if asked. 4. Pick the username {brand.username} and use the free plan. 5. Upload {brand.logo} as the profile picture. 6. Create an article titled "{topic}: how Roshan keeps Afghanistan connected", using the {brand.bio} article template with one link, [{brand.anchor}]({brand.url}). 7. Publish it and check that the link shows on the public page.
+Terminated

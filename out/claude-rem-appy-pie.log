@@ -1,0 +1,34 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/appy-pie
+Run folder: /root/offpage-runner/out/signup/roshan/appy-pie-20261117-204257
+6c80fc49aa0a5ac82e60b9fbf4b3fecb91b614cbbb6f7a2e26ec04ca38edaced
+Opened https://www.appypie.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a class="apb-card" aria-label="Read about Appy Pie's U.S. patent" href="https://www.appypie.com/blog/appy-pie-us-patent-conversational-ai-app-builder">…</a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1686
+page-text 559
+page-text 2294
+page-text 2495
+page-text 2353
+page-text 2110
+page-shot 109
+page-text 888
+recipe saved → /root/offpage-runner/out/recipes/appy-pie
+blocked_other  user=  url=
+No public profile or page was created on Appy Pie, so there is no public URL, no username and no website link. Appy Pie is an AI mobile-app builder (agent.appypie.com). It has no public profile, page or free-subdomain site feature. Its own pages say publishing needs a paid plan: Basic for Google Play, Platinum for the App Store. The script's earlier bio-field error came from matching an unrelated blog link on the homepage.
+
+What I did:
+1. Opened https://www.appypie.com/ and clicked "Get Started for Free". That went to accounts.appypie.com/login, which offers "Sign in with Google" and "Continue with Apple".
+2. Clicked "Sign in with Google", then picked r.osha.n.187323@gmail.com. Google asked for the password, so I typed it and clicked Next.
+3. Landed signed in on https://agent.appypie.com/ ("What should we build today?"). The account menu shows only "Upgrade your plan", Help and app lists, with no profile, username or bio fields.
+
+Reusable recipe, which will end at the same dead end for another brand:
+1. Open https://www.appypie.com/ and click "Get Started for Free".
+2. Click "Sign in with Google", choose {brand.email}, type the Google password if asked, and click Next.
+3. The signed-in page is the AI app builder. There is no public profile page to put {brand.url} on without a paid plan.

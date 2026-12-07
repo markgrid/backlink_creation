@@ -1,0 +1,39 @@
+{
+  "platform": "mozello",
+  "client": "roshan",
+  "saved_at": "2026-11-17T19:30:58.475Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Mozello has no Google button, so I used the email form. Steps tried: 1) Clicked Sign up, which opened /session/signup/. 2) Filled {brand.email} and a new password, then submitted, which went to /session/signup-brandname/. 3) Typed {brand.name} as the brand name and ticked the terms box. 4) Clicked Done. The page showed \"Please complete the drag captcha verification first\". The captcha asks you to drag a ball onto a target circle. I only have click and key tools, no drag. Clicking the ball and then the target, and arrow keys, returned \"Try again - drag to the target circle\". No account was created, no page was published, and there is no public URL, username or website link.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/mozello-20261117-193008",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

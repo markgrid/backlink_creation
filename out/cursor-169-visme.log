@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/visme
+Run folder: /root/offpage-runner/out/signup/roshan/visme-20261116-211039
+30ca73b333194babb6ccda6fdd234ccb73f7eeb03d6543080bf39258d1f38649
+agent=agent-f045e7d9-449b-4677-92bd-51d5e0ec7a20 run=run-b287cd50-fafb-4c8f-abdd-9b0309986b1c
+(node:2647839) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=roshan  url=
+Signed in successfully via Google (r.osha.n.187323@gmail.com); dashboard shows username "roshan" on Basic (free) plan. Reached Create/Projects but could not publish "Roshan: Company Overview": browser_upload failed because overview_pdf path was missing on disk (ENOENT), then the browser tab crashed and could not be recovered. No public share URL was obtained; website link not added to a published item.

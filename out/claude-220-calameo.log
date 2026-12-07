@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/calameo
+Run folder: /root/offpage-runner/out/signup/roshan/calameo-20261116-145959
+26a180ba33d15bb7cfd39a3782e79c8b939c947be5cad72cabfcfc67c83d8bfc
+blocked_challenge  user=  url=
+No Calaméo account was created, so no profile, document or website link exists. Calaméo's signup refused every route I tried.
+
+- **Google sign-in:** I tried it three times. The Google consent popup closed each time, but Calaméo stayed logged out. No "You shared Google Account data with Calaméo" email arrived either, so the sign-in never completed.
+- **Email form:** I filled it in with Roshan, r.osha.n.187323@gmail.com and a password, and solved the reCAPTCHA image challenge. Submitting it twice returned the red banner "Sign-up denied", with codes cc37mu and yqla4s. The reCAPTCHA reset after each denial.
+- **Password reset:** I asked "I forgot my password" in case an account already existed, which took many rounds of reCAPTCHA image challenges. The request went through, but Gmail has no message from Calaméo, including when I searched for "calameo". Gmail was signed out, so I logged in with the provided Google password.
+
+A site-side block (probably anti-bot) looks like the cause. I did not reach onboarding, the username, the free-plan step, the logo upload or the PDF upload.

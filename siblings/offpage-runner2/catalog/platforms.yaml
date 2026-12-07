@@ -1,0 +1,228 @@
+# Platform catalog: one entry per workbook platform_id (backlink-runner/roshan-backlink-accounts.xlsx).
+# home   = product homepage (always set)
+# signup = known signup page, if confident; the probe falls back to finding it from `home`.
+# Optional hints (set when the probe cannot see it from the page):
+#   account: google|apple|microsoft  -> the product is that account itself
+#   phone_only / paid_only / dead: "<reason>"  -> recorded as that route, not probed
+# Edit freely; the probe re-reads this file every run.
+
+wix: {home: "https://www.wix.com/", signup: "https://users.wix.com/signin?view=sign-up"}
+weebly: {home: "https://www.weebly.com/", signup: "https://www.weebly.com/signup"}
+strikingly: {home: "https://www.strikingly.com/", signup: "https://www.strikingly.com/s/signup"}
+jimdo: {home: "https://www.jimdo.com/"}
+webnode: {home: "https://www.webnode.com/"}
+site123: {home: "https://www.site123.com/"}
+webflow: {home: "https://webflow.com/", signup: "https://webflow.com/signup"}
+carrd: {home: "https://carrd.co/"}
+mozello: {home: "https://www.mozello.com/"}
+ucoz: {home: "https://www.ucoz.com/"}
+yola: {home: "https://www.yola.com/"}
+webs: {home: "https://webs.com/", dead: "shut down (site says so) 2026-11-13"}
+ucraft: {home: "https://www.ucraft.com/"}
+tilda: {home: "https://tilda.cc/", signup: "https://tilda.cc/registration/"}
+google-sites: {home: "https://sites.google.com/"}
+wordpress-com: {home: "https://wordpress.com/", signup: "https://wordpress.com/start"}
+blogger: {home: "https://www.blogger.com/"}
+notion: {home: "https://www.notion.so/", signup: "https://www.notion.so/signup"}
+voog: {home: "https://www.voog.com/"}
+im-creator: {home: "https://www.imcreator.com/"}
+github-pages: {home: "https://github.com/", signup: "https://github.com/signup"}
+gitlab-pages: {home: "https://gitlab.com/", signup: "https://gitlab.com/users/sign_up"}
+netlify: {home: "https://www.netlify.com/", signup: "https://app.netlify.com/signup"}
+vercel: {home: "https://vercel.com/", signup: "https://vercel.com/signup"}
+cloudflare-pages: {home: "https://pages.cloudflare.com/", signup: "https://dash.cloudflare.com/sign-up"}
+wikidot: {home: "https://www.wikidot.com/"}
+fandom: {home: "https://www.fandom.com/", signup: "https://auth.fandom.com/register"}
+bravenet: {home: "https://www.bravenet.com/"}
+angelfire: {home: "https://www.angelfire.com/", dead: "no DNS 2026-11-13"}
+tripod: {home: "https://www.tripod.com/", dead: "no DNS 2026-11-13"}
+webador: {home: "https://www.webador.com/"}
+simdif: {home: "https://www.simdif.com/"}
+simplesite: {home: "https://www.simplesite.com/"}
+webstarts: {home: "https://www.webstarts.com/"}
+zoho-sites: {home: "https://www.zoho.com/sites/"}
+codeberg-pages: {home: "https://codeberg.org/", signup: "https://codeberg.org/user/sign_up"}
+bubble: {home: "https://bubble.io/", signup: "https://bubble.io/signup"}
+softr: {home: "https://www.softr.io/", signup: "https://studio.softr.io/sign-up"}
+glide: {home: "https://www.glideapps.com/"}
+framer: {home: "https://www.framer.com/"}
+webwave: {home: "https://webwave.me/"}
+ukit: {home: "https://ukit.com/"}
+dorik: {home: "https://dorik.com/"}
+appy-pie: {home: "https://www.appypie.com/"}
+hubspot-free-cms: {home: "https://www.hubspot.com/products/cms", signup: "https://app.hubspot.com/signup-hubspot/cms"}
+mailchimp-landing-pages: {home: "https://mailchimp.com/", signup: "https://login.mailchimp.com/signup/"}
+looker-studio-public-reports: {home: "https://lookerstudio.google.com/"}
+gamma: {home: "https://gamma.app/", signup: "https://gamma.app/signup"}
+medium: {home: "https://medium.com/"}
+substack: {home: "https://substack.com/", signup: "https://substack.com/sign-in"}
+tumblr: {home: "https://www.tumblr.com/", signup: "https://www.tumblr.com/register"}
+hashnode: {home: "https://hashnode.com/", signup: "https://hashnode.com/onboard"}
+dev-to: {home: "https://dev.to/", signup: "https://dev.to/enter?state=new-user"}
+hackernoon: {home: "https://hackernoon.com/"}
+write-as: {home: "https://write.as/", paid_only: "accounts are paid-only (tracker 2026-11-12)"}
+telegra-ph: {home: "https://telegra.ph/"}
+bear-blog: {home: "https://bearblog.dev/", signup: "https://bearblog.dev/signup/"}
+livejournal: {home: "https://www.livejournal.com/", signup: "https://www.livejournal.com/create"}
+beehiiv: {home: "https://www.beehiiv.com/", signup: "https://app.beehiiv.com/signup"}
+buttondown: {home: "https://buttondown.com/", signup: "https://buttondown.com/register"}
+linkedin-articles: {home: "https://www.linkedin.com/", signup: "https://www.linkedin.com/signup"}
+vocal-media: {home: "https://vocal.media/"}
+hubpages: {home: "https://hubpages.com/"}
+minds: {home: "https://www.minds.com/"}
+over-blog: {home: "https://www.over-blog.com/"}
+dreamwidth: {home: "https://www.dreamwidth.org/", signup: "https://www.dreamwidth.org/create"}
+paragraph: {home: "https://paragraph.com/"}
+hive-blog: {home: "https://hive.blog/", signup: "https://signup.hive.io/"}
+peakd: {home: "https://peakd.com/", signup: "https://signup.hive.io/"}
+bloglovin: {home: "https://www.bloglovin.com/", dead: "homepage says Coming soon 2026-11-13"}
+feedspot: {home: "https://www.feedspot.com/"}
+bizsugar: {home: "https://www.bizsugar.com/"}
+growthhackers: {home: "https://growthhackers.com/"}
+newsbreak: {home: "https://www.newsbreak.com/"}
+mataroa: {home: "https://mataroa.blog/", signup: "https://mataroa.blog/accounts/create/"}
+linkedin-newsletters: {home: "https://www.linkedin.com/", signup: "https://www.linkedin.com/signup"}
+facebook: {home: "https://www.facebook.com/", signup: "https://www.facebook.com/r.php"}
+x: {home: "https://x.com/", signup: "https://x.com/i/flow/signup"}
+tiktok: {home: "https://www.tiktok.com/", signup: "https://www.tiktok.com/signup"}
+pinterest: {home: "https://www.pinterest.com/", signup: "https://www.pinterest.com/business/create/"}
+mastodon: {home: "https://mastodon.social/", signup: "https://mastodon.social/auth/sign_up"}
+bluesky: {home: "https://bsky.app/"}
+threads: {home: "https://www.threads.net/"}
+vk: {home: "https://vk.com/", phone_only: "signup needs a phone number"}
+telegram: {home: "https://web.telegram.org/", phone_only: "signup is by phone number only"}
+flickr: {home: "https://www.flickr.com/", signup: "https://identity.flickr.com/sign-up"}
+500px: {home: "https://500px.com/", signup: "https://500px.com/signup"}
+imgur: {home: "https://imgur.com/", signup: "https://imgur.com/register"}
+giphy: {home: "https://giphy.com/", signup: "https://giphy.com/join"}
+behance: {home: "https://www.behance.net/"}
+dribbble: {home: "https://dribbble.com/", signup: "https://dribbble.com/signup/new"}
+gravatar: {home: "https://gravatar.com/"}
+about-me: {home: "https://about.me/"}
+linktree: {home: "https://linktr.ee/", signup: "https://linktr.ee/register"}
+bio-link: {home: "https://bio.link/"}
+beacons: {home: "https://beacons.ai/"}
+lnk-bio: {home: "https://lnk.bio/"}
+taplink: {home: "https://taplink.at/"}
+campsite-bio: {home: "https://campsite.bio/"}
+disqus: {home: "https://disqus.com/", signup: "https://disqus.com/profile/signup/"}
+crunchbase: {home: "https://www.crunchbase.com/", signup: "https://www.crunchbase.com/register"}
+wellfound: {home: "https://wellfound.com/", signup: "https://wellfound.com/join"}
+glassdoor: {home: "https://www.glassdoor.com/"}
+rumble: {home: "https://rumble.com/", signup: "https://rumble.com/register/"}
+youtube: {home: "https://www.youtube.com/", account: google}
+vimeo: {home: "https://vimeo.com/", signup: "https://vimeo.com/join"}
+dailymotion: {home: "https://www.dailymotion.com/", signup: "https://www.dailymotion.com/signup"}
+soundcloud: {home: "https://soundcloud.com/"}
+mixcloud: {home: "https://www.mixcloud.com/"}
+podbean: {home: "https://www.podbean.com/"}
+archive-org: {home: "https://archive.org/", signup: "https://archive.org/account/signup"}
+foursquare: {home: "https://foursquare.com/"}
+discord: {home: "https://discord.com/", signup: "https://discord.com/register"}
+diaspora: {home: "https://diasporafoundation.org/", signup: "https://diasp.org/users/sign_up"}
+xing: {home: "https://www.xing.com/"}
+lemmy: {home: "https://join-lemmy.org/"}
+tildes: {home: "https://tildes.net/"}
+pixelfed: {home: "https://pixelfed.social/"}
+peertube: {home: "https://joinpeertube.org/"}
+slideshare: {home: "https://www.slideshare.net/"}
+scribd: {home: "https://www.scribd.com/"}
+issuu: {home: "https://issuu.com/", signup: "https://issuu.com/signup"}
+calameo: {home: "https://www.calameo.com/"}
+prezi: {home: "https://prezi.com/", signup: "https://prezi.com/signup/"}
+speaker-deck: {home: "https://speakerdeck.com/", signup: "https://speakerdeck.com/signup"}
+yumpu: {home: "https://www.yumpu.com/"}
+academia-edu: {home: "https://www.academia.edu/"}
+researchgate: {home: "https://www.researchgate.net/", signup: "https://www.researchgate.net/signup.SignUp.html"}
+google-docs-slides-published: {home: "https://docs.google.com/"}
+canva-published-sites: {home: "https://www.canva.com/", signup: "https://www.canva.com/signup"}
+slides-com: {home: "https://slides.com/", signup: "https://slides.com/users/sign_up"}
+genially: {home: "https://genially.com/"}
+padlet: {home: "https://padlet.com/", signup: "https://padlet.com/auth/signup"}
+flipboard: {home: "https://flipboard.com/"}
+scoop-it: {home: "https://www.scoop.it/"}
+authorstream: {home: "http://www.authorstream.com/"}
+coda: {home: "https://coda.io/"}
+evernote-public-notes: {home: "https://evernote.com/", signup: "https://www.evernote.com/Registration.action"}
+hackmd: {home: "https://hackmd.io/"}
+rentry: {home: "https://rentry.co/"}
+pastebin: {home: "https://pastebin.com/", signup: "https://pastebin.com/signup"}
+gitbook: {home: "https://www.gitbook.com/", signup: "https://app.gitbook.com/join"}
+bit-ai: {home: "https://bit.ai/"}
+dropbox-paper: {home: "https://www.dropbox.com/", signup: "https://www.dropbox.com/register"}
+google-drive-shared-files: {home: "https://drive.google.com/"}
+onedrive-shared-files: {home: "https://onedrive.live.com/"}
+docdroid: {home: "https://www.docdroid.net/"}
+joomag: {home: "https://www.joomag.com/"}
+fliphtml5: {home: "https://fliphtml5.com/"}
+pubhtml5: {home: "https://pubhtml5.com/"}
+pitch: {home: "https://pitch.com/"}
+visme: {home: "https://www.visme.co/"}
+piktochart: {home: "https://piktochart.com/"}
+infogram: {home: "https://infogram.com/"}
+venngage: {home: "https://venngage.com/"}
+miro-public-boards: {home: "https://miro.com/", signup: "https://miro.com/signup/"}
+mix: {home: "https://mix.com/"}
+pearltrees: {home: "https://www.pearltrees.com/"}
+diigo: {home: "https://www.diigo.com/"}
+raindrop-io: {home: "https://raindrop.io/", signup: "https://app.raindrop.io/account/signup"}
+folkd: {home: "https://www.folkd.com/"}
+digg: {home: "https://digg.com/"}
+fark: {home: "https://www.fark.com/"}
+plurk: {home: "https://www.plurk.com/"}
+reddit: {home: "https://www.reddit.com/", signup: "https://www.reddit.com/register/"}
+quora: {home: "https://www.quora.com/"}
+instapaper: {home: "https://www.instapaper.com/"}
+start-me: {home: "https://start.me/"}
+symbaloo: {home: "https://www.symbaloo.com/"}
+bibsonomy: {home: "https://www.bibsonomy.org/"}
+google-business-profile: {home: "https://business.google.com/"}
+bing-places: {home: "https://www.bingplaces.com/"}
+apple-business-connect: {home: "https://businessconnect.apple.com/", account: apple}
+hotfrog: {home: "https://www.hotfrog.com/"}
+cylex: {home: "https://www.cylex.us.com/"}
+brownbook: {home: "https://www.brownbook.net/"}
+trustpilot: {home: "https://business.trustpilot.com/"}
+sitejabber: {home: "https://www.sitejabber.com/"}
+openstreetmap: {home: "https://www.openstreetmap.org/", signup: "https://www.openstreetmap.org/user/new"}
+kompass: {home: "https://www.kompass.com/"}
+europages: {home: "https://www.europages.co.uk/"}
+chamberofcommerce-com: {home: "https://www.chamberofcommerce.com/"}
+opendi: {home: "https://www.opendi.com/"}
+dun-bradstreet: {home: "https://www.dnb.com/"}
+zoominfo: {home: "https://www.zoominfo.com/"}
+owler: {home: "https://www.owler.com/"}
+craft-co: {home: "https://craft.co/"}
+indeed-company-pages: {home: "https://www.indeed.com/"}
+comparably: {home: "https://www.comparably.com/"}
+ambitionbox: {home: "https://www.ambitionbox.com/"}
+mapquest: {home: "https://www.mapquest.com/"}
+waze: {home: "https://www.waze.com/"}
+here-wego: {home: "https://wego.here.com/"}
+wikimapia: {home: "https://wikimapia.org/"}
+mapcarta: {home: "https://mapcarta.com/"}
+spiceworks: {home: "https://community.spiceworks.com/"}
+growth-org: {home: "https://growth.org/"}
+prlog: {home: "https://www.prlog.org/"}
+openpr: {home: "https://www.openpr.com/"}
+pr-com: {home: "https://www.pr.com/"}
+clickpress: {home: "https://www.clickpress.com/"}
+prfree: {home: "https://www.prfree.org/"}
+pressbox: {home: "https://www.pressbox.co.uk/"}
+i-newswire: {home: "https://www.i-newswire.com/"}
+free-press-release-com: {home: "https://www.free-press-release.com/", dead: "no DNS 2026-11-13"}
+newswiretoday: {home: "https://www.newswiretoday.com/"}
+podchaser: {home: "https://www.podchaser.com/"}
+listen-notes: {home: "https://www.listennotes.com/"}
+castbox: {home: "https://castbox.fm/"}
+spreaker: {home: "https://www.spreaker.com/"}
+buzzsprout: {home: "https://www.buzzsprout.com/"}
+audioboom: {home: "https://audioboom.com/"}
+podomatic: {home: "https://www.podomatic.com/"}
+odysee: {home: "https://odysee.com/", signup: "https://odysee.com/$/signup"}
+wistia: {home: "https://wistia.com/", signup: "https://app.wistia.com/registration/new"}
+tapatalk: {home: "https://www.tapatalk.com/"}
+ask-fm: {home: "https://ask.fm/", dead: "no DNS 2026-11-13"}
+answers-com: {home: "https://www.answers.com/"}
+eventbrite: {home: "https://www.eventbrite.com/", signup: "https://www.eventbrite.com/signup/"}
+allevents: {home: "https://allevents.in/"}

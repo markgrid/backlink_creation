@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/drupal-org
+Run folder: /root/offpage-runner/out/signup/roshan/drupal-org-20261119-024114
+65dee38b01131c3b039de311c184cff4540e4537aceac06573800090142efcff
+Opened https://www.drupal.org/user/register.
+blocked_challenge  url=
+The signup page is a human-check or a block. The script stopped before calling Sonnet.

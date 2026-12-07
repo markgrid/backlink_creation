@@ -1,0 +1,66 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mixcloud
+Run folder: /root/offpage-runner/out/signup/roshan/mixcloud-20261117-234147
+e50a16f7f1d481bcc5be1ce8a28023f291a196f18c2536f799dabc6438bae2e0
+Opened https://www.mixcloud.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 856
+page-shot 142
+page-text 852
+page-text 151
+page-text 950
+page-text 468
+page-text 616
+page-text 506
+page-text 455
+page-text 455
+page-shot 681
+page-text 887
+page-text 895
+page-text 914
+page-text 151
+page-text 1012
+page-text 929
+page-text 954
+page-text 954
+page-text 954
+page-shot 1075
+page-text 86
+page-text 86
+page-text 914
+page-text 151
+page-text 1012
+page-text 929
+page-text 954
+page-text 971
+page-text 971
+page-text 971
+page-text 971
+page-shot 1008
+page-text 1019
+page-text 836
+page-text 844
+page-text 898
+page-text 163
+page-text 925
+page-text 845
+page-shot 921
+page-text 932
+page-text 86
+recipe saved → /root/offpage-runner/out/recipes/mixcloud
+blocked_challenge  user=  url=
+I could not create the Mixcloud account because the Cloudflare "Verify you are human" check failed every time. No profile, upload or website link was made. There is no public URL, and no username was chosen.
+
+What I tried:
+1. On mixcloud.com I clicked Sign up (a coordinate click at about 1246,30 worked; the text click timed out). I entered r.osha.n.187323@gmail.com and clicked Continue. Mixcloud accepted the email and sent a 6-digit code (260887).
+2. I opened mail.google.com and signed in with the given password. The Mixcloud code email was in the inbox.
+3. I went back to Mixcloud and repeated the signup, then repeated it through Log in. I typed the code, clicked the Cloudflare checkbox by coordinates, and used Resend code. This was about 4 attempts in total.
+4. Each time, the page showed "Verifying you're not a bot…", then "We couldn't verify you're not a bot. Check your connection or pause any ad blocker, then go back and try again." The code was never accepted.
+5. The only login and signup route is an email code. There is no Google sign-in button.
+
+Reusable recipe, so the next run can skip the steps that failed:
+1. Open {site.url} and click Sign up. Use a coordinate click if the text click times out.
+2. Type {brand.email} into Email and click Continue.
+3. Read the 6-digit code from the Gmail inbox (sign in with the Google password if prompted).
+4. Return to the site, type the code, and tick the Cloudflare "Verify you are human" checkbox.
+5. This is where it fails in this environment. If it passes, set the username {brand.username}, the display name {brand.name}, a profile picture, and a free plan.
+6. Upload one public item with a title, {brand.bio} and {brand.url} in the description.

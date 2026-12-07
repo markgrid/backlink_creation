@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mixcloud
+Run folder: /root/offpage-runner/out/signup/roshan/mixcloud-20261116-150934
+3588e73ae903d30169b75245e5b362d314663b8f6ffc8f2d312175e9ba8201ee
+blocked_challenge  user=  url=
+Mixcloud signup did not complete, so no account, profile, upload or website link exists. The site offers only email-code signup, with no Google sign-in. I entered r.osha.n.187323@gmail.com and the emailed code (390310, read in Gmail). Each time, a Cloudflare "Verify you are human" widget appeared and I clicked its checkbox. Every attempt (about 4 sign-up/login tries) ended with "We couldn't verify you're not a bot. Check your connection or pause any ad blocker, then go back and try again." Retrying via "go back and try again" and a fresh sign-up gave the same result. No username was claimed.

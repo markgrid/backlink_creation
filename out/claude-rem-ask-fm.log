@@ -1,0 +1,13 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ask-fm
+Run folder: /root/offpage-runner/out/signup/roshan/ask-fm-20261118-172640
+30d55858cc938a5d30639cd7ab400170dedd8ff70c3517f2a57584e018c8acff
+page.goto: net::ERR_NAME_NOT_RESOLVED at https://ask.fm/
+Call log:
+  - navigating to "https://ask.fm/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-shot 219
+page-shot 231
+recipe saved → /root/offpage-runner/out/recipes/ask-fm
+failed  user=  url=
+ask.fm does not load, so no account or profile was created. I tried: 1) opening https://ask.fm/, 2) opening https://www.ask.fm/. Both failed with ERR_NAME_NOT_RESOLVED / DNS_PROBE_FINISHED_NXDOMAIN ("This site can't be reached"). There is no public URL, no username, and no website link.

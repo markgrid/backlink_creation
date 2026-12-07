@@ -1,0 +1,103 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/spotify-for-podcasters
+Run folder: /root/offpage-runner/out/signup/roshan/spotify-for-podcasters-20261117-234626
+783a578e7ce363be70918b7257cd1b282ba1ba9d5cb4ab9436fba479556423fa
+Opened https://creators.spotify.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 950
+page-shot 108
+page-text 362
+page-shot 135
+page-text 79
+page-shot 135
+page-shot 139
+page-shot 139
+page-text 186
+page-shot 105
+page-shot 161
+page-text 118
+page-shot 139
+page-text 110
+page-shot 139
+page-text 110
+page-text 347
+page-text 1023
+page-text 110
+page-shot 166
+page-shot 166
+page-text 631
+page-shot 127
+page-shot 127
+page-text 140
+page-text 194
+page-shot 139
+page-text 166
+page-shot 687
+page-shot 130
+page-text 637
+page-text 647
+page-text 649
+page-text 229
+page-shot 213
+page-text 649
+page-text 157
+page-text 157
+page-shot 213
+page-shot 328
+page-text 157
+page-text 157
+page-text 157
+page-text 157
+page-text 157
+page-text 157
+page-shot 213
+page-text 157
+page-text 157
+page-text 157
+page-shot 213
+page-text 253
+page-shot 303
+page-text 248
+page-text 254
+page-text 157
+page-text 157
+page-shot 638
+page-shot 130
+page-text 175
+page-text 459
+recipe saved → /root/offpage-runner/out/recipes/spotify-for-podcasters
+blocked_other  user=roshan  url=https://creators.spotify.com/home/show/1tCJM6X8l8BvlkY1rmtWQy
+Partly done. The show "Roshan" exists on Spotify for Creators, but it has no public page and no episode, so the website link is not visible anywhere public.
+
+Account and show:
+- The Google account was already signed in.
+- Show ID: 1tCJM6X8l8BvlkY1rmtWQy.
+- Dashboard: https://creators.spotify.com/home/show/1tCJM6X8l8BvlkY1rmtWQy
+- Show name: Roshan. Creator name: Roshan.
+- Description: the short bio plus "Learn more: https://www.roshan.af/". It is a plain URL, not the anchor text "Roshan 4G network", because the field is plain text.
+- Category: Tech News. There is no Telecommunications category.
+- Language: English.
+- Show art: the square logo, uploaded.
+- Free plan only. No payment details were entered.
+
+The username "roshan" does not apply. This site has no username or handle step.
+
+Why it stopped:
+- Setup shows "Setup complete" (1/3). The two remaining items are "Verify your email address" and "Publish an episode".
+- A public page needs a published audio or video episode. I had no audio or video file to upload, only images, PDF, DOCX and PPTX.
+- The public URL https://open.spotify.com/show/1tCJM6X8l8BvlkY1rmtWQy only loaded the generic web player shell. It did not show the show.
+- I did not do the email verification.
+- The cover banner was not uploaded, because there is no slot for it.
+- An empty "Untitled Show" (2nNhGQieCodZ7hJkjwz4A8) was created by mistake, on a first click of "Create a new show". It is unused.
+
+Recipe:
+1. Go to creators.spotify.com and click Get started, which opens /addpodcast.
+2. Accept the terms dialog by clicking Accept Terms.
+3. Click "Create a new show" using coordinates, because text clicks time out.
+4. Click "Set up your show" on the home checklist. This opens /pod/show/{id}/podcast/new.
+5. Fill Show name = {brand.name}.
+6. Fill Description = {brand.bio} plus {brand.url}.
+7. Fill Creator name = {brand.name}.
+8. Category is a native select. Click it, press a letter key to jump to a match, then Enter. I used Tech News.
+9. Set Language the same way, using E then Enter for English. Click Next.
+10. Upload the logo with the upload tool to the file input. Use the path under /root/offpage-runner/out/..., because the /app/out path did not exist. Click Next at the Crop step.
+11. The dashboard opens. To get a public page, you still need to publish an episode with an audio or video file and a description containing {brand.url}, and verify the email.

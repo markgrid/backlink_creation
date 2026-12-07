@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/weebly
+Run folder: /root/offpage-runner/out/signup/roshan/weebly-20261116-195749
+e7ebdc0820481f5d262df0ccce0c558027c95390bdb6508ad66d152b126ff1ed
+agent=agent-f863f637-0b09-476b-b6f9-d81eabfdf8d9 run=run-44b83401-7aab-4787-bd05-55773c45dad1
+(node:2449314) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Weebly signup now requires a linked Square account. The signup URL redirects to app.squareup.com; there is no Google option on that form. On weebly.com login, Google OAuth for r.osha.n.187323@gmail.com succeeds but Weebly then forces Square account creation (“Looks like you're creating a new account” → Square signup). Filling the Square form (name, email, password, terms) and clicking CONTINUE repeatedly returns a modal: “Sorry, something went wrong” (page also shows reCAPTCHA Enterprise). Square login with that email and both nopassword143 and a stronger password does not authenticate (no account created). Could not reach site builder or publish a free subdomain page.

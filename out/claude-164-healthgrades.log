@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/healthgrades
+Run folder: /root/offpage-runner/out/signup/roshan/healthgrades-20261119-024916
+d69178f69bd11de367f436a324f286d584f4b43bf490f6f9bd2f32c25fee4fd0
+Opened https://www.healthgrades.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 253
+page-text 112
+recipe saved → /root/offpage-runner/out/recipes/healthgrades
+blocked_other  user=  url=
+Healthgrades is geo-blocked. 1. Opened https://www.healthgrades.com/. 2. The page showed "Oops. This page is not available in your area." 3. Reloaded once and got the same page. No signup form was reachable, so I made no account, profile or website link. Public URL: none. Username: none. Link visible: no. A proxy in an allowed region might get past this, but I did not try one.

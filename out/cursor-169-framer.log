@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/framer
+Run folder: /root/offpage-runner/out/signup/roshan/framer-20261116-201320
+0b220f1b5879297dd2728f396a80f66c6f7ae1fd948c58c62e95287c631b4fd3
+agent=agent-ecfbc98d-4abb-4861-89bb-f02ee8c98bac run=run-ec24a337-660f-4c65-ab86-3f5edec70282
+(node:2495362) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not create or access a Framer account for r.osha.n.187323@gmail.com. On https://framer.com/login, "Continue with Google" and work-email "Continue" (after entering r.osha.n.187323@gmail.com) both fail immediately with "Cannot log you in / Please try again"; one email attempt showed "Verification failed / Please try again" instead. Re-authenticated Google (password for r.osha.n.187323@gmail.com) successfully at accounts.google.com, but Framer auth still failed the same way. Gmail inbox has no Framer signup or magic-link messages. Google linked apps list has no Framer connection. Never reached projects, onboarding, site editor, or publish flow; no public URL or website link possible.

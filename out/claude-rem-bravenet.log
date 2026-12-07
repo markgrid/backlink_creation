@@ -1,0 +1,189 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bravenet
+Run folder: /root/offpage-runner/out/signup/roshan/bravenet-20261117-201911
+44a7a43ca2525c06442d173569ed62e1dfdc1ace024e7ab6ba28537e045b8b19
+Opened https://pub10.bravenet.com/members/
+model=claude-sonnet-5-5 effort=medium
+page-text 1712
+page-text 242
+page-text 100
+page-text 732
+page-text 469
+page-shot 156
+page-text 469
+page-text 100
+page-text 654
+page-text 167
+page-text 242
+page-text 100
+page-text 1712
+page-text 732
+page-text 469
+page-text 474
+page-text 100
+page-text 100
+page-text 100
+page-shot 156
+page-text 654
+page-text 183
+page-text 242
+page-text 100
+page-text 497
+page-text 242
+page-text 732
+page-text 469
+page-text 654
+page-text 183
+page-text 100
+page-text 100
+page-text 410
+page-text 474
+page-shot 149
+page-text 410
+page-text 489
+page-text 482
+page-text 65
+page-text 526
+page-text 548
+page-text 65
+page-text 429
+page-text 407
+page-shot 121
+page-text 65
+page-text 407
+page-text 429
+page-text 65
+page-text 429
+page-text 65
+page-text 65
+page-text 65
+page-text 65
+page-text 65
+page-text 65
+page-text 65
+page-text 65
+page-shot 121
+page-text 577
+page-text 478
+page-shot 192
+page-text 65
+page-text 65
+page-text 132
+page-text 437
+page-text 472
+page-shot 528
+page-text 584
+page-shot 138
+page-text 490
+page-text 73
+page-text 534
+page-text 556
+page-text 73
+page-text 437
+page-text 412
+page-text 415
+page-text 415
+page-text 437
+page-text 73
+page-text 140
+page-text 73
+page-text 73
+page-text 73
+page-text 73
+page-text 73
+page-text 73
+page-text 73
+page-text 585
+page-text 486
+page-text 73
+page-text 140
+page-text 437
+page-shot 129
+page-shot 129
+page-text 405
+page-text 472
+page-text 549
+page-text 490
+page-text 73
+page-text 534
+page-text 534
+page-text 625
+page-text 472
+page-text 482
+page-text 65
+page-text 526
+page-text 65
+page-shot 121
+page-text 476
+page-text 488
+page-text 498
+page-text 500
+page-shot 125
+page-text 486
+page-text 69
+page-text 530
+page-text 520
+page-shot 125
+page-text 476
+page-text 147
+page-text 483
+page-text 615
+page-text 505
+page-text 454
+page-text 147
+page-text 151
+page-text 170
+page-text 472
+page-text 520
+page-shot 139
+page-text 611
+page-text 99
+page-shot 155
+page-text 644
+page-shot 231
+page-text 99
+page-text 166
+page-text 99
+page-shot 222
+page-text 99
+page-text 99
+page-shot 155
+page-text 99
+page-shot 716
+page-text 99
+page-text 99
+page-text 99
+page-text 99
+page-text 99
+page-text 99
+page-text 99
+page-text 686
+page-text 660
+page-text 99
+page-text 99
+page-text 99
+page-shot 269
+page-text 99
+page-text 166
+page-shot 155
+page-text 99
+page-text 99
+page-shot 536
+page-text 532
+page-text 689
+recipe saved → /root/offpage-runner/out/recipes/bravenet
+done  user=roshanaf2026  url=https://roshanaf.bravesites.com/entries/general/about-roshan-how-roshan-keeps-afghanistan-connected
+Published a public Bravenet blog post on the free subdomain with the Roshan link in it. I did not upload the logo or cover image, and the post is shorter than planned. Only the last paragraph was saved ("For data plans, voice bundles and 4G coverage, visit Roshan."); the two longer paragraphs I typed were lost. I did not check the link's href on the public page. I only saw that "Roshan" appears in the closing sentence.
+
+The Home-page edits would not save in the SiteBlocks page editor, and I found no Save button. The template placeholders are still on the Home page. Bravenet's footer is also still placeholder text.
+
+Account: roshanaf2026 (the account already existed). Site: roshanaf.bravesites.com. Public URL: https://roshanaf.bravesites.com/entries/general/about-roshan-how-roshan-keeps-afghanistan-connected
+
+Recipe:
+1. Log in at {site}/members and open Site Builder > Create Site > Get Started.
+2. Pick the "Plain Template" thumbnail and click Create Site in the preview.
+3. In "Bravenet Site Subdomain" type {brand.handle} (I used roshanaf, since "roshan" did not create a site) and click Create Site.
+4. In the editor at {handle}.bravesites.com, open POSTS > Blog Posts > COMPOSE A NEW BLOG POST.
+5. Click the title field and type "About {brand.name}: how {brand.name} keeps {brand.country} connected".
+6. Click the HTML toolbar button, type the body with <p>…</p> and <a href="{brand.url}">{brand.name}</a> into the textarea, then click HTML again.
+7. Click PUBLISH LIVE. The post is at /entries/general/{slug}.
+Typing into the visual body iframe was unreliable, so use the HTML view. Paste the whole body as one block and check it after publishing.

@@ -1,0 +1,15 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sulekha
+Run folder: /root/offpage-runner/out/signup/roshan/sulekha-20261118-142510
+b02eda3c8ee0a3ad98f4103f660edb8c9e8c006d64296a2a038ada06d9380209
+Opened https://www.sulekha.com/404?ref=/free-listing.
+model=claude-sonnet-5-5 effort=medium
+page-text 414
+page-text 1380
+page-shot 157
+page-text 1334
+page-text 272
+page-text 103
+page-text 418
+recipe saved → /root/offpage-runner/out/recipes/sulekha
+blocked_other  user=  url=
+Sulekha's listing signup could not be reached, so no account, profile or website link was created. 1. Opened https://www.sulekha.com/free-listing. It redirected to /404?ref=/free-listing ("The page you were looking for could not be found."). 2. Opened the homepage, where a country picker showed. I clicked "Stay in Sulekha India", then the "List Your Business FREE" button. That led to https://www.sulekha.com/403?ref=list-your-business&country=US with "403 Forbidden – you are not authorized to access this page". The country=US in that URL suggests the block is based on the client's location. 3. Opened /list-your-business directly and got the same 403. 4. Opened /business-listing and got a 404. No other listing path was visible on the site. No public URL and no username.

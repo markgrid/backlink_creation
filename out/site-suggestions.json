@@ -1,0 +1,906 @@
+{
+  "https://www.beyondaitools.com/product/submit": {
+    "site": "beyondaitools.com",
+    "url": "https://www.beyondaitools.com/product/submit",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $9.9, $29.9. Why: The charge is printed on the page. The block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink.",
+    "issue": "The page is selling a listing. Prices on the page: $9.9, $29.9.",
+    "why": "The charge is printed on the page. The block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink."
+  },
+  "https://devtool.io/submit-tool": {
+    "site": "devtool.io",
+    "url": "https://devtool.io/submit-tool",
+    "suggestion": "Issue: The page wants a software product submitted to a developer-tool directory. Why: The page title is \u201cSubmit a Developer Tool\u201d. It lists tools, and Roshan is a telecom company. Backlink: A tool listing would be the wrong kind of page, so no backlink was created.",
+    "issue": "The page wants a software product submitted to a developer-tool directory.",
+    "why": "The page title is \u201cSubmit a Developer Tool\u201d. It lists tools, and Roshan is a telecom company.",
+    "backlink": "A tool listing would be the wrong kind of page, so no backlink was created."
+  },
+  "https://easywithai.com/submit-tool/": {
+    "site": "easywithai.com",
+    "url": "https://easywithai.com/submit-tool/",
+    "issue": "The page is selling a listing. Prices on the page: $125.",
+    "why": "The page says \u201cSubmit a Tool - Easy With AI\u201d. The charge is on the page itself, so the block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $125. Why: The page says \u201cSubmit a Tool - Easy With AI\u201d. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip."
+  },
+  "https://www.aipulse.fyi/submit": {
+    "site": "aipulse.fyi",
+    "issue": "The page had no form and no email address after it opened.",
+    "why": "The check cleared, and the page still had nowhere to type a submission.",
+    "backlink": "There is no field to put a link in, so this site cannot be used for a backlink.",
+    "url": "https://www.aipulse.fyi/submit",
+    "suggestion": "Issue: The page had no form and no email address after it opened. Why: The check cleared, and the page still had nowhere to type a submission. Backlink: There is no field to put a link in, so this site cannot be used for a backlink."
+  },
+  "https://www.aitoolnet.com/submit": {
+    "site": "aitoolnet.com",
+    "issue": "The form was filled and the submit button was pressed.",
+    "why": "The page had an open form and was not asking for payment.",
+    "backlink": "Submitting the form is not a published page. There is no live URL yet, so this is not a backlink.",
+    "url": "https://www.aitoolnet.com/submit",
+    "suggestion": "Issue: The form was filled and the submit button was pressed. Why: The page had an open form and was not asking for payment. Backlink: Submitting the form is not a published page. There is no live URL yet, so this is not a backlink."
+  },
+  "https://foundr.ai/auth/login?next=/submit": {
+    "site": "foundr.ai",
+    "url": "https://foundr.ai/auth/login?next=/submit",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cSign In \u2013 Foundr\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cSign In \u2013 Foundr\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://land-book.com/submit-template": {
+    "site": "land-book.com",
+    "url": "https://land-book.com/submit-template",
+    "issue": "The page is selling a listing. Prices on the page: $72, $50, $29, $79.",
+    "why": "The page says \u201cGet guaranteed traffic to your template.\u201d. The charge is on the page itself, so the block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $72, $50, $29, $79. Why: The page says \u201cGet guaranteed traffic to your template.\u201d. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip."
+  },
+  "https://openfuture.ai/submit-tool.html": {
+    "site": "openfuture.ai",
+    "url": "https://openfuture.ai/submit-tool.html",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cOpenFuture AI\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cOpenFuture AI\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://poweredbyai.app/submit-tool": {
+    "site": "poweredbyai.app",
+    "url": "https://poweredbyai.app/submit-tool",
+    "issue": "The page has a submission form and no payment wall.",
+    "why": "The page says \u201cSubmit Your AI Tool\u201d. The form can take one Roshan link, https://www.roshan.af/.",
+    "backlink": "The run will send the form. That is a submission, not a live backlink. The link exists only if this site later publishes the page.",
+    "suggestion": "Issue: The page has a submission form and no payment wall. Why: The page says \u201cSubmit Your AI Tool\u201d. The form can take one Roshan link, https://www.roshan.af/. Backlink: The run will send the form. That is a submission, not a live backlink. The link exists only if this site later publishes the page."
+  },
+  "https://www.serchen.com/get-listed": {
+    "site": "serchen.com",
+    "url": "https://www.serchen.com/get-listed",
+    "issue": "The site is showing a Cloudflare check instead of the real page.",
+    "why": "Cloudflare stopped the browser before the form could load. The check has to be passed by a person.",
+    "backlink": "No backlink can be created until the real page is visible. Finish the check on the screen, and this note will be rewritten from that page.",
+    "suggestion": "Issue: The site is showing a Cloudflare check instead of the real page. Why: Cloudflare stopped the browser before the form could load. The check has to be passed by a person. Backlink: No backlink can be created until the real page is visible. Finish the check on the screen, and this note will be rewritten from that page."
+  },
+  "https://www.submithunt.com/submit": {
+    "site": "submithunt.com",
+    "url": "https://www.submithunt.com/submit",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cSubmit Your Startup | SubmitHunt - Best Product Hunt Alternative\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cSubmit Your Startup | SubmitHunt - Best Product Hunt Alternative\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://theaisurf.com/pricing-plan/": {
+    "site": "theaisurf.com",
+    "url": "https://theaisurf.com/pricing-plan/",
+    "issue": "The page is selling a listing. Prices on the page: $99, $49.",
+    "why": "The page says \u201cSELECT YOUR PLAN\u201d. The charge is on the page itself, so the block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $99, $49. Why: The page says \u201cSELECT YOUR PLAN\u201d. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip."
+  },
+  "https://www.toolkitly.com/login": {
+    "site": "toolkitly.com",
+    "url": "https://www.toolkitly.com/login",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cChoose an account\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cChoose an account\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.toolpilot.ai/pages/submit-your-ai-tool": {
+    "site": "toolpilot.ai",
+    "url": "https://www.toolpilot.ai/pages/submit-your-ai-tool",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cSubmit Your AI Tool\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cSubmit Your AI Tool\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://ufind.best/register": {
+    "site": "ufind.best",
+    "url": "https://ufind.best/register",
+    "issue": "The page asks for a login before it will take a submission.",
+    "why": "The page says \u201cCreate your account\u201d. The form is behind an account wall.",
+    "backlink": "Without an account there is nowhere to place the link. Sign in on the screen if you already have one. If you do not, press Skip and no backlink is created.",
+    "suggestion": "Issue: The page asks for a login before it will take a submission. Why: The page says \u201cCreate your account\u201d. The form is behind an account wall. Backlink: Without an account there is nowhere to place the link. Sign in on the screen if you already have one. If you do not, press Skip and no backlink is created."
+  },
+  "https://www.analyticsvidhya.com/become-an-author/?utm_source=newhomepage": {
+    "site": "analyticsvidhya.com",
+    "url": "https://www.analyticsvidhya.com/become-an-author/?utm_source=newhomepage",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cBecome an Author\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cBecome an Author\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://anythingpawsable.com/submission-guidelines/": {
+    "site": "anythingpawsable.com",
+    "url": "https://anythingpawsable.com/submission-guidelines/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cSubmission Guidelines\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cSubmission Guidelines\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://api2cart.com/guest-post-policy/": {
+    "site": "api2cart.com",
+    "url": "https://api2cart.com/guest-post-policy/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cGuest Post Policy\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cGuest Post Policy\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://appedus.com/write-for-us/": {
+    "site": "appedus.com",
+    "url": "https://appedus.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.artsprofessional.co.uk/write": {
+    "site": "artsprofessional.co.uk",
+    "url": "https://www.artsprofessional.co.uk/write",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for Arts Professional - Arts Professional\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for Arts Professional - Arts Professional\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://asiatimes.com/write-for-us/": {
+    "site": "asiatimes.com",
+    "url": "https://asiatimes.com/write-for-us/",
+    "issue": "The page is selling a listing. Prices on the page: $23.",
+    "why": "The page says \u201cWrite for us\u201d. The charge is on the page itself, so the block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $23. Why: The page says \u201cWrite for us\u201d. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip."
+  },
+  "https://www.avacaremedical.com/write-for-us": {
+    "site": "avacaremedical.com",
+    "url": "https://www.avacaremedical.com/write-for-us",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cGUEST POSTING FOR AVACARE MEDICAL\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cGUEST POSTING FOR AVACARE MEDICAL\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://belize-travel-blog.chaacreek.com/write-for-us/": {
+    "site": "belize-travel-blog.chaacreek.com",
+    "url": "https://belize-travel-blog.chaacreek.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://bellydanceatanysize.com/contribute/": {
+    "site": "bellydanceatanysize.com",
+    "url": "https://bellydanceatanysize.com/contribute/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cContribute - Belly Dance at Any Size\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cContribute - Belly Dance at Any Size\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://bizzvenue.com/write-for-us/": {
+    "site": "bizzvenue.com",
+    "url": "https://bizzvenue.com/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite for us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite for us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://blog.playerauctions.com/write-for-us/": {
+    "site": "blog.playerauctions.com",
+    "url": "https://blog.playerauctions.com/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite for Us \u2013 PlayerAuctions Blog\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite for Us \u2013 PlayerAuctions Blog\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://blogrankseo.com/write-for-us-guest-post/": {
+    "site": "blogrankseo.com",
+    "url": "https://blogrankseo.com/write-for-us-guest-post/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.brandignity.com/contribute-content/": {
+    "site": "brandignity.com",
+    "url": "https://www.brandignity.com/contribute-content/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cContribute Content\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cContribute Content\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://www.careeraddict.com/publish": {
+    "site": "careeraddict.com",
+    "url": "https://www.careeraddict.com/publish",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWRITE FOR US\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWRITE FOR US\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://carmiddleeast.com/write-for-us/": {
+    "site": "carmiddleeast.com",
+    "url": "https://carmiddleeast.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWRITE FOR US \u2013 JOINING THE CAR MIDDLE EAST WRITING TEAM\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWRITE FOR US \u2013 JOINING THE CAR MIDDLE EAST WRITING TEAM\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.cbr.com/contributor/": {
+    "site": "cbr.com",
+    "url": "https://www.cbr.com/contributor/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cCBR Contribution Program\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cCBR Contribution Program\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.ceo-watch.com/contribute-an-article-to-ceo-watch.html": {
+    "site": "ceo-watch.com",
+    "url": "https://www.ceo-watch.com/contribute-an-article-to-ceo-watch.html",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cContribute an Article to CEO-watch\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cContribute an Article to CEO-watch\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.clickdo.co.uk/write-for-us/": {
+    "site": "clickdo.co.uk",
+    "url": "https://www.clickdo.co.uk/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite For Us - UK Guest Posting Opportunities | ClickDo\u2122\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite For Us - UK Guest Posting Opportunities | ClickDo\u2122\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://www.computertechreviews.com/write-for-us/": {
+    "site": "computertechreviews.com",
+    "url": "https://www.computertechreviews.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.contentremarketing.com/write-for-us/": {
+    "site": "contentremarketing.com",
+    "url": "https://www.contentremarketing.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.convert.com/write-for-us/": {
+    "site": "convert.com",
+    "url": "https://www.convert.com/write-for-us/",
+    "issue": "The page is selling a listing. Prices on the page: $800, $1500.",
+    "why": "The page says \u201cBe Seen by 40,000+ CRO & Experimentation Enthusiasts Every Month.\u201d. The charge is on the page itself, so the block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $800, $1500. Why: The page says \u201cBe Seen by 40,000+ CRO & Experimentation Enthusiasts Every Month.\u201d. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip."
+  },
+  "https://www.custompcguide.net/write-for-us/": {
+    "site": "custompcguide.net",
+    "url": "https://www.custompcguide.net/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://cxl.com/about/guest-post-guidelines/": {
+    "site": "cxl.com",
+    "url": "https://cxl.com/about/guest-post-guidelines/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cGuest Post Here\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cGuest Post Here\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.dailyartmagazine.com/send-an-article/": {
+    "site": "dailyartmagazine.com",
+    "url": "https://www.dailyartmagazine.com/send-an-article/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cContribute\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cContribute\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://databox.com/become-a-contributor": {
+    "site": "databox.com",
+    "url": "https://databox.com/become-a-contributor",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cIncrease your credibility and visibility: Get quoted in our content\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cIncrease your credibility and visibility: Get quoted in our content\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.emergencydentalservice.com/content-contributor": {
+    "site": "emergencydentalservice.com",
+    "url": "https://www.emergencydentalservice.com/content-contributor",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cContent Contributor\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cContent Contributor\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://ericadiamond.com/contribute": {
+    "site": "ericadiamond.com",
+    "url": "https://ericadiamond.com/contribute",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cCONTRIBUTE - Erica Diamond\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cCONTRIBUTE - Erica Diamond\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://expertphotography.com/write-for-us": {
+    "site": "expertphotography.com",
+    "url": "https://expertphotography.com/write-for-us",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://financesonline.com/write-for-us/": {
+    "site": "financesonline.com",
+    "url": "https://financesonline.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite A Guest Post For FinancesOnline\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite A Guest Post For FinancesOnline\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://frippo.com/write-for-us/": {
+    "site": "frippo.com",
+    "url": "https://frippo.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for us - Home Improvement Blog | Frippo Home\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for us - Home Improvement Blog | Frippo Home\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://funkycolour.co.uk/write-for-us/": {
+    "site": "funkycolour.co.uk",
+    "url": "https://funkycolour.co.uk/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for Us \u2013 Guest Post Contribute\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for Us \u2013 Guest Post Contribute\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.geopoliticalmonitor.com/write-for-us/": {
+    "site": "geopoliticalmonitor.com",
+    "url": "https://www.geopoliticalmonitor.com/write-for-us/",
+    "issue": "The page has a submission form and no payment wall.",
+    "why": "The page says \u201cWrite For Us\u201d. The form can take one Roshan link, https://www.roshan.af/.",
+    "backlink": "The run will send the form. That is a submission, not a live backlink. The link exists only if this site later publishes the page.",
+    "suggestion": "Issue: The page has a submission form and no payment wall. Why: The page says \u201cWrite For Us\u201d. The form can take one Roshan link, https://www.roshan.af/. Backlink: The run will send the form. That is a submission, not a live backlink. The link exists only if this site later publishes the page."
+  },
+  "https://www.globalbrandsmagazine.com/contributors/": {
+    "site": "globalbrandsmagazine.com",
+    "url": "https://www.globalbrandsmagazine.com/contributors/",
+    "issue": "The page is selling a listing. Prices on the page: $357.",
+    "why": "The page says \u201cContributors\u201d. The charge is on the page itself, so the block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $357. Why: The page says \u201cContributors\u201d. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip."
+  },
+  "https://healthcareguys.com/write-for-us/": {
+    "site": "healthcareguys.com",
+    "url": "https://healthcareguys.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://healthiack.com/write-for-us": {
+    "site": "healthiack.com",
+    "url": "https://healthiack.com/write-for-us",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for us!\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for us!\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.healthtransformation.net/write-for-us/": {
+    "site": "healthtransformation.net",
+    "url": "https://www.healthtransformation.net/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://healthydebate.ca/submission-guidelines/": {
+    "site": "healthydebate.ca",
+    "url": "https://healthydebate.ca/submission-guidelines/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cSubmission Guidelines\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cSubmission Guidelines\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://hormonesmatter.com/write-for-hormones-matter/": {
+    "site": "hormonesmatter.com",
+    "url": "https://hormonesmatter.com/write-for-hormones-matter/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://humidgarden.com/write-for-us": {
+    "site": "humidgarden.com",
+    "url": "https://humidgarden.com/write-for-us",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://icezen.com/write-for-us/": {
+    "site": "icezen.com",
+    "url": "https://icezen.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for Us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for Us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://iconshots.com/call-for-guest-post-contributions/": {
+    "site": "iconshots.com",
+    "url": "https://iconshots.com/call-for-guest-post-contributions/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cCall for Guest Post Contributions\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cCall for Guest Post Contributions\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://www.indieisnotagenre.com/write-for-us/": {
+    "site": "indieisnotagenre.com",
+    "url": "https://www.indieisnotagenre.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cBecome a writer for Indie Is Not A Genre\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cBecome a writer for Indie Is Not A Genre\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.inetsolutions.org/write-for-us/": {
+    "site": "inetsolutions.org",
+    "url": "https://www.inetsolutions.org/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://introvertdear.com/write-for-us/": {
+    "site": "introvertdear.com",
+    "url": "https://introvertdear.com/write-for-us/",
+    "issue": "The page is selling a listing. Prices on the page: $75, $1, $5.",
+    "why": "The page says \u201cWrite For Introvert, Dear\u201d. The charge is on the page itself, so the block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $75, $1, $5. Why: The page says \u201cWrite For Introvert, Dear\u201d. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip."
+  },
+  "https://www.islamicity.org/write-for-us/": {
+    "site": "islamicity.org",
+    "url": "https://www.islamicity.org/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for Us!\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for Us!\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://jungleworks.com/write-for-us/": {
+    "site": "jungleworks.com",
+    "url": "https://jungleworks.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://justfreeslide.com/write-for-us/": {
+    "site": "justfreeslide.com",
+    "url": "https://justfreeslide.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://killerstartups.com/contribute-for-the-best-causes/": {
+    "site": "killerstartups.com",
+    "url": "https://killerstartups.com/contribute-for-the-best-causes/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cCharityengine.com \u2013 Contribute for the best causes\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cCharityengine.com \u2013 Contribute for the best causes\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.livinglutheran.org/write-for-us/": {
+    "site": "livinglutheran.org",
+    "url": "https://www.livinglutheran.org/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWRITE FOR US\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWRITE FOR US\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.livingrichwithcoupons.com/guest-post-submission": {
+    "site": "livingrichwithcoupons.com",
+    "url": "https://www.livingrichwithcoupons.com/guest-post-submission",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cGuest Post Submission\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cGuest Post Submission\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://lotusbloomingherbs.com/pages/write-for-us-1": {
+    "site": "lotusbloomingherbs.com",
+    "url": "https://lotusbloomingherbs.com/pages/write-for-us-1",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://managewp.com/guest-posting-guidelines/": {
+    "site": "managewp.com",
+    "url": "https://managewp.com/guest-posting-guidelines/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cGuest posting guidelines for the ManageWP Blog\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cGuest posting guidelines for the ManageWP Blog\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://marketing.com.au/write-for-us/": {
+    "site": "marketing.com.au",
+    "url": "https://marketing.com.au/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.marketing2business.com/marketing-write-for-us/": {
+    "site": "marketing2business.com",
+    "url": "https://www.marketing2business.com/marketing-write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cMarketing Write for Us, Guest Post, Submit Post, Contribute\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cMarketing Write for Us, Guest Post, Submit Post, Contribute\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.marketingprofs.com/write-for-us": {
+    "site": "marketingprofs.com",
+    "url": "https://www.marketingprofs.com/write-for-us",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for MarketingProfs\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for MarketingProfs\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://megaincomestream.com/write-for-us/": {
+    "site": "megaincomestream.com",
+    "url": "https://megaincomestream.com/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWRITE FOR US\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWRITE FOR US\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://www.merriammusic.com/write-for-us/": {
+    "site": "merriammusic.com",
+    "url": "https://www.merriammusic.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWant To Write For Merriam Music?\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWant To Write For Merriam Music?\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.millennialstar.org/submit-a-guest-post/": {
+    "site": "millennialstar.org",
+    "url": "https://www.millennialstar.org/submit-a-guest-post/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cThe Millennial Star\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cThe Millennial Star\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://mirasee.com/write-for-us/": {
+    "site": "mirasee.com",
+    "url": "https://mirasee.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for Us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for Us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.mountaineers.org/blog/contribute": {
+    "site": "mountaineers.org",
+    "url": "https://www.mountaineers.org/blog/contribute",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cCONTRIBUTE\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cCONTRIBUTE\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://mrwebcapitalist.com/guest-posting/": {
+    "site": "mrwebcapitalist.com",
+    "url": "https://mrwebcapitalist.com/guest-posting/",
+    "issue": "The page is selling a listing. Prices on the page: $50.",
+    "why": "The page says \u201cFinance and marketing niche guest post \u2013 Write for mrwebcapitalist.com\u201d. The charge is on the page itself, so the block is payment, not a missing form.",
+    "backlink": "We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.",
+    "suggestion": "Issue: The page is selling a listing. Prices on the page: $50. Why: The page says \u201cFinance and marketing niche guest post \u2013 Write for mrwebcapitalist.com\u201d. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip."
+  },
+  "https://www.namasteui.com/write-for-us/": {
+    "site": "namasteui.com",
+    "url": "https://www.namasteui.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite For Us \u2013 Submit a Guest Post\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite For Us \u2013 Submit a Guest Post\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://ncte.org/resources/journals/college-english/write-for-us/": {
+    "site": "ncte.org",
+    "url": "https://ncte.org/resources/journals/college-english/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cCollege English\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cCollege English\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.nebraskalife.com/contribute": {
+    "site": "nebraskalife.com",
+    "url": "https://www.nebraskalife.com/contribute",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cCONTRIBUTE\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cCONTRIBUTE\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.niussp.org/write-for-us/": {
+    "site": "niussp.org",
+    "url": "https://www.niussp.org/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://onlineincometeacher.com/write-for-us/": {
+    "site": "onlineincometeacher.com",
+    "url": "https://onlineincometeacher.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWe'll be back shortly.\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWe'll be back shortly.\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.patheos.com/write-for-us": {
+    "site": "patheos.com",
+    "url": "https://www.patheos.com/write-for-us",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://publiclibrariesonline.org/write-for-us/": {
+    "site": "publiclibrariesonline.org",
+    "url": "https://publiclibrariesonline.org/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite for Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite for Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://www.rdworldonline.com/content-submission-guidelines-for-rd-world/": {
+    "site": "rdworldonline.com",
+    "url": "https://www.rdworldonline.com/content-submission-guidelines-for-rd-world/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cContent submission guidelines for R&D World\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cContent submission guidelines for R&D World\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://recentlyheard.com/write-for-us/": {
+    "site": "recentlyheard.com",
+    "url": "https://recentlyheard.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://religiondispatches.org/about-rd/submission-guidelines": {
+    "site": "religiondispatches.org",
+    "url": "https://religiondispatches.org/about-rd/submission-guidelines",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cSubmission Guidelines\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cSubmission Guidelines\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://seowebfirm.com/write-for-us/": {
+    "site": "seowebfirm.com",
+    "url": "https://seowebfirm.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://southamericabackpacker.com/about-us/write-for-us/": {
+    "site": "southamericabackpacker.com",
+    "url": "https://southamericabackpacker.com/about-us/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite for Us | We\u2019re Looking for Travel Writers\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite for Us | We\u2019re Looking for Travel Writers\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "http://www.spyrestudios.com/contribute/": {
+    "site": "spyrestudios.com",
+    "url": "http://www.spyrestudios.com/contribute/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cContribute To SpyreStudios\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cContribute To SpyreStudios\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.stateofdigitalpublishing.com/become-a-contributor/": {
+    "site": "stateofdigitalpublishing.com",
+    "url": "https://www.stateofdigitalpublishing.com/become-a-contributor/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cBecome A Contributor\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cBecome A Contributor\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.stevenaitchison.co.uk/contribute/": {
+    "site": "stevenaitchison.co.uk",
+    "url": "https://www.stevenaitchison.co.uk/contribute/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cContribute\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cContribute\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://taggbox.com/write-for-us/": {
+    "site": "taggbox.com",
+    "url": "https://taggbox.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite For Us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.techwyse.com/write-for-us": {
+    "site": "techwyse.com",
+    "url": "https://www.techwyse.com/write-for-us",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cSUBMIT A GUEST POST TO THE \u201cRISE TO THE TOP\u201d BLOG\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cSUBMIT A GUEST POST TO THE \u201cRISE TO THE TOP\u201d BLOG\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://thediplomat.com/write-for-us/": {
+    "site": "thediplomat.com",
+    "url": "https://thediplomat.com/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite for us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite for us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://thegardengranny.com/write-for-us/": {
+    "site": "thegardengranny.com",
+    "url": "https://thegardengranny.com/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite For Us | Gardening & Home Improvements\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite For Us | Gardening & Home Improvements\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://thehumanist.com/write-for-us/": {
+    "site": "thehumanist.com",
+    "url": "https://thehumanist.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cTheHumanist.com\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cTheHumanist.com\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.theitbase.com/write-for-us/": {
+    "site": "theitbase.com",
+    "url": "https://www.theitbase.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Us (Guest Post) - Tech | Web Design | Telecom\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Us (Guest Post) - Tech | Web Design | Telecom\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://thenextweb.com/contributors": {
+    "site": "thenextweb.com",
+    "url": "https://thenextweb.com/contributors",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cContributors | TNW\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cContributors | TNW\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://theruntime.com/write-for-us/": {
+    "site": "theruntime.com",
+    "url": "https://theruntime.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.thesportster.com/contributor/": {
+    "site": "thesportster.com",
+    "url": "https://www.thesportster.com/contributor/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cTheSportster Contribution Program\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cTheSportster Contribution Program\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://topmusic.co/write-for-us/": {
+    "site": "topmusic.co",
+    "url": "https://topmusic.co/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite for us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite for us\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://trainingzone.co.uk/contribute-to-peter-honeys-hrd-olympia-session/": {
+    "site": "trainingzone.co.uk",
+    "url": "https://trainingzone.co.uk/contribute-to-peter-honeys-hrd-olympia-session/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cContribute to Peter Honey\u2019s HRD Olympia session\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cContribute to Peter Honey\u2019s HRD Olympia session\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://www.traveltipsor.com/write-for-us/": {
+    "site": "traveltipsor.com",
+    "url": "https://www.traveltipsor.com/write-for-us/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cWrite For Us\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://www.treatwiser.com/write-for-us/": {
+    "site": "treatwiser.com",
+    "url": "https://www.treatwiser.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Us / Guest Posts\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Us / Guest Posts\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://vagabondfamily.org/write-for-us/": {
+    "site": "vagabondfamily.org",
+    "url": "https://vagabondfamily.org/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://viraldigimedia.com/write-for-us/": {
+    "site": "viraldigimedia.com",
+    "url": "https://viraldigimedia.com/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Us Tech, Apps, Business, Games & Digital Marketing\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Us Tech, Apps, Business, Games & Digital Marketing\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://vivalatina-shop.com/pages/write-for-us": {
+    "site": "vivalatina-shop.com",
+    "url": "https://vivalatina-shop.com/pages/write-for-us",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite for Us and Partner with Us\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite for Us and Partner with Us\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://wecanmag.com/about/how-to-contribute/": {
+    "site": "wecanmag.com",
+    "url": "https://wecanmag.com/about/how-to-contribute/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cHow To Contribute\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cHow To Contribute\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://www.wikihow.com/Special:Contribute": {
+    "site": "wikihow.com",
+    "url": "https://www.wikihow.com/Special:Contribute",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cContribute\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cContribute\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://word-power.co.uk/write-for-us/": {
+    "site": "word-power.co.uk",
+    "url": "https://word-power.co.uk/write-for-us/",
+    "issue": "The page has no form and no email address to send a piece to.",
+    "why": "The page says \u201cWrite For Word Power Business Blog\u201d. There is no field where a link can be placed.",
+    "backlink": "This site cannot be used for a backlink from this page, because there is nowhere to put the link.",
+    "suggestion": "Issue: The page has no form and no email address to send a piece to. Why: The page says \u201cWrite For Word Power Business Blog\u201d. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link."
+  },
+  "https://worldexecutivesdigest.com/contribute-an-article/": {
+    "site": "worldexecutivesdigest.com",
+    "url": "https://worldexecutivesdigest.com/contribute-an-article/",
+    "issue": "The fields are on the screen, including any form embedded in the page.",
+    "why": "The page says \u201cContribute an Article\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields.",
+    "backlink": "If the page has a free listing, that is the one that gets sent. A paid button is not pressed.",
+    "suggestion": "Issue: The fields are on the screen, including any form embedded in the page. Why: The page says \u201cContribute an Article\u201d. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed."
+  },
+  "https://www.wpfreeware.com/write-for-us/": {
+    "site": "wpfreeware.com",
+    "url": "https://www.wpfreeware.com/write-for-us/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cWrite For Us - WP Freeware\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cWrite For Us - WP Freeware\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  },
+  "https://writershelpingwriters.net/guest-post-policy/": {
+    "site": "writershelpingwriters.net",
+    "url": "https://writershelpingwriters.net/guest-post-policy/",
+    "issue": "A captcha is blocking a form that could take the Roshan link.",
+    "why": "The page says \u201cGuest Post Guidelines\u201d. The site uses the captcha to stop an automated submit. A person has to solve it.",
+    "backlink": "No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.",
+    "suggestion": "Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says \u201cGuest Post Guidelines\u201d. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it."
+  }
+}

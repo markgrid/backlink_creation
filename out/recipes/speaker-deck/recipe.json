@@ -1,0 +1,36 @@
+{
+  "platform": "speaker-deck",
+  "client": "roshan",
+  "saved_at": "2026-11-18T12:34:03.049Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "https://speakerdeck.com/signup never got past the Cloudflare \"Just a moment... Performing security verification\" page. The home page loaded, but \"Sign up for free\" led to the same challenge. I tried: 1) reload of /signup (the script's URL had a trailing dot and returned a 404), 2) the home page, then clicking Sign up for free, 3) several waits and rechecks. The challenge showed only a spinner with no checkbox to click, and it never resolved. No account, profile, upload or website link was created. A proxy (see LOCAL-HANDOFF.md) may be needed.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/speaker-deck-20261118-123245",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

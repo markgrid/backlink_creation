@@ -1,0 +1,144 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/houzz
+Run folder: /root/offpage-runner/out/signup/roshan/houzz-20261118-141554
+2d3f10eaf365104be3d6a696877b3671c6dba30a6b3bf3f72798d3b4270ab280
+Opened https://www.houzz.com/pro.
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/website|web site|url|homepage/i).first()
+    - locator resolved to <a data-objid="navHome" aria-label="Houzz homepage" data-component="Houzz Logo" href="https://www.houzz.com/" class="trackMe hz-header__logo-container hz-header__logo--full">…</a>
+    - fill("https://www.roshan.af/")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1323
+page-text 1534
+page-text 408
+page-text 1990
+page-text 1999
+page-text 1852
+page-text 1615
+page-text 1640
+page-shot 518
+page-text 199
+page-text 1546
+page-text 279
+page-text 168
+page-text 384
+page-text 608
+page-text 622
+page-text 184
+page-text 596
+page-text 115
+page-text 279
+page-text 384
+page-text 137
+page-text 569
+page-text 577
+page-text 577
+page-text 1379
+page-text 390
+page-text 384
+page-text 239
+page-text 384
+page-text 384
+page-text 384
+page-text 1546
+page-text 390
+page-text 384
+page-text 384
+page-text 172
+page-text 384
+page-text 172
+page-text 172
+page-text 384
+page-text 569
+page-text 2736
+page-text 390
+page-text 384
+page-text 239
+page-text 279
+page-text 1495
+page-text 390
+page-shot 228
+page-text 172
+page-text 239
+page-shot 228
+page-text 172
+page-text 172
+page-text 172
+page-text 172
+page-text 172
+page-text 438
+page-text 279
+page-text 384
+page-text 557
+page-text 3441
+page-text 390
+page-text 384
+page-text 384
+page-text 270
+page-text 384
+page-text 446
+page-text 129
+page-shot 185
+page-text 1406
+page-text 446
+page-text 129
+page-shot 185
+page-text 422
+page-text 129
+page-text 129
+page-text 468
+page-text 384
+page-text 129
+page-text 474
+page-text 115
+page-text 115
+page-shot 171
+page-text 378
+page-text 123
+page-text 123
+page-text 445
+page-text 134
+page-text 517
+page-text 557
+page-text 445
+page-text 351
+page-text 117
+page-shot 118
+page-text 476
+page-shot 218
+page-text 89
+page-text 156
+page-text 89
+page-shot 145
+page-shot 259
+page-text 89
+page-text 89
+page-text 781
+page-text 156
+page-text 89
+page-text 89
+page-text 89
+page-shot 145
+page-text 89
+page-text 89
+page-text 871
+page-shot 145
+recipe saved → /root/offpage-runner/out/recipes/houzz
+blocked_other  user=  url=
+Houzz does not support Afghanistan, so no public profile or website link could be created. I did not pick another country, because that would misstate Roshan's location. Result: no public URL, username "roshan" (Google account) only, website link not visible.
+
+What I tried:
+1. https://www.houzz.com/pro returned "Page Not Found". The header "Join as a Pro" button led to pro.houzz.com, then Sign Up (https://www.houzz.com/signup/...).
+2. Clicked Continue with Google and chose r.osha.n.187323@gmail.com. Google asked for the password, which I typed. Clicked Continue on the consent screen. The Houzz account was created and signed in.
+3. Houzz's "Finish Your Profile" banner led to an email verification page (houzz-pro/verification). It sends a new 6-digit code every time the page loads. I got a code from Gmail but could not enter a valid one, because reloading the page to enter it invalidated each earlier code. The code boxes take one digit each. Verification stayed unfinished.
+4. Opened https://pro.houzz.com/, which started the onboarding wizard without verification. Chose Design firm, with category "Media & Bloggers" (Houzz has no telecom category) and Client project(s). On "What brings you to Houzz Pro?" chose Free Business Profile. Chose Prefer not to say for revenue, 201+ for team size, Unsure / No plan, Nothing / I'm new to business, and Search engines. This reached /pro-basic-info ("Time to build your profile"). Filled Business Name "Roshan", phone code +93 and number 799971333 (the public number +93 79 997 1333).
+5. Set Country to Afghanistan. Houzz showed a modal: "Unavailable in your country. Seems like you want to use Houzz Pro in Afghanistan. We currently don't operate there." Next became disabled, so the Business Website step could not be reached.
+
+Reusable recipe for another brand:
+1. Open the Houzz header "Join as a Pro", then Sign Up, then Continue with Google with {brand.email}, typing the Google password if asked.
+2. Open https://pro.houzz.com/ and complete the wizard: role, category, "Free Business Profile", skip optional answers.
+3. On /pro-basic-info fill Business Name {brand.name}. Select the phone code and country with a click, then press the first letter of the country and Enter. Fill the phone number and then Business Website {brand.url}.
+4. This works only if the country is supported by Houzz. Afghanistan is not, so the flow ends there.

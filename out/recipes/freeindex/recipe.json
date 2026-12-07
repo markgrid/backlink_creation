@@ -1,0 +1,24 @@
+{
+  "platform": "freeindex",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:23:15.421Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "FreeIndex blocks registration from outside the UK. I opened https://www.freeindex.co.uk/register.htm, which redirected to /signup.htm. The page said: \"It appears as though you are not currently located in the UK. You are therefore not allowed to register on the site.\" It showed no form, and no Google sign-in. No account or listing was created, so there is no public URL, username or website link. Steps tried: 1. Opened the signup URL (the script's version had a trailing period and gave a 404; I removed it). 2. Read the redirected signup page. Retrying won't help because the block is based on location.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/freeindex-20261118-142247",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

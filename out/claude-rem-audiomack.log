@@ -1,0 +1,90 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/audiomack
+Run folder: /root/offpage-runner/out/signup/roshan/audiomack-20261118-154952
+a960ba097f5dd49061354d6a93cdedfdd6be70275282e826bafba33991d486cb
+Opened https://audiomack.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a class="Featured-link" data-testid="Featured-link" aria-label="Learn more about O EM WHY" href="/search?q=O%20EM%20WHY&show=artists">O EM WHY</a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1381
+page-text 1340
+page-text 269
+page-shot 718
+page-text 700
+page-text 111
+page-text 1592
+page-text 1421
+page-text 1644
+page-text 1403
+page-text 1403
+page-shot 1703
+page-text 2365
+page-text 2131
+page-text 294
+page-text 269
+page-text 645
+page-text 243
+page-text 277
+page-text 294
+page-shot 1366
+page-text 1247
+page-shot 171
+page-text 780
+page-shot 156
+page-text 299
+page-text 780
+page-shot 161
+page-shot 126
+page-shot 1037
+page-shot 230
+page-text 941
+page-text 161
+page-text 168
+page-text 941
+page-text 97
+page-text 299
+page-text 1123
+page-text 1128
+page-text 168
+page-text 101
+page-text 269
+page-text 1123
+page-text 1123
+page-shot 1131
+page-text 1123
+page-text 97
+page-text 1142
+page-text 1105
+page-shot 153
+page-text 281
+page-text 269
+page-text 968
+page-text 1128
+page-text 168
+page-text 101
+page-text 836
+page-text 96
+page-text 96
+recipe saved → /root/offpage-runner/out/recipes/audiomack
+done  user=roshan187323  url=https://audiomack.com/roshan187323
+The account and profile are done, but the username is not "roshan" and I could not confirm the link on the page. Audiomack is a music site with no image or listing item type, so the bio and website field on the profile act as the public item.
+
+Public URL: https://audiomack.com/roshan187323. The username is roshan187323, which the site assigned at signup through Google.
+
+I tried to change the username through Update Artist URL, first to "roshan" and then to "roshanaf". Both submissions showed no error, but the profile still shows @roshan187323. /roshan is also an existing account that belongs to someone else. The change may be paid-only.
+
+The public page shows the display name Roshan, the logo, and the bio text ("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces...."). The Website URL field (https://www.roshan.af/) and the bio ("... Roshan 4G network: https://www.roshan.af/") were saved. The bio is cut off with a "MORE" control, and my clicks on it did not show the expanded text. So I did not see the https://www.roshan.af/ link rendered. It is likely visible but unconfirmed, and it is not clickable text with the anchor "Roshan 4G network". The banner upload showed in the editor but the page text did not confirm it.
+
+Recipe:
+1. Open https://audiomack.com/signup, click the header "Sign Up", then "Continue with Google".
+2. Pick {brand.email}, type the Google password, click Next, then Continue on the consent screen. Reload the site; the header then shows a profile icon.
+3. Click the profile icon, then Profile (https://audiomack.com/{handle}), then the gear icon. This opens https://creators.audiomack.com/edit/profile.
+4. Fill Name with {brand.name}, Website URL with {brand.url}, and Short Biography with {brand.bio} plus "{anchor}: {brand.url}".
+5. Upload the files with the upload tool. The first file input is the banner, so upload {cover_banner} there and click Save in the crop dialog. The last file input is the avatar, so upload {logo_square} there. Click UPDATE PROFILE.
+6. Optionally open Update Artist URL, type the desired handle, and click UPDATE ARTIST URL. This did not change the handle here.
+7. Open View Profile to verify.

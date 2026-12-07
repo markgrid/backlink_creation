@@ -1,0 +1,182 @@
+start 2026-11-17T02:13:03Z count=90 parallel=5 max_actions=250
+BEGIN lobsters 02:13:03
+BEGIN local-chamber-of-commerce-sites 02:13:03
+BEGIN manta 02:13:03
+BEGIN mastodon 02:13:03
+BEGIN mataroa 02:13:03
+END lobsters exit=0 02:14:26
+BEGIN merchantcircle 02:14:26
+END mataroa exit=0 02:15:54
+BEGIN mewe 02:15:54
+END manta exit=2 02:17:21
+BEGIN microlaunch 02:17:21
+END merchantcircle exit=0 02:18:22
+BEGIN microsoft-tech-community 02:18:22
+END local-chamber-of-commerce-sites exit=0 02:22:27
+BEGIN mirror-xyz 02:22:27
+END mastodon exit=1 02:23:51
+BEGIN moz-community 02:23:51
+END microsoft-tech-community exit=0 02:24:03
+BEGIN muck-rack 02:24:03
+END microlaunch exit=0 02:26:00
+BEGIN musixmatch 02:26:00
+END muck-rack exit=0 02:26:25
+BEGIN naver-place 02:26:25
+END mirror-xyz exit=0 02:27:01
+BEGIN netlify 02:27:01
+END mewe exit=1 02:29:06
+BEGIN nextdoor 02:29:06
+END moz-community exit=1 02:35:15
+BEGIN niconico 02:35:15
+END nextdoor exit=0 02:35:58
+BEGIN opentable 02:35:58
+END naver-place exit=2 02:36:05
+BEGIN overleaf 02:36:05
+END netlify exit=0 02:39:13
+BEGIN pages-jaunes 02:39:13
+END musixmatch exit=1 02:40:31
+BEGIN paginas-amarillas 02:40:31
+END paginas-amarillas exit=0 02:41:10
+BEGIN patreon 02:41:10
+END pages-jaunes exit=0 02:45:08
+BEGIN peerlist 02:45:08
+END niconico exit=1 02:45:27
+BEGIN polywork 02:45:27
+END overleaf exit=1 02:47:58
+BEGIN porch 02:47:58
+END patreon exit=0 02:48:47
+BEGIN product-hunt 02:48:47
+END peerlist exit=0 02:50:34
+BEGIN publish0x 02:50:34
+END polywork exit=0 02:51:11
+BEGIN read-cash 02:51:11
+END publish0x exit=0 02:51:19
+BEGIN read-the-docs 02:51:19
+END product-hunt exit=0 02:51:50
+BEGIN readme 02:51:50
+END opentable exit=0 02:53:35
+BEGIN render 02:53:35
+END porch exit=0 02:54:41
+BEGIN replit 02:54:41
+END read-the-docs exit=0 02:56:30
+BEGIN reverbnation 02:56:30
+END replit exit=0 03:00:12
+BEGIN saashub 03:00:12
+END read-cash exit=1 03:00:52
+BEGIN salesforce-trailblazer-community 03:00:52
+END render exit=0 03:05:00
+BEGIN sharechat 03:05:00
+END sharechat exit=0 03:05:38
+BEGIN shopify-community 03:05:38
+END readme exit=1 03:06:40
+BEGIN siteinspire 03:06:41
+END reverbnation exit=1 03:08:09
+BEGIN sitepoint-forums 03:08:09
+END saashub exit=0 03:11:03
+BEGIN slant 03:11:03
+END slant exit=0 03:11:40
+BEGIN slashdot 03:11:40
+END siteinspire exit=0 03:12:27
+BEGIN slides-com 03:12:27
+END sitepoint-forums exit=0 03:14:57
+BEGIN snapchat 03:14:57
+END slashdot exit=0 03:16:23
+BEGIN sortlist 03:16:23
+END shopify-community exit=0 03:20:08
+BEGIN sourceforge 03:20:08
+END salesforce-trailblazer-community exit=1 03:22:30
+BEGIN sourcehut-pages 03:22:30
+END slides-com exit=0 03:26:20
+BEGIN spotify-for-podcasters 03:26:20
+END snapchat exit=0 03:27:30
+BEGIN stack-exchange 03:27:30
+END sourcehut-pages exit=0 03:28:15
+BEGIN stackshare 03:28:15
+END stackshare exit=2 03:29:35
+BEGIN startup-stash 03:29:35
+END sortlist exit=0 03:30:51
+BEGIN steemit 03:30:51
+END sourceforge exit=2 03:31:52
+BEGIN strava 03:31:52
+END spotify-for-podcasters exit=2 03:32:04
+BEGIN sulekha 03:32:04
+END steemit exit=2 03:32:06
+BEGIN superpages 03:32:06
+END strava exit=2 03:32:10
+BEGIN surge-sh 03:32:10
+END stack-exchange exit=2 03:32:13
+BEGIN tabelog 03:32:13
+END sulekha exit=2 03:32:18
+BEGIN telegra-ph 03:32:18
+END startup-stash exit=2 03:32:19
+BEGIN the-manifest 03:32:19
+END superpages exit=2 03:32:21
+BEGIN there-s-an-ai-for-that 03:32:21
+END surge-sh exit=2 03:32:23
+BEGIN thomasnet 03:32:23
+END tabelog exit=2 03:32:26
+BEGIN thomson-local 03:32:26
+END telegra-ph exit=2 03:32:31
+BEGIN thumbtack 03:32:31
+END the-manifest exit=2 03:32:33
+BEGIN tinylaunch 03:32:33
+END there-s-an-ai-for-that exit=2 03:32:37
+BEGIN toolify 03:32:37
+END thomson-local exit=2 03:32:39
+BEGIN tradeindia 03:32:39
+END thumbtack exit=2 03:32:44
+BEGIN tripadvisor 03:32:44
+END thomasnet exit=2 03:32:44
+BEGIN true-local 03:32:44
+END tinylaunch exit=2 03:32:49
+BEGIN truth-social 03:32:49
+END toolify exit=2 03:32:51
+BEGIN tumblr 03:32:51
+END tradeindia exit=2 03:32:54
+BEGIN twitch 03:32:54
+END true-local exit=2 03:32:58
+BEGIN uneed 03:32:58
+END truth-social exit=2 03:33:02
+BEGIN upcity 03:33:02
+END tripadvisor exit=2 03:33:03
+BEGIN vercel 03:33:03
+END tumblr exit=2 03:33:04
+BEGIN vero 03:33:04
+END twitch exit=2 03:33:07
+BEGIN viber 03:33:07
+END uneed exit=2 03:33:16
+BEGIN warrior-forum 03:33:16
+END upcity exit=2 03:33:16
+BEGIN webflow-forum 03:33:16
+END vero exit=2 03:33:17
+BEGIN webmasterworld 03:33:17
+END vercel exit=2 03:33:19
+BEGIN wechat 03:33:19
+END viber exit=2 03:33:21
+BEGIN whitepages 03:33:21
+END warrior-forum exit=2 03:33:29
+BEGIN wordpress-org-forums 03:33:29
+END webflow-forum exit=2 03:33:31
+BEGIN x10hosting 03:33:31
+END webmasterworld exit=2 03:33:32
+BEGIN yandex-business 03:33:32
+END wechat exit=2 03:33:34
+BEGIN yell-com 03:33:34
+END whitepages exit=2 03:33:35
+BEGIN yellow-pages 03:33:35
+END wordpress-org-forums exit=2 03:33:43
+BEGIN yellow-pages-australia 03:33:43
+END x10hosting exit=2 03:33:45
+BEGIN yellow-pages-canada 03:33:45
+END yandex-business exit=2 03:33:45
+BEGIN yelp 03:33:45
+END yellow-pages exit=2 03:33:49
+BEGIN zapier-community 03:33:49
+END yell-com exit=2 03:33:53
+BEGIN zomato 03:33:53
+END yellow-pages-australia exit=2 03:33:55
+END yellow-pages-canada exit=2 03:33:58
+END yelp exit=2 03:33:58
+END zapier-community exit=2 03:34:03
+END zomato exit=2 03:34:10
+batch done 2026-11-17T03:34:10Z

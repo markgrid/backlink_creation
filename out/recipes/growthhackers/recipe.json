@@ -1,0 +1,34 @@
+{
+  "platform": "growthhackers",
+  "client": "roshan",
+  "saved_at": "2026-11-17T21:57:24.625Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No account or profile was created, so there is no public URL, no username, and no website link. GrowthHackers only offers a gated membership application, and I stopped at its form.\n\n1. I opened growthhackers.com and clicked the Community nav item, then went to /community and clicked JOIN. That led to https://community.growthhackers.com/signup.\n2. The form asks for email, display name, LinkedIn URL, company, role, city, country, \"How many are you?\", \"Why join?\", an optional invitation code, and a password with confirmation. I filled the email, display name \"Roshan\", company, role and city \"Kabul\".\n3. The LinkedIn URL field showed the message \"Use your personal LinkedIn URL (linkedin.com/in/…), not a company page.\" Roshan has only a company page, and I have no personal profile to enter. I did not invent one.\n4. The country dropdown starts at Algeria and appears to have no Afghanistan option. I did not scroll through the full list to confirm.\n5. The site's FAQ says applications are reviewed by email within 2 business days, so access is not instant. I did not see any profile page with a website field.\n\nThe form needs a real person's LinkedIn profile, so a company-brand signup can't go through as it stands.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/growthhackers-20261117-215546",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

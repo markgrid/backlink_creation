@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/threads
+Run folder: /root/offpage-runner/out/signup/roshan/threads-20261116-162329
+41722a8b797c29ef5f9da668dccd70ce56dd1c211502567cf7d56bd83c8c694b
+agent=agent-289b94d1-ed9e-449f-a688-270530dd4fbc run=run-e5124522-0173-47f8-a487-decc90f2fc2c
+(node:1975373) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshanofficial850  url=
+Threads desktop signup requires an Instagram/Meta account (no Google option on threads.com; only "Continue with Instagram"). No existing Instagram account for r.osha.n.187323@gmail.com—login failed and password reset returned no account. Created a full Meta email signup at instagram.com/accounts/emailsignup/ multiple times (email, password, birthday Jan 1 1990, name Roshan, username roshanofficial850 with green availability check) but Submit never advances—URL stays on emailsignup with no error text and no verification email in Gmail. OAuth from Threads hit HTTP 429 (Too Many Requests). Preferred handles roshan/roshanaf/roshanafghanistan/roshanofficial were unavailable; used roshanofficial850. Cannot reach Threads profile setup, bio, logo, or https://www.roshan.af/ link.

@@ -1,0 +1,25 @@
+{
+  "platform": "tripod",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:22:29.114Z",
+  "status": "failed",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Tripod did not load, so no account, page or link was created. I tried: 1) goto https://www.tripod.com/, 2) goto http://tripod.com/, 3) goto https://tripod.lycos.com/. All three failed with ERR_NAME_NOT_RESOLVED (DNS_PROBE_FINISHED_NXDOMAIN, \"This site can't be reached\"). I did not reach any signup form, so there is no recipe to give. Username: none. Public URL: none. Website link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/tripod-20261117-202216",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

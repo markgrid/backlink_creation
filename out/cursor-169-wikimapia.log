@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wikimapia
+Run folder: /root/offpage-runner/out/signup/roshan/wikimapia-20261116-192714
+de16e0cd6aef1dacfd4451321e14b4a94b2fb0fbffd3dbd6e59b5344eef12213
+agent=agent-0ae89d98-f334-4cf7-94c0-892672e25ab0 run=run-b162be71-051a-4282-bb73-0fd7d3a0fb74
+(node:2365913) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

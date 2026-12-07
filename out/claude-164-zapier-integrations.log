@@ -1,0 +1,122 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/zapier-integrations
+Run folder: /root/offpage-runner/out/signup/roshan/zapier-integrations-20261119-023320
+b05064debbb5596ed2b17d416da0c060c971dd9f8a9f23b2b830449d0841b078
+Opened https://zapier.com/sign-up.
+model=claude-sonnet-5-5 effort=medium
+page-shot 152
+page-text 780
+page-text 1415
+page-text 1228
+page-text 1466
+page-text 1228
+page-text 1228
+page-shot 1730
+page-text 459
+page-shot 112
+page-shot 137
+page-text 442
+page-shot 107
+page-shot 107
+page-shot 114
+page-text 141
+page-text 1149
+page-text 1155
+page-text 168
+page-text 161
+page-shot 228
+page-text 161
+page-text 85
+page-shot 141
+page-shot 141
+page-text 85
+page-text 1321
+page-text 1196
+page-text 1304
+page-text 1151
+page-text 85
+page-text 85
+page-text 85
+page-text 1165
+page-text 1171
+page-text 85
+page-text 85
+page-shot 120
+page-text 155
+page-text 516
+page-text 627
+page-text 870
+page-text 78
+page-text 147
+page-text 78
+page-text 725
+page-shot 114
+page-text 1125
+page-text 1155
+page-text 161
+page-text 85
+page-text 1321
+page-text 1196
+page-text 1304
+page-text 1151
+page-text 1165
+page-text 1171
+page-text 85
+page-text 85
+page-shot 107
+page-text 164
+page-text 626
+page-text 1149
+page-text 1155
+page-text 168
+page-text 161
+page-text 85
+page-text 1321
+page-text 1196
+page-text 1304
+page-text 1151
+page-text 1165
+page-text 1171
+page-text 85
+page-text 85
+page-text 1151
+page-shot 141
+page-text 85
+page-text 85
+page-shot 141
+page-text 85
+page-shot 141
+page-text 1205
+page-text 85
+page-shot 1240
+page-text 1151
+page-text 1193
+page-shot 801
+page-text 227
+recipe saved → /root/offpage-runner/out/recipes/zapier-integrations
+blocked_other  user=r.osha.n.187323@gmail.com  url=https://developer.zapier.com/app/250079/version/1.0.0
+The Zapier account and a private Roshan integration draft exist, but there is no public page, so the website link is not visible anywhere public.
+
+What exists:
+- Account: signed up with Google as r.osha.n.187323@gmail.com. No separate username is used. The settings profile has no website field.
+- Draft: private integration "Roshan" in the Zapier Platform UI, https://developer.zapier.com/app/250079/version/1.0.0. It has the description, homepage https://www.roshan.af/ and the logo, but it is visible only to the account owner.
+- Public page: https://zapier.com/apps/roshan/integrations only shows the generic "Apps by title" index, not a Roshan page.
+
+Why it stopped:
+- A public Zapier app page appears only after the integration is published. Publishing needs a working authentication setup, at least one trigger or action against a real Roshan API, validation, and review by Zapier staff.
+- Roshan has no such API in the brand details, so I stopped rather than invent one. I did not publish or fake anything.
+
+Recipe (replayable for another brand):
+1. Open https://zapier.com/sign-up (without a trailing period; the script's URL returned 404), click "Sign up with Google" and choose {brand.email}.
+2. Enter the Google password if asked, then click Continue on the consent screen. This lands on zapier.com/app/home with a 14-day trial banner; no upgrade is taken.
+3. Open https://developer.zapier.com/ and click "Start a Zapier integration".
+4. Fill the "Welcome to the Zapier Platform" dialog if it appears: select "I help market them.", Job Title "Communications Team", tick "I agree to the Zapier Platform Agreement", click "Enter Zapier Platform".
+5. On https://developer.zapier.com/app/new:
+   - Integration Name = {brand.name}
+   - Description = {brand.short_bio} (max 160 characters)
+   - App homepage URL = {brand.url} without the https:// prefix, because the field adds it
+   - Upload the logo: an absolute path under /root/offpage-runner/out/... worked, while the /app/out/... path from the task did not exist.
+   - Intended Audience = Public
+   - Role = "I am employed by {brand.name}"
+   - Category: type "Comm", then click "Communication" in the dropdown (typing alone does not select it)
+   - Click Create (scroll down first).
+6. This opens a private draft at developer.zapier.com/app/{id}/version/1.0.0. Going public needs the Authentication, Triggers/Actions, Validation and Publish steps.

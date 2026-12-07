@@ -1,0 +1,23 @@
+{
+  "platform": "looker-studio-public-reports",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:44:20.363Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Looker Studio has no public profile, bio, logo or website-link fields. I did not create a report to hold the link. The Google account was already signed in, and the page at https://datastudio.google.com/navigation/reporting loaded as the Data Studio home. It showed Create, Recent, Shared with me, Owned by me, Trash, Templates and Conversational Analytics, plus a \"Create a report\" option. No onboarding, username or category step appeared. No public URL exists, no username was set, and the website link is not visible. Steps tried: 1. Opened the page and read it. 2. Checked it for profile or account-settings fields and found none.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/looker-studio-public-reports-20261117-204400",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

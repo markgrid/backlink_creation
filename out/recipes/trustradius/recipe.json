@@ -1,0 +1,37 @@
+{
+  "platform": "trustradius",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:23:54.599Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Blocked by a Cloudflare \"Just a moment... Performing security verification\" page on www.trustradius.com. It did not clear after about 5 loads and waits, on / and /vendors. The Google sign-in itself worked, but TrustRadius's callback landed on the Cloudflare page, so I could not confirm the account exists or reach any profile. No username was created, no public URL exists and no website link was added.\n\nSteps tried:\n1. Opened https://www.trustradius.com/ and clicked Sign up, which went to auth.trustradius.com.\n2. Clicked Continue with Google and chose {brand.email}.\n3. Typed the Google password and pressed Enter.\n4. Clicked Continue on the Google consent screen.\n5. The redirect back to trustradius.com showed the Cloudflare check.\n6. Reloaded / and /vendors; both stayed on the check.\n\nNote: the script's earlier error was a bio fill that hit a \"Learn More\" vendor link on the home page. TrustRadius is a software review site with no personal page where a bio can be filled in.\n\nRecipe for replay, once the Cloudflare check clears (for example with the local proxy phase):\n1. Open https://www.trustradius.com/ and click Sign up.\n2. Click Continue with Google, choose {brand.email} and enter the Google password.\n3. Click Continue on the consent screen.\n4. Finish any onboarding, using {brand.name} as the display name and the free plan.\n5. Look for a vendor or profile page where {brand.url} can be added with the anchor text \"roshan.af\".",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/trustradius-20261119-022249",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

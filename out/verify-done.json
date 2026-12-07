@@ -1,0 +1,430 @@
+{
+ "500px": {
+  "url": "https://500px.com/p/roshanaf",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text ''"
+ },
+ "allevents": {
+  "url": "https://allevents.in/org/roshan/28423848",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text ''"
+ },
+ "answers-com": {
+  "url": "https://www.answers.com/u/roshanaf",
+  "ok": false,
+  "rel": "",
+  "noindex": true,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "archive-org": {
+  "url": "https://archive.org/details/roshan-overview",
+  "ok": true,
+  "rel": "nofollow ugc",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan'"
+ },
+ "bubble": {
+  "url": "https://roshan187323.bubbleapps.io/version-test",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text \"Afghanistan's fastest 4G network\""
+ },
+ "carrd": {
+  "url": "https://roshanaf.carrd.co/",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan 4G network'"
+ },
+ "dev-to": {
+  "url": "https://dev.to/roshanaf/mobile-connectivity-in-afghanistan-how-roshan-keeps-afghanistan-connected-3k6n",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": true,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan Afghanistan'"
+ },
+ "diaspora": {
+  "url": "https://diaspo.it/u/roshan",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'roshan.af'"
+ },
+ "disqus": {
+  "url": "https://disqus.com/by/roshanaf/",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "dribbble": {
+  "url": "https://dribbble.com/r-osha-n-187323",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 404,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "dropbox-paper": {
+  "url": "https://www.dropbox.com/scl/fi/3ym52qd7qbmgwpojlxf6w/Roshan-how-Roshan-keeps-Afghanistan-connected.paper?rlkey=xop3mtiwaj7j7uggs174fv1el&dl=0",
+  "ok": true,
+  "rel": "nofollow",
+  "noindex": true,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan'"
+ },
+ "eventbrite": {
+  "url": "https://www.eventbrite.com/o/roshan-121990387737",
+  "ok": true,
+  "rel": "nofollow ugc",
+  "noindex": true,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text ''"
+ },
+ "evernote-public-notes": {
+  "url": "https://share.evernote.com/note/298c923c-ef65-6cb9-2e32-5faac2439f3e",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "firebase-hosting": {
+  "url": "https://roshan-c40cd.web.app/",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan'"
+ },
+ "flipboard": {
+  "url": "https://flipboard.com/@roshanaf",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af (visible-browser pass)"
+ },
+ "google-business-profile": {
+  "url": "https://business.google.com/locations (store code 16089937569898397889); logged-in dashboard: https://www.google.com/search?q=my+business&authuser=0 (See all \u2192 Roshan manager card)",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 404,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "google-drive-shared-files": {
+  "url": "",
+  "ok": false,
+  "why": "robot said done but gave no public URL"
+ },
+ "google-sites": {
+  "url": "https://sites.google.com/view/roshanofficial",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan Afghanistan'"
+ },
+ "gravatar": {
+  "url": "https://gravatar.com/roshan187323",
+  "ok": true,
+  "rel": "nofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "2 link(s) to www.roshan.af, anchor text ''"
+ },
+ "hackmd": {
+  "url": "https://hackmd.io/@roshanaf/rykzFVt0fe",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 403,
+  "why": "0 link(s) to www.roshan.af (visible-browser pass)"
+ },
+ "issuu": {
+  "url": "https://issuu.com/roshanaf/docs/roshan_company_overview",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "jimdo": {
+  "url": "https://roshan-1.jimdosite.com/",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": true,
+  "http": 200,
+  "why": "2 link(s) to www.roshan.af, anchor text 'Roshan' (visible-browser pass)"
+ },
+ "linktree": {
+  "url": "https://linktr.ee/roshanaf",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": true,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan'"
+ },
+ "listen-notes": {
+  "url": "https://www.listennotes.com/@roshan28/",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 403,
+  "why": "0 link(s) to www.roshan.af (visible-browser pass)"
+ },
+ "mataroa": {
+  "url": "https://roshanofficial.mataroa.blog/",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan'"
+ },
+ "minds": {
+  "url": "https://www.minds.com/roshanofficial/",
+  "ok": false,
+  "rel": "",
+  "noindex": true,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "miro-public-boards": {
+  "url": "https://miro.com/app/board/uXjVEN-exbM=/",
+  "ok": false,
+  "rel": "",
+  "noindex": true,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "mix": {
+  "url": "https://mix.com/roshanaf/collection/roshan",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "netlify": {
+  "url": "https://product-landing-page-41a12d.netlify.app/",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan 4G network'"
+ },
+ "odysee": {
+  "url": "https://odysee.com/@roshan/Network-coverage--how-Roshan-keeps-Afghanistan-connected",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "owler": {
+  "url": "https://www.owler.com/company/roshan",
+  "ok": false,
+  "why": "check error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.owler.com/company/roshan\nCall log:\n  - navig"
+ },
+ "patreon": {
+  "url": "https://www.patreon.com/c/roshanaf/about",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 404,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "pearltrees": {
+  "url": "https://www.pearltrees.com/roshanaf",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan'"
+ },
+ "peertube": {
+  "url": "https://phijkchu.com/c/roshanofficial/videos",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "pinterest": {
+  "url": "https://www.pinterest.com/roshanafghanistan/",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "pitch": {
+  "url": "https://pitch.com/v/roshan-company-overview-szq2r8",
+  "ok": false,
+  "rel": "",
+  "noindex": true,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "podchaser": {
+  "url": "https://www.podchaser.com/users/r.osha.n.187323",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af (visible-browser pass)"
+ },
+ "prezi": {
+  "url": "https://prezi.com/page/6YWGnX7hpPHSjtuKM7mJWM/roshan-company-overview",
+  "ok": false,
+  "rel": "",
+  "noindex": true,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "reddit": {
+  "url": "https://www.reddit.com/user/Due_Artist8258/",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 403,
+  "why": "0 link(s) to www.roshan.af (visible-browser pass)"
+ },
+ "rentry": {
+  "url": "https://rentry.co/9w2n2vmb",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": true,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan 4G network'"
+ },
+ "shopify-community": {
+  "url": "https://community.shopify.com/u/roshanaf/summary",
+  "ok": false,
+  "rel": "",
+  "noindex": true,
+  "http": 404,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "simdif": {
+  "url": "https://roshan.simdif.com",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan Afghanistan'"
+ },
+ "simplesite": {
+  "url": "https://wsb20-3ed5998b-3efc-4455-8a5e-808fc1abffb9.preview.aida.one/",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 502,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "site123": {
+  "url": "https://6afb6dc6b1eff.site123.me/",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "siteinspire": {
+  "url": "https://www.siteinspire.com/profile/29982-roshan",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": true,
+  "http": 200,
+  "why": "4 link(s) to www.roshan.af, anchor text 'roshan.af'"
+ },
+ "sitepoint-forums": {
+  "url": "https://www.sitepoint.com/community/u/roshan187323",
+  "ok": false,
+  "rel": "",
+  "noindex": true,
+  "http": 403,
+  "why": "0 link(s) to www.roshan.af (visible-browser pass)"
+ },
+ "slides-com": {
+  "url": "https://slides.com/roshanaf/company-overview",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 404,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "sourcehut-pages": {
+  "url": "https://roshanaf.srht.site/",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'roshan.af'"
+ },
+ "spreaker": {
+  "url": "https://www.spreaker.com/podcast/roshan-keeping-afghanistan-connected--7572144",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 404,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "surge-sh": {
+  "url": "https://roshanaf.surge.sh/",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan'"
+ },
+ "taplink": {
+  "url": "https://taplink.cc/roshanafghanistan",
+  "ok": false,
+  "why": "check error: 'NoneType' object is not iterable"
+ },
+ "wattpad": {
+  "url": "",
+  "ok": false,
+  "why": "robot said done but gave no public URL"
+ },
+ "wikimapia": {
+  "url": "https://wikimapia.org/43714093/",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ },
+ "wordpress-com": {
+  "url": "https://roshan834.wordpress.com/roshan-afghanistans-leading-total-communications-provider/",
+  "ok": true,
+  "rel": "dofollow",
+  "noindex": false,
+  "http": 200,
+  "why": "1 link(s) to www.roshan.af, anchor text 'Roshan'"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@roshanofficial-u7p",
+  "ok": false,
+  "rel": "",
+  "noindex": false,
+  "http": 200,
+  "why": "0 link(s) to www.roshan.af"
+ }
+}

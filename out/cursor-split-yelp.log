@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yelp
+Run folder: /root/offpage-runner/out/signup/roshan/yelp-20261117-033346
+275f94255f474113d58d94d8e165654c4e4e26bb1bf09afb87eb4c6a9cdb5918
+agent=agent-0f4d9c75-59e4-4cde-acf5-e62af53985d4 run=run-d5be4c1c-32d6-4d04-a496-7fe305eedf85
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

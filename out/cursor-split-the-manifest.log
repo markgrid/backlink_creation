@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/the-manifest
+Run folder: /root/offpage-runner/out/signup/roshan/the-manifest-20261117-033221
+7e5b646c2401897e1c3f58210cb9831415dcd9c37250e26138caf1fc39b9ce1c
+agent=agent-811ea2d7-a1b0-49e8-8e4e-58e3a3946e7f run=run-b8a24f62-5dd2-41ab-b735-650732ae149c
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

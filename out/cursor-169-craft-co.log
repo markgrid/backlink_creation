@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/craft-co
+Run folder: /root/offpage-runner/out/signup/roshan/craft-co-20261116-200912
+b26f94d702e017aab52412cb6dcbd35ac3ad39a9790aa3d64aa3218a802dfe79
+agent=agent-cda25f06-bdec-40b5-bbd0-000c584d5da1 run=run-dae75973-e73f-45d5-a9bd-325cf4b78e45
+(node:2479996) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=  url=https://craft.co/roshan
+Craft.co (Supplier Intelligence Platform) has no public self-service signup: no Google/OAuth buttons; auth only offers Email + Password login, Forgot password, and Continue with SSO (enterprise). /signup, /register, and /sign-up return 404. Login with r.osha.n.187323@gmail.com + password did not proceed (no signup link for new users). Account creation appears limited to sales-led Request a Demo (business email form) and provisioned enterprise access—no free plan, username/handle onboarding, or user-editable company listing flow as described in the task. An Afghanistan telecom Roshan company profile already exists at https://craft.co/roshan (HQ Kabul); website https://www.roshan.af/ is clickable from the profile (visible as roshan.af/www.roshan.af), not anchor text "Roshan Afghanistan". Could not create or edit the listing without an account.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/fark
+Run folder: /root/offpage-runner/out/signup/roshan/fark-20261116-232053
+1500cf5bf5036370428d86fc307c2bb946afca67f2c50bc4f90536478d58c8d2
+agent=agent-c2dcf256-5669-40e0-9f6c-98ca72be3a5f run=run-9775c8d7-da81-4445-a8b3-96dfe6eabc2c
+(node:2987667) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not access www.fark.com or fark.com/login. Every navigation stayed on Cloudflare's 'Performing security verification' interstitial (Ray ID a5ba3b518990404f and similar) with no login, signup, or Google sign-in. Tried main site, /login, non-www URL, reload, Tab, and several click attempts; the challenge never cleared.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mirror-xyz
+Run folder: /root/offpage-runner/out/signup/roshan/mirror-xyz-20261117-022229
+353627c8ad67d30d099fdcee01cc742ea29137e15b6d2741fe15f7c0c081096d
+agent=agent-8e2cefb9-314b-4009-bf88-40d000acedf2 run=run-0c92f388-bc33-4b6b-84a3-361709c9b7f7
+(node:3416901) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+https://mirror.xyz/ redirects to Paragraph (paragraph.com). Login/signup opens a Privy modal with Google, email, and wallet options. Multiple attempts (Google sign-in ~4x, email submit once, Retry after human-check waits) all failed before reaching Google OAuth: modal showed "Checking that you are a human..." then "Something went wrong — You did not pass CAPTCHA. Please try again." (Protected by privy). One retry showed "If you use an adblocker or VPN, try disabling and re-attempting." No account was created; onboarding, article publish, and profile link were not possible.

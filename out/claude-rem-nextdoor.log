@@ -1,0 +1,14 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/nextdoor
+Run folder: /root/offpage-runner/out/signup/roshan/nextdoor-20261118-141119
+8708db5e91fd4c26fce98e2c0989f7bb40e0ca99d524fc7a7f682e3badd96275
+Opened https://business.nextdoor.com/en-us/
+model=claude-sonnet-5-5 effort=medium
+page-text 1870
+page-shot 497
+page-shot 446
+page-shot 102
+page-shot 102
+page-shot 123
+recipe saved → /root/offpage-runner/out/recipes/nextdoor
+blocked_other  user=  url=
+Could not create the Nextdoor business page. The account tied to this Google login is suspended. 1) Opened business.nextdoor.com/en-us/ and clicked "Create Your Business Page". 2) That went to nextdoor.com/create-business, which only showed a loading spinner. I reloaded it and it stayed on the spinner. 3) I opened nextdoor.com/login/ and it was already signed in. It redirected to nextdoor.com/account_disabled/, which says "Account indefinitely suspended ... for breaking community guidelines", with only a "Contact us" button. I did not appeal or contact support, because that would need a human decision. No profile, no username, no website link and no public URL exist.

@@ -1,0 +1,19 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tripadvisor
+Run folder: /root/offpage-runner/out/signup/roshan/tripadvisor-20261118-141623
+92dcbd1527fc01a44dd3cfa2610c1d6b9d169b924ca023cba20cfba2b79ab15c
+Opened https://www.tripadvisor.com/Owners.
+model=claude-sonnet-5-5 effort=medium
+page-shot 108
+page-text 709
+page-text 1124
+page-text 109
+page-text 109
+page-text 109
+page-text 709
+page-text 1124
+page-text 109
+page-shot 119
+page-shot 119
+recipe saved → /root/offpage-runner/out/recipes/tripadvisor
+blocked_challenge  user=  url=
+Tripadvisor blocked access with "Access is temporarily restricted" (unusual activity/bot detection, IP 72.60.221.59). 1) Opened /Owners: first showed the block page; a reload showed the "Claim your free business listing" page, but the "Claim your listing" and "Log in" clicks did nothing (no search box, no login form appeared). 2) Opened /GetListedNew, which redirected to /CreateListing.html and showed the block page again. No account, profile or link was created. Link not visible. Needs a different network or proxy (see LOCAL-HANDOFF.md).

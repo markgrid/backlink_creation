@@ -1,0 +1,9 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/naver-place
+Run folder: /root/offpage-runner/out/signup/roshan/naver-place-20261117-022627
+28665ef043837e76022a0cb0ab545492c9b4fa81e239e288769455dc2b7a4e83
+agent=agent-9f9a95f1-8ef9-4eee-a7ef-8d832b9ad31f run=run-97f242bd-78b5-4358-a1be-5eb2309cf559
+(node:3428989) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+cursor run error
+blocked_challenge  user=roshanaf  url=
+Opened smartplace.naver.com and completed Naver signup via Google OAuth for r.osha.n.187323@gmail.com with Naver ID roshanaf. Briefly reached new.smartplace.naver.com while logged in (header showed ros님). Starting business registration (우리가게 업체등록 시작) showed: "실명 미인증 네이버 회원은 스마트플레이스에서 업체 등록 및 관리가 불가합니다" (real-name verification required before any place listing). Before listing could continue, Naver suspended roshanaf for sign-in (reason: 대량생성 ID / mass-created ID from suspicious location) and requires identity confirmation on the next step; Next could not be advanced reliably in automation. No company listing, profile, or https://www.roshan.af/ link was created. No public profile URL exists.

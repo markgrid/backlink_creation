@@ -1,0 +1,63 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/brownbook
+Run folder: /root/offpage-runner/out/signup/roshan/brownbook-20261118-135653
+7fcc6b705961d5d24beea6ebe10ed18805f21a8a148da34f87245e1389a6ea7f
+Opened https://www.brownbook.net/
+model=claude-sonnet-5-5 effort=medium
+page-text 1265
+page-text 1267
+page-text 249
+page-text 242
+page-text 239
+page-text 243
+page-text 240
+page-text 240
+page-text 242
+page-shot 309
+page-text 1297
+page-text 1057
+page-text 1267
+page-text 1308
+page-shot 298
+page-text 175
+page-text 1291
+page-text 1858
+page-text 1267
+page-text 1297
+page-text 1279
+page-text 1264
+page-text 242
+page-text 239
+page-text 243
+page-text 240
+page-text 240
+page-text 242
+page-text 1710
+page-text 1428
+page-text 175
+page-text 175
+page-shot 256
+page-text 213
+page-text 379
+page-text 875
+page-shot 1270
+page-text 1346
+page-text 1214
+page-shot 300
+page-text 1346
+page-text 1214
+page-shot 256
+page-text 213
+page-text 105
+recipe saved → /root/offpage-runner/out/recipes/brownbook
+blocked_challenge  user=none  url=
+The listing was created and the claim confirmed, but I could not open its public page to confirm the website link is visible, so I have no public URL. The account was already signed in as "Ros…". The search page I tried to find the listing on (/search/afghanistan/kabul/?q=Roshan) sat on a Cloudflare "Just a moment… Performing security verification" check across three tries. The user menu showed no readable text, and /my-businesses returned 404. The site only offered a free listing and claim, with no username step, so I have no username. I did not upload the logo or cover or add social links, because I never reached an edit page. I never saw a claim-success message: after I clicked Confirm the page was unchanged and showed nothing new.
+
+Recipe:
+1. Go to https://www.brownbook.net/ (already signed in) and click "Add a New Business".
+2. Type {brand.name} in Business name.
+3. Click the Business category dropdown, then click the search box inside it (not the closed field). Type "Telecom" (typing "Telecommunications" returned no results), then click "Wireless Telecommunications Carriers (except Satellite)".
+4. Click the Country dropdown, type {brand.country}, press Enter.
+5. Fill Address {brand.address}, City {brand.city}, Zip Code {brand.postal}, Phone {brand.phone}, Email {brand.email}, Website {brand.url}.
+6. Click Next. The page showed "Business added".
+7. Click "Claim it FREE", then "Confirm".
+8. Look for the public page through the site's search (blocked by Cloudflare for me).

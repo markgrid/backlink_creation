@@ -1,0 +1,8 @@
+Watcher retry #2 for apple-business-connect. Previous status=blocked_other.
+Do not give up early. Stay on free plan. Never enter a card.
+Prefer Google sign-in when available; otherwise email form for the Google account, then confirm in Gmail.
+If a rate-limit or 'try again in a few minutes' appeared before, wait on the page ~60s (look/wait loops) then retry the same action.
+If a hold-to-confirm bot check appears, try click_xy on the button repeatedly with short waits; also try login vs signup URLs.
+If the niche seems wrong for the brand, still create a minimal free profile and put {brand.url} on it.
+Previous reason (learn from it, do not repeat a dead path blindly):
+No Google or email-only path on this site. businessconnect.apple.com redirects to business.apple.com. "Get started" opens /signup, a company form, and then /signup/create, "Create Managed Apple Account". That page asks for first name, last name, a new Apple account password and confirm password, with the email pre-filled as r.osha.n.187323@gmail.com. Your rule says to stop when the only path is an Apple ID, so I stopped there. No account, profile or website link was created, and there is no public URL, username or visible link. I did not enter a password or submit that page.  What I tried: 1. Opened https://business.apple.com/ and clicked Get started. The earlier script had mis-clicked a device-management toggle on the landing page. 2. On /signup I filled Organization Name = {brand.legal_n

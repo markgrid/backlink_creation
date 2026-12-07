@@ -1,0 +1,57 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/prfree
+Run folder: /root/offpage-runner/out/signup/roshan/prfree-20261118-151425
+fab6c9455ca691dd0df15db1f1c48950a92ce85c44ae06bfdf4cde5c6bfc8097
+Opened https://prfree.org/
+model=claude-sonnet-5-5 effort=medium
+page-text 1363
+page-text 537
+page-text 1580
+page-text 1424
+page-text 1644
+page-text 1406
+page-text 557
+page-text 159
+page-text 155
+page-text 155
+page-text 163
+page-shot 685
+page-shot 210
+page-shot 218
+page-shot 142
+page-shot 142
+page-shot 210
+page-shot 218
+page-shot 142
+page-shot 142
+page-shot 142
+page-shot 142
+page-text 557
+page-text 159
+page-text 155
+page-text 155
+page-text 163
+page-text 87
+page-text 87
+page-shot 685
+page-shot 210
+page-shot 218
+page-shot 142
+page-shot 142
+page-shot 142
+recipe saved → /root/offpage-runner/out/recipes/prfree
+blocked_challenge  user=  url=
+Account was not created, so there is no profile, no public URL and no website link. The Cloudflare "Verify you are human" widget on the final signup step fails every time.
+
+What I tried:
+1. Opened https://prfree.org/ and clicked SIGN IN, then "Sign in with Google".
+2. Chose r.osha.n.187323@gmail.com and entered the Google password. This worked, and prfree redirected to /auth/register with "Connected with Google as r.osha.n.187323@gmail.com".
+3. Filled Display name = Roshan, Username = roshan, and a password plus confirmation. The page has no category, plan or image fields at this step.
+4. Clicked "Create account". The page returned "Security verification failed. Please complete the CAPTCHA and try again." and cleared the password fields.
+5. Scrolled to the Cloudflare Turnstile checkbox below Confirm password and clicked it. It showed "Verification failed / Troubleshoot". The Troubleshoot dialog gave Error Code 600010.
+6. Reloaded /auth/register, refilled the form and repeated step 5. It failed the same way. I did this about 3 times in total.
+
+Recipe if the captcha passes for another brand:
+1. Open the site and click SIGN IN, then "Sign in with Google".
+2. Pick {brand.email} and enter the Google password.
+3. On /auth/register fill Display name = {brand.name}, Username = {brand.handle}, and the password and confirmation.
+4. Scroll down, tick the Cloudflare "Verify you are human" box, then click "Create account".

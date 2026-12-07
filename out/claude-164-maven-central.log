@@ -1,0 +1,43 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/maven-central
+Run folder: /root/offpage-runner/out/signup/roshan/maven-central-20261119-041928
+4a4d2da82ed2ccd6ca014e4546912187ec9399fa59cac0234352e5ad74984d09
+Opened https://central.sonatype.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/website|web site|url|homepage/i).first()
+    - locator resolved to <button aria-label="Copy PURL" data-test="component-purl-copy-button" class="Ta_TgG_iconCopyPurl nx-btn nx-btn--icon-only">…</button>
+    - fill("https://www.roshan.af/")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1732
+page-text 430
+page-text 1603
+page-text 1783
+page-text 1627
+page-text 1381
+page-text 1657
+page-text 359
+page-shot 126
+page-text 327
+page-shot 929
+page-shot 160
+page-shot 160
+recipe saved → /root/offpage-runner/out/recipes/maven-central
+blocked_other  user=  url=
+The account was created and signed in, but I could not put the Roshan website link on a public page. Maven Central has no public profile or listing page with a website field. The script's fill failed because the "website" label matched a "Copy PURL" button on a component page, not a form field. No public URL exists and the website link is not visible anywhere. Username: none (the account is tied to the Google login r.osha.n.187323@gmail.com).
+
+What I did:
+1. Opened https://central.sonatype.com/ and clicked Sign In.
+2. Clicked "Continue with Google" and chose r.osha.n.187323@gmail.com.
+3. Typed the Google password when asked, pressed Enter, then clicked Continue on the consent screen. This signed me into Central Portal.
+4. Opened /publishing/namespaces. The page showed "No Namespace(s) Found" and a "No verified namespaces" modal. The Close and Register New Namespace clicks timed out because the modal kept covering the page.
+
+What the site offers: the only account-level item is a namespace, such as af.roshan. Registering one requires DNS TXT verification on the roshan.af domain, which I cannot do from the browser. A namespace page does not show a website link publicly either. A component POM could carry a URL, but that needs a verified namespace and a published artifact, which was not part of this task.
+
+Reusable recipe:
+1. Go to the signup URL and click Sign In.
+2. Click Continue with Google and pick {brand.email}.
+3. Enter the Google password if asked, then click Continue.
+4. Open /publishing/namespaces. Expect no profile or website field, only namespace registration that needs domain DNS verification of {brand.url}.

@@ -1,0 +1,42 @@
+{
+  "platform": "kick",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:13:32.356Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Blocked by a Cloudflare \"Just a moment... Performing security verification\" page on kick.com. It reappeared on every load and never completed, and there was no checkbox to click. No account setup, upload or website link was done, so there is no public URL, username or visible link.\n\nWhat I tried:\n1. Opened https://kick.com/ and clicked Sign Up. The modal showed email, birthday, username and password fields plus Google and Apple buttons.\n2. Clicked the Google icon, chose r.osha.n.187323@gmail.com, typed the Google password, clicked Next, then Continue on the consent page.\n3. Google redirected to https://kick.com/auth/username, which showed the Cloudflare challenge.\n4. Reloaded /auth/username and the home page about 4 times, and re-checked the page between loads. The challenge showed each time.\n\nLikely state: the Google sign-in may have created the Kick account, but the username step was never reached.\n\nRecipe for another brand, once Cloudflare allows it (needs a proxy or local phase):\n1. Open {signup_url} and click Sign Up, then the Google icon.\n2. Choose {brand.email} and type the Google password if asked, then click Continue.\n3. On /auth/username, enter the username (try {brand.handle} first, then the fallbacks).\n4. Open settings and upload {logo} and {cover_banner}.\n5. Put {brand.bio} and {brand.url} (anchor \"roshan.af\") in the profile bio.\n6. Open the public channel page and confirm the link is visible.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/kick-20261118-011149",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/iheartradio
+Run folder: /root/offpage-runner/out/signup/roshan/iheartradio-20261118-160556
+40e4832bcf29c78351c234fa681094370e59e80bfb5ff71916caf410eb3bc2bb
+Opened https://www.iheart.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 525
+page-shot 177
+page-text 607
+recipe saved → /root/offpage-runner/out/recipes/iheartradio
+blocked_other  user=  url=
+No public profile or link could be created on iHeart. 1) Opened https://www.iheart.com/. The page is a listening site, and no sign-up or login control could be clicked (a click on "Sign up" timed out). 2) Opened the podcast submission portal https://podcasters.iheart.com/. It said "The iHeartRadio Podcasters Portal is currently unavailable. Please check back later." No account was created, nothing was uploaded, and no website link is public. The podcast route would also need an existing podcast RSS feed, which Roshan does not have.

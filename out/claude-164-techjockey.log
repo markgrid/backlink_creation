@@ -1,0 +1,44 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/techjockey
+Run folder: /root/offpage-runner/out/signup/roshan/techjockey-20261119-022357
+0f1ea1c06ce361869a3c2a1936af2f8c2716738a2d8ddd9651a99a959968254c
+Opened https://www.techjockey.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1556
+page-text 453
+page-text 1538
+page-text 1547
+page-text 1432
+page-text 123
+page-shot 1488
+page-shot 246
+page-shot 1488
+page-shot 1488
+page-shot 1488
+page-shot 1488
+page-text 123
+page-text 190
+page-text 1432
+page-text 190
+page-text 123
+page-text 190
+page-text 1461
+page-text 190
+page-text 1491
+page-shot 1547
+recipe saved → /root/offpage-runner/out/recipes/techjockey
+blocked_other  user=  url=
+Not finished: Techjockey's seller signup rejected both the email and the phone number, so no account, profile or website link was created. No public URL and no username.
+
+The consumer site www.techjockey.com has no profile or listing signup. Its "Become a Seller" link goes to esellerhub.techjockey.com, the only way to list a company.
+
+1. Opened https://www.techjockey.com/ and clicked "Become a Seller". That led to https://esellerhub.techjockey.com/. Clicking "List for Free" opened a modal with First Name, Last Name, Business Email, Phone No., "Do you have Software Product?" (Yes/No), Password, "List for Free" and "Continue with Linkedin". There is no Google sign-in.
+2. Filled First Name "Roshan", Last Name "Team", Email r.osha.n.187323@gmail.com and Phone +93799971333.
+3. The form showed "Please Enter Valid Business Email", so it appears to reject free-mail addresses like Gmail.
+4. It also showed "Please enter a valid 10-digit mobile number", so it appears to accept only 10-digit Indian-style numbers. Roshan's +93 number does not fit.
+5. A company-domain email such as media.relations@roshan.af might pass the email check, but the confirmation mail could not be read, because only the Gmail inbox is available. Using LinkedIn sign-in would mean connecting a social account, which the rules forbid. I did not try either route.
+
+Recipe for another brand, if their contact details fit:
+1. Open https://www.techjockey.com/ and click "Become a Seller" (esellerhub.techjockey.com), then "List for Free".
+2. Fill the modal with {brand.name}, a last name, a business-domain {brand.email}, a 10-digit mobile number, "Software Product" Yes, and a password.
+3. Click "List for Free", confirm the email, then add the product listing with {brand.url} and {brand.bio}.
+Tip: in the modal, click each field by coordinates and then type. CSS selectors match duplicate hidden fields behind it and time out.

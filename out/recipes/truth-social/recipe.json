@@ -1,0 +1,35 @@
+{
+  "platform": "truth-social",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:08:34.415Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "No account or profile was created, and no website link was added. Truth Social's web signup would not open.\n1. I opened https://truthsocial.com/. It showed only a username/password sign-in form and a \"Create Account\" button. There was no Google sign-in option.\n2. I tried to start signup by clicking \"Create Account\" several times (by text, by CSS selector and by coordinates). Nothing happened and the page stayed on the sign-in form.\n3. I opened https://truthsocial.com/signup and /signup/ directly. Each time the page rendered blank and then redirected back to the sign-in page.\n4. The earlier script's bio step failed because it was on a feed page, not a profile editor. The page I found was the logged-out home, not a signed-in session, so there was no profile to edit.\nI did not use the Google password, since no Google prompt appeared.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/truth-social-20261118-010644",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

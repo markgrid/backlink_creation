@@ -1,0 +1,378 @@
+start 2026-11-16T19:12:38Z count=169 parallel=5
+BEGIN brownbook 19:12:38
+BEGIN pressbox 19:12:38
+BEGIN prlog 19:12:38
+BEGIN quora 19:12:38
+BEGIN rumble 19:12:38
+END pressbox exit=1 19:14:03
+BEGIN substack 19:14:03
+END quora exit=1 19:14:16
+BEGIN threads 19:14:16
+END prlog exit=1 19:14:44
+BEGIN tilda 19:14:44
+END brownbook exit=1 19:15:05
+BEGIN ukit 19:15:05
+END substack exit=1 19:15:46
+BEGIN wikidot 19:15:46
+END rumble exit=1 19:16:19
+BEGIN wikimapia 19:16:19
+END wikimapia exit=1 19:17:31
+BEGIN zoominfo 19:17:31
+END wikidot exit=1 19:17:52
+BEGIN bibsonomy 19:17:52
+END threads exit=1 19:18:19
+BEGIN bit-ai 19:18:19
+END tilda exit=1 19:18:23
+BEGIN flickr 19:18:23
+stopped for cap 100 2026-11-16T19:18:33Z
+start 2026-11-16T19:18:33Z count=169 parallel=5
+BEGIN brownbook 19:18:33
+BEGIN pressbox 19:18:33
+BEGIN prlog 19:18:33
+BEGIN quora 19:18:33
+BEGIN rumble 19:18:33
+END pressbox exit=1 19:22:24
+BEGIN substack 19:22:24
+END rumble exit=0 19:22:32
+BEGIN threads 19:22:32
+END quora exit=0 19:23:14
+BEGIN tilda 19:23:14
+END prlog exit=1 19:24:22
+BEGIN ukit 19:24:22
+END brownbook exit=1 19:27:08
+BEGIN wikidot 19:27:08
+END tilda exit=0 19:27:12
+BEGIN wikimapia 19:27:12
+END substack exit=2 19:27:25
+BEGIN zoominfo 19:27:25
+END ukit exit=2 19:27:28
+BEGIN bibsonomy 19:27:28
+END threads exit=2 19:27:36
+BEGIN bit-ai 19:27:36
+END wikidot exit=2 19:28:38
+BEGIN flickr 19:28:38
+END flickr exit=1 19:32:00
+BEGIN growthhackers 19:32:00
+END bit-ai exit=1 19:32:58
+BEGIN mailchimp-landing-pages 19:32:58
+END bibsonomy exit=0 19:33:12
+BEGIN newswiretoday 19:33:12
+END wikimapia exit=1 19:34:23
+BEGIN openpr 19:34:23
+END zoominfo exit=1 19:35:36
+BEGIN pearltrees 19:35:36
+END growthhackers exit=1 19:38:21
+BEGIN plurk 19:38:21
+stopped for cap 250 2026-11-16T19:39:43Z
+start 2026-11-16T19:39:43Z count=155 parallel=5 cap=250
+BEGIN zoominfo 19:39:43
+BEGIN growthhackers 19:39:43
+BEGIN mailchimp-landing-pages 19:39:43
+BEGIN newswiretoday 19:39:43
+BEGIN openpr 19:39:43
+END zoominfo exit=2 19:45:40
+BEGIN pearltrees 19:45:40
+END growthhackers exit=1 19:52:38
+BEGIN plurk 19:52:38
+END newswiretoday exit=1 19:54:29
+BEGIN podomatic 19:54:29
+END openpr exit=0 19:57:33
+BEGIN waze 19:57:33
+END mailchimp-landing-pages exit=1 19:57:48
+BEGIN weebly 19:57:48
+END podomatic exit=0 19:59:10
+BEGIN appy-pie 19:59:10
+END pearltrees exit=1 20:02:01
+BEGIN behance 20:02:01
+END plurk exit=1 20:02:28
+BEGIN bizsugar 20:02:28
+END weebly exit=0 20:06:51
+BEGIN bravenet 20:06:51
+END bizsugar exit=0 20:08:59
+BEGIN campsite-bio 20:08:59
+END appy-pie exit=1 20:09:11
+BEGIN craft-co 20:09:11
+END waze exit=0 20:09:27
+BEGIN dorik 20:09:27
+END campsite-bio exit=0 20:10:19
+BEGIN fliphtml5 20:10:19
+END behance exit=0 20:12:40
+BEGIN foursquare 20:12:40
+END craft-co exit=0 20:13:19
+BEGIN framer 20:13:19
+END fliphtml5 exit=0 20:14:10
+BEGIN genially 20:14:10
+END bravenet exit=1 20:16:29
+BEGIN gravatar 20:16:29
+END framer exit=0 20:18:57
+BEGIN growth-org 20:18:57
+END genially exit=0 20:20:58
+BEGIN hackernoon 20:20:58
+END foursquare exit=1 20:22:19
+BEGIN hive-blog 20:22:19
+END dorik exit=1 20:23:55
+BEGIN i-newswire 20:23:55
+END gravatar exit=1 20:26:29
+BEGIN instapaper 20:26:29
+END growth-org exit=0 20:28:44
+BEGIN jimdo 20:28:44
+END hive-blog exit=2 20:30:06
+BEGIN joomag 20:30:06
+END instapaper exit=0 20:30:08
+BEGIN listen-notes 20:30:08
+END i-newswire exit=0 20:30:18
+BEGIN minds 20:30:18
+END hackernoon exit=1 20:35:15
+BEGIN mozello 20:35:15
+END joomag exit=0 20:39:29
+BEGIN onedrive-shared-files 20:39:29
+END minds exit=1 20:40:45
+BEGIN owler 20:40:45
+END listen-notes exit=0 20:40:51
+BEGIN peakd 20:40:51
+END jimdo exit=1 20:41:26
+BEGIN podbean 20:41:26
+END podbean exit=0 20:46:04
+BEGIN podchaser 20:46:04
+END mozello exit=0 20:46:17
+BEGIN prfree 20:46:17
+END onedrive-shared-files exit=1 20:49:11
+BEGIN scoop-it 20:49:11
+END prfree exit=0 20:50:24
+BEGIN scribd 20:50:24
+END peakd exit=0 20:52:20
+BEGIN simplesite 20:52:20
+END owler exit=0 20:53:50
+BEGIN site123 20:53:50
+END scribd exit=0 20:57:05
+BEGIN soundcloud 20:57:05
+END podchaser exit=1 20:58:55
+BEGIN spiceworks 20:58:55
+END scoop-it exit=1 21:02:51
+BEGIN strikingly 21:02:51
+END simplesite exit=1 21:03:09
+BEGIN tapatalk 21:03:09
+END tapatalk exit=0 21:05:50
+BEGIN taplink 21:05:50
+END spiceworks exit=0 21:06:47
+BEGIN tildes 21:06:47
+END site123 exit=0 21:10:11
+BEGIN trustpilot 21:10:11
+END tildes exit=0 21:10:27
+BEGIN ucraft 21:10:27
+END strikingly exit=0 21:10:38
+BEGIN visme 21:10:38
+END soundcloud exit=1 21:11:08
+BEGIN voog 21:11:08
+END voog exit=2 21:14:55
+BEGIN webador 21:14:55
+END taplink exit=1 21:19:15
+BEGIN webnode 21:19:15
+END visme exit=0 21:21:43
+BEGIN webwave 21:21:43
+END ucraft exit=1 21:22:05
+BEGIN yumpu 21:22:05
+END trustpilot exit=2 21:25:40
+BEGIN academia-edu 21:25:40
+END academia-edu exit=0 21:30:29
+BEGIN ambitionbox 21:30:29
+END webnode exit=0 21:30:56
+BEGIN bing-places 21:30:56
+END webador exit=1 21:34:17
+BEGIN canva-published-sites 21:34:17
+END yumpu exit=1 21:34:44
+BEGIN crunchbase 21:34:44
+END canva-published-sites exit=0 21:36:26
+BEGIN fandom 21:36:26
+END fandom exit=0 21:39:14
+BEGIN feedspot 21:39:14
+END feedspot exit=0 21:39:44
+BEGIN glide 21:39:44
+END bing-places exit=1 21:40:40
+BEGIN google-business-profile 21:40:40
+END crunchbase exit=0 21:41:14
+BEGIN imgur 21:41:14
+END glide exit=2 21:42:55
+BEGIN infogram 21:42:55
+END ambitionbox exit=1 21:44:58
+BEGIN linkedin-articles 21:44:58
+END imgur exit=0 21:48:13
+BEGIN linkedin-newsletters 21:48:13
+END webwave exit=1 21:49:39
+BEGIN looker-studio-public-reports 21:49:39
+END linkedin-articles exit=0 21:50:35
+BEGIN miro-public-boards 21:50:35
+END google-business-profile exit=0 21:51:18
+BEGIN mix 21:51:18
+END mix exit=0 21:52:37
+BEGIN openstreetmap 21:52:37
+END infogram exit=1 21:54:08
+BEGIN padlet 21:54:08
+END linkedin-newsletters exit=0 21:54:10
+BEGIN piktochart 21:54:10
+END miro-public-boards exit=0 21:55:10
+BEGIN sitejabber 21:55:10
+END padlet exit=0 21:59:17
+BEGIN slideshare 21:59:17
+END openstreetmap exit=0 22:00:21
+BEGIN ucoz 22:00:21
+END looker-studio-public-reports exit=1 22:04:03
+BEGIN venngage 22:04:03
+END sitejabber exit=1 22:06:33
+BEGIN vimeo 22:06:33
+END piktochart exit=1 22:07:48
+BEGIN wistia 22:07:48
+END ucoz exit=0 22:07:52
+BEGIN wix 22:07:52
+END venngage exit=2 22:11:17
+BEGIN x 22:11:17
+END slideshare exit=1 22:11:44
+BEGIN xing 22:11:44
+END wix exit=0 22:11:52
+BEGIN yola 22:11:52
+END vimeo exit=0 22:17:06
+BEGIN zoho-sites 22:17:06
+END wistia exit=0 22:22:05
+BEGIN bluesky 22:22:05
+END x exit=1 22:22:34
+BEGIN castbox 22:22:34
+END xing exit=0 22:23:34
+BEGIN clickpress 22:23:34
+END zoho-sites exit=1 22:28:49
+BEGIN dailymotion 22:28:49
+END castbox exit=1 22:32:05
+BEGIN diaspora 22:32:05
+END yola exit=1 22:32:19
+BEGIN digg 22:32:19
+END bluesky exit=0 22:33:02
+BEGIN gamma 22:33:02
+END clickpress exit=1 22:34:01
+BEGIN here-wego 22:34:01
+END diaspora exit=0 22:39:44
+BEGIN hotfrog 22:39:44
+END digg exit=0 22:40:11
+BEGIN hubspot-free-cms 22:40:11
+END gamma exit=0 22:40:44
+BEGIN im-creator 22:40:44
+END dailymotion exit=1 22:44:08
+BEGIN mapquest 22:44:08
+END hubspot-free-cms exit=0 22:45:33
+BEGIN newsbreak 22:45:33
+END here-wego exit=1 22:47:05
+BEGIN opendi 22:47:05
+END hotfrog exit=1 22:49:15
+BEGIN paragraph 22:49:15
+END paragraph exit=0 22:54:16
+BEGIN peertube 22:54:16
+END mapquest exit=1 22:54:17
+BEGIN pubhtml5 22:54:17
+END pubhtml5 exit=1 22:54:29
+BEGIN softr 22:54:29
+END opendi exit=0 22:54:36
+BEGIN symbaloo 22:54:36
+END im-creator exit=1 22:56:50
+BEGIN webstarts 22:56:50
+END newsbreak exit=0 22:58:18
+BEGIN codeberg-pages 22:58:18
+END softr exit=2 23:00:25
+BEGIN gitlab-pages 23:00:25
+END peertube exit=1 23:04:10
+BEGIN hashnode 23:04:10
+END symbaloo exit=1 23:06:13
+BEGIN notion 23:06:13
+END webstarts exit=1 23:10:19
+BEGIN raindrop-io 23:10:19
+END codeberg-pages exit=1 23:10:53
+BEGIN bear-blog 23:10:53
+END gitlab-pages exit=1 23:11:17
+BEGIN beehiiv 23:11:17
+END bear-blog exit=0 23:12:52
+BEGIN bio-link 23:12:52
+END hashnode exit=0 23:12:59
+BEGIN chamberofcommerce-com 23:12:59
+END beehiiv exit=0 23:14:56
+BEGIN comparably 23:14:56
+END notion exit=2 23:16:22
+BEGIN cylex 23:16:22
+END bio-link exit=0 23:16:39
+BEGIN diigo 23:16:39
+END cylex exit=0 23:16:53
+BEGIN dreamwidth 23:16:53
+END comparably exit=0 23:17:49
+BEGIN europages 23:17:49
+END dreamwidth exit=0 23:20:52
+BEGIN fark 23:20:52
+END fark exit=0 23:21:56
+BEGIN folkd 23:21:56
+END diigo exit=0 23:22:29
+BEGIN github-pages 23:22:29
+END raindrop-io exit=1 23:22:48
+BEGIN glassdoor 23:22:48
+END europages exit=1 23:24:16
+BEGIN indeed-company-pages 23:24:16
+END github-pages exit=0 23:24:28
+BEGIN kompass 23:24:28
+END chamberofcommerce-com exit=0 23:25:44
+BEGIN lnk-bio 23:25:44
+END lnk-bio exit=0 23:27:28
+BEGIN mapcarta 23:27:28
+END indeed-company-pages exit=2 23:27:44
+BEGIN medium 23:27:44
+END folkd exit=0 23:27:54
+BEGIN pastebin 23:27:54
+END mapcarta exit=0 23:29:18
+BEGIN pixelfed 23:29:18
+END kompass exit=2 23:30:49
+BEGIN researchgate 23:30:49
+END researchgate exit=0 23:34:14
+BEGIN speaker-deck 23:34:14
+END glassdoor exit=1 23:34:52
+BEGIN start-me 23:34:52
+END medium exit=0 23:35:08
+BEGIN vocal-media 23:35:08
+END vocal-media exit=0 23:35:35
+BEGIN webflow 23:35:35
+END pastebin exit=0 23:37:24
+BEGIN wellfound 23:37:24
+END webflow exit=0 23:38:30
+BEGIN pr-com 23:38:30
+END speaker-deck exit=2 23:40:09
+BEGIN authorstream 23:40:09
+END start-me exit=0 23:40:26
+BEGIN bubble 23:40:26
+END pixelfed exit=0 23:41:07
+BEGIN coda 23:41:07
+END wellfound exit=0 23:46:51
+BEGIN hubpages 23:46:51
+END bubble exit=0 23:47:45
+BEGIN livejournal 23:47:45
+END pr-com exit=1 23:48:41
+BEGIN over-blog 23:48:41
+END authorstream exit=0 23:48:52
+BEGIN tiktok 23:48:52
+END tiktok exit=0 23:50:16
+BEGIN angelfire 23:50:16
+END coda exit=1 23:52:38
+BEGIN ask-fm 23:52:38
+END angelfire exit=0 23:52:49
+BEGIN bloglovin 23:52:49
+END ask-fm exit=0 23:53:23
+BEGIN free-press-release-com 23:53:23
+END bloglovin exit=0 23:54:02
+BEGIN tripod 23:54:02
+END tripod exit=0 23:54:58
+BEGIN webs 23:54:58
+END hubpages exit=0 23:55:50
+BEGIN telegram 23:55:50
+END webs exit=0 23:55:55
+BEGIN vk 23:55:55
+END vk exit=0 23:57:30
+BEGIN write-as 23:57:30
+END telegram exit=0 23:57:49
+BEGIN apple-business-connect 23:57:49
+END over-blog exit=0 23:57:58
+END free-press-release-com exit=0 23:59:17
+END apple-business-connect exit=0 00:10:23
+END livejournal exit=1 00:10:43
+END write-as exit=1 00:12:17
+batch done 2026-11-17T00:12:17Z

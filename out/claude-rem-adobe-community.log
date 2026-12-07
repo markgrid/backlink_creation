@@ -1,0 +1,47 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/adobe-community
+Run folder: /root/offpage-runner/out/signup/roshan/adobe-community-20261118-171110
+cad81d814d954edf288da7a40cc1395f48b3e127667e3daa406dbb3a779e35c7
+Opened https://www.adobe.com/community
+model=claude-sonnet-5-5 effort=medium
+page-text 987
+page-text 1787
+page-text 1648
+page-text 1483
+page-text 1702
+page-text 1465
+page-text 1465
+page-text 2050
+page-text 150
+page-text 270
+page-text 1825
+page-text 216
+page-text 1825
+page-shot 1881
+page-text 1825
+page-shot 175
+page-text 698
+page-shot 837
+page-text 173
+page-text 175
+page-text 186
+page-text 170
+page-text 173
+page-text 106
+page-text 106
+page-shot 767
+page-text 710
+page-text 774
+page-text 980
+page-text 907
+recipe saved → /root/offpage-runner/out/recipes/adobe-community
+done  user=graceful_Coconut15b1  url=https://community.adobe.com/members/graceful-coconut15b1-4535463
+Profile saved. The website URL shows as plain text in the bio field, not as a clickable link, and the anchor text "Roshan 4G network" sits beside it. I did not confirm it renders as a hyperlink. The username could not be changed: the site assigned graceful_Coconut15b1 and has no username or display-name field. I did not set a cover image because there is no slot for one. Public URL: https://community.adobe.com/members/graceful-coconut15b1-4535463
+
+Recipe:
+1. On https://www.adobe.com/community click Sign in, then Continue with Google.
+2. Pick {brand.email} and type the Google password if asked. You land back on community.adobe.com logged in.
+3. Click the avatar at top right (use coordinates, not text), then My profile, then Edit profile (https://community.adobe.com/settings/profile).
+4. Fill Company={brand.name}, Job Title, "A bit about yourself"={brand.bio} plus "Roshan 4G network: {brand.url}", City, and Country.
+5. Upload the logo with browser_upload using the absolute path of the logo file in the working directory. The /app/... path did not exist here. Click Apply in the crop dialog.
+6. Click Save changes. The page shows "Your settings are saved".
+7. Open the member URL and check that the bio shows the link text.

@@ -1,0 +1,109 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/hotfrog
+Run folder: /root/offpage-runner/out/signup/roshan/hotfrog-20261118-135651
+0ab9074401883f9c8cca60711965704f9868726e496d016114212b5ba9e09820
+Opened https://www.hotfrog.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1003
+page-text 462
+page-text 715
+page-text 187
+page-text 715
+page-text 715
+page-text 715
+page-text 123
+page-shot 179
+page-text 727
+page-text 123
+page-text 123
+page-text 462
+page-text 178
+page-text 462
+page-text 515
+page-text 715
+page-text 187
+page-text 715
+page-text 715
+page-text 715
+page-text 123
+page-text 727
+page-text 462
+page-text 715
+page-text 187
+page-text 715
+page-text 715
+page-text 715
+page-text 123
+page-text 727
+page-text 123
+page-text 123
+page-shot 805
+page-text 462
+page-text 178
+page-text 462
+page-text 515
+page-text 406
+page-text 205
+page-text 490
+page-text 131
+page-text 586
+page-text 563
+page-text 563
+page-text 944
+page-shot 212
+page-text 330
+page-text 580
+page-text 580
+page-text 580
+page-text 474
+page-text 178
+page-text 474
+page-text 420
+page-shot 177
+page-text 689
+page-text 511
+page-text 513
+page-shot 643
+page-text 398
+page-text 1289
+page-text 174
+page-shot 297
+page-text 243
+page-text 174
+page-shot 230
+page-text 174
+page-shot 297
+page-text 174
+page-shot 230
+page-text 174
+page-shot 230
+page-text 174
+page-shot 230
+page-text 425
+page-shot 236
+page-text 425
+page-text 425
+page-text 425
+page-text 425
+page-text 794
+page-text 926
+page-shot 220
+page-shot 287
+page-text 164
+page-shot 287
+page-text 164
+page-shot 287
+page-text 164
+page-text 164
+page-text 398
+page-text 1133
+recipe saved → /root/offpage-runner/out/recipes/hotfrog
+done  user=r.osha.n.187323@gmail.com (display name Roshan; Hotfrog has no handle)  url=https://www.hotfrog.com/company/AaHnQJAMcMm0tzeRQ7FYCw/roshan/new-york/communications-services-equipment
+Free Hotfrog listing for Roshan is claimed and live. The website link shows as "www.roshan.af" (the site's own display format, not exactly "roshan.af") and the About text also has https://www.roshan.af/. Gaps: the logo and cover could not be uploaded because Logo and Images is premium-only (USD 10/mo), and I stayed on free. Tags were not added because typing a tag plus Enter showed nothing saved. The listing is shown under New York, USA: the address form is US-only, so the Kabul address was not applied and the stored address is hidden. A username/handle is not a Hotfrog concept; the account is the email r.osha.n.187323@gmail.com with display name Roshan.
+
+Recipe:
+1. Open {site}/register. Fill NAME={brand.name}, Email={brand.email}, Password (own choice, both fields), tick the terms box, click Register. It showed "Checking..." and then "The email has already been taken", so the account had already been created.
+2. Login failed with the new password. Use Forgot your password, enter {brand.email}, open the Gmail "Reset your password" mail, click "Choose a new password", set a password, then log in.
+3. The dashboard already listed a pending business "{brand.name}". Click Claim, then "Claim for Free", then "Confirm Free Claim". Wait for the "You Are Verified!" page, then click "Edit My Listing Now".
+4. Basic Details: the website URL ({brand.url}), phone and email were already filled. Add the website in the "New website URL" field and click Add if it is missing.
+5. Descriptions: set Title "About {brand.name}", put {brand.directory_description} in Description (minimum 25 characters), click Add.
+6. Open the business dashboard, click the public company link, and confirm the website link shows. Public URL: https://www.hotfrog.com/company/AaHnQJAMcMm0tzeRQ7FYCw/roshan/new-york/communications-services-equipment

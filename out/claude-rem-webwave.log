@@ -1,0 +1,136 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/webwave
+Run folder: /root/offpage-runner/out/signup/roshan/webwave-20261117-203950
+7633c92a7d90e51f8463b778e0e84153aa0586c1fe8b45f3dfc03c951e1f71a5
+Opened https://webwave.me/
+model=claude-sonnet-5-5 effort=medium
+page-text 1710
+page-shot 132
+page-shot 132
+page-text 1481
+page-text 1680
+page-text 1542
+page-text 1303
+page-text 1303
+page-shot 450
+page-shot 127
+page-text 367
+page-text 403
+page-text 76
+page-text 242
+page-text 87
+page-shot 375
+page-text 87
+page-text 87
+page-shot 876
+page-text 87
+page-shot 1502
+page-text 87
+page-shot 1667
+page-text 1641
+page-text 1616
+page-text 1706
+page-shot 143
+page-text 87
+page-text 1616
+page-shot 143
+page-text 87
+page-text 87
+page-text 87
+page-shot 149
+page-text 1753
+page-shot 143
+page-text 1616
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-text 1753
+page-shot 143
+page-shot 210
+page-text 1636
+page-shot 143
+page-text 1587
+page-text 87
+page-text 87
+page-text 154
+page-shot 143
+page-text 87
+page-text 154
+page-text 1624
+page-shot 143
+page-text 1649
+page-text 1619
+page-text 87
+page-shot 143
+page-text 1542
+page-shot 143
+page-text 1546
+page-shot 143
+page-text 1613
+page-text 87
+page-text 87
+page-shot 143
+page-text 1542
+page-shot 143
+page-text 1542
+page-shot 143
+page-text 87
+page-shot 143
+page-text 87
+page-shot 143
+page-text 1544
+page-text 1316
+page-text 87
+page-shot 143
+page-text 87
+page-shot 143
+page-text 1312
+page-text 1124
+page-text 87
+page-text 87
+page-shot 143
+page-text 1147
+page-shot 143
+page-text 1114
+page-shot 1154
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-shot 143
+page-text 87
+page-shot 143
+page-text 1162
+page-shot 143
+page-text 866
+page-shot 1122
+page-text 771
+page-text 1208
+recipe saved → /root/offpage-runner/out/recipes/webwave
+done  user=z39vmd  url=https://z39vmd.webwave.dev/
+The site is published on the free subdomain and the link to https://www.roshan.af/ (anchor "Roshan") is live on the public home page. I clicked it on the live page and it opened roshan.af. Two things are not finished. The footer still shows the AI-generated placeholder phone "+93 799 123456", which is not Roshan's real number (+93 79 997 1333). I did not review the About us, Offer and Contact subpages for similar generated filler, and I did not upload the logo or cover.
+
+Username: none. WebWave has no public profile or handle. The account is r.osha.n.187323@gmail.com and the site is z39vmd.
+
+Plan: free 14-day trial, no card. I did not choose the Premium upgrade. The trial counter was still showing "13 days left", so the account may need a plan decision when it ends.
+
+The site was auto-built by WebWave's AI from the brand name. I deleted the generated sections that contained invented facts: Pricing (999 AFN), "Our company in numbers" (12 specialists, 220+ customers, 9 years), the Portfolio/Projects section and the Gallery.
+
+Recipe:
+1. Open https://webwave.me/ and click "Try for free", which goes to /sign-up. Click "Continue with Google".
+2. Choose {brand.email} in the account chooser, enter the Google password, and you land on /businessPanel/.
+3. Click Websites in the left menu. A site named "New website N" is there already (AI-generated from the brand). Click "Edit page".
+4. Wait about 3 minutes for "Generating all pages" to finish.
+5. Click the hero paragraph and press Enter to enter edit mode. Press Ctrl+A, then type the short bio {brand.bio} ending with "Learn more at {brand.name}."
+6. Select the final word {brand.name} with Shift+Left. Click the link icon in the text toolbar and set the Name field to {brand.name}.
+7. In the link dialog, set the dropdown to "Other", Action type "Go to URL address", URL {brand.url}, URL type "Follow", then Save.
+8. Remove invented filler: open the Layers panel (right icon), select a generated section or group (Pricing, Portfolio, Gallery, "Us in numbers"), and click the trash icon at the bottom of the panel. Click the panel's scrollbar track to move up or down.
+9. Click the green Publish button. The dialog gives the public URL https://{siteid}.webwave.dev. Close it without clicking "Enable Premium Plan".
+10. Open the public URL and confirm the anchor "{brand.name}" links to {brand.url}.
+
+Public URL: https://z39vmd.webwave.dev/

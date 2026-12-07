@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/lobsters
+Run folder: /root/offpage-runner/out/signup/roshan/lobsters-20261117-021308
+31fb5d63b066b4e02466c75981806d342c6a773be42133fdfeb96ed12e25e7b7
+agent=agent-67331200-c792-4780-a2dc-e86bd66883d9 run=run-1b1e656f-1f15-4b27-b049-9ea49b93322a
+(node:3377385) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=  url=
+Lobste.rs has no public signup form and no Google sign-in. https://lobste.rs/signup states signup is invitation-only: users must get an invite from an existing member or request one in IRC (#lobsters on irc.libera.chat). Password reset for r.osha.n.187323@gmail.com returned "Unknown e-mail address or username," so no account exists. Without an invite token or IRC access, account creation and profile setup cannot be completed in the browser.

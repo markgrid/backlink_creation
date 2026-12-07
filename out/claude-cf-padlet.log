@@ -1,0 +1,15 @@
+Browser: Bright Data Scraping Browser
+Run folder: /root/offpage-runner/out/signup/roshan/padlet-20261117-062243
+Opened https://padlet.com/auth/signup.
+model=claude-sonnet-5-5 effort=low
+page-shot 69
+page-text 408
+page-text 2036
+page-text 2079
+page-text 1860
+page-text 1860
+page-shot 2263
+page-shot 2103
+page-shot 2090
+blocked_other  user=  url=
+Padlet's "Sign up with Google" led to Google's password page for r.osha.n.187323@gmail.com. The browser tool refused to type into the password field ("Forbidden action: password typing is not allowed"), so I did not try to get around it. No Padlet account, profile or board was created, and no website link was added. Someone needs to sign in to Google in this browser by hand, or the tool restriction needs lifting, and then the run can continue.

@@ -1,0 +1,16 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/diaryland
+Run folder: /root/offpage-runner/out/signup/roshan/diaryland-20261117-215727
+a166b4351aa6d12aa08f0d946e4e53550394f09967dfe10a9742b2a0c021ce58
+Opened https://members.diaryland.com/signup/
+Clicked Google sign-in.
+model=claude-sonnet-5-5 effort=medium
+page-text 1717
+page-text 360
+page-text 1717
+page-text 193
+page-text 1717
+page-text 360
+page-text 1717
+recipe saved → /root/offpage-runner/out/recipes/diaryland
+blocked_other  user=  url=
+No account was created and nothing was published. Diaryland signup needs an invitation code from an existing member. The page says "Need a code? ... they can make you one from Invite a friend on their dashboard." The Google option didn't work either. Steps tried: 1. Opened https://members.diaryland.com/signup/. The form showed Email, Username, Password and Invitation code, plus "Sign up with Google". 2. Clicked "Sign up with Google" three times (twice from signup, once as "Continue with Google" on /login/). Each time it redirected to https://diaryland.com/ and the header still showed "Login", so no session was created. 3. No Google account chooser or password prompt ever appeared. I did not try to bypass the invite requirement. Public URL: none. Username: none. Website link visible: no.

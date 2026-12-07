@@ -1,0 +1,5 @@
+Using Scrape.do proxy sessionId=614833
+goto padlet signup…
+after_goto url=https://padlet.com/auth/signup title='Sign up for Padlet' cf_wall=False
+body_snip=
+google_button_visible=False

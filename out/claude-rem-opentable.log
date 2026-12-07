@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/opentable
+Run folder: /root/offpage-runner/out/signup/roshan/opentable-20261118-144256
+8819e582ce6684af24f3b53342f482fb96adb30f110dc3107a3f067fd6445cec
+Opened https://www.opentable.com/restaurant-solutions.
+model=claude-sonnet-5-5 effort=medium
+page-text 229
+page-shot 2133
+page-shot 2019
+page-shot 2101
+recipe saved → /root/offpage-runner/out/recipes/opentable
+blocked_other  user=  url=
+No public profile or website link was created. The given signup URL (https://www.opentable.com/restaurant-solutions) leads to "Get started" at /restaurant-solutions/get-started/. That page is only a sales/demo contact form. Its fields are name, email, phone, job title, restaurant name, number of locations and reason for contacting. The reason options are all restaurant-related. It creates no account, no public listing, and has no website, bio or logo fields. Roshan is a telecom company, so submitting it would mean entering false restaurant details. I did not submit it. Google sign-in isn't offered on this path, and a real OpenTable listing is only created after a restaurant is onboarded by sales. Steps tried: 1) Opened the URL (the first attempt had a trailing period and returned a 404; the correct URL loaded). 2) Clicked "Get started". 3) Read the lead form and stopped. Username: none. Link visible: no.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/microsoft-tech-community
+Run folder: /root/offpage-runner/out/signup/roshan/microsoft-tech-community-20261117-021824
+35cc2f615e6c84155baa1e50316285766ab14134c95df42cd1022bbbb9fec747
+agent=agent-c67e4be4-b5d3-42ef-b479-0103eece9d95 run=run-491cd4f1-e99f-464c-9e92-5c39e433b30b
+(node:3405765) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Microsoft Tech Community sign-in uses Microsoft account OAuth only (no Google option; Sign-in options only offer passkey, GitHub, and org lookup). Creating a new Microsoft account for r.osha.n.187323@gmail.com stops at email verification with message: "You've requested too many codes today. Please try again tomorrow." The UI will not show a security code entry field on that step, though Gmail contains recent Microsoft verification codes (e.g. 390980) from account-security-noreply@accountprotection.microsoft.com that cannot be submitted. Sign-in still reports "We couldn't find an account" for this email. Profile setup never started.

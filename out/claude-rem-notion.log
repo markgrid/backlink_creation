@@ -1,0 +1,98 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/notion
+Run folder: /root/offpage-runner/out/signup/roshan/notion-20261117-193852
+012129c897483e54e747531faf6de99f53280f274aa1ee031e77d3c5d364b7ba
+Opened https://www.notion.so/signup.
+model=claude-sonnet-5-5 effort=medium
+page-shot 115
+page-shot 93
+page-text 233
+page-text 375
+page-text 1188
+page-text 381
+page-text 476
+page-text 532
+page-text 617
+page-text 532
+page-text 512
+page-text 175
+page-text 108
+page-text 175
+page-text 446
+page-text 170
+page-text 103
+page-text 775
+page-text 212
+page-text 861
+page-text 212
+page-shot 268
+page-text 775
+page-text 212
+page-text 212
+page-text 279
+page-text 499
+page-text 103
+page-text 103
+page-text 170
+page-shot 142
+page-text 299
+page-text 327
+page-text 103
+page-text 451
+page-text 460
+page-text 327
+page-shot 538
+page-text 103
+page-text 170
+page-text 103
+page-text 596
+page-shot 717
+page-text 362
+page-text 422
+page-shot 159
+page-text 103
+page-text 170
+page-shot 159
+page-text 430
+page-text 108
+page-text 108
+page-text 108
+page-text 175
+page-shot 164
+page-text 108
+page-text 108
+page-text 108
+page-text 108
+page-shot 164
+page-text 175
+page-text 422
+page-shot 159
+page-text 267
+page-shot 128
+page-shot 117
+page-shot 111
+page-shot 111
+page-shot 111
+page-shot 121
+page-shot 111
+recipe saved → /root/offpage-runner/out/recipes/notion
+failed  user=  url=https://chipped-diadem-f76.notion.site/41ad4fd9222a80fdbb7cc9f43bb6a47d
+Not finished. The tab crashed ("Target crashed") on every browser_goto and browser_look after several tries, including about:blank.
+
+State of the account: it was already signed in as r.osha.n.187323@gmail.com, and a workspace, "roshan's Space", existed. There was one page, "Roshan", already published on the free subdomain at https://chipped-diadem-f76.notion.site/41ad4fd9222a80fdbb7cc9f43bb6a47d. As of my last check, the published copy showed the title "Roshan", a short line "Roshan is Afghanistan's leading total communications provider…", "Official website:", the roshan.af URL as a raw link (not the anchor text "Roshan"), and the Roshan logo. I did not confirm that the live link points to https://www.roshan.af/. No username was set. I did not upload a cover or icon.
+
+My edits probably broke the page. I selected all blocks and deleted them to rewrite the page. The browser_type tool, used without a selector, kept writing into the page title. After a reload the editor page was empty, with no title or body. I don't know whether the published copy still has the old content or is now blank. The last edit attempt, typing into selector ".notion-page-content [contenteditable]", is what crashed the tab.
+
+What I tried:
+1. Opened https://www.notion.so/signup, which redirected into the signed-in workspace.
+2. Opened the page and clicked the URL text, which navigated away to roshan.af. I went back.
+3. Pressed Ctrl+A twice and Delete in the editor, then typed the four paragraphs. The text went into the title and the page broke.
+4. Set the title with browser_type using selector [placeholder="New page"], which worked.
+5. Pressed End and Enter at the end of a paragraph, then typed. The text went to the title again.
+
+Reusable recipe, with a warning:
+1. Open {signup url} and sign in with Google as {brand.email}.
+2. Create or open the page and set its title with browser_type using selector [placeholder="New page"] and the text {brand.name}.
+3. For body blocks, don't use browser_type without a selector. It writes into the title. Click the empty block, then paste the text or use a block selector.
+4. Add the link as anchor text "{brand.name}": type the word, select it with Shift+Ctrl+ArrowLeft, press Ctrl+K, paste {brand.url} and press Enter.
+5. Use Share > Publish (or "View site") to publish on the free notion.site domain, then check the public URL.
+6. Don't press Ctrl+A twice and Delete, and don't click the URL text in the page, because that opens the external link.

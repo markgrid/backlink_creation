@@ -1,0 +1,23 @@
+{
+  "platform": "cran",
+  "client": "roshan",
+  "saved_at": "2026-11-19T04:03:08.258Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "CRAN (cran.r-project.org) has no signup, login, profile or company listing feature. The page shows only R downloads, source code, documentation and package lists. The only way to add content is to submit an R software package, which doesn't fit a telecom brand profile, and there is nowhere to put a website link. Steps tried: 1) Opened https://cran.r-project.org/. 2) Checked the left menu and main content: Mirrors, Search, Packages, Task Views, Manuals, FAQs, Donate. None offer an account or profile. No account, profile or link was created.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/cran-20261119-040140",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

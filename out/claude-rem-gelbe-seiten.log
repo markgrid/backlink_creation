@@ -1,0 +1,37 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/gelbe-seiten
+Run folder: /root/offpage-runner/out/signup/roshan/gelbe-seiten-20261118-143636
+9477f8451e7a210dbf090430721bd5f9962e867abd91138700de959619ae082e
+page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://www.gelbeseiten.de/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1102
+page-text 1787
+page-text 132
+page-text 526
+page-text 1787
+page-text 132
+page-shot 188
+page-text 132
+page-text 132
+page-text 132
+page-text 132
+page-text 809
+page-text 144
+page-text 774
+page-text 225
+page-text 216
+page-shot 200
+recipe saved → /root/offpage-runner/out/recipes/gelbe-seiten
+blocked_other  user=  url=
+I did not create the listing. Gelbe Seiten only accepts German business addresses, and Roshan's Kabul postal code (1001) is rejected. I did not enter a made-up German postcode, because that would misstate where the company is.
+
+What I tried:
+1. Opened https://www.gelbeseiten.de/ and clicked "Firmeneintrag erstellen", which leads to /starteintrag.
+2. Declined the cookie banner. The free "Grundeintrag" option has an "Eintragen" button, which I clicked to reach /starteintrag/form?step=1.
+3. Ticked "Ich möchte mein eigenes Unternehmen eintragen" and clicked Weiter to reach step 2/12.
+4. Typed "Roshan" as the company name (the field showed a green tick) and 1001 as the postal code.
+5. The Weiter button stayed greyed out and could not be clicked. The form needs a 5-digit German PLZ.
+
+No account or login was needed to get this far. No listing, profile or website link exists, and there is no public URL or username.

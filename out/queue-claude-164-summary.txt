@@ -1,0 +1,150 @@
+start 2026-11-18T19:48:34Z count=164 parallel=3 max_turns=250 timeout_sec=1800 catalog=/app/catalog/platforms-164.yaml
+BEGIN neocities 19:48:34
+BEGIN hatena-blog 19:48:34
+BEGIN note-com 19:48:34
+END note-com exit=0 19:51:30
+BEGIN seesaa 19:51:30
+END seesaa exit=0 19:52:00
+BEGIN livedoor-blog 19:52:00
+END livedoor-blog exit=0 19:58:58
+BEGIN fc2 19:58:58
+END neocities exit=0 20:05:05
+BEGIN ameba-blog 20:05:05
+END hatena-blog exit=0 20:07:44
+BEGIN tistory 20:07:44
+END tistory exit=0 20:08:43
+BEGIN naver-blog 20:08:43
+END naver-blog exit=0 20:09:45
+BEGIN qiita 20:09:45
+END fc2 exit=0 20:10:06
+BEGIN zenn 20:10:06
+END zenn exit=0 20:14:37
+BEGIN velog 20:14:37
+END ameba-blog exit=0 20:21:18
+BEGIN habr 20:21:18
+END qiita exit=0 20:22:25
+BEGIN juejin 20:22:25
+END juejin exit=0 20:23:23
+BEGIN csdn 20:23:23
+END csdn exit=0 20:26:13
+BEGIN jianshu 20:26:13
+END jianshu exit=0 20:27:12
+BEGIN zhihu 20:27:12
+END zhihu exit=0 20:27:35
+BEGIN douban 20:27:35
+END douban exit=0 20:28:08
+BEGIN baidu-tieba 20:28:08
+END baidu-tieba exit=0 20:28:31
+BEGIN pikabu 20:28:31
+END velog exit=0 20:31:13
+BEGIN dzen 20:31:14
+END dzen exit=0 20:32:33
+BEGIN liveinternet 20:32:33
+END pikabu exit=0 20:32:56
+BEGIN taringa 20:32:56
+END taringa exit=0 20:33:17
+BEGIN wykop 20:33:17
+END habr exit=0 20:33:21
+BEGIN dailyhunt 20:33:21
+END dailyhunt exit=0 20:34:24
+BEGIN pratilipi 20:34:24
+END liveinternet exit=0 20:35:42
+BEGIN yourstory 20:35:42
+END yourstory exit=0 20:35:52
+BEGIN weibo 20:35:52
+END weibo exit=0 20:36:21
+BEGIN wechat-official-accounts 20:36:21
+END pratilipi exit=0 20:37:31
+BEGIN xiaohongshu 20:37:31
+END xiaohongshu exit=0 20:37:58
+BEGIN bilibili 20:37:58
+END wechat-official-accounts exit=0 20:38:37
+BEGIN linkedin 20:38:37
+END wykop exit=0 20:39:07
+BEGIN instagram 20:39:07
+END bilibili exit=0 20:40:34
+BEGIN github 20:40:34
+END github exit=0 20:40:57
+BEGIN gitlab 20:40:57
+END gitlab exit=0 20:41:08
+BEGIN bitbucket 20:41:08
+END linkedin exit=0 20:46:29
+BEGIN npm 20:46:29
+END npm exit=0 20:46:37
+BEGIN pypi 20:46:37
+END instagram exit=0 20:47:34
+BEGIN docker-hub 20:47:34
+END pypi exit=0 20:51:01
+BEGIN codepen 20:51:01
+END codepen exit=0 20:51:10
+BEGIN stackblitz 20:51:10
+END bitbucket exit=0 20:51:32
+BEGIN jsfiddle 20:51:32
+END stackblitz exit=0 20:53:58
+BEGIN github-gist 20:53:58
+END jsfiddle exit=0 20:55:02
+BEGIN observable 20:55:02
+END github-gist exit=0 20:55:04
+BEGIN kaggle 20:55:04
+END observable exit=0 20:57:26
+BEGIN hugging-face 20:57:26
+END docker-hub exit=0 20:57:43
+BEGIN itch-io 20:57:43
+END itch-io exit=0 20:58:13
+BEGIN open-hub 20:58:13
+END open-hub exit=0 20:58:21
+BEGIN packagist 20:58:21
+END kaggle exit=0 20:58:50
+BEGIN rubygems 20:58:50
+END hugging-face exit=0 21:00:55
+BEGIN crates-io 21:00:55
+END crates-io exit=0 21:01:13
+BEGIN wordpress-org-plugin-directory 21:01:13
+END rubygems exit=0 21:01:40
+BEGIN deviantart 21:01:40
+END wordpress-org-plugin-directory exit=0 21:08:12
+BEGIN artstation 21:08:12
+END artstation exit=0 21:12:42
+BEGIN pixiv 21:12:42
+END packagist exit=0 21:13:46
+BEGIN newgrounds 21:13:46
+END deviantart exit=0 21:14:57
+BEGIN sketchfab 21:14:57
+END sketchfab exit=0 21:17:05
+BEGIN getapp 21:17:05
+END getapp exit=1 21:17:07
+BEGIN software-advice 21:17:07
+END software-advice exit=125 21:17:07
+BEGIN trustradius 21:17:07
+END trustradius exit=125 21:17:07
+BEGIN saasworthy 21:17:07
+END saasworthy exit=125 21:17:07
+BEGIN financesonline 21:17:07
+END financesonline exit=125 21:17:08
+BEGIN softpedia 21:17:08
+END softpedia exit=125 21:17:08
+BEGIN softwaresuggest 21:17:08
+END softwaresuggest exit=125 21:17:08
+BEGIN techjockey 21:17:08
+END techjockey exit=125 21:17:08
+BEGIN firefox-add-ons 21:17:08
+END firefox-add-ons exit=125 21:17:08
+BEGIN microsoft-edge-add-ons 21:17:08
+END microsoft-edge-add-ons exit=125 21:17:08
+BEGIN microsoft-store 21:17:08
+END microsoft-store exit=125 21:17:08
+BEGIN atlassian-marketplace 21:17:08
+END atlassian-marketplace exit=125 21:17:08
+BEGIN slack-app-directory 21:17:08
+END slack-app-directory exit=125 21:17:09
+BEGIN hubspot-app-marketplace 21:17:09
+END hubspot-app-marketplace exit=125 21:17:09
+BEGIN zapier-inteBEGIN maven-central 21:17:27
+END maven-central exit=125 21:17:27
+BEGIN hex-pm 21:17:27
+END hex-pm exit=125 21:17:27
+BEGIN snapcraft 21:17:27
+END snapcraft exit=125 21:17:27
+END pixiv exit=1 21:18:52
+END newgrounds exit=1 21:20:56
+batch done 2026-11-18T21:20:56Z

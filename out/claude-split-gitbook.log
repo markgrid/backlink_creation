@@ -1,0 +1,39 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/gitbook
+Run folder: /root/offpage-runner/out/signup/roshan/gitbook-20261117-021352
+cc66cc23e2c4078f492c4c3e208caa94550328e54d46fdb5ee83184d8cd639f1
+Opened https://app.gitbook.com/join.
+model=claude-sonnet-5-5 effort=medium
+page-text 241
+page-shot 306
+page-text 1920
+page-text 1998
+page-text 1969
+page-text 1726
+page-text 1726
+page-shot 1707
+page-shot 676
+page-text 380
+page-shot 89
+page-text 236
+page-shot 301
+page-shot 701
+page-text 375
+page-shot 196
+page-shot 131
+page-text 75
+page-text 142
+page-text 75
+page-text 75
+page-shot 377
+page-text 172
+page-text 742
+page-text 715
+page-text 115
+page-text 715
+page-text 758
+page-shot 242
+page-text 1292
+page-shot 264
+page-text 375
+blocked_other  user=  url=
+GitBook refused to create the account. I tried Continue with Google (Google password accepted, consent granted) and the email-link route (emailed sign-in link opened from Gmail). Both times GitBook returned to the sign-in page with "Registration could not be completed. Your registration could not be completed. Please contact support for more information." No captcha or phone prompt appeared, and the only suggested next step is contacting GitBook support. No account, profile, page or website link exists. The username "roshan" was not reached.

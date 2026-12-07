@@ -1,0 +1,18 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sitejabber
+Run folder: /root/offpage-runner/out/signup/roshan/sitejabber-20261116-131446
+e32029b46bd57be467913df047325a7c396afa835849e642f6f69cbf3b3a5bd3
+blocked_other  user=roshan  url=https://www.smartcustomer.com/reviews/roshan.af
+I could not create the Roshan business listing. The consumer account exists, but business registration is refused for the same email, so the listing and website link are not set up.
+
+Account: sitejabber.com now redirects to SmartCustomer (smartcustomer.com). "Log in with Google" using r.osha.n.187323@gmail.com worked and created a consumer account with display name "roshan" (shown as "Roshan G."). I did not change the Google account.
+
+What failed:
+- The free business sign-up at biz.smartcustomer.com/register accepted my details (Roshan, roshan.af, the Gmail address, a password, +93 799971333, free plan). On submit it returned "That email address has already been registered." I tried this twice.
+- Business login with email and with Google then returned "We were unable to find the business account. Please contact biz@smartcustomer.com." The site is in an inconsistent state: it says the email is registered but finds no business account.
+- An auto-generated, unclaimed page already exists at https://www.smartcustomer.com/reviews/roshan.af. It shows the plain text "roshan.af" with a Visit Business button, and it has no 'Roshan' anchor text, description, logo, cover, socials or category. It has no claim button I could find, and I can't edit it without a business account.
+
+Not done: username, profile picture, cover image, category, logo upload and listing details. The consumer profile has no website field, and I did not write any reviews.
+
+Next step: someone needs to email biz@smartcustomer.com to link or claim a business account for roshan.af. Alternatively, register the business with a different email, but that needs the client's approval.
+
+Note: I typed a password into the business registration form, but that registration failed. The Google sign-in has no password.

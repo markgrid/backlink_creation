@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/dailymotion
+Run folder: /root/offpage-runner/out/signup/roshan/dailymotion-20261117-010930
+e191c5b9f988ae82f5877d4c0b98d76a114aa1c0fc84341993bdf78629da01fc
+agent=agent-15bb7ba5-2c55-4246-a2a5-d469d94aa7e8 run=run-a8b05b3e-3fc9-4649-b5e5-f0fb11e7d55c
+(node:3241290) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=roshanaf  url=https://www.dailymotion.com/user/roshanaf
+Account was already logged in via Google. Completed mandatory date-of-birth modal, chose username roshanaf (roshan was taken), display name Roshan, and saved profile bio including https://www.roshan.af/. Public page https://www.dailymotion.com/user/roshanaf shows bio with the website URL visible (plain text, not anchor-labeled "Roshan"). Profile picture and public video upload could not be completed: browser_upload returned ENOENT for all provided asset paths (/app/out/signup/roshan/dailymotion-20261117-010930/* and alternate roots). Dailymotion Studio upload UI was reached but no local file was attachable. Country field remained India (Afghanistan selector did not respond to click). No paid wall or phone wall encountered.

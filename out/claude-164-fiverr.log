@@ -1,0 +1,14 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/fiverr
+Run folder: /root/offpage-runner/out/signup/roshan/fiverr-20261119-030701
+0c76f925acddceac4db39e41b7362d3d85ee329834338d13a3f6e064be29850b
+Opened https://www.fiverr.com/join.
+model=claude-sonnet-5-5 effort=medium
+page-text 351
+page-text 368
+page-text 378
+page-shot 406
+page-text 78
+page-text 368
+recipe saved → /root/offpage-runner/out/recipes/fiverr
+blocked_challenge  user=  url=
+Fiverr's /join page only showed a PerimeterX "It needs a human touch" Press & Hold challenge (ERRCODE PXCR10002539). I made no account and no profile, so there is no public URL or username, and no website link was added. Steps tried: 1) Reloaded https://www.fiverr.com/join twice. It showed the same challenge each time. 2) Tried to click the PRESS & HOLD button by text, which timed out. 3) Clicked its centre by coordinates. The page did not change. My tools can only click, not hold, so I couldn't complete the hold. Not tried: Google sign-in and the form, because the challenge covers the whole page. Intended recipe once past the check: 1) Open /join and choose Continue with Google ({brand.email}). 2) Set the username to {brand.username}. 3) Upload the logo. 4) Write a bio from {brand.bio}. 5) Add the link {brand.url} with the text "{brand.anchor}".

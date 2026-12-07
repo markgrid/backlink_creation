@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/start-me
+Run folder: /root/offpage-runner/out/signup/roshan/start-me-20261116-233453
+2f128c4cb368b49673b8e75344be4c09504b83e9681979abcf9a6044d0745111
+agent=agent-fe23f5f2-33b3-47f7-a56d-c34c19ff2470 run=run-c669ca59-2b50-4b02-8c5a-e87623fae93c
+(node:3029225) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Reached start.me homepage once and clicked "Start for free" (/users/sign_up), but Cloudflare showed "Performing security verification" and did not complete after long waits, Tab/Space (briefly showed "Verifying you are human"), and coordinate clicks. Login URL had the same challenge. Later navigations to start.me failed with Chrome ERR_BLOCKED_BY_RESPONSE ("start.me is blocked / refused to connect"). Never reached Google sign-in, account creation, or board setup. Public URL and username: N/A. Website link not added.

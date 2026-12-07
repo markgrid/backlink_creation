@@ -1,0 +1,73 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/note-com
+Run folder: /root/offpage-runner/out/signup/roshan/note-com-20261118-194835
+1a3dfc7731a0ba82f5fb45cca12f49b6cfeb123ead1fc071ca4ddf401a3a28d9
+Opened https://note.com/signup./
+model=claude-sonnet-5-5 effort=medium
+page-text 171
+page-shot 90
+page-shot 90
+page-shot 107
+page-text 231
+page-shot 90
+page-text 228
+page-text 1546
+page-text 1381
+page-text 1599
+page-text 1363
+page-text 1363
+page-shot 1671
+page-shot 140
+page-shot 140
+page-text 882
+page-shot 281
+page-text 111
+page-text 178
+page-text 884
+page-text 905
+page-text 111
+page-text 111
+page-text 231
+page-text 154
+page-text 66
+page-shot 91
+page-text 186
+page-shot 95
+page-shot 95
+page-text 837
+page-text 66
+page-text 133
+page-text 66
+page-text 133
+page-text 860
+page-text 129
+page-text 60
+page-text 60
+page-shot 116
+page-shot 117
+page-shot 117
+page-text 900
+page-text 155
+page-text 902
+page-text 923
+recipe saved → /root/offpage-runner/out/recipes/note-com
+blocked_challenge  user=  url=
+note.com signup was rejected on every attempt, so no account, profile or article exists. Public URL: none. Username: none. Website link visible: no.
+
+What I tried:
+1. The script's start URL was https://note.com/signup. (with a trailing dot), which returned a 404. I reopened https://note.com/signup, which loaded after a delay.
+2. I clicked "Googleで登録", chose {brand.email} and typed the Google password. Google showed the consent screen and I clicked Continue.
+3. note redirected to /signup/form, a form with email and password fields. The email was prefilled with {brand.email}. I typed a new note password and clicked "下記に同意して登録する".
+4. The page showed "しばらくたってからもう一度お試し下さい。" ("Please try again later") each time. The reCAPTCHA badge was on the page, but no challenge was shown.
+5. I repeated step 3 three times in total, including after reloading /signup/form and after a fresh Google attempt from /login. The result was the same each time.
+6. Logging in with Google from /login redirected to /signup/form?error=signup_required ("no linked account, please register"). That confirms the account was never created.
+7. /notes/new and /settings/account both redirect to the login page, so there is no session.
+
+Likely cause: note's bot or reCAPTCHA check is rejecting this browser session. I did not try the "メールで登録" button, Apple or X sign-in, or a different network.
+
+Recipe to replay, if the block is lifted:
+1. Open https://note.com/signup.
+2. Click Googleで登録, pick {brand.email}, enter the Google password, click Continue.
+3. On /signup/form, fill email {brand.email} and a new password, then click 下記に同意して登録する.
+4. Pick the username {brand.handle}, set the display name {brand.name}, then upload {brand.logo} and the cover.
+5. Open https://note.com/notes/new and write the title and body from {brand.article}. Put one link, {brand.url}, with the text "roshan.af".
+6. Publish and confirm the link on the public note page.

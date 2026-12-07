@@ -1,0 +1,25 @@
+{
+  "platform": "polywork",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:22:44.490Z",
+  "status": "failed",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Polywork did not load, so no account, profile or link was made. 1) I opened https://www.polywork.com/ and it timed out after 90s (ERR_CONNECTION_TIMED_OUT). 2) I opened https://polywork.com/ and it timed out the same way. The previous script run had also timed out on the same URL. I did not get to the signup page. No username was set and no website link was added. The cause looks like a network or proxy block, not a page challenge. A retry from a different network or proxy may work. See LOCAL-HANDOFF.md for the proxy option.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/polywork-20261118-011532",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

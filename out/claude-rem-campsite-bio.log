@@ -1,0 +1,13 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/campsite-bio
+Run folder: /root/offpage-runner/out/signup/roshan/campsite-bio-20261117-225921
+537107b5a149c7aaa3ae4cce7e37567cfff82bbe7c893e5b82c22a85729ac5b7
+Opened https://campsite.bio/
+model=claude-sonnet-5-5 effort=medium
+page-text 1271
+page-text 277
+page-text 80
+page-text 71
+page-text 80
+recipe saved → /root/offpage-runner/out/recipes/campsite-bio
+blocked_challenge  user=  url=
+Blocked by network page. Steps: 1. Opened campsite.bio, clicked Sign Up Free, reached app.campsite.bio/create-account. 2. Page said Campsite.bio can't be opened from this network (VPN/proxy). 3. Retried create-account twice and login once with the same result. No account, profile, URL or username was created; the website link was not added.

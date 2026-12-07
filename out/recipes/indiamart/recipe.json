@@ -1,0 +1,26 @@
+{
+  "platform": "indiamart",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:26:21.276Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Site returned \"403 Forbidden\" (blank page, no text) for https://seller.indiamart.com/ and https://www.indiamart.com/. Tried: 1) looked at the stopped page (403), 2) reloaded seller.indiamart.com three times, 3) opened www.indiamart.com (403). No signup form was reachable, so no account, profile or website link was created. Likely IP/bot block on the site's side (a proxy may be needed, see LOCAL-HANDOFF.md).",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/indiamart-20261118-142556",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

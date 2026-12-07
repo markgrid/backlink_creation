@@ -1,0 +1,24 @@
+{
+  "platform": "ask-fm",
+  "client": "roshan",
+  "saved_at": "2026-11-18T19:41:43.046Z",
+  "status": "failed",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "ask.fm does not load. I tried https://ask.fm/ and https://www.ask.fm/ in the browser, and both returned Chrome's \"This site can't be reached\" page with DNS_PROBE_FINISHED_NXDOMAIN. This is the same DNS failure the script hit. No account, profile or website link was created, so there is no public URL or username. Recipe if the site becomes reachable: 1. Open {signup_url}. 2. Choose Google sign-in with {brand.email}, or fill the signup form. 3. Set the username to {brand.handle} and the display name to {brand.name}. 4. Upload {logo} and add {brand.bio}. 5. Put {brand.url} with the anchor text roshan.af in the website field. 6. Open the public profile and confirm the link shows.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/ask-fm-20261118-194129",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

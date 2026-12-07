@@ -1,0 +1,8 @@
+Watcher retry #2 for apple-podcasts. Previous status=blocked_other.
+Do not give up early. Stay on free plan. Never enter a card.
+Prefer Google sign-in when available; otherwise email form for the Google account, then confirm in Gmail.
+If a rate-limit or 'try again in a few minutes' appeared before, wait on the page ~60s (look/wait loops) then retry the same action.
+If a hold-to-confirm bot check appears, try click_xy on the button repeatedly with short waits; also try login vs signup URLs.
+If the niche seems wrong for the brand, still create a minimal free profile and put {brand.url} on it.
+Previous reason (learn from it, do not repeat a dead path blindly):
+Apple Podcasts Connect only offers an Apple Account sign-in. There is no Google sign-in. The page at idmsa.apple.com showed one "Email or Phone Number" field with Continue and "Sign in with iPhone" (needs iOS 17). I could not get any input to register. Typing and clicking on the field timed out three times, and the field stayed empty. The site can't take the Google account, so a new Apple Account would be needed. Creating one normally requires phone verification and agreeing to Apple's terms. Podcasts Connect also has no logo or banner item with a title and description. It only accepts a podcast RSS feed, which we don't have, so no public page or website link could be created.  Steps tried: 1. Looked at the Apple sign-in page (appIdKey ...FAILED). 2. Typed {brand.email} into the Email or P

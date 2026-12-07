@@ -1,0 +1,26 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/substack
+Run folder: /root/offpage-runner/out/signup/roshan/substack-20261116-194210
+33141ec7c6809ce0fdf589f626ec1cc1f7c9fd287c0f5bab1112d3a6f5d1c6d1
+Opened https://substack.com/sign-in.
+model=claude-sonnet-5-5 effort=medium
+page-text 639
+page-text 207
+page-text 76
+page-text 143
+page-shot 284
+page-shot 131
+page-text 195
+page-text 361
+page-text 376
+page-text 376
+page-text 376
+page-text 1787
+page-text 121
+page-text 60
+page-text 127
+page-shot 116
+page-text 60
+page-shot 198
+page-shot 115
+blocked_challenge  user=  url=
+Substack would not accept the email on either path. On /sign-in, Continue with r.osha.n.187323@gmail.com showed "Something went wrong." twice. On the Create an account path (onboarding, then "Sign up and Subscribe" with the terms box ticked), it showed the same error twice. No Google sign-in button was offered, and no captcha or phone prompt appeared. No account, profile, article or website link was created.

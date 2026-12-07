@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/paragraph
+Run folder: /root/offpage-runner/out/signup/roshan/paragraph-20261116-224916
+4cfde4b9487f63c64cf9c0e88579da5199832181faeaeba2a58224b28d88259a
+agent=agent-1830f45e-e87d-4cb7-9fbe-c6c645af8bb7 run=run-df5118be-151c-4ddc-ac57-db24fd2d0e9f
+(node:2901848) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not create or access a Paragraph account. Signup/login at https://app.paragraph.com/login (reached via paragraph.com "Start for free") is gated by Privy. "Continue with Google" either showed "Signing you in…" without reaching Google account chooser, or errored with "We couldn't start Google sign-in. Log in with your email instead, or try again in Safari or Chrome." Email login (r.osha.n.187323@gmail.com via Other login methods → Submit) repeatedly showed "Checking that you are a human..." then modal "Something went wrong — You did not pass CAPTCHA. Please try again." Retried Google and email several times; no path past verification. No profile, article, or public URL created.

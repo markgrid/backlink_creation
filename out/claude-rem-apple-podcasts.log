@@ -1,0 +1,21 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/apple-podcasts
+Run folder: /root/offpage-runner/out/signup/roshan/apple-podcasts-20261118-160653
+bc163cc78e99a72c15f44451943118d9e0001a0857b32c1dd060aab08df912f2
+Opened https://idmsa.apple.com/IDMSWebAuth/signin?appIdKey=e0e704ea5f3b9cc94bf1ccaf03162abe78ac8fe0a730f12bbeb019ea3a96667b&rv=1&path=%2F&authResult=FAILED
+model=claude-sonnet-5-5 effort=medium
+page-shot 221
+page-shot 234
+page-shot 234
+page-shot 221
+page-shot 234
+page-shot 221
+recipe saved → /root/offpage-runner/out/recipes/apple-podcasts
+blocked_other  user=  url=
+Apple Podcasts Connect only offers an Apple Account sign-in. There is no Google sign-in. The page at idmsa.apple.com showed one "Email or Phone Number" field with Continue and "Sign in with iPhone" (needs iOS 17). I could not get any input to register. Typing and clicking on the field timed out three times, and the field stayed empty. The site can't take the Google account, so a new Apple Account would be needed. Creating one normally requires phone verification and agreeing to Apple's terms. Podcasts Connect also has no logo or banner item with a title and description. It only accepts a podcast RSS feed, which we don't have, so no public page or website link could be created.
+
+Steps tried:
+1. Looked at the Apple sign-in page (appIdKey ...FAILED).
+2. Typed {brand.email} into the Email or Phone field by label, then by clicking the field coordinates. Both timed out.
+3. Clicked Continue, which timed out, and pressed Enter, which did nothing.
+
+No account was created, no public URL exists and no username was set. The website link is not visible anywhere.

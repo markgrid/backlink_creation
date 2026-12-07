@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/merchantcircle
+Run folder: /root/offpage-runner/out/signup/roshan/merchantcircle-20261117-021429
+275b152410fc4ef204a4841f44b72c2c950888dc2aa7100901c32aaa958d5c8f
+agent=agent-d1453819-e9d9-4eb1-9f44-338aeb2c803a run=run-4a7a7105-3780-47cb-ba24-58814baf5160
+(node:3389373) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+MerchantCircle’s public site loads (homepage and MC for Merchants /business_homepage), but every merchant onboarding path is blocked. https://www.merchantcircle.com/signup (task signup URL) and all “Claim my business” / “Get started” buttons redirect there and show **403 Forbidden**: “Hi explorer! You do not have access to this page.” No signup form, email field, or Google sign-in option appears. Log in goes to https://www.merchantcircle.com/login which returns **404** (“unknown web space”). Tried alternate routes (/register, /sign-in, /users/login, /business-action/login, /merchant/login) — all 404 or same blocks. Search for Roshan in Kabul returned no listings; cannot create a listing without account access. Free Basic Listing is advertised on the marketing page but is unreachable.

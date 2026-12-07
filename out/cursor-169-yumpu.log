@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yumpu
+Run folder: /root/offpage-runner/out/signup/roshan/yumpu-20261116-212206
+15fc5d37444dec6a26f55ed947f8480a1bba1254bad2dd14fbb9abfde7d1469a
+agent=agent-29063053-b5b3-474e-a4fb-27c2f84471fe run=run-4e1205de-54f0-47a6-98db-81244c588e29
+(node:2675161) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

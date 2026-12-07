@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/github-pages
+Run folder: /root/offpage-runner/out/signup/roshan/github-pages-20261116-232230
+03cbdd51e2f0532565608402708b651db38667a3806c6965d57d62cbb7c5cc3f
+agent=agent-02f3bf7e-41d7-4bea-acb1-79820dea9eb7 run=run-341a2d68-15ff-429f-8ea7-2c19fde4b538
+(node:2992934) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Google OAuth for r.osha.n.187323@gmail.com completed (Google consent granted; Gmail shows "You shared some Google Account data with GitHub"), but every GitHub signup path is blocked before onboarding. Direct visits to https://github.com/signup, https://github.com/join, "Create an account" from login, and post-Google redirect to https://github.com/signup?social=true all show the same page: "Access is temporarily restricted" — "We detected unusual activity from your device or network" citing rapid clicks, JavaScript issues, automated/bot activity on IP 72.60.221.59, or developer tools. No captcha or form to complete; only optional "Submit feedback". Login page works but signing in with Google always redirects to the blocked signup step (no existing GitHub account). Could not set username, create repo, or publish GitHub Pages.

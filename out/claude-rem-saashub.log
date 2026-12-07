@@ -1,0 +1,46 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/saashub
+Run folder: /root/offpage-runner/out/signup/roshan/saashub-20261118-131201
+94082dc91dd0e96c26c17aeb3576ecb6f667cb9c95a78c6a8850da9542a87568
+Opened https://www.saashub.com/users/sign_up.
+model=claude-sonnet-5-5 effort=medium
+page-text 339
+page-text 96
+page-shot 1545
+page-text 813
+page-shot 200
+page-shot 203
+page-shot 203
+page-shot 207
+page-text 79
+page-text 146
+page-text 79
+page-text 146
+page-text 79
+page-text 146
+page-text 79
+page-text 146
+page-text 79
+page-text 79
+page-text 79
+page-shot 135
+page-text 79
+page-text 79
+page-text 79
+page-shot 135
+recipe saved → /root/offpage-runner/out/recipes/saashub
+blocked_challenge  user=  url=
+No account was created, so there is no profile, no public URL and no username. The link is not visible anywhere. SaaSHub's register form is blocked by an hCaptcha drag puzzle that I can't complete with the tools I have.
+
+What I tried:
+1. The script's URL https://www.saashub.com/users/sign_up returns a 404. The real signup page is https://www.saashub.com/register, reached from the home page by clicking "Register".
+2. The form has Email, Username, Password, Confirmation, a weekly-report checkbox and an hCaptcha box. There is no Google sign-in. I filled in r.osha.n.187323@gmail.com, username "roshan" and a password I made up. The typed text showed up as masked characters in the Confirmation field. I did not check "Send me the weekly report".
+3. I clicked the "I am human" box. hCaptcha then showed "Please drag the segments on the right to complete the line". It needs drag-and-drop, and I only have click tools.
+4. I clicked the refresh and Skip buttons twice. Each time I got a new drag puzzle of the same type.
+5. Clicking the Register submit button timed out because the captcha overlay covers it.
+
+Recipe for another brand once the captcha can be passed:
+1. Open https://www.saashub.com/ and click "Register" (the URL is /register).
+2. Fill Email={brand.email}, Username={brand.username}, Password and Confirmation with a strong password.
+3. Solve the hCaptcha, then click the green Register button.
+4. Confirm the email from Gmail if SaaSHub sends a message.
+5. Click "Submit Product" and fill in name {brand.name}, website {brand.url}, description {brand.bio}, a Telecommunications category, and the logo.

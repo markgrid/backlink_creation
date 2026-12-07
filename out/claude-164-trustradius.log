@@ -1,0 +1,48 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/trustradius
+Run folder: /root/offpage-runner/out/signup/roshan/trustradius-20261119-022249
+010224135a505fea1e7658d808db7392885f4c79b400fb1e03f76c89c21b1196
+Opened https://www.trustradius.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a target="_blank" rel="noreferrer" href="https://www.trustradius.com/how-it-works" aria-label="Learn more about TrustRadius for Vendors">Learn More</a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1701
+page-text 1397
+page-text 1525
+page-text 1412
+page-text 1548
+page-text 1394
+page-text 1660
+page-shot 224
+page-text 183
+page-text 73
+page-shot 224
+page-text 183
+page-shot 231
+page-text 190
+page-text 80
+recipe saved → /root/offpage-runner/out/recipes/trustradius
+blocked_challenge  user=  url=
+Blocked by a Cloudflare "Just a moment... Performing security verification" page on www.trustradius.com. It did not clear after about 5 loads and waits, on / and /vendors. The Google sign-in itself worked, but TrustRadius's callback landed on the Cloudflare page, so I could not confirm the account exists or reach any profile. No username was created, no public URL exists and no website link was added.
+
+Steps tried:
+1. Opened https://www.trustradius.com/ and clicked Sign up, which went to auth.trustradius.com.
+2. Clicked Continue with Google and chose {brand.email}.
+3. Typed the Google password and pressed Enter.
+4. Clicked Continue on the Google consent screen.
+5. The redirect back to trustradius.com showed the Cloudflare check.
+6. Reloaded / and /vendors; both stayed on the check.
+
+Note: the script's earlier error was a bio fill that hit a "Learn More" vendor link on the home page. TrustRadius is a software review site with no personal page where a bio can be filled in.
+
+Recipe for replay, once the Cloudflare check clears (for example with the local proxy phase):
+1. Open https://www.trustradius.com/ and click Sign up.
+2. Click Continue with Google, choose {brand.email} and enter the Google password.
+3. Click Continue on the consent screen.
+4. Finish any onboarding, using {brand.name} as the display name and the free plan.
+5. Look for a vendor or profile page where {brand.url} can be added with the anchor text "roshan.af".

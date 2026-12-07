@@ -1,0 +1,85 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/launchpad
+Run folder: /root/offpage-runner/out/signup/roshan/launchpad-20261119-041619
+23fd08f5be571a4ca40f5146ce9c731bb01f23ebe0251f6dc7ca681a96cfeeda
+Opened https://login.launchpad.net/+new_account.
+model=claude-sonnet-5-5 effort=medium
+page-text 504
+page-text 1179
+page-text 1179
+page-text 152
+page-text 151
+page-text 1198
+page-text 1196
+page-text 150
+page-shot 139
+page-text 83
+page-text 1062
+page-text 151
+page-text 1081
+page-text 1079
+page-text 83
+page-text 736
+page-text 344
+page-text 433
+page-text 433
+page-text 382
+page-text 382
+page-text 172
+page-text 644
+page-text 1179
+page-text 1179
+page-text 150
+page-text 150
+page-text 150
+page-text 1198
+page-text 1196
+page-shot 139
+page-text 83
+page-text 859
+page-text 172
+page-text 176
+page-text 226
+page-text 255
+page-text 292
+page-shot 348
+page-text 1788
+page-text 632
+page-shot 751
+page-text 2163
+page-text 632
+page-text 152
+page-shot 208
+page-text 152
+page-text 152
+page-text 152
+page-text 152
+page-shot 208
+page-text 152
+page-text 152
+page-shot 208
+page-text 152
+page-text 152
+page-text 780
+page-text 657
+page-text 1381
+page-text 971
+page-text 174
+page-shot 236
+page-text 103
+page-text 103
+page-text 1039
+page-text 103
+page-text 1734
+recipe saved → /root/offpage-runner/out/recipes/launchpad
+done  user=roshanaf  url=https://launchpad.net/~roshanaf
+Account roshanaf created and email verified. Profile https://launchpad.net/~roshanaf shows the bio with the website URL https://www.roshan.af/ as plain text (Launchpad does not render links or anchor text in this field). The logo was NOT uploaded: Launchpad requires an exact 192x192 image under 100kb, and the supplied logo was 512px and the icon 180px, so the upload was rejected. The username "roshan" was taken.
+
+Recipe:
+1. Open https://login.launchpad.net/+new_account. Do not leave a trailing period on the URL.
+2. Fill #id_email={brand.email}, #id_displayname={brand.name}, #id_username={brand.username}, #id_password and #id_passwordconfirm with a strong password. If the username is taken, try the next option.
+3. Tick the terms checkbox by clicking its x/y position, because a selector click times out. Click Create account.
+4. In Gmail, search from:noreply@login.ubuntu.com and open "Ubuntu One: Finish your registration". Open the token link in it.
+5. Click "Yes, I'm sure". A reCAPTCHA image challenge appears. Tick the matching tiles and click Verify, then click "Yes, I'm sure" again.
+6. Open https://launchpad.net/+login and click "Yes, log me in".
+7. Open https://launchpad.net/~{username}/+edit. Type {brand.bio} plus the line "Official website: {brand.url}" into Description. Leave the mugshot as the default unless a 192x192 image under 100kb is available. Click Save.
+8. Check the public page https://launchpad.net/~{username}.

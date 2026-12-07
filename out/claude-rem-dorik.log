@@ -1,0 +1,18 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/dorik
+Run folder: /root/offpage-runner/out/signup/roshan/dorik-20261117-204116
+fa9e38ab32b4ae8446bc3130efb8afdf7add210192ef6ffbd2a370fb9ead1031
+Opened https://dorik.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1592
+page-shot 98
+page-shot 136
+page-shot 94
+page-text 273
+page-shot 404
+page-text 94
+page-text 254
+page-shot 150
+page-shot 108
+recipe saved → /root/offpage-runner/out/recipes/dorik
+blocked_paid  user=  url=
+Dorik has no free plan. Account for r.osha.n.187323@gmail.com was already signed in (auto-created, with an auto-generated site "Relevant Jaymee", relevant-jaymee-de5v6m00.dcms.site, published). Steps tried: 1) Clicked Sign Up on dorik.com and landed in the dashboard. 2) The dashboard showed a "Start your 7-day free trial to continue using Dorik" modal. I closed it. 3) With the modal closed, "Edit Site", "Create New Site" and "Create New Site With AI" were all disabled. 4) The Pricing page offers only Personal ($20.75/mo), Business ($41.50/mo) and Agency ($79/mo), each with a "Start 7-day free trial" button and no free tier. I did not start a trial because the task says to decline trials and stay on the free plan. No Roshan page was made and no website link was added. Public URL: none; username: none.

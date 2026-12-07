@@ -1,0 +1,57 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/open-collective
+Run folder: /root/offpage-runner/out/signup/roshan/open-collective-20261119-034007
+52e95cd24b35d86ee3c4676bb19097b3ca07a941f43b0aa504d28e61a80658ba
+Opened https://opencollective.com/create-account.
+model=claude-sonnet-5-5 effort=medium
+page-text 571
+page-text 492
+page-text 171
+page-text 172
+page-text 1627
+page-text 492
+page-text 171
+page-text 172
+page-shot 158
+page-text 102
+page-shot 158
+page-text 102
+page-text 102
+page-shot 158
+page-text 102
+page-text 102
+page-text 102
+page-shot 158
+page-text 102
+page-text 102
+page-shot 158
+page-text 102
+page-text 102
+page-shot 158
+page-text 102
+page-text 171
+page-text 172
+page-text 102
+page-text 102
+page-text 102
+page-text 102
+page-text 102
+page-shot 158
+page-text 102
+page-shot 158
+page-text 102
+page-shot 158
+recipe saved → /root/offpage-runner/out/recipes/open-collective
+blocked_challenge  user=  url=
+Blocked at the Cloudflare Turnstile ("Verify you are human") on https://opencollective.com/create-account. The account was not created, so there is no profile, public URL or username, and the website link is not on any page.
+
+The script had left the browser on "https://opencollective.com/create-account." (trailing period), which showed a 404. I reloaded the correct URL, filled the name and email, and ticked the terms checkbox. I tried the Turnstile checkbox by coordinate clicks and Tab/Space across two page loads, about 6 tries in total. The box never showed as verified, and "Create account and continue" stayed disabled. The page offers no Google sign-in option.
+
+Steps tried (reusable):
+1. Open https://opencollective.com/create-account.
+2. Fill "Your name" = {brand.name}.
+3. Fill "Your email" = {brand.email}.
+4. Tick "I agree with the terms of service". Click the checkbox itself, not the "terms of service" link, which navigates to /tos.
+5. Click the Cloudflare "Verify you are human" checkbox. This failed.
+6. Click "Create account and continue" (not reachable).
+
+The "Subscribe to our monthly newsletter" box ended up checked by accident and I did not clear it.

@@ -1,0 +1,25 @@
+{
+  "platform": "angelfire",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:22:14.531Z",
+  "status": "failed",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Angelfire site does not load. Tried: 1) goto https://www.angelfire.com/ -> ERR_NAME_NOT_RESOLVED (DNS_PROBE_FINISHED_NXDOMAIN). 2) goto https://angelfire.lycos.com/ -> same NXDOMAIN. 3) goto http://angelfire.com/ -> ERR_BLOCKED_BY_CLIENT, blank page. No account, profile or link was created. Link visible: no. Username: none.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/angelfire-20261117-202154",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

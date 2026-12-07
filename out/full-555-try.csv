@@ -1,0 +1,556 @@
+n,id,name,fit,old,route,url,result
+1,wix,Wix,yes,tried,sso_google,https://www.wix.com/,http 200
+2,weebly,Weebly,yes,tried,form_invisible_check,https://www.weebly.com/,http 200
+3,strikingly,Strikingly,yes,tried,sso_other,https://www.strikingly.com/,http 200
+4,jimdo,Jimdo,yes,tried,sso_other,https://www.jimdo.com/,http 200
+5,webnode,Webnode,yes,tried,sso_other,https://www.webnode.com/,http 200
+6,site123,Site123,yes,tried,sso_other,https://www.site123.com/,http 200
+7,webflow,Webflow,yes,tried,blocked_botwall,https://webflow.com/,http 200
+8,carrd,Carrd,yes,tried,form_invisible_check,https://carrd.co/,http 200
+9,mozello,Mozello,yes,tried,sso_other,https://www.mozello.com/,http 200
+10,ucoz,uCoz,yes,tried,sso_google,https://www.ucoz.com/,http 200
+11,yola,Yola,yes,tried,sso_google,https://www.yola.com/,http 200
+12,webs,Webs,yes,tried,dead_site,https://webs.com/,http 200; dead: shut down (site says so) 2026-11-13
+13,ucraft,Ucraft,yes,tried,sso_other,https://www.ucraft.com/,http 200
+14,tilda,Tilda,yes,tried,form_clean,https://tilda.cc/,http 200
+15,google-sites,Google Sites,yes,tried,google_account,https://sites.google.com/,http 200
+16,wordpress-com,WordPress.com,yes,tried,sso_google,https://wordpress.com/,http 200; blocked: missing in .env: WPCOM_SITE
+17,blogger,Blogger,yes,tried,google_account,https://www.blogger.com/,http 200; blocked: missing in .env: BLOGGER_REFRESH_TOKEN
+18,notion,Notion,yes,tried,api_ready,https://www.notion.so/,"http 200; blocked: the NOTION_PARENT_PAGE_ID page is not published to the web, so a child page can't be public. In Notion: open that page, Share > Publish, the"
+19,voog,Voog,yes,tried,sso_other,https://www.voog.com/,http 200
+20,im-creator,IM Creator,yes,tried,needs_review,https://www.imcreator.com/,http 200
+21,neocities,Neocities,yes,NOT_TRIED,(not probed),https://neocities.org/,http 200; earlier: never tried
+22,github-pages,GitHub Pages,yes,tried,blocked_botwall,https://github.com/,http 200
+23,gitlab-pages,GitLab Pages,yes,tried,api_ready,https://gitlab.com/,http 200; blocked: GitLab pipeline failed (The pipeline failed due to the user not being verified.); see https://gitlab.com/kunaltomar597/roshan-2026-12-a/-/pi
+24,netlify,Netlify,yes,tried,api_ready,https://www.netlify.com/,http 200; posted https://roshan-2026-12-a.netlify.app
+25,vercel,Vercel,yes,tried,api_ready,https://vercel.com/,http 200; posted https://roshan-2026-12-a.vercel.app
+26,cloudflare-pages,Cloudflare Pages,yes,tried,api_ready,https://pages.cloudflare.com/,"http 200, cloudflare; posted https://roshan-2026-12-a.pages.dev"
+27,firebase-hosting,Firebase Hosting,no,tried,(not probed),https://firebase.google.com/products/hosting,http 200
+28,surge-sh,Surge.sh,no,tried,(not probed),https://surge.sh/,http 200
+29,render,Render,no,tried,(not probed),https://render.com/,http 200
+30,replit,Replit,no,tried,(not probed),https://replit.com/,http 200
+31,infinityfree,InfinityFree,no,tried,(not probed),https://www.infinityfree.com/,http 200
+32,awardspace,AwardSpace,no,tried,(not probed),https://www.awardspace.com/,http 200
+33,byethost,ByetHost,no,tried,(not probed),https://byet.host/,http 200
+34,x10hosting,x10Hosting,no,tried,(not probed),https://www.x10hosting.com/,http 200
+35,freehostia,FreeHostia,no,tried,(not probed),https://www.freehostia.com/,http 200
+36,wikidot,Wikidot,weak,tried,form_clean,https://www.wikidot.com/,http 200
+37,fandom,Fandom,weak,tried,sso_google,https://www.fandom.com/,"http 403, just a moment"
+38,bravenet,Bravenet,yes,tried,sso_other,https://www.bravenet.com/,http 200
+39,angelfire,Angelfire,yes,tried,dead_site,https://www.angelfire.com/,ConnectionError; dead: no DNS 2026-11-13
+40,tripod,Tripod,yes,tried,dead_site,https://www.tripod.com/,ConnectionError; dead: no DNS 2026-11-13
+41,webador,Webador,yes,tried,sso_other,https://www.webador.com/,http 200
+42,simdif,Simdif,yes,tried,sso_google,https://www.simdif.com/,http 200
+43,simplesite,SimpleSite,yes,tried,sso_other,https://www.simplesite.com/,http 200
+44,webstarts,WebStarts,yes,tried,needs_review,https://www.webstarts.com/,http 200
+45,zoho-sites,Zoho Sites,yes,tried,sso_google,https://www.zoho.com/sites/,http 200
+46,deno-deploy,Deno Deploy,no,tried,(not probed),https://deno.com/deploy,http 200
+47,koyeb,Koyeb,no,tried,(not probed),https://www.koyeb.com/,http 200
+48,codeberg-pages,Codeberg Pages,yes,tried,api_ready,https://codeberg.org/,http 200; blocked: token does not have the required scope
+49,sourcehut-pages,SourceHut Pages,no,tried,(not probed),https://sr.ht/,"http 200, log in"
+50,bubble,Bubble,weak,tried,unreachable,https://bubble.io/,http 200
+51,softr,Softr,weak,tried,needs_review,https://www.softr.io/,http 200
+52,glide,Glide,weak,tried,sso_google,https://www.glideapps.com/,http 200
+53,framer,Framer,yes,tried,sso_other,https://www.framer.com/,http 200
+54,webwave,Webwave,yes,tried,sso_other,https://webwave.me/,http 200
+55,ukit,uKit,yes,tried,form_clean,https://ukit.com/,http 200
+56,dorik,Dorik,yes,tried,sso_other,https://dorik.com/,http 200
+57,appy-pie,Appy Pie,weak,tried,sso_other,https://www.appypie.com/,http 200
+58,hubspot-free-cms,HubSpot Free CMS,weak,tried,needs_review,https://www.hubspot.com/products/cms,http 200
+59,mailchimp-landing-pages,Mailchimp Landing Pages,weak,tried,form_invisible_check,https://mailchimp.com/,http 200
+60,looker-studio-public-reports,Looker Studio public reports,weak,tried,sso_google,https://lookerstudio.google.com/,http 200
+61,gamma,Gamma,weak,tried,needs_review,https://gamma.app/,http 403
+62,medium,Medium,yes,tried,blocked_botwall,https://medium.com/,"http 403, just a moment"
+63,substack,Substack,weak,tried,form_clean,https://substack.com/,http 200
+64,tumblr,Tumblr,yes,tried,api_ready,https://www.tumblr.com/,http 200; posted https://www.tumblr.com/kunal789/834347382305095680
+65,hashnode,Hashnode,yes,tried,api_ready,https://hashnode.com/,"http 200; blocked: Hashnode API needs a paid Pro plan on the publication since 2026-05-13 (Blog dashboard > Billing > Upgrade to Pro). Without Pro, Hashnode mo"
+66,dev-to,Dev.to,yes,tried,api_ready,https://dev.to/,http 200; posted https://dev.to/k_t_5abbe686ef6027cb53c95/a-telecom-operators-coverage-and-subscriber-figures-are-claims-not-an-audit-35ef
+67,hackernoon,HackerNoon,yes,tried,sso_other,https://hackernoon.com/,http 200
+68,write-as,Write.as,yes,tried,paid_only,https://write.as/,http 200; paid_only: accounts are paid-only (tracker 2026-11-12)
+69,telegra-ph,Telegra.ph,yes,tried,api_ready,https://telegra.ph/,ConnectionError; posted https://telegra.ph/A-telecom-operators-coverage-and-subscriber-figures-are-claims-not-an-audit-11-26
+70,bear-blog,Bear Blog,yes,tried,blocked_botwall,https://bearblog.dev/,http 200
+71,livejournal,LiveJournal,weak,tried,unreachable,https://www.livejournal.com/,http 200
+72,beehiiv,Beehiiv,weak,tried,blocked_botwall,https://www.beehiiv.com/,http 200
+73,buttondown,Buttondown,weak,tried,api_ready,https://buttondown.com/,http 200; posted https://buttondown.com/kunaltomar597/archive/a-telecom-operator-s-coverage-and-subscriber-figures-are-cla/
+74,linkedin-articles,LinkedIn Articles,yes,tried,sso_google,https://www.linkedin.com/,"http 403, just a moment"
+75,vocal-media,Vocal Media,weak,tried,blocked_botwall,https://vocal.media/,http 403
+76,hubpages,HubPages,weak,tried,unreachable,https://hubpages.com/,ConnectTimeout
+77,steemit,Steemit,no,tried,(not probed),https://steemit.com/,http 200
+78,minds,Minds,weak,tried,sso_other,https://www.minds.com/,http 200
+79,over-blog,Over-blog,weak,tried,unreachable,https://www.over-blog.com/,ConnectTimeout
+80,edublogs,Edublogs,no,tried,(not probed),https://edublogs.org/,http 200
+81,wattpad,Wattpad,no,tried,(not probed),https://www.wattpad.com/,http 200
+82,skyrock,Skyrock,no,tried,(not probed),https://skyrock.com/,http 200
+83,blog-hu,Blog.hu,no,tried,(not probed),https://www.blog.hu/,http 200
+84,dreamwidth,Dreamwidth,weak,tried,blocked_botwall,https://www.dreamwidth.org/,http 200
+85,mirror-xyz,Mirror.xyz,no,tried,(not probed),https://mirror.xyz/,"http 403, just a moment"
+86,paragraph,Paragraph,weak,tried,needs_review,https://paragraph.com/,http 200
+87,hive-blog,Hive Blog,weak,tried,sso_other,https://hive.blog/,http 200
+88,peakd,PeakD,weak,tried,sso_other,https://peakd.com/,http 200
+89,publish0x,Publish0x,no,tried,(not probed),https://www.publish0x.com/,"http 403, captcha"
+90,read-cash,Read.cash,no,tried,(not probed),https://read.cash/,"http 200, log in"
+91,bloglovin,Bloglovin,weak,tried,dead_site,https://www.bloglovin.com/,"http 403, captcha; dead: homepage says Coming soon 2026-11-13"
+92,feedspot,Feedspot,weak,tried,sso_google,https://www.feedspot.com/,"http 403, captcha"
+93,bizsugar,BizSugar,weak,tried,sso_other,https://www.bizsugar.com/,http 200
+94,growthhackers,GrowthHackers,weak,tried,form_invisible_check,https://growthhackers.com/,http 200
+95,diaryland,Diaryland,no,skipped_by_fit,(not probed),https://diaryland.com/,"http 200; earlier: skipped, not a fit"
+96,newsbreak,NewsBreak,weak,tried,needs_review,https://www.newsbreak.com/,http 200
+97,mataroa,Mataroa,yes,tried,api_ready,https://mataroa.blog/,http 200; posted https://markgridseoops.mataroa.blog/blog/reading-an-operators-own-figures-with-roshan-as-the-example/
+98,journoportfolio,Journoportfolio,no,skipped_by_fit,(not probed),https://journoportfolio.com/,"http 200; earlier: skipped, not a fit"
+99,muck-rack,Muck Rack,no,tried,(not probed),https://muckrack.com/,"http 403, just a moment"
+100,clippings-me,Clippings.me,no,skipped_by_fit,(not probed),https://www.clippings.me/,"http 403, just a moment; earlier: skipped, not a fit"
+101,authory,Authory,no,skipped_by_fit,(not probed),https://authory.com/,"http 200; earlier: skipped, not a fit"
+102,lemon8,Lemon8,no,skipped_by_fit,(not probed),https://www.lemon8-app.com/,"http 200; earlier: skipped, not a fit"
+103,linkedin-newsletters,LinkedIn Newsletters,yes,tried,sso_google,https://www.linkedin.com/,"http 403, just a moment"
+104,hatena-blog,Hatena Blog,no,skipped_by_fit,(not probed),https://blog.hatena.ne.jp/,"http 200, captcha; earlier: skipped, not a fit"
+105,note-com,note.com,no,skipped_by_fit,(not probed),https://note.com/,"http 200; earlier: skipped, not a fit"
+106,seesaa,Seesaa,no,skipped_by_fit,(not probed),https://blog.seesaa.jp/,"http 200; earlier: skipped, not a fit"
+107,livedoor-blog,Livedoor Blog,no,skipped_by_fit,(not probed),https://blog.livedoor.com/,"http 200; earlier: skipped, not a fit"
+108,fc2,FC2,no,skipped_by_fit,(not probed),https://blog.fc2.com/,"http 200; earlier: skipped, not a fit"
+109,ameba-blog,Ameba Blog,no,skipped_by_fit,(not probed),https://ameblo.jp/,"http 200; earlier: skipped, not a fit"
+110,tistory,Tistory,no,skipped_by_fit,(not probed),https://www.tistory.com/,"http 200; earlier: skipped, not a fit"
+111,naver-blog,Naver Blog,no,skipped_by_fit,(not probed),https://blog.naver.com/,"http 200; earlier: skipped, not a fit"
+112,qiita,Qiita,no,skipped_by_fit,(not probed),https://qiita.com/,"http 200; earlier: skipped, not a fit"
+113,zenn,Zenn,no,skipped_by_fit,(not probed),https://zenn.dev/,"http 200; earlier: skipped, not a fit"
+114,velog,Velog,no,skipped_by_fit,(not probed),https://velog.io/,"http 200; earlier: skipped, not a fit"
+115,habr,Habr,no,skipped_by_fit,(not probed),https://habr.com/,"http 200; earlier: skipped, not a fit"
+116,juejin,Juejin,no,skipped_by_fit,(not probed),https://juejin.cn/,"http 200; earlier: skipped, not a fit"
+117,csdn,CSDN,no,skipped_by_fit,(not probed),https://www.csdn.net/,"http 521; earlier: skipped, not a fit"
+118,jianshu,Jianshu,no,skipped_by_fit,(not probed),https://www.jianshu.com/,"http 200; earlier: skipped, not a fit"
+119,zhihu,Zhihu,no,skipped_by_fit,(not probed),https://www.zhihu.com/,"http 200; earlier: skipped, not a fit"
+120,douban,Douban,no,skipped_by_fit,(not probed),https://www.douban.com/,"http 200; earlier: skipped, not a fit"
+121,baidu-tieba,Baidu Tieba,no,skipped_by_fit,(not probed),https://tieba.baidu.com/,"http 403, captcha; earlier: skipped, not a fit"
+122,pikabu,Pikabu,no,skipped_by_fit,(not probed),https://pikabu.ru/,"http 200; earlier: skipped, not a fit"
+123,dzen,Dzen,no,skipped_by_fit,(not probed),https://dzen.ru/,"http 200; earlier: skipped, not a fit"
+124,liveinternet,LiveInternet,no,skipped_by_fit,(not probed),https://www.liveinternet.ru/,"http 200; earlier: skipped, not a fit"
+125,taringa,Taringa,no,skipped_by_fit,(not probed),https://www.taringa.net/,"http 200; earlier: skipped, not a fit"
+126,wykop,Wykop,no,skipped_by_fit,(not probed),https://wykop.pl/,"http 200; earlier: skipped, not a fit"
+127,dailyhunt,Dailyhunt,no,skipped_by_fit,(not probed),https://m.dailyhunt.in/,"http 200; earlier: skipped, not a fit"
+128,pratilipi,Pratilipi,no,skipped_by_fit,(not probed),https://www.pratilipi.com/,"http 200; earlier: skipped, not a fit"
+129,yourstory,YourStory,no,skipped_by_fit,(not probed),https://yourstory.com/,"http 403, just a moment; earlier: skipped, not a fit"
+130,weibo,Weibo,no,skipped_by_fit,(not probed),https://weibo.com/,"ConnectionError; earlier: skipped, not a fit"
+131,wechat-official-accounts,WeChat Official Accounts,no,skipped_by_fit,(not probed),https://mp.weixin.qq.com/,"ConnectionError; earlier: skipped, not a fit"
+132,xiaohongshu,Xiaohongshu,no,skipped_by_fit,(not probed),https://www.xiaohongshu.com/,"http 200; earlier: skipped, not a fit"
+133,bilibili,Bilibili,no,skipped_by_fit,(not probed),https://www.bilibili.com/,"http 200; earlier: skipped, not a fit"
+134,linkedin,LinkedIn,client_owned,skipped_by_fit,(not probed),https://www.linkedin.com/,"http 403, just a moment; earlier: skipped, not a fit"
+135,facebook,Facebook,client_should_own,tried,form_clean,https://www.facebook.com/,http 200
+136,x,X,client_should_own,tried,sso_google,https://x.com/,http 200
+137,instagram,Instagram,client_owned,skipped_by_fit,(not probed),https://www.instagram.com/,"http 200; earlier: skipped, not a fit"
+138,tiktok,TikTok,client_should_own,tried,unreachable,https://www.tiktok.com/,http 200
+139,pinterest,Pinterest,client_should_own,tried,form_clean,https://www.pinterest.com/,http 200
+140,mastodon,Mastodon,yes,tried,api_ready,https://mastodon.social/,http 200; posted https://mastodon.social/@markgridseoops/117682745372586251
+141,bluesky,Bluesky,yes,tried,needs_review,https://bsky.app/,http 200
+142,threads,Threads,client_should_own,tried,form_clean,https://www.threads.net/,"http 200, log in"
+143,vk,VK,client_should_own,tried,phone_only,https://vk.com/,http 200; phone_only: signup needs a phone number
+144,telegram,Telegram,client_should_own,tried,phone_only,https://web.telegram.org/,http 200; phone_only: signup is by phone number only
+145,flickr,Flickr,yes,tried,form_invisible_check,https://www.flickr.com/,http 200
+146,500px,500px,weak,tried,form_invisible_check,https://500px.com/,http 200
+147,imgur,Imgur,yes,tried,sso_google,https://imgur.com/,http 200
+148,giphy,Giphy,weak,tried,sso_google,https://giphy.com/,http 403
+149,behance,Behance,weak,tried,sso_other,https://www.behance.net/,http 403
+150,dribbble,Dribbble,weak,tried,form_invisible_check,https://dribbble.com/,http 202
+151,gravatar,Gravatar,yes,tried,sso_other,https://gravatar.com/,http 200
+152,about-me,About.me,yes,tried,form_clean,https://about.me/,http 200
+153,linktree,Linktree,yes,tried,sso_google,https://linktr.ee/,ConnectionError
+154,bio-link,Bio.link,yes,tried,blocked_botwall,https://bio.link/,"http 403, just a moment"
+155,beacons,Beacons,yes,tried,form_clean,https://beacons.ai/,"http 403, captcha"
+156,lnk-bio,Lnk.bio,yes,tried,blocked_botwall,https://lnk.bio/,"http 403, captcha"
+157,taplink,Taplink,yes,tried,sso_other,https://taplink.at/,http 200
+158,campsite-bio,Campsite.bio,yes,tried,sso_other,https://campsite.bio/,http 202
+159,disqus,Disqus,yes,tried,sso_google,https://disqus.com/,http 200
+160,crunchbase,Crunchbase,client_should_own,tried,sso_google,https://www.crunchbase.com/,http 200
+161,wellfound,Wellfound,client_should_own,tried,blocked_botwall,https://wellfound.com/,http 200
+162,glassdoor,Glassdoor,client_should_own,tried,blocked_botwall,https://www.glassdoor.com/,"http 403, captcha"
+163,goodreads,Goodreads,no,skipped_by_fit,(not probed),https://www.goodreads.com/,"http 200; earlier: skipped, not a fit"
+164,last-fm,Last.fm,no,skipped_by_fit,(not probed),https://www.last.fm/,"http 200; earlier: skipped, not a fit"
+165,letterboxd,Letterboxd,no,skipped_by_fit,(not probed),https://letterboxd.com/,"http 403, just a moment; earlier: skipped, not a fit"
+166,strava,Strava,no,tried,(not probed),https://www.strava.com/,http 200
+167,twitch,Twitch,no,tried,(not probed),https://www.twitch.tv/,http 200
+168,rumble,Rumble,weak,tried,form_clean,https://rumble.com/,"http 403, captcha"
+169,youtube,YouTube,client_should_own,tried,google_account,https://www.youtube.com/,http 200
+170,vimeo,Vimeo,yes,tried,sso_google,https://vimeo.com/,http 200
+171,dailymotion,Dailymotion,yes,tried,needs_review,https://www.dailymotion.com/,ConnectionError
+172,soundcloud,SoundCloud,weak,tried,sso_other,https://soundcloud.com/,http 200
+173,mixcloud,Mixcloud,weak,tried,form_clean,https://www.mixcloud.com/,http 200
+174,bandcamp,Bandcamp,no,skipped_by_fit,(not probed),https://bandcamp.com/,"http 403; earlier: skipped, not a fit"
+175,spotify-for-podcasters,Spotify for Podcasters,no,tried,(not probed),https://podcasters.spotify.com/,http 200
+176,podbean,Podbean,weak,tried,sso_other,https://www.podbean.com/,http 200
+177,archive-org,Archive.org,yes,tried,sso_google,https://archive.org/,http 200
+178,gumroad,Gumroad,no,skipped_by_fit,(not probed),https://gumroad.com/,"http 200; earlier: skipped, not a fit"
+179,ko-fi,Ko-fi,no,skipped_by_fit,(not probed),https://ko-fi.com/,"http 403, just a moment; earlier: skipped, not a fit"
+180,patreon,Patreon,no,tried,(not probed),https://www.patreon.com/,http 200
+181,foursquare,Foursquare,yes,tried,sso_other,https://foursquare.com/,http 200
+182,snapchat,Snapchat,no,tried,(not probed),https://www.snapchat.com/,http 200
+183,discord,Discord,weak,tried,form_clean,https://discord.com/,http 200
+184,gab,Gab,no,skipped_by_fit,(not probed),https://gab.com/,"http 403, captcha; earlier: skipped, not a fit"
+185,mewe,MeWe,no,tried,(not probed),https://mewe.com/,http 200
+186,diaspora,Diaspora,weak,tried,needs_review,https://diasporafoundation.org/,http 200
+187,ello,Ello,no,skipped_by_fit,(not probed),https://ello.co/,"http 200; earlier: skipped, not a fit"
+188,care2,Care2,no,skipped_by_fit,(not probed),https://www.care2.com/,"http 200; earlier: skipped, not a fit"
+189,xing,Xing,yes,tried,sso_google,https://www.xing.com/,http 200
+190,vero,Vero,no,tried,(not probed),https://vero.co/,http 200
+191,truth-social,Truth Social,no,tried,(not probed),https://truthsocial.com/,"http 403, captcha"
+192,clubhouse,Clubhouse,no,skipped_by_fit,(not probed),https://www.clubhouse.com/,"http 200; earlier: skipped, not a fit"
+193,lemmy,Lemmy,weak,tried,form_clean,https://join-lemmy.org/,http 200
+194,tildes,Tildes,weak,tried,sso_other,https://tildes.net/,"http 200, log in"
+195,kick,Kick,no,skipped_by_fit,(not probed),https://kick.com/,"http 200; earlier: skipped, not a fit"
+196,sharechat,ShareChat,no,tried,(not probed),https://sharechat.com/,http 200
+197,viber,Viber,no,tried,(not probed),https://www.viber.com/,http 200
+198,line,LINE,no,skipped_by_fit,(not probed),https://line.me/,"http 200; earlier: skipped, not a fit"
+199,wechat,WeChat,no,tried,(not probed),https://www.wechat.com/,ConnectionError
+200,peerlist,Peerlist,no,tried,(not probed),https://peerlist.io/,"http 403, just a moment"
+201,polywork,Polywork,no,tried,(not probed),https://www.polywork.com/,ConnectTimeout
+202,contra,Contra,no,skipped_by_fit,(not probed),https://contra.com/,"http 200; earlier: skipped, not a fit"
+203,credly,Credly,no,skipped_by_fit,(not probed),https://www.credly.com/,"http 200; earlier: skipped, not a fit"
+204,pixelfed,Pixelfed,weak,tried,blocked_botwall,https://pixelfed.social/,http 200
+205,peertube,PeerTube,weak,tried,needs_review,https://joinpeertube.org/,http 200
+206,niconico,Niconico,no,tried,(not probed),https://www.nicovideo.jp/,http 200
+207,slideshare,SlideShare,yes,tried,sso_google,https://www.slideshare.net/,http 200
+208,scribd,Scribd,yes,tried,sso_other,https://www.scribd.com/,http 200
+209,issuu,Issuu,yes,tried,sso_google,https://issuu.com/,http 200
+210,calameo,Calameo,yes,tried,form_clean,https://www.calameo.com/,ConnectionError
+211,prezi,Prezi,yes,tried,sso_google,https://prezi.com/,http 200
+212,speaker-deck,Speaker Deck,yes,tried,blocked_botwall,https://speakerdeck.com/,http 200
+213,yumpu,Yumpu,yes,tried,sso_other,https://www.yumpu.com/,http 200
+214,academia-edu,Academia.edu,yes,tried,sso_google,https://www.academia.edu/,"http 403, just a moment"
+215,researchgate,ResearchGate,yes,tried,blocked_botwall,https://www.researchgate.net/,http 403
+216,google-docs-slides-published,Google Docs/Slides (published),yes,tried,google_account,https://docs.google.com/,http 200
+217,canva-published-sites,Canva (published sites),yes,tried,sso_google,https://www.canva.com/,http 403
+218,figma-community,Figma Community,no,skipped_by_fit,(not probed),https://www.figma.com/community,"http 403; earlier: skipped, not a fit"
+219,slides-com,Slides.com,yes,tried,sso_google,https://slides.com/,http 200
+220,genially,Genially,yes,tried,sso_other,https://genially.com/,http 200
+221,padlet,Padlet,yes,tried,sso_google,https://padlet.com/,http 200
+222,flipboard,Flipboard,yes,tried,form_invisible_check,https://flipboard.com/,http 200
+223,scoop-it,Scoop.it,yes,tried,sso_other,https://www.scoop.it/,http 200
+224,authorstream,AuthorSTREAM,yes,tried,unreachable,http://www.authorstream.com/,ConnectTimeout
+225,coda,Coda,yes,tried,unreachable,https://coda.io/,http 200
+226,airtable-universe,Airtable Universe,no,skipped_by_fit,(not probed),https://www.airtable.com/universe,"http 200; earlier: skipped, not a fit"
+227,evernote-public-notes,Evernote public notes,yes,tried,sso_google,https://evernote.com/,"http 200, captcha"
+228,hackmd,HackMD,yes,tried,api_ready,https://hackmd.io/,http 200; posted https://hackmd.io/@markgrid-seo-ops/H1MSIsBJ7x
+229,rentry,Rentry,yes,tried,form_clean,https://rentry.co/,http 200
+230,pastebin,Pastebin,yes,tried,blocked_botwall,https://pastebin.com/,"http 200, cloudflare"
+231,gitbook,GitBook,yes,tried,api_ready,https://www.gitbook.com/,http 200; posted https://markgrid.gitbook.io/roshan/a-telecom-operators-coverage-and-subscriber...-1/
+232,readme,ReadMe,no,tried,(not probed),https://readme.com/,http 200
+233,read-the-docs,Read the Docs,no,tried,(not probed),https://readthedocs.org/,http 200
+234,bit-ai,Bit.ai,yes,tried,form_invisible_check,https://bit.ai/,SSLError
+235,dropbox-paper,Dropbox Paper,yes,tried,sso_google,https://www.dropbox.com/,http 200
+236,google-drive-shared-files,Google Drive shared files,yes,tried,google_account,https://drive.google.com/,http 200
+237,onedrive-shared-files,OneDrive shared files,yes,tried,sso_other,https://onedrive.live.com/,http 200
+238,overleaf,Overleaf,no,tried,(not probed),https://www.overleaf.com/,http 200
+239,docdroid,Docdroid,yes,tried,form_clean,https://www.docdroid.net/,"http 200, captcha"
+240,joomag,Joomag,yes,tried,sso_other,https://www.joomag.com/,http 200
+241,fliphtml5,FlipHTML5,yes,tried,sso_other,https://fliphtml5.com/,"http 403, just a moment"
+242,pubhtml5,PubHTML5,yes,tried,needs_review,https://pubhtml5.com/,"http 403, captcha"
+243,pitch,Pitch,yes,tried,sso_google,https://pitch.com/,http 200
+244,visme,Visme,yes,tried,sso_other,https://www.visme.co/,http 200
+245,piktochart,Piktochart,yes,tried,sso_google,https://piktochart.com/,http 403
+246,infogram,Infogram,yes,tried,sso_google,https://infogram.com/,http 200
+247,venngage,Venngage,yes,tried,sso_google,https://venngage.com/,http 200
+248,miro-public-boards,Miro public boards,yes,tried,sso_google,https://miro.com/,http 200
+249,mix,Mix,weak,tried,sso_google,https://mix.com/,http 200
+250,pearltrees,Pearltrees,weak,tried,form_invisible_check,https://www.pearltrees.com/,http 200
+251,diigo,Diigo,yes,tried,blocked_botwall,https://www.diigo.com/,"http 403, just a moment"
+252,raindrop-io,Raindrop.io,yes,tried,api_ready,https://raindrop.io/,http 200; blocked: link not found
+253,folkd,Folkd,weak,tried,blocked_botwall,https://www.folkd.com/,"http 403, just a moment"
+254,digg,Digg,weak,tried,needs_review,https://digg.com/,http 200
+255,slashdot,Slashdot,no,tried,(not probed),https://slashdot.org/,http 200
+256,fark,Fark,weak,tried,blocked_botwall,https://www.fark.com/,"http 403, just a moment"
+257,plurk,Plurk,weak,tried,form_invisible_check,https://www.plurk.com/,"http 200, cloudflare"
+258,hacker-news,Hacker News,no,skipped_by_fit,(not probed),https://news.ycombinator.com/,"http 200; earlier: skipped, not a fit"
+259,lobsters,Lobsters,no,tried,(not probed),https://lobste.rs/,http 200
+260,reddit,Reddit,weak,tried,sso_google,https://www.reddit.com/,http 403
+261,quora,Quora,weak,tried,form_clean,https://www.quora.com/,"http 403, just a moment"
+262,stack-exchange,Stack Exchange,no,tried,(not probed),https://stackexchange.com/,http 200
+263,product-hunt,Product Hunt,no,tried,(not probed),https://www.producthunt.com/,"http 403, just a moment"
+264,indie-hackers,Indie Hackers,no,skipped_by_fit,(not probed),https://www.indiehackers.com/,"http 403, just a moment; earlier: skipped, not a fit"
+265,betalist,BetaList,no,skipped_by_fit,(not probed),https://betalist.com/,"http 200; earlier: skipped, not a fit"
+266,alternativeto,AlternativeTo,no,skipped_by_fit,(not probed),https://alternativeto.net/,"http 403, just a moment; earlier: skipped, not a fit"
+267,saashub,SaaSHub,no,tried,(not probed),https://www.saashub.com/,http 200
+268,stackshare,StackShare,no,tried,(not probed),https://stackshare.io/,http 429
+269,slant,Slant,no,tried,(not probed),https://www.slant.co/,"http 403, captcha"
+270,sourceforge,SourceForge,no,tried,(not probed),https://sourceforge.net/,http 200
+271,f6s,F6S,no,skipped_by_fit,(not probed),https://www.f6s.com/,"http 405, captcha; earlier: skipped, not a fit"
+272,crozdesk,Crozdesk,no,skipped_by_fit,(not probed),https://crozdesk.com/,"http 200; earlier: skipped, not a fit"
+273,launching-next,Launching Next,no,skipped_by_fit,(not probed),https://www.launchingnext.com/,"http 200; earlier: skipped, not a fit"
+274,instapaper,Instapaper,weak,tried,sso_other,https://www.instapaper.com/,http 200
+275,start-me,Start.me,weak,tried,blocked_botwall,https://start.me/,"http 403, just a moment"
+276,symbaloo,Symbaloo,weak,tried,needs_review,https://www.symbaloo.com/,http 200
+277,bibsonomy,BibSonomy,weak,tried,form_invisible_check,https://www.bibsonomy.org/,http 200
+278,designer-news,Designer News,no,skipped_by_fit,(not probed),https://www.designernews.co/,"http 200; earlier: skipped, not a fit"
+279,css-design-awards,CSS Design Awards,no,skipped_by_fit,(not probed),https://www.cssdesignawards.com/,"http 200, sign in; earlier: skipped, not a fit"
+280,siteinspire,SiteInspire,no,tried,(not probed),https://www.siteinspire.com/,http 429
+281,land-book,Land-book,no,skipped_by_fit,(not probed),https://land-book.com/,"http 403, just a moment; earlier: skipped, not a fit"
+282,lapa-ninja,Lapa Ninja,no,skipped_by_fit,(not probed),https://www.lapa.ninja/,"http 403, captcha; earlier: skipped, not a fit"
+283,landingfolio,Landingfolio,no,skipped_by_fit,(not probed),https://www.landingfolio.com/,"http 200, sign in; earlier: skipped, not a fit"
+284,godly,Godly,no,skipped_by_fit,(not probed),https://godly.website/,"http 200; earlier: skipped, not a fit"
+285,uneed,Uneed,no,tried,(not probed),https://www.uneed.best/,http 200
+286,startup-stash,Startup Stash,no,tried,(not probed),https://startupstash.com/,http 200
+287,fazier,Fazier,no,skipped_by_fit,(not probed),https://fazier.com/,"http 200; earlier: skipped, not a fit"
+288,tinylaunch,TinyLaunch,no,tried,(not probed),https://www.tinylaunch.com/,http 200
+289,microlaunch,MicroLaunch,no,tried,(not probed),https://microlaunch.net/,http 200
+290,dang-ai,Dang.ai,no,skipped_by_fit,(not probed),https://dang.ai/,"http 200; earlier: skipped, not a fit"
+291,there-s-an-ai-for-that,There's An AI For That,no,tried,(not probed),https://theresanaiforthat.com/,"http 403, just a moment"
+292,futurepedia,Futurepedia,no,skipped_by_fit,(not probed),https://www.futurepedia.io/,"http 200; earlier: skipped, not a fit"
+293,toolify,Toolify,no,tried,(not probed),https://www.toolify.ai/,"http 403, just a moment"
+294,google-business-profile,Google Business Profile,client_should_own,tried,sso_google,https://business.google.com/,http 200
+295,bing-places,Bing Places,client_should_own,tried,sso_google,https://www.bingplaces.com/,http 200
+296,apple-business-connect,Apple Business Connect,client_should_own,tried,apple_account,https://businessconnect.apple.com/,http 200
+297,yelp,Yelp,no,tried,(not probed),https://biz.yelp.com/,http 200
+298,yellow-pages,Yellow Pages,no,tried,(not probed),https://www.yellowpages.com/,"http 403, captcha"
+299,manta,Manta,no,tried,(not probed),https://www.manta.com/,"http 403, just a moment"
+300,hotfrog,Hotfrog,yes,tried,needs_review,https://www.hotfrog.com/,http 200
+301,cylex,Cylex,yes,tried,blocked_botwall,https://www.cylex.us.com/,"http 403, captcha"
+302,brownbook,Brownbook,yes,tried,form_clean,https://www.brownbook.net/,http 200
+303,superpages,Superpages,no,tried,(not probed),https://www.superpages.com/,"http 403, captcha"
+304,merchantcircle,MerchantCircle,no,tried,(not probed),https://www.merchantcircle.com/,http 200
+305,elocal,eLocal,no,skipped_by_fit,(not probed),https://www.elocal.com/,"http 200; earlier: skipped, not a fit"
+306,bbb,BBB,no,skipped_by_fit,(not probed),https://www.bbb.org/,"http 200, captcha; earlier: skipped, not a fit"
+307,trustpilot,Trustpilot,client_should_own,tried,sso_other,https://business.trustpilot.com/,http 200
+308,g2,G2,no,skipped_by_fit,(not probed),https://www.g2.com/,"http 403, captcha; earlier: skipped, not a fit"
+309,capterra,Capterra,no,skipped_by_fit,(not probed),https://www.capterra.com/,"http 403, captcha; earlier: skipped, not a fit"
+310,clutch,Clutch,no,skipped_by_fit,(not probed),https://clutch.co/,"http 403, just a moment; earlier: skipped, not a fit"
+311,goodfirms,GoodFirms,no,skipped_by_fit,(not probed),https://www.goodfirms.co/,"http 403, just a moment; earlier: skipped, not a fit"
+312,sitejabber,Sitejabber,client_should_own,tried,sso_google,https://www.sitejabber.com/,http 200
+313,nextdoor,Nextdoor,no,tried,(not probed),https://business.nextdoor.com/,http 200
+314,alignable,Alignable,no,skipped_by_fit,(not probed),https://www.alignable.com/,"http 200; earlier: skipped, not a fit"
+315,thumbtack,Thumbtack,no,tried,(not probed),https://www.thumbtack.com/,http 202
+316,angi,Angi,no,skipped_by_fit,(not probed),https://www.angi.com/,"http 403, captcha; earlier: skipped, not a fit"
+317,houzz,Houzz,no,skipped_by_fit,(not probed),https://www.houzz.com/,"http 200; earlier: skipped, not a fit"
+318,tripadvisor,Tripadvisor,no,tried,(not probed),https://www.tripadvisor.com/,"http 403, captcha"
+319,openstreetmap,OpenStreetMap,yes,tried,sso_google,https://www.openstreetmap.org/,http 200
+320,yell-com,Yell.com,no,tried,(not probed),https://www.yell.com/,"http 403, captcha"
+321,freeindex,FreeIndex,no,skipped_by_fit,(not probed),https://www.freeindex.co.uk/,"http 200; earlier: skipped, not a fit"
+322,thomson-local,Thomson Local,no,tried,(not probed),https://www.thomsonlocal.com/,http 403
+323,kompass,Kompass,yes,tried,blocked_botwall,https://www.kompass.com/,"http 403, captcha"
+324,thomasnet,ThomasNet,no,tried,(not probed),https://www.thomasnet.com/,"http 403, captcha"
+325,europages,Europages,yes,tried,blocked_botwall,https://www.europages.co.uk/,http 202
+326,justdial,Justdial,no,skipped_by_fit,(not probed),https://www.justdial.com/,"http 403; earlier: skipped, not a fit"
+327,sulekha,Sulekha,no,tried,(not probed),https://www.sulekha.com/,http 200
+328,indiamart,IndiaMART,no,skipped_by_fit,(not probed),https://www.indiamart.com/,"http 403; earlier: skipped, not a fit"
+329,tradeindia,TradeIndia,no,tried,(not probed),https://www.tradeindia.com/,http 200
+330,exportersindia,ExportersIndia,no,skipped_by_fit,(not probed),https://www.exportersindia.com/,"http 200; earlier: skipped, not a fit"
+331,alibaba,Alibaba,no,skipped_by_fit,(not probed),https://www.alibaba.com/,"http 200; earlier: skipped, not a fit"
+332,local-chamber-of-commerce-sites,Local Chamber of Commerce sites,no,tried,(not probed),https://www.chamberofcommerce.com/,http 200
+333,insider-pages,Insider Pages,no,skipped_by_fit,(not probed),https://www.insiderpages.com/,"http 200; earlier: skipped, not a fit"
+334,chamberofcommerce-com,ChamberofCommerce.com,yes,tried,blocked_botwall,https://www.chamberofcommerce.com/,http 200
+335,ezlocal,EZlocal,no,skipped_by_fit,(not probed),https://ezlocal.com/,"http 403, just a moment; earlier: skipped, not a fit"
+336,whitepages,Whitepages,no,tried,(not probed),https://www.whitepages.com/,http 200
+337,opendi,Opendi,yes,tried,needs_review,https://www.opendi.com/,http 200
+338,dun-bradstreet,Dun & Bradstreet,client_should_own,tried,form_clean,https://www.dnb.com/,http 200
+339,zoominfo,ZoomInfo,client_should_own,tried,form_clean,https://www.zoominfo.com/,http 200
+340,owler,Owler,client_should_own,tried,sso_other,https://www.owler.com/,http 200
+341,craft-co,Craft.co,client_should_own,tried,sso_other,https://craft.co/,"http 403, just a moment"
+342,indeed-company-pages,Indeed Company Pages,client_should_own,tried,blocked_botwall,https://www.indeed.com/,http 403
+343,comparably,Comparably,client_should_own,tried,blocked_botwall,https://www.comparably.com/,"http 403, captcha"
+344,ambitionbox,AmbitionBox,client_should_own,tried,sso_google,https://www.ambitionbox.com/,http 200
+345,yellow-pages-canada,Yellow Pages Canada,no,tried,(not probed),https://www.yellowpages.ca/,http 200
+346,yellow-pages-australia,Yellow Pages Australia,no,tried,(not probed),https://www.yellowpages.com.au/,http 200
+347,true-local,True Local,no,tried,(not probed),https://www.truelocal.com.au/,"http 403, captcha"
+348,pages-jaunes,Pages Jaunes,no,tried,(not probed),https://www.pagesjaunes.fr/,http 403
+349,gelbe-seiten,Gelbe Seiten,no,skipped_by_fit,(not probed),https://www.gelbeseiten.de/,"http 200; earlier: skipped, not a fit"
+350,das-oertliche,Das Oertliche,no,skipped_by_fit,(not probed),https://www.dasoertliche.de/,"http 200; earlier: skipped, not a fit"
+351,paginas-amarillas,Paginas Amarillas,no,tried,(not probed),https://www.paginasamarillas.es/,http 403
+352,yandex-business,Yandex Business,no,tried,(not probed),https://yandex.com/business/,http 404
+353,2gis,2GIS,no,skipped_by_fit,(not probed),https://2gis.com/,"http 200; earlier: skipped, not a fit"
+354,baidu-maps,Baidu Maps,no,skipped_by_fit,(not probed),https://map.baidu.com/,"ConnectionError; earlier: skipped, not a fit"
+355,naver-place,Naver Place,no,tried,(not probed),https://smartplace.naver.com/,http 200
+356,tabelog,Tabelog,no,tried,(not probed),https://tabelog.com/,"http 403, just a moment"
+357,mapquest,MapQuest,yes,tried,needs_review,https://www.mapquest.com/,http 202
+358,waze,Waze,yes,tried,form_invisible_check,https://www.waze.com/,http 200
+359,here-wego,HERE WeGo,yes,tried,needs_review,https://wego.here.com/,http 200
+360,wikimapia,Wikimapia,yes,tried,form_clean,https://wikimapia.org/,http 200
+361,mapcarta,Mapcarta,yes,tried,blocked_botwall,https://mapcarta.com/,http 200
+362,zomato,Zomato,no,tried,(not probed),https://www.zomato.com/,http 200
+363,opentable,OpenTable,no,tried,(not probed),https://www.opentable.com/,http 403
+364,upcity,UpCity,no,tried,(not probed),https://upcity.com/,ConnectTimeout
+365,designrush,DesignRush,no,skipped_by_fit,(not probed),https://www.designrush.com/,"http 403, captcha; earlier: skipped, not a fit"
+366,sortlist,Sortlist,no,tried,(not probed),https://www.sortlist.com/,"http 403, just a moment"
+367,the-manifest,The Manifest,no,tried,(not probed),https://themanifest.com/,"http 403, just a moment"
+368,bark,Bark,no,skipped_by_fit,(not probed),https://www.bark.com/,"http 200; earlier: skipped, not a fit"
+369,porch,Porch,no,tried,(not probed),https://pro.porch.com/,ReadTimeout
+370,github,GitHub,no,skipped_by_fit,(not probed),https://github.com/,"http 200; earlier: skipped, not a fit"
+371,gitlab,GitLab,no,skipped_by_fit,(not probed),https://gitlab.com/,"http 200; earlier: skipped, not a fit"
+372,bitbucket,Bitbucket,no,skipped_by_fit,(not probed),https://bitbucket.org/,"http 200; earlier: skipped, not a fit"
+373,npm,npm,no,skipped_by_fit,(not probed),https://www.npmjs.com/,"http 403, just a moment; earlier: skipped, not a fit"
+374,pypi,PyPI,no,skipped_by_fit,(not probed),https://pypi.org/,"http 200; earlier: skipped, not a fit"
+375,docker-hub,Docker Hub,no,skipped_by_fit,(not probed),https://hub.docker.com/,"http 200; earlier: skipped, not a fit"
+376,codepen,CodePen,no,skipped_by_fit,(not probed),https://codepen.io/,"http 403, just a moment; earlier: skipped, not a fit"
+377,stackblitz,StackBlitz,no,skipped_by_fit,(not probed),https://stackblitz.com/,"http 200; earlier: skipped, not a fit"
+378,jsfiddle,JSFiddle,no,skipped_by_fit,(not probed),https://jsfiddle.net/,"http 200; earlier: skipped, not a fit"
+379,github-gist,GitHub Gist,no,skipped_by_fit,(not probed),https://gist.github.com/,"http 200; earlier: skipped, not a fit"
+380,observable,Observable,no,skipped_by_fit,(not probed),https://observablehq.com/,"http 429; earlier: skipped, not a fit"
+381,kaggle,Kaggle,no,skipped_by_fit,(not probed),https://www.kaggle.com/,"http 200, captcha; earlier: skipped, not a fit"
+382,hugging-face,Hugging Face,no,skipped_by_fit,(not probed),https://huggingface.co/,"http 200; earlier: skipped, not a fit"
+383,itch-io,itch.io,no,skipped_by_fit,(not probed),https://itch.io/,"http 200; earlier: skipped, not a fit"
+384,open-hub,Open Hub,no,skipped_by_fit,(not probed),https://www.openhub.net/,"http 403, just a moment; earlier: skipped, not a fit"
+385,packagist,Packagist,no,skipped_by_fit,(not probed),https://packagist.org/,"http 200, captcha; earlier: skipped, not a fit"
+386,rubygems,RubyGems,no,skipped_by_fit,(not probed),https://rubygems.org/,"http 200; earlier: skipped, not a fit"
+387,crates-io,crates.io,no,skipped_by_fit,(not probed),https://crates.io/,"http 404; earlier: skipped, not a fit"
+388,wordpress-org-plugin-directory,WordPress.org plugin directory,no,skipped_by_fit,(not probed),https://wordpress.org/plugins/,"http 200; earlier: skipped, not a fit"
+389,digital-point,Digital Point,no,skipped_by_fit,(not probed),https://www.digitalpoint.com/,"http 200, log in; earlier: skipped, not a fit"
+390,sitepoint-forums,SitePoint Forums,no,tried,(not probed),https://www.sitepoint.com/community/,"http 403, just a moment"
+391,webmasterworld,WebmasterWorld,no,tried,(not probed),https://www.webmasterworld.com/,http 200
+392,warrior-forum,Warrior Forum,no,tried,(not probed),https://www.warriorforum.com/,http 200
+393,spiceworks,Spiceworks,weak,tried,sso_other,https://community.spiceworks.com/,http 200
+394,biggerpockets,BiggerPockets,no,skipped_by_fit,(not probed),https://www.biggerpockets.com/,"http 403, captcha; earlier: skipped, not a fit"
+395,growth-org,Growth.org,weak,tried,sso_other,https://growth.org/,http 200
+396,prlog,PRLog,weak,tried,form_clean,https://www.prlog.org/,http 200
+397,openpr,OpenPR,weak,tried,form_invisible_check,https://www.openpr.com/,http 403
+398,pr-com,PR.com,weak,tried,blocked_challenge,https://www.pr.com/,http 200
+399,clickpress,ClickPress,weak,tried,needs_review,https://www.clickpress.com/,http 200
+400,prfree,PRFree,weak,tried,sso_other,https://www.prfree.org/,http 200
+401,pressbox,Pressbox,weak,tried,form_clean,https://www.pressbox.co.uk/,http 200
+402,i-newswire,i-Newswire,weak,tried,sso_other,https://www.i-newswire.com/,http 200
+403,free-press-release-com,Free-Press-Release.com,weak,tried,dead_site,https://www.free-press-release.com/,ConnectTimeout; dead: no DNS 2026-11-13
+404,newswiretoday,NewsWireToday,weak,tried,form_invisible_check,https://www.newswiretoday.com/,SSLError
+405,deviantart,DeviantArt,no,skipped_by_fit,(not probed),https://www.deviantart.com/,"http 403; earlier: skipped, not a fit"
+406,artstation,ArtStation,no,skipped_by_fit,(not probed),https://www.artstation.com/,"http 403; earlier: skipped, not a fit"
+407,pixiv,Pixiv,no,skipped_by_fit,(not probed),https://www.pixiv.net/,"http 200; earlier: skipped, not a fit"
+408,newgrounds,Newgrounds,no,skipped_by_fit,(not probed),https://www.newgrounds.com/,"ConnectionError; earlier: skipped, not a fit"
+409,sketchfab,Sketchfab,no,skipped_by_fit,(not probed),https://sketchfab.com/,"http 202; earlier: skipped, not a fit"
+410,getapp,GetApp,no,skipped_by_fit,(not probed),https://www.getapp.com/,"http 403, captcha; earlier: skipped, not a fit"
+411,software-advice,Software Advice,no,skipped_by_fit,(not probed),https://www.softwareadvice.com/,"http 403, captcha; earlier: skipped, not a fit"
+412,trustradius,TrustRadius,no,skipped_by_fit,(not probed),https://www.trustradius.com/,"http 403, just a moment; earlier: skipped, not a fit"
+413,saasworthy,SaaSworthy,no,skipped_by_fit,(not probed),https://www.saasworthy.com/,"http 403, captcha; earlier: skipped, not a fit"
+414,financesonline,FinancesOnline,no,skipped_by_fit,(not probed),https://financesonline.com/,"http 200; earlier: skipped, not a fit"
+415,softpedia,Softpedia,no,skipped_by_fit,(not probed),https://www.softpedia.com/,"http 403, captcha; earlier: skipped, not a fit"
+416,softwaresuggest,SoftwareSuggest,no,skipped_by_fit,(not probed),https://www.softwaresuggest.com/,"http 200; earlier: skipped, not a fit"
+417,techjockey,Techjockey,no,skipped_by_fit,(not probed),https://www.techjockey.com/,"http 200; earlier: skipped, not a fit"
+418,firefox-add-ons,Firefox Add-ons,no,skipped_by_fit,(not probed),https://addons.mozilla.org/,"http 200; earlier: skipped, not a fit"
+419,microsoft-edge-add-ons,Microsoft Edge Add-ons,no,skipped_by_fit,(not probed),https://microsoftedge.microsoft.com/addons/,"http 200; earlier: skipped, not a fit"
+420,microsoft-store,Microsoft Store,no,skipped_by_fit,(not probed),https://apps.microsoft.com/,"http 200; earlier: skipped, not a fit"
+421,atlassian-marketplace,Atlassian Marketplace,no,skipped_by_fit,(not probed),https://marketplace.atlassian.com/,"http 200; earlier: skipped, not a fit"
+422,slack-app-directory,Slack App Directory,no,skipped_by_fit,(not probed),https://slack.com/apps,"http 200; earlier: skipped, not a fit"
+423,hubspot-app-marketplace,HubSpot App Marketplace,no,skipped_by_fit,(not probed),https://ecosystem.hubspot.com/marketplace,"http 200; earlier: skipped, not a fit"
+424,zapier-integrations,Zapier Integrations,no,skipped_by_fit,(not probed),https://zapier.com/apps,"http 200; earlier: skipped, not a fit"
+425,vs-code-marketplace,VS Code Marketplace,no,skipped_by_fit,(not probed),https://marketplace.visualstudio.com/,"http 200; earlier: skipped, not a fit"
+426,jetbrains-marketplace,JetBrains Marketplace,no,skipped_by_fit,(not probed),https://plugins.jetbrains.com/,"http 200; earlier: skipped, not a fit"
+427,joomla-extensions-directory,Joomla Extensions Directory,no,skipped_by_fit,(not probed),https://extensions.joomla.org/,"http 200; earlier: skipped, not a fit"
+428,drupal-org,Drupal.org,no,skipped_by_fit,(not probed),https://www.drupal.org/,"http 200; earlier: skipped, not a fit"
+429,prestashop-addons,PrestaShop Addons,no,skipped_by_fit,(not probed),https://addons.prestashop.com/,"http 403, just a moment; earlier: skipped, not a fit"
+430,unity-asset-store,Unity Asset Store,no,skipped_by_fit,(not probed),https://assetstore.unity.com/,"http 200; earlier: skipped, not a fit"
+431,unreal-engine-marketplace,Unreal Engine Marketplace,no,skipped_by_fit,(not probed),https://www.unrealengine.com/marketplace,"http 403; earlier: skipped, not a fit"
+432,game-jolt,Game Jolt,no,skipped_by_fit,(not probed),https://gamejolt.com/,"http 200; earlier: skipped, not a fit"
+433,avvo,Avvo,no,skipped_by_fit,(not probed),https://www.avvo.com/,"http 403, cloudflare; earlier: skipped, not a fit"
+434,justia,Justia,no,skipped_by_fit,(not probed),https://www.justia.com/,"http 403, just a moment; earlier: skipped, not a fit"
+435,healthgrades,Healthgrades,no,skipped_by_fit,(not probed),https://www.healthgrades.com/,"http 403; earlier: skipped, not a fit"
+436,vitals,Vitals,no,skipped_by_fit,(not probed),https://www.vitals.com/,"http 403, cloudflare; earlier: skipped, not a fit"
+437,ratemds,RateMDs,no,skipped_by_fit,(not probed),https://www.ratemds.com/,"http 202; earlier: skipped, not a fit"
+438,realtor-com,Realtor.com,no,skipped_by_fit,(not probed),https://www.realtor.com/,"http 429; earlier: skipped, not a fit"
+439,zillow,Zillow,no,skipped_by_fit,(not probed),https://www.zillow.com/,"http 200; earlier: skipped, not a fit"
+440,trulia,Trulia,no,skipped_by_fit,(not probed),https://www.trulia.com/,"http 200; earlier: skipped, not a fit"
+441,urban-company,Urban Company,no,skipped_by_fit,(not probed),https://www.urbancompany.com/,"http 200; earlier: skipped, not a fit"
+442,yellow-pages-india,Yellow Pages India,no,skipped_by_fit,(not probed),https://www.yellowpages.co.in/,"http 200; earlier: skipped, not a fit"
+443,quikr,Quikr,no,skipped_by_fit,(not probed),https://www.quikr.com/,"http 200; earlier: skipped, not a fit"
+444,olx,OLX,no,skipped_by_fit,(not probed),https://www.olx.in/,"ReadTimeout; earlier: skipped, not a fit"
+445,99acres,99acres,no,skipped_by_fit,(not probed),https://www.99acres.com/,"http 417; earlier: skipped, not a fit"
+446,magicbricks,MagicBricks,no,skipped_by_fit,(not probed),https://www.magicbricks.com/,"http 200; earlier: skipped, not a fit"
+447,housing-com,Housing.com,no,skipped_by_fit,(not probed),https://housing.com/,"http 200; earlier: skipped, not a fit"
+448,tradekey,TradeKey,no,skipped_by_fit,(not probed),https://www.tradekey.com/,"http 200; earlier: skipped, not a fit"
+449,go4worldbusiness,Go4WorldBusiness,no,skipped_by_fit,(not probed),https://www.go4worldbusiness.com/,"http 200; earlier: skipped, not a fit"
+450,made-in-china,Made-in-China,no,skipped_by_fit,(not probed),https://www.made-in-china.com/,"http 200; earlier: skipped, not a fit"
+451,ec21,EC21,no,skipped_by_fit,(not probed),https://www.ec21.com/,"http 403, captcha; earlier: skipped, not a fit"
+452,exporthub,ExportHub,no,skipped_by_fit,(not probed),https://www.exporthub.com/,"http 403, just a moment; earlier: skipped, not a fit"
+453,tradewheel,Tradewheel,no,skipped_by_fit,(not probed),https://www.tradewheel.com/,"http 403, just a moment; earlier: skipped, not a fit"
+454,dhgate,DHgate,no,skipped_by_fit,(not probed),https://www.dhgate.com/,"http 200; earlier: skipped, not a fit"
+455,globalspec,GlobalSpec,no,skipped_by_fit,(not probed),https://www.globalspec.com/,"http 403; earlier: skipped, not a fit"
+456,mfg-com,MFG.com,no,skipped_by_fit,(not probed),https://www.mfg.com/,"http 403; earlier: skipped, not a fit"
+457,industrystock,Industrystock,no,skipped_by_fit,(not probed),https://www.industrystock.com/,"http 403, just a moment; earlier: skipped, not a fit"
+458,wlw-wer-liefert-was,wlw (Wer liefert was),no,skipped_by_fit,(not probed),https://www.wlw.de/,"http 202; earlier: skipped, not a fit"
+459,ecplaza,ECPlaza,no,skipped_by_fit,(not probed),https://www.ecplaza.net/,"ConnectTimeout; earlier: skipped, not a fit"
+460,fiverr,Fiverr,no,skipped_by_fit,(not probed),https://www.fiverr.com/,"http 200; earlier: skipped, not a fit"
+461,upwork,Upwork,no,skipped_by_fit,(not probed),https://www.upwork.com/,"http 403, captcha; earlier: skipped, not a fit"
+462,freelancer-com,Freelancer.com,no,skipped_by_fit,(not probed),https://www.freelancer.com/,"http 200; earlier: skipped, not a fit"
+463,peopleperhour,PeoplePerHour,no,skipped_by_fit,(not probed),https://www.peopleperhour.com/,"http 202; earlier: skipped, not a fit"
+464,99designs,99designs,no,skipped_by_fit,(not probed),https://99designs.com/,"http 200; earlier: skipped, not a fit"
+465,guru,Guru,no,skipped_by_fit,(not probed),https://www.guru.com/,"http 403; earlier: skipped, not a fit"
+466,toptal,Toptal,no,skipped_by_fit,(not probed),https://www.toptal.com/,"http 403, captcha; earlier: skipped, not a fit"
+467,redbubble,Redbubble,no,skipped_by_fit,(not probed),https://www.redbubble.com/,"http 403, captcha; earlier: skipped, not a fit"
+468,society6,Society6,no,skipped_by_fit,(not probed),https://society6.com/,"http 200; earlier: skipped, not a fit"
+469,zazzle,Zazzle,no,skipped_by_fit,(not probed),https://www.zazzle.com/,"http 403; earlier: skipped, not a fit"
+470,threadless,Threadless,no,skipped_by_fit,(not probed),https://www.threadless.com/,"http 403, just a moment; earlier: skipped, not a fit"
+471,creative-market,Creative Market,no,skipped_by_fit,(not probed),https://creativemarket.com/,"http 403, just a moment; earlier: skipped, not a fit"
+472,envato-market,Envato Market,no,skipped_by_fit,(not probed),https://themeforest.net/,"http 200; earlier: skipped, not a fit"
+473,themeforest,ThemeForest,no,skipped_by_fit,(not probed),https://themeforest.net/,"http 200; earlier: skipped, not a fit"
+474,amazon-author-central,Amazon Author Central,no,skipped_by_fit,(not probed),https://author.amazon.com/,"http 200; earlier: skipped, not a fit"
+475,smashwords,Smashwords,no,skipped_by_fit,(not probed),https://www.smashwords.com/,"http 200; earlier: skipped, not a fit"
+476,draft2digital,Draft2Digital,no,skipped_by_fit,(not probed),https://www.draft2digital.com/,"http 200, cloudflare; earlier: skipped, not a fit"
+477,royal-road,Royal Road,no,skipped_by_fit,(not probed),https://www.royalroad.com/,"http 403, just a moment; earlier: skipped, not a fit"
+478,archive-of-our-own,Archive of Our Own,no,skipped_by_fit,(not probed),https://archiveofourown.org/,"http 200; earlier: skipped, not a fit"
+479,fanfiction-net,FanFiction.net,no,skipped_by_fit,(not probed),https://www.fanfiction.net/,"http 403, just a moment; earlier: skipped, not a fit"
+480,inkitt,Inkitt,no,skipped_by_fit,(not probed),https://www.inkitt.com/,"http 403, just a moment; earlier: skipped, not a fit"
+481,scribophile,Scribophile,no,skipped_by_fit,(not probed),https://www.scribophile.com/,"http 200, captcha; earlier: skipped, not a fit"
+482,udemy,Udemy,no,skipped_by_fit,(not probed),https://www.udemy.com/,"http 403, just a moment; earlier: skipped, not a fit"
+483,coursera,Coursera,no,skipped_by_fit,(not probed),https://www.coursera.org/,"http 200; earlier: skipped, not a fit"
+484,skillshare,Skillshare,no,skipped_by_fit,(not probed),https://www.skillshare.com/,"http 403, just a moment; earlier: skipped, not a fit"
+485,teachable,Teachable,no,skipped_by_fit,(not probed),https://teachable.com/,"ConnectTimeout; earlier: skipped, not a fit"
+486,thinkific,Thinkific,no,skipped_by_fit,(not probed),https://www.thinkific.com/,"http 403, just a moment; earlier: skipped, not a fit"
+487,podia,Podia,no,skipped_by_fit,(not probed),https://www.podia.com/,"http 200; earlier: skipped, not a fit"
+488,payhip,Payhip,no,skipped_by_fit,(not probed),https://payhip.com/,"http 403, captcha; earlier: skipped, not a fit"
+489,buy-me-a-coffee,Buy Me a Coffee,no,skipped_by_fit,(not probed),https://www.buymeacoffee.com/,"http 200; earlier: skipped, not a fit"
+490,open-collective,Open Collective,no,skipped_by_fit,(not probed),https://opencollective.com/,"http 200; earlier: skipped, not a fit"
+491,liberapay,Liberapay,no,skipped_by_fit,(not probed),https://liberapay.com/,"http 200; earlier: skipped, not a fit"
+492,podchaser,Podchaser,weak,tried,sso_other,https://www.podchaser.com/,http 403
+493,listen-notes,Listen Notes,weak,tried,sso_other,https://www.listennotes.com/,http 200
+494,castbox,Castbox,weak,tried,needs_review,https://castbox.fm/,http 200
+495,spreaker,Spreaker,weak,tried,sso_google,https://www.spreaker.com/,http 200
+496,buzzsprout,Buzzsprout,weak,tried,form_clean,https://www.buzzsprout.com/,http 200
+497,audioboom,Audioboom,weak,tried,form_clean,https://audioboom.com/,http 200
+498,podomatic,PodOmatic,weak,tried,form_invisible_check,https://www.podomatic.com/,http 200
+499,audiomack,Audiomack,no,skipped_by_fit,(not probed),https://audiomack.com/,"http 200; earlier: skipped, not a fit"
+500,audius,Audius,no,skipped_by_fit,(not probed),https://audius.co/,"http 403, captcha; earlier: skipped, not a fit"
+501,reverbnation,ReverbNation,no,tried,(not probed),https://www.reverbnation.com/,http 200
+502,genius,Genius,no,skipped_by_fit,(not probed),https://genius.com/,"http 403, captcha; earlier: skipped, not a fit"
+503,musixmatch,Musixmatch,no,tried,(not probed),https://www.musixmatch.com/,"http 200, log in"
+504,iheartradio,iHeartRadio,no,skipped_by_fit,(not probed),https://www.iheart.com/,"http 200; earlier: skipped, not a fit"
+505,apple-podcasts,Apple Podcasts,no,skipped_by_fit,(not probed),https://podcastsconnect.apple.com/,"http 200, sign in; earlier: skipped, not a fit"
+506,odysee,Odysee,weak,tried,form_clean,https://odysee.com/,http 200
+507,bitchute,BitChute,no,skipped_by_fit,(not probed),https://www.bitchute.com/,"http 200; earlier: skipped, not a fit"
+508,wistia,Wistia,weak,tried,sso_google,https://wistia.com/,http 200
+509,moz-community,Moz Community,no,tried,(not probed),https://moz.com/community,http 200
+510,google-search-central-community,Google Search Central Community,no,skipped_by_fit,(not probed),https://support.google.com/webmasters/community,"http 200; earlier: skipped, not a fit"
+511,webflow-forum,Webflow Forum,no,tried,(not probed),https://discourse.webflow.com/,http 200
+512,shopify-community,Shopify Community,no,tried,(not probed),https://community.shopify.com/,http 200
+513,wordpress-org-forums,WordPress.org Forums,no,tried,(not probed),https://wordpress.org/support/forums/,http 200
+514,microsoft-tech-community,Microsoft Tech Community,no,tried,(not probed),https://techcommunity.microsoft.com/,http 200
+515,atlassian-community,Atlassian Community,no,skipped_by_fit,(not probed),https://community.atlassian.com/,"http 200; earlier: skipped, not a fit"
+516,hubspot-community,HubSpot Community,no,skipped_by_fit,(not probed),https://community.hubspot.com/,"http 403, just a moment; earlier: skipped, not a fit"
+517,salesforce-trailblazer-community,Salesforce Trailblazer Community,no,tried,(not probed),https://www.salesforce.com/trailblazer/,http 200
+518,apple-support-communities,Apple Support Communities,no,skipped_by_fit,(not probed),https://discussions.apple.com/,"http 200; earlier: skipped, not a fit"
+519,adobe-community,Adobe Community,no,skipped_by_fit,(not probed),https://community.adobe.com/,"http 200; earlier: skipped, not a fit"
+520,figma-forum,Figma Forum,no,skipped_by_fit,(not probed),https://forum.figma.com/,"http 200; earlier: skipped, not a fit"
+521,airtable-community,Airtable Community,no,skipped_by_fit,(not probed),https://community.airtable.com/,"http 200; earlier: skipped, not a fit"
+522,zapier-community,Zapier Community,no,tried,(not probed),https://community.zapier.com/,http 200
+523,tapatalk,Tapatalk,weak,tried,sso_other,https://www.tapatalk.com/,"http 403, captcha"
+524,ask-fm,Ask.fm,weak,tried,dead_site,https://ask.fm/,ConnectionError; dead: no DNS 2026-11-13
+525,answers-com,Answers.com,weak,tried,sso_google,https://www.answers.com/,http 200
+526,zenodo,Zenodo,no,skipped_by_fit,(not probed),https://zenodo.org/,"http 200, cloudflare; earlier: skipped, not a fit"
+527,figshare,Figshare,no,skipped_by_fit,(not probed),https://figshare.com/,"http 202; earlier: skipped, not a fit"
+528,ssrn,SSRN,no,skipped_by_fit,(not probed),https://www.ssrn.com/,"http 403, just a moment; earlier: skipped, not a fit"
+529,osf,OSF,no,skipped_by_fit,(not probed),https://osf.io/,"http 200; earlier: skipped, not a fit"
+530,mendeley,Mendeley,no,skipped_by_fit,(not probed),https://www.mendeley.com/,"http 200; earlier: skipped, not a fit"
+531,orcid,ORCID,no,skipped_by_fit,(not probed),https://orcid.org/,"http 200; earlier: skipped, not a fit"
+532,semantic-scholar,Semantic Scholar,no,skipped_by_fit,(not probed),https://www.semanticscholar.org/,"http 200; earlier: skipped, not a fit"
+533,google-scholar,Google Scholar,no,skipped_by_fit,(not probed),https://scholar.google.com/,"http 200; earlier: skipped, not a fit"
+534,preprints-org,Preprints.org,no,skipped_by_fit,(not probed),https://www.preprints.org/,"http 200; earlier: skipped, not a fit"
+535,cran,CRAN,no,skipped_by_fit,(not probed),https://cran.r-project.org/,"http 200; earlier: skipped, not a fit"
+536,hackster-io,Hackster.io,no,skipped_by_fit,(not probed),https://www.hackster.io/,"http 403, captcha; earlier: skipped, not a fit"
+537,instructables,Instructables,no,skipped_by_fit,(not probed),https://www.instructables.com/,"http 200; earlier: skipped, not a fit"
+538,thingiverse,Thingiverse,no,skipped_by_fit,(not probed),https://www.thingiverse.com/,"http 403, just a moment; earlier: skipped, not a fit"
+539,printables,Printables,no,skipped_by_fit,(not probed),https://www.printables.com/,"http 403, just a moment; earlier: skipped, not a fit"
+540,hackaday-io,Hackaday.io,no,skipped_by_fit,(not probed),https://hackaday.io/,"http 200; earlier: skipped, not a fit"
+541,arduino-project-hub,Arduino Project Hub,no,skipped_by_fit,(not probed),https://projecthub.arduino.cc/,"http 200; earlier: skipped, not a fit"
+542,codesandbox,CodeSandbox,no,skipped_by_fit,(not probed),https://codesandbox.io/,"http 200; earlier: skipped, not a fit"
+543,codeberg,Codeberg,no,skipped_by_fit,(not probed),https://codeberg.org/,"http 200; earlier: skipped, not a fit"
+544,sourcehut,SourceHut,no,skipped_by_fit,(not probed),https://sourcehut.org/,"http 200; earlier: skipped, not a fit"
+545,gitee,Gitee,no,skipped_by_fit,(not probed),https://gitee.com/,"http 405, captcha; earlier: skipped, not a fit"
+546,launchpad,Launchpad,no,skipped_by_fit,(not probed),https://launchpad.net/,"http 200; earlier: skipped, not a fit"
+547,nuget,NuGet,no,skipped_by_fit,(not probed),https://www.nuget.org/,"http 200; earlier: skipped, not a fit"
+548,maven-central,Maven Central,no,skipped_by_fit,(not probed),https://central.sonatype.com/,"http 200; earlier: skipped, not a fit"
+549,hex-pm,Hex.pm,no,skipped_by_fit,(not probed),https://hex.pm/,"http 200; earlier: skipped, not a fit"
+550,snapcraft,Snapcraft,no,skipped_by_fit,(not probed),https://snapcraft.io/,"http 200; earlier: skipped, not a fit"
+551,eventbrite,Eventbrite,yes,tried,sso_google,https://www.eventbrite.com/,http 200
+552,allevents,AllEvents,yes,tried,sso_google,https://allevents.in/,http 200
+553,kickstarter,Kickstarter,no,skipped_by_fit,(not probed),https://www.kickstarter.com/,"http 403, just a moment; earlier: skipped, not a fit"
+554,indiegogo,Indiegogo,no,skipped_by_fit,(not probed),https://www.indiegogo.com/,"http 403, just a moment; earlier: skipped, not a fit"
+555,gofundme,GoFundMe,no,skipped_by_fit,(not probed),https://www.gofundme.com/,"http 200; earlier: skipped, not a fit"

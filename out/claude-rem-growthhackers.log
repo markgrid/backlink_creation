@@ -1,0 +1,28 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/growthhackers
+Run folder: /root/offpage-runner/out/signup/roshan/growthhackers-20261117-215546
+4be2c175d9d3c585ebe6331fbbc6e2e4060575f5d9203d01a4d949c7806635fe
+Opened https://growthhackers.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1769
+page-shot 168
+page-text 1795
+page-text 1692
+page-shot 164
+page-shot 123
+page-text 386
+page-text 161
+page-text 480
+page-text 161
+page-text 161
+page-text 161
+recipe saved → /root/offpage-runner/out/recipes/growthhackers
+blocked_other  user=  url=
+No account or profile was created, so there is no public URL, no username, and no website link. GrowthHackers only offers a gated membership application, and I stopped at its form.
+
+1. I opened growthhackers.com and clicked the Community nav item, then went to /community and clicked JOIN. That led to https://community.growthhackers.com/signup.
+2. The form asks for email, display name, LinkedIn URL, company, role, city, country, "How many are you?", "Why join?", an optional invitation code, and a password with confirmation. I filled the email, display name "Roshan", company, role and city "Kabul".
+3. The LinkedIn URL field showed the message "Use your personal LinkedIn URL (linkedin.com/in/…), not a company page." Roshan has only a company page, and I have no personal profile to enter. I did not invent one.
+4. The country dropdown starts at Algeria and appears to have no Afghanistan option. I did not scroll through the full list to confirm.
+5. The site's FAQ says applications are reviewed by email within 2 business days, so access is not instant. I did not see any profile page with a website field.
+
+The form needs a real person's LinkedIn profile, so a company-brand signup can't go through as it stands.

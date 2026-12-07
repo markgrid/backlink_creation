@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/cylex
+Run folder: /root/offpage-runner/out/signup/roshan/cylex-20261116-231623
+050a87ace19e301c3a1b81d50df30004287e9f05ef779d0c06624007aed72697
+agent=agent-f96520d7-2c71-4007-b33b-725ed6fa75f3 run=run-a125784e-7666-4c72-9ec5-70504dc8aa04
+blocked_challenge  user=  url=
+Cylex (https://www.cylex.us.com/) is behind Cloudflare and returns a hard block page: "Sorry, you have been blocked" / "You are unable to access cylex.us.com" (title: Attention Required! | Cloudflare). Retrying the homepage and /company/login.html showed the same block (no captcha, no signup, no Google sign-in). Cannot create a listing or add https://www.roshan.af/.

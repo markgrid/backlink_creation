@@ -1,0 +1,12 @@
+{
+  "name": "offpage-cursor",
+  "private": true,
+  "type": "module",
+  "description": "Cursor copy of the Roshan signup driver. Does not replace the Claude Max driver in offpage-runner.",
+  "dependencies": {
+    "@cursor/sdk": "^1.0.12",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "^1.49.1",
+    "zod": "^3.25.76"
+  }
+}

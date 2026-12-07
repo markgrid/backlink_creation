@@ -1,0 +1,48 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/scoop-it
+Run folder: /root/offpage-runner/out/signup/roshan/scoop-it-20261118-124012
+a4a0711417d17e93a2eaedccb58ee4f61c58052ff7d18a0d575d12420c3d8400
+Opened https://www.scoop.it/en/
+model=claude-sonnet-5-5 effort=medium
+page-text 1691
+page-text 665
+page-text 1550
+page-text 1390
+page-text 1612
+page-text 1372
+page-text 1372
+page-shot 893
+page-shot 150
+page-text 730
+page-text 769
+page-text 937
+page-text 1060
+page-text 1070
+page-text 1094
+page-text 1100
+page-text 1191
+page-shot 148
+page-text 1367
+page-text 1019
+page-shot 167
+page-shot 167
+page-text 1290
+page-text 111
+page-shot 167
+page-text 1019
+recipe saved → /root/offpage-runner/out/recipes/scoop-it
+blocked_paid  user=roshan  url=https://www.scoop.it/topic/roshan-by-roshan-26
+The account, topic and scoop with the website link exist, but the page is only visible to logged-in Scoop.it users. Making it public needs the Pro plan, which I declined.
+
+Username: roshan (account via Google, r.osha.n.187323@gmail.com). Topic URL: https://www.scoop.it/topic/roshan-by-roshan-26. It shows as "Curated by roshan" and the scoop "Roshan: how Roshan keeps Afghanistan connected" is on it. The website link is visible in the logged-in view as the plain URL https://www.roshan.af/ in the description. It is not the anchor text "Roshan", because the description box took plain text and I did not find a link control. The topic itself is not indexed or public.
+
+I did not set a profile picture or cover image, and did not enter the socials or the Telecommunications category.
+
+Recipe:
+1. Open https://www.scoop.it/subscribe and click "Signup with Google".
+2. Choose {brand.email} and type the Google password. Scoop.it auto-logs in and creates the username (here "roshan"). Click Ok on the "Automatic Login" popup.
+3. Click PUBLISH in the top bar. A topic named {brand.name} already existed, so click it. Otherwise click "Create a Topic".
+4. On the topic page click "Scoop without link".
+5. Click the title and type "{topic}: how {brand.name} keeps Afghanistan connected".
+6. Click the description and type "{brand.bio} Visit {brand.url}".
+7. Click Publish in the "New Scoop" dialog. Use coordinates if the text click times out.
+8. Optional: go to Topic settings > Visibility, choose Public and click Save. This opens a Pro upsell. Click "No, thanks" and the topic stays community-only.

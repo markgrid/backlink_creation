@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tripadvisor
+Run folder: /root/offpage-runner/out/signup/roshan/tripadvisor-20261117-033245
+7e4a6576cf35bc379b3c9ff2ec73fe27335f19c8141223ae05c3490db7d7dac0
+agent=agent-e20c21af-a220-4715-b180-6d5ab19351cd run=run-2012f5cc-70e2-48e3-b1ad-1e37dc54b8c7
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

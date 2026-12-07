@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/crunchbase
+Run folder: /root/offpage-runner/out/signup/roshan/crunchbase-20261116-123459
+b92e052e22d08c666f600cb82c0999a0cbc6278a88855c82f2c3e80fb66be97d
+blocked_challenge  user=  url=
+Crunchbase's Cloudflare blocked access ("Sorry, you have been blocked", Ray IDs a5b688b08d263d3c, a5b688bf7a913d3c, a5b68918baf53d3c, a5b68956ddb33d3c). It blocked /register directly. The homepage and the /login and /register forms loaded. Both "Register with Google" and "Log in with Google" got a Google token, then the /redirect callback returned the Cloudflare block page. I made 4 attempts, and a reload of the homepage afterwards showed I was not logged in. No account, profile or link was created. I did not use any bypass tools.

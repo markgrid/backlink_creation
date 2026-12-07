@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/instapaper
+Run folder: /root/offpage-runner/out/signup/roshan/instapaper-20261116-202631
+46f016a860ce7a0895c90440ce6658e512668d68e43315751cdce4921512b515
+agent=agent-eced085c-a5ac-4d33-9dd5-01b48c05c8b9 run=run-43833987-dd3e-48c4-8c53-b848819eca38
+(node:2529809) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not create or access an account for r.osha.n.187323@gmail.com on Instapaper. Sign-in returned 'Sorry, a user with that login email does not exist.' No Google/OAuth signup is offered—only email registration at /user/register with Google reCAPTCHA ('I'm not a robot'). Multiple attempts to complete the checkbox and a 4x4 image challenge ('Select all squares with motorcycles') failed; submissions returned 'Invalid captcha. Please try again!' Without passing signup CAPTCHA, onboarding, folders/boards, and the Roshan bookmark could not be created.

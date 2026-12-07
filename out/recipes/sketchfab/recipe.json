@@ -1,0 +1,41 @@
+{
+  "platform": "sketchfab",
+  "client": "roshan",
+  "saved_at": "2026-11-18T21:17:03.884Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No Sketchfab account or profile was created, so there is no public URL, no username and no website link. Sketchfab only allows new accounts through Epic Games, and Epic's Cloudflare check never completed.\n\nWhat I tried:\n1. The script left the browser on \"https://sketchfab.com/signup.\" (with a trailing dot), which gave a 404. I reopened https://sketchfab.com/signup, which loads normally.\n2. I clicked Google. Google asked for the password, I entered it, and I approved the consent screen. Sketchfab then redirected to /login?error_code=1 with the message \"Account creation is only available through Epic Games.\"\n3. I clicked Epic Games, which opened epicgames.com/id/login. On that page I clicked its \"Google\" option. Cloudflare then showed \"One more step – Please complete a security check\" and sat on \"Verifying...\" with no checkbox.\n4. I clicked the verifying widget and re-checked the page several times. I also opened epicgames.com/id/register/epic directly, which showed the same check and the same endless \"Verifying...\".\n\nRecipe for another brand (it needs the Epic step to clear):\n1. Open https://sketchfab.com/signup and click Epic Games. Sketchfab will not create an account through Google, Facebook or the other options.\n2. On Epic, sign in with {brand.email} through \"Google\" or \"Create an account\", and pass the Cloudflare check.\n3. Return to Sketchfab, choose the username {brand.username}, and set the display name to {brand.name}.\n4. Open the profile settings and add {brand.bio}, the logo upload, and the website link {brand.url} with the anchor text {brand.name}.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/sketchfab-20261118-211458",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

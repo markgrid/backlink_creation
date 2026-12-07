@@ -1,0 +1,27 @@
+{
+  "platform": "blog-hu",
+  "client": "roshan",
+  "saved_at": "2026-11-17T21:44:48.435Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Signup is blocked. https://www.blog.hu/regisztracio redirects to the homepage. The \"Kezdd el!\" / \"Regisztrálok!\" button leads to https://indapass.hu/regisztracio/bloghu/?redirect_to=http%3A%2F%2Fblog.hu%2Fadmin. That page, and the www.indapass.hu variant, return \"403 Forbidden – Request forbidden by administrative rules\" on 3 tries. No account, article or link was created.\nSteps tried:\n1. Open {signup_url}.\n2. Click \"Kezdd el!\".\n3. Click \"Regisztrálok!\".\n4. Reload the indapass registration URL directly.\nThe login page offers only Facebook and Indapass logins, so there was no Google sign-in path.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/blog-hu-20261117-214421",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

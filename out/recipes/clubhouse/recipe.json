@@ -1,0 +1,25 @@
+{
+  "platform": "clubhouse",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:08:58.606Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Clubhouse's website has no web signup or login. The only call to action, \"get clubhouse\", shows a \"Scan to download\" QR code for the mobile app, and the app signup uses a phone number. Public profile pages at clubhouse.com/@name exist but can't be created or edited from the web. @roshan is already taken by an unrelated person. Steps tried: 1) Opened the homepage. 2) Clicked \"get clubhouse\", which only showed the QR code. 3) Checked /@roshan. No account, profile or link was created.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/clubhouse-20261118-010836",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

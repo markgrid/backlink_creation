@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/waze
+Run folder: /root/offpage-runner/out/signup/roshan/waze-20261116-195735
+1b4aeb7d321752b41836322881ec73141572b3b1dc66b6a3d02b78b3003d8331
+agent=agent-0cb2db4c-e833-43a1-b022-6620a43d541b run=run-885c4a4b-ea3b-4520-a861-7f1c0367034c
+(node:2448199) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_phone  user=  url=
+Reached waze.com and signin via Login and Map Editor. Google Sign-in with r.osha.n.187323@gmail.com completed OAuth, but Waze returned: "Your Google account isn't connected to Waze" with no web option to register or link a new account. Email/password sign-in with that Gmail and the provided password did not log in (no Waze account exists). Forgot-password flow could not enable Send email from the browser automation (field stayed empty/disabled). Waze Help confirms account creation only in the mobile app (Get Started in the Waze app); Computer login is QR scan from phone or existing username/password plus email verification code. Map Editor opens but real place/brand listing edits require Sign in; practice mode does not publish. No free-tier upsell or card wall—blocked because Waze account onboarding requires the phone app/QR, not achievable on web alone. Website link roshan.af was not added.

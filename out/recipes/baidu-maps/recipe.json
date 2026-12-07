@@ -1,0 +1,31 @@
+{
+  "platform": "baidu-maps",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:42:23.042Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Baidu Maps has no Google sign-in and no public self-serve company listing. The only way to get an account is a Baidu passport, and that needs a mainland-style phone number. The Baidu app QR scan, QQ, Weibo and WeChat are the other logins, and none of them can be used here. No account, profile or website link was created, so there is no public URL or username.\n\nWhat I tried:\n1. On https://map.baidu.com/ I clicked the avatar icon at the top right. The menu showed \"登录建立您的地图档案\" (log in to build your map profile) and a 登录 (login) item. I clicked the login item a few times and no login dialog opened.\n2. I opened https://passport.baidu.com/v2/?login directly. It offers only a QR code (Baidu app), 用户名登录 (username login), QQ, Weibo, WeChat, and 立即注册 (register now). I did not start registration because it needs a phone number or an existing Baidu account.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/baidu-maps-20261118-144105",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

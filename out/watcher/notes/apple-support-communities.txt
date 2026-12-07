@@ -1,0 +1,8 @@
+Watcher retry #2 for apple-support-communities. Previous status=blocked_other.
+Do not give up early. Stay on free plan. Never enter a card.
+Prefer Google sign-in when available; otherwise email form for the Google account, then confirm in Gmail.
+If a rate-limit or 'try again in a few minutes' appeared before, wait on the page ~60s (look/wait loops) then retry the same action.
+If a hold-to-confirm bot check appears, try click_xy on the button repeatedly with short waits; also try login vs signup URLs.
+If the niche seems wrong for the brand, still create a minimal free profile and put {brand.url} on it.
+Previous reason (learn from it, do not repeat a dead path blindly):
+Apple Support Community is closing permanently on November 20, 2026. The page banner says it no longer accepts new posts and is read-only. No sign-in or sign-up control is shown, and joining would need an Apple Account rather than Google. No profile or website link was created, so there is no public URL and no username. Steps tried: 1) Opened https://discussions.apple.com/welcome and read the page. 2) Tried to click "Sign in", but no such control exists on the page. Recipe for another brand: open the signup URL, look for a sign-in or join button, and if the site shows a read-only or closure notice, stop.

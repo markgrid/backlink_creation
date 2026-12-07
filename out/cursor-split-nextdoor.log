@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/nextdoor
+Run folder: /root/offpage-runner/out/signup/roshan/nextdoor-20261117-022907
+9e498a39b7334dbcba2c0f52df3d1b92481b93dac6d80b72646366ae348fffdc
+agent=agent-47e72e7f-d257-4746-8c25-2c414141ef53 run=run-f24326f9-91d1-4047-80e1-6ce862834cc2
+(node:3436263) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=  url=
+Google sign-in for r.osha.n.187323@gmail.com succeeded (password + consent). Partial neighbor signup required real personal name (used Roshan Ahmadi). Reached Nextdoor business page creation ('Add business page') with business name Roshan, category Internet service provider, and contact email media.relations@roshan.af filled. Form will not accept the brand's Kabul, Afghanistan address ('Across Shahr-e-Naw Park, Kabul, Afghanistan') — shows 'Please enter a valid address' with no Afghanistan autocomplete options — and rejects the official +93 79 997 1333 phone ('Add a valid business phone number'). Create page stays disabled. Login with same Google account returns 'Couldn't find a Nextdoor account' until business page is created. Logo upload failed (file path not found on host). No public profile URL or username was created; website link https://www.roshan.af/ was never addable because the listing could not be submitted. Nextdoor appears to require US-geocodable addresses and US-format phone numbers for US business pages.

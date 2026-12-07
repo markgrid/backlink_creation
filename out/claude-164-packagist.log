@@ -1,0 +1,138 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/packagist
+Run folder: /root/offpage-runner/out/signup/roshan/packagist-20261118-205823
+dfeac6f83dc9d3194eb567466ae53cfeb22832728349bf26e036a54b4539af4c
+Opened https://packagist.org/register/
+model=claude-sonnet-5-5 effort=medium
+page-text 503
+page-shot 211
+page-shot 214
+page-shot 214
+page-text 90
+page-text 157
+page-text 90
+page-text 157
+page-text 90
+page-text 157
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-shot 146
+page-text 550
+page-text 90
+page-text 90
+page-text 157
+page-text 90
+page-text 90
+page-text 157
+page-text 90
+page-text 157
+page-text 1219
+page-text 361
+page-text 459
+page-text 433
+page-text 382
+page-text 131
+page-text 155
+page-text 668
+page-text 649
+page-text 649
+page-text 673
+page-shot 735
+page-text 867
+page-shot 218
+page-text 1659
+page-text 655
+page-text 521
+recipe saved → /root/offpage-runner/out/recipes/packagist
+blocked_other  user=roshanaf  url=https://packagist.org/users/roshanaf/
+Account created and email verified, but Packagist has no place for a website link, so none is on the public profile. Username: roshanaf ("roshan" was already taken). Public profile: https://packagist.org/users/roshanaf/ (shows only "member since" and "No packages found"). The settings page (/profile/edit) has only username, email, password, a failure-notification checkbox and a GitHub connect option, with no bio, website or image fields. The only way to get a link onto a public page would be to submit a Composer package from a real public repository (its description/homepage could carry the URL). Roshan has no such repository, and inventing one would be fabricating content, so I stopped there. Link visible: no.
+
+Recipe:
+1. Open https://packagist.org/register/. Google sign-in is not offered. The browser_type label selector timed out on the fields. Click each field by coordinates, then type (or Tab between fields and type).
+2. Fill Email={brand.email}, Username={brand.username} (try roshan, then roshanaf, etc.), Password={a new site password}.
+3. Click Register. A reCAPTCHA image challenge appears. Solve the tile rounds and click Verify until it passes. If the username is taken, the form returns with "There is already an account with this username" and the password cleared. Retype the email, Tab, a new username, Tab, the password, and press Enter.
+4. On the "Check your email" page, open https://mail.google.com. If asked, sign in with the Google password. Open the "Please confirm your email" message from Packagist.org (click its row by coordinates) and click "Confirm my Email." The link expires in 1 hour. It logs you in.
+5. Check https://packagist.org/profile/edit for bio or website fields (none exist). Check https://packagist.org/users/{username}/ for the public profile.
+6. A link can only be added by submitting a package from a real public repo via Submit; there is no profile link field.

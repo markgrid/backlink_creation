@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/venngage
+Run folder: /root/offpage-runner/out/signup/roshan/venngage-20261116-220404
+6af3baab2212ce6b1aa971ef960d2665d80468eeed4896357edb176e569189f7
+agent=agent-163763b4-48ca-4fa3-b746-96266c6acf40 run=run-e41db88e-a238-4d9b-a28b-28c6b4fa2aec
+(node:2785652) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

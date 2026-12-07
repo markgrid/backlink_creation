@@ -1,0 +1,51 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/airtable-universe
+Run folder: /root/offpage-runner/out/signup/roshan/airtable-universe-20261118-193326
+8378d07577b9b38e3434a2123ff0a689b8ca9a1455fa5a3d7586ee6a4a7fde1b
+Opened https://airtable.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 514
+page-text 775
+page-shot 108
+page-shot 108
+page-text 340
+page-text 774
+page-text 219
+page-text 229
+page-text 881
+page-text 688
+page-text 828
+page-shot 955
+page-text 688
+page-text 738
+page-text 753
+page-text 1248
+page-text 1251
+page-text 1355
+page-text 1372
+page-text 1430
+page-shot 1454
+page-text 1340
+page-text 1400
+page-text 1236
+page-text 1206
+page-shot 204
+page-text 1232
+page-text 148
+page-text 1264
+page-text 1313
+page-text 1323
+page-text 1323
+page-shot 1342
+page-text 1343
+page-text 824
+recipe saved → /root/offpage-runner/out/recipes/airtable-universe
+done  user=none (no handle step; account r.osha.n.187323@gmail.com)  url=https://airtable.com/appyX7Z5bdxnng0OA/shrT7KLa9Fg1HA1GY
+Partly done. A public Airtable shared-view page with the Roshan text and website URL is live. It is not an Airtable Universe listing, there is no username, and there is no logo or cover image. The link is visible only as the plain URL https://www.roshan.af/. It is not a clickable "Roshan Afghanistan" anchor, because the plain-text cell does not render one (the text says "visit Roshan Afghanistan: https://www.roshan.af/"). Public URL: https://airtable.com/appyX7Z5bdxnng0OA/shrT7KLa9Fg1HA1GY. I opened it logged out and the link text shows. The account for r.osha.n.187323@gmail.com was already signed in. The airtable.com/signup URL the script left open had a trailing dot and returned 404, so I reopened the correct URL and landed in the existing workspace. The account shows a 14-day Team trial; I did not upgrade. airtable.com/universe is only a loading page with no submit form. No handle or profile step was offered, and I did not upload the logo. Two stray cells remain in the shared base. Row 2 holds the share URL as text, because I pasted it there to read it. Row 3 is empty.
+Recipe:
+1. Open {signup_url} and, if signed in, go to airtable.com.
+2. Click "Build an app on your own" to create a base.
+3. Select the first Notes cell and press Enter. Type the article, which includes "visit {brand.name}: {brand.url}". Click another cell to save.
+4. Select the first Name cell, press Enter, and type the title "{topic}: how {brand.name} keeps {brand.country} connected". Press Enter.
+5. Click "Share and sync", then "Create link to view". Click "Copy link".
+6. Select an empty Name cell, press Enter, then Ctrl+V and Enter to read the URL (shrXXXX).
+7. Open https://airtable.com/{appId}/{shrId} to confirm the public view shows the text and URL.

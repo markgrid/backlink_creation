@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ucoz
+Run folder: /root/offpage-runner/out/signup/roshan/ucoz-20261116-220022
+d4f551facfc7bf6640fa3c012619e2de3d648a1e8ddce553643f5b537758cfe5
+agent=agent-df873ef0-2973-462d-a6ed-2d0d8e2a4082 run=run-2fd5bf2a-57e8-4cd5-abce-f1e95ac858a2
+(node:2776883) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=r.osha.n.187323@gmail.com  url=
+Signed in to uCoz successfully with Google (r.osha.n.187323@gmail.com) via OAuth on the register page. Account already existed for that email. On /createsite, submitting a free subdomain (roshan.usite.pro) was blocked: "Too many attempts. Please try again in a few minutes or contact support." and "Forbidden. Private list deny. Your IP belongs to a high spam risk network. Please, try again without VPN." No website was created; cp.ucoz.com shows "Site not registered." Could not complete onboarding, profile, or publish Roshan content or add roshan.af link.

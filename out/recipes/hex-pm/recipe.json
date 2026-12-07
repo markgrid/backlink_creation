@@ -1,0 +1,39 @@
+{
+  "platform": "hex-pm",
+  "client": "roshan",
+  "saved_at": "2026-11-19T04:21:22.560Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No account created, so there is no profile, public URL or website link. Hex has no Google sign-in; the only options are GitHub login or the email form. The form needs an hCaptcha, and the hCaptcha is a drag puzzle (\"Place the correct item to finish the pattern\") that my click-only tools can't solve.\n\nSteps tried:\n1. Opened https://hex.pm/signup.\n2. Filled Full name={brand.name}, Username=roshan, Email and Confirm email={brand.email}, and a password in both password fields.\n3. Clicked Sign Up. The page said \"Please complete the captcha to sign up\".\n4. Ticked the \"I am human\" hCaptcha box. It showed the drag puzzle, which needs dragging a piece into the grid.\n5. Tried click-to-select on the pear piece, then click on the target cell. The puzzle did not accept it, and the page stayed on /signup.\n\nA reusable recipe would be: open /signup, fill the 6 fields, solve the hCaptcha (needs a drag-capable tool), click Sign Up, confirm via the Gmail link, then add the profile details. I never reached the profile step, and I did not confirm that Hex profiles have a website-link field.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/hex-pm-20261119-042028",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,36 @@
+{
+  "platform": "glide",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:39:02.471Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "roshan",
+  "link_added": false,
+  "reason": "The page exists but cannot be made public, so there is no public URL and the link is not publicly visible. Glide is now an AI \"GlideOS\" workspace, not a page host. The account (r.osha.n.187323@gmail.com, org \"Roshan\", username shown as \"roshan\") already existed and was signed in. An earlier chat had built roshan.html with the title \"Roshan\", three paragraphs and one link \"Roshan\" → https://www.roshan.af/. I confirmed the link shows in the logged-in preview. The logo image shows as broken in the preview. I did not retry or fix the logo, because the page cannot be published anyway.\n\nSteps tried:\n1. Clicked \"Get started\" on glideapps.com. It went to id.glideapps.dev and landed straight in the dashboard (os.glideapps.dev), already logged in.\n2. Opened the chat \"Roshan communications website\", then the roshan.html artifact tab.\n3. Clicked Share, then the \"Access settings\" dropdown. It offers \"Only members of Roshan\" (selected) and \"Anyone can open – Public file link\", which is greyed out and marked \"Coming soon\". The only other option is the upgrade plan, which I declined.\n4. The artifact's link-copy icon only copies a private in-workspace link.\n\nReusable recipe: (1) Open {site}, click Get started and sign in with Google as {brand.email}. (2) Chat prompt: \"Build a single-page public website about {brand.name} with logo, 3 paragraphs from {brand.bio}, one link {brand.url} with text {brand.name}\". (3) Open the roshan.html artifact, click Share, open Access settings and look for a public option. It is currently unavailable.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/glide-20261117-203605",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

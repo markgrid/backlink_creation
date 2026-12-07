@@ -1,0 +1,47 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/observable
+Run folder: /root/offpage-runner/out/signup/roshan/observable-20261118-205506
+44ea68084338c319879b9c195559198bce03f53849183c95e2fdb99857875989
+Opened https://observablehq.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1770
+page-text 1812
+page-text 64
+page-text 1665
+page-text 1714
+page-text 1551
+page-text 1472
+page-shot 1706
+page-shot 478
+page-text 624
+page-text 503
+page-text 672
+page-text 439
+page-text 507
+page-text 328
+page-text 175
+page-text 397
+page-text 167
+page-shot 238
+page-text 104
+page-text 104
+page-shot 162
+page-text 239
+page-text 397
+page-text 104
+page-text 104
+page-shot 160
+page-text 235
+recipe saved → /root/offpage-runner/out/recipes/observable
+done  user=roshanaf  url=https://observablehq.com/@roshanaf
+The account and profile are set up, but I could not confirm the bio link on the public profile page. Observable has no website field and no cover slot. The link sits in the bio as plain text, so the "Roshan Afghanistan" anchor text can't be a clickable link. I only confirmed the bio and avatar saved on the settings page. The profile page I loaded after that showed the signed-in dashboard (notebooks list), not the public bio. Roshan has no notebooks. Username is roshanaf, because "roshan" was taken.
+
+Recipe:
+1. On https://observablehq.com/ click "Get started", then "Continue with Google" and pick {brand.email}.
+2. Enter the Google password if asked, then click Continue on the consent screen.
+3. On the "Welcome to Observable" form, set Name to {brand.name}.
+4. Set Username to {username1}. If it says "not available", try {username2}, then the next one in the list, then click "Create account".
+5. Open https://observablehq.com/settings (redirects to /@{username}/-/settings).
+6. Upload {logo_square} with the Avatar file input.
+7. Type a short bio containing "{brand.anchor} ({brand.url})" into the Bio field, then click the tick.
+8. Reload the settings page to confirm the avatar and bio are saved.
+Public URL: https://observablehq.com/@roshanaf

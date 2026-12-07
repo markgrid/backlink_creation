@@ -1,0 +1,15 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/threads
+Run folder: /root/offpage-runner/out/signup/roshan/threads-20261116-194638
+041e6302b60ba393fb1f6d6782902fa9d5d07d9c2446689e8a2a461933114a04
+Opened https://www.threads.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 931
+page-shot 987
+page-text 156
+page-text 75
+page-shot 122
+page-text 880
+page-text 1151
+page-text 156
+blocked_other  user=  url=
+Threads only offers "Continue with Instagram" or "Log in with username instead". It has no Google sign-in and no email signup. Clicking "Continue with Instagram" twice, and once more after reloading, gave HTTP ERROR 429 on www.instagram.com. Signing up would also need an Instagram account, which I was told not to connect. No account, profile or website link was created.

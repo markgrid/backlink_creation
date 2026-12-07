@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sharechat
+Run folder: /root/offpage-runner/out/signup/roshan/sharechat-20261117-030503
+0f64b7d1ea7b15fb037c2885637b109394a83536f023d86d5fe7717895b2e86f
+agent=agent-5a26bc67-ade3-4916-85b3-0026066dedee run=run-0e4231b9-a743-45f9-8809-57b7af34d93d
+blocked_phone  user=  url=
+Opened https://sharechat.com/ and clicked Profile, which redirected to https://sharechat.com/signin?redirect_uri=/profile. The sign-in page only offers mobile-number registration/sign-in: 'Enter your mobile number to create account' with country code selector (default +91, Afghanistan +93 listed) and a 'Get OTP' button, plus 'scan to get the app'. There was no Google sign-in, no email/password form, and no way to skip phone verification. Cannot create or edit a brand profile without completing phone OTP, so profile setup (name, bio, logo, website link) could not be started.

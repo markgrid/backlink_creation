@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/peakd
+Run folder: /root/offpage-runner/out/signup/roshan/peakd-20261116-204052
+1e1f24582b6562e35f62214462ee4df162df1fbf4759e1655ffb9108aac90b09
+agent=agent-b076b3f4-b39d-4ac7-87b2-542133295f09 run=run-685e18f1-6de6-4803-a9b3-d6016031f611
+(node:2570217) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshanaf  url=
+Could not complete Peakd/Hive setup. Primary path: signup.hive.io → Ecency (free, email/Google signup) stays on Cloudflare "Performing security verification" with no passable challenge after multiple waits and reloads. Gmail login for r.osha.n.187323@gmail.com succeeded; inbox search found no Hive/Ecency/Peakd verification or existing account mail. Alternate free path HiveDapps (signup.hive.io → HiveDapps): reserved username roshanaf, downloaded key backup, but could not enable "Share Link to Create Account" (backup confirmation checkbox never toggled via available browser tools); that flow also requires a community member to finalize a delayed free account. Peakd signup modal only offers HiveDapps (free delayed), HiveDex (~$0.49 crypto), or Splinterlands ($10)—no Google/email. HiveDex Step 1 reached but needs paid crypto, not attempted (no card). Peakd login/post requires an on-chain Hive account none was created. Public profile/article/link not published.

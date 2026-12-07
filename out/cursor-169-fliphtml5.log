@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/fliphtml5
+Run folder: /root/offpage-runner/out/signup/roshan/fliphtml5-20261116-201021
+67d54f97f0707b705cd8c77c50c78978d6c0c29f3caf1d07b7d261a8fe1ee768
+agent=agent-7e832d08-3731-4e60-94fd-5f07e3ebacae run=run-1b490715-9d49-4a67-ae17-33f782912fb1
+(node:2484730) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+FlipHTML5 is behind Cloudflare bot protection. The homepage loaded once, but clicking Sign in sent the browser to login.php, which stays on a non-interactive "Just a moment..." / "Performing security verification" screen (Ray ID shown, no checkbox or login form). Retried navigation to fliphtml5.com/, login.php, and online.fliphtml5.com after waits; also tried Enter and coordinate clicks—page remained unchanged. Cannot reach Google sign-in, upload, or publish without passing this challenge.

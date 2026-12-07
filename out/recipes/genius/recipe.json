@@ -1,0 +1,34 @@
+{
+  "platform": "genius",
+  "client": "roshan",
+  "saved_at": "2026-11-18T16:01:53.251Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Genius signup is blocked by a Cloudflare \"Just a moment... / Verify you are human\" check. Steps tried: 1) Opened https://genius.com/signup. The script's URL had a trailing period and gave a 404, so I reloaded without it. 2) The Cloudflare checkbox page appeared. I clicked the checkbox at about (591,306) twice and reloaded the page twice. 3) Each time the page stayed on \"Just a moment...\" and never reached the signup form. No account, profile or website link was created. Public URL: none. Username: none. Link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/genius-20261118-160040",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

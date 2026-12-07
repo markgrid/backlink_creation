@@ -1,0 +1,9 @@
+slides-com exit=0
+miro-public-boards exit=0
+mix exit=0
+imgur exit=1
+giphy exit=0
+ambitionbox exit=1
+crunchbase exit=1
+prezi exit=143
+pitch exit=143

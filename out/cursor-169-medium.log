@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/medium
+Run folder: /root/offpage-runner/out/signup/roshan/medium-20261116-232745
+db6aef824c503617a022eb2ad4f9f906da3510c3396a606bdfab20dde8c92255
+agent=agent-228bf4d0-a2f3-444a-9733-2abaeca4963e run=run-4acd0404-4294-415d-a9a1-97edd2364657
+(node:3009102) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Medium loaded once on the homepage (Join Medium modal) but Google sign-in buttons were not reachable via click; navigating to /m/signin or refreshing triggered Cloudflare, which now blocks every medium.com URL with "Performing security verification" / "Verifying you are human" and never completes after many waits, refreshes, Tab+Space, and clicks. Could not sign in, onboard, or publish.

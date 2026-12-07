@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/lapa-ninja
+Run folder: /root/offpage-runner/out/signup/roshan/lapa-ninja-20261118-132654
+321f4d55bb3ecea1be43b61f64cabe3064a762daf6e275bda120ffd5de5a6b91
+Opened https://www.lapa.ninja/
+model=claude-sonnet-5-5 effort=medium
+page-text 188
+page-shot 347
+page-shot 354
+recipe saved → /root/offpage-runner/out/recipes/lapa-ninja
+blocked_challenge  user=  url=
+Cloudflare blocked access to lapa.ninja. The site could not be used from this IP. No account, profile or link was created. Steps tried: 1) Opened https://www.lapa.ninja/. It first showed "This page couldn't load". 2) Reloaded https://www.lapa.ninja/. It showed "Sorry, you have been blocked. You are unable to access lapa.ninja" (Cloudflare Attention Required). 3) Opened https://www.lapa.ninja/submit/. It showed the same Cloudflare block page. There was no captcha to interact with. Needs a different IP or proxy (see LOCAL-HANDOFF.md).

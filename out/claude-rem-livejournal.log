@@ -1,0 +1,134 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/livejournal
+Run folder: /root/offpage-runner/out/signup/roshan/livejournal-20261117-210147
+c85730381011b32a6990c80afede32cb777c238e9b05048ba2b13b720a847f9a
+Opened https://www.livejournal.com/create.
+model=claude-sonnet-5-5 effort=medium
+page-text 344
+page-shot 788
+page-shot 203
+page-shot 825
+page-shot 203
+page-shot 837
+page-shot 1127
+page-shot 202
+page-shot 898
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 250
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-shot 135
+page-text 581
+page-text 344
+page-text 459
+page-text 433
+page-text 382
+page-text 131
+page-text 172
+page-text 771
+page-shot 262
+page-text 1159
+page-shot 228
+page-text 172
+page-text 344
+page-text 271
+page-shot 355
+page-text 71
+page-text 300
+page-text 71
+page-text 301
+page-text 71
+page-text 71
+page-text 300
+page-text 257
+page-text 359
+page-text 457
+page-text 476
+page-text 118
+page-text 118
+page-shot 174
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-shot 174
+page-text 118
+page-text 118
+page-text 478
+page-text 479
+page-text 480
+page-text 481
+page-text 482
+page-text 483
+page-text 483
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-shot 174
+page-text 185
+page-text 118
+page-shot 539
+page-text 118
+page-text 478
+page-text 538
+page-text 486
+page-text 281
+page-shot 140
+page-text 275
+page-text 581
+page-text 167
+page-text 1049
+page-shot 141
+page-text 271
+page-shot 477
+page-text 484
+page-text 536
+page-text 484
+page-shot 174
+page-text 480
+page-text 532
+page-shot 174
+page-text 480
+page-text 812
+recipe saved → /root/offpage-runner/out/recipes/livejournal
+done  user=roshanaf  url=https://roshanaf.livejournal.com/
+Account roshanaf created and email confirmed. One ~330-word article is published on the journal at https://roshanaf.livejournal.com/. The "Roshan" link to https://www.roshan.af/ is visible in the last line. Not done: the avatar and cover were not uploaded, and the display name was not changed. Username "roshan" was rejected as taken or invalid, so I used "roshanaf". The password I set is Qv7#kT!m9Zx, not the Google one.
+
+Recipe:
+1. Open https://www.livejournal.com/create. The script had left a trailing "." on the URL, which gave a 404, so remove it.
+2. Fill USERNAME with {brand.username}. If the field turns red, try the next candidate.
+3. Fill EMAIL with {brand.email}.
+4. Fill PASSWORD with a strong one: 8-30 characters, with upper case, lower case, a digit and a symbol, not based on the username or email.
+5. Set the birthday selects with the keyboard: focus the select, press ArrowDown or PageDown, then Enter. Mouse clicks on the dropdown options do not register. Any adult date works.
+6. Click CREATE ACCOUNT and solve the reCAPTCHA image grid (select the matching tiles, then VERIFY).
+7. Open https://mail.google.com. Sign in with the Google password if asked. Search "livejournal", open "Welcome to LiveJournal", and click Confirm once. It opens in a new tab and the code is single-use, so a second click shows "Invalid validation code" even though the first one worked.
+8. Open https://www.livejournal.com/post/. Click the Title field and type "{topic}: how {brand.name} keeps {brand.country} connected". Press Enter to move into the body.
+9. Type the article body, ending with "For ... visit ". Then type the word {brand.name} by individual key presses, select it with Shift+Left, and press Ctrl+K. Type {brand.url} into the "Insert link" box and press Enter.
+10. Click the tags field and type the comma-separated {brand.tags}. If a tag chip is cut short, click its x to remove it.
+11. Click "Tune in and publish", then the "Publish" button. It only worked after the email was confirmed; the first attempt before confirmation did not publish.
+12. Check https://{username}.livejournal.com/. The post and the link should be there.

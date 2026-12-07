@@ -1,0 +1,14 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ukit
+Run folder: /root/offpage-runner/out/signup/roshan/ukit-20261117-204016
+023eb119e13d5b1b519547d5af263a0f5d1409c973423194f52cea8558a081a0
+Opened https://ukit.com/sites/url/wimhb29i1d0a/dashBoard
+Chose the Roshan Google account.
+model=claude-sonnet-5-5 effort=medium
+page-text 297
+page-text 464
+page-shot 522
+page-text 190
+page-text 519
+recipe saved → /root/offpage-runner/out/recipes/ukit
+blocked_paid  user=  url=
+Account exists (r.osha.n.187323@gmail.com, site wimhb29i1d0a.ukit.me), but the trial is expired and the site is unpublished. 1) Opened dashboard; showed "THE TRIAL PERIOD HAS EXPIRED / Upgrade to Basic Plan", "The website has not been published yet". 2) Clicked Publish; redirected to ukit.com/ai?task=... showing "You can publish it and connect a domain once the plan is paid" (Basic, 1 year, $46.20 after the promo). There is no free publishing path, so there is no public URL and the link is not visible publicly. I did not create a username or add the page content. Recipe: 1. Open {brand.url} signup and sign in with Google. 2. Open the dashboard, then Publish. 3. If it demands payment, stop.

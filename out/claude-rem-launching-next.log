@@ -1,0 +1,63 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/launching-next
+Run folder: /root/offpage-runner/out/signup/roshan/launching-next-20261118-131607
+24e35cce02139d2c27975a939cef3f44abfab3be2346c2092416f04e50dbea28
+Opened https://www.launchingnext.com/users/sign_up.
+model=claude-sonnet-5-5 effort=medium
+page-text 1649
+page-shot 195
+page-text 138
+page-text 1640
+page-shot 193
+page-text 1666
+page-text 1232
+page-shot 230
+page-shot 229
+page-shot 231
+page-text 209
+page-shot 227
+page-text 180
+page-shot 243
+page-text 102
+page-text 169
+page-text 169
+page-text 169
+page-text 169
+page-text 169
+page-text 102
+page-text 102
+page-text 102
+page-text 169
+page-text 169
+page-shot 227
+page-shot 243
+page-text 102
+page-text 102
+page-shot 158
+page-text 102
+page-text 102
+page-text 102
+page-text 169
+page-text 102
+page-text 169
+page-text 102
+page-text 169
+page-shot 158
+page-text 102
+page-shot 158
+page-text 102
+page-text 102
+page-shot 158
+page-text 1062
+recipe saved → /root/offpage-runner/out/recipes/launching-next
+blocked_other  user=  url=https://www.launchingnext.com/thanks/?i=183133
+Submitted the Roshan listing on launching-next free tier, but it is NOT published yet, so there is no public URL and the link is not visible. The page showed "Status: In Queue (Estimated Wait: 4 Months)" at https://www.launchingnext.com/thanks/?i=183133. I declined the $99 Fast-Track upgrade. The site has no account or profile system: /users/sign_up redirects to the home page. No username was created.
+
+Recipe:
+1. Go to https://www.launchingnext.com/submit/ (the cookie banner can be ignored).
+2. Click each field with click_xy, then type with no selector. Label-based and selector typing was unreliable, and some of it went into the footer newsletter box.
+3. Fill Startup Name = {brand.name}, Startup URL = {brand.url}, headline = a 5-8 word tagline, description = {brand.directory_description}, Tags = {brand.tags}.
+4. Choose "None of these" for the project type and "$0" for the 90-day marketing spend.
+5. Fill Your Name = {brand.name} and Your Email = {brand.email}. Untick the newsletter box. Answer the maths check: 5.
+6. Click Submit Startup.
+7. On the thanks page, ignore the $99 Fast-Track checkout. The free listing stays in the review queue.
+Note: tags were typed into the form by selector and not visually confirmed. The other fields were confirmed on screen.

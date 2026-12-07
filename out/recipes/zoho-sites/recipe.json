@@ -1,0 +1,38 @@
+{
+  "platform": "zoho-sites",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:33:38.281Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Zoho Sites needs a mobile number to create the account, so I stopped before building the page. No account, profile or public page was created, and there is no username or public URL.\n\nWhat I tried:\n1. Opened https://www.zoho.com/sites/ and clicked \"SIGN UP FOR FREE\". That led to /sites/signup.html, which has Email, Password, a required Phone Number field and a terms checkbox.\n2. Clicked \"Google\" and chose r.osha.n.187323@gmail.com. Google did not ask for a password. It redirected to accounts.zoho.in/accounts/oauthcallback with the page \"Welcome roshan! A new Zoho account will be created…\". That page has First Name, Last Name, Mobile Number, a terms checkbox and a Create Account button.\n3. Filled the names and clicked Create Account with the mobile field empty. It showed \"Please enter a valid mobile number\". The page has no skip option and no email-only alternative.\n4. I did not enter Roshan's public phone number or any other number. Zoho would probably send an SMS code to it, and I have no number I am authorised to receive that on.\n\nReusable recipe, up to the block:\n1. Go to {site signup URL}, click \"SIGN UP FOR FREE\", then \"Google\".\n2. Pick {brand.email} in the Google account chooser.\n3. On the Zoho welcome page, fill First Name = {brand.name}, Last Name = {author}, tick the terms checkbox, then click \"Create Account\".\n4. A valid Mobile Number is required here, which blocks the run.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/zoho-sites-20261117-203112",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

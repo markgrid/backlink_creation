@@ -1,0 +1,28 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bitchute
+Run folder: /root/offpage-runner/out/signup/roshan/bitchute-20261118-160852
+e9e1fd054c7324ca4c3df7f1c839d6ff3683bd0a72da955f78784965a1c1194a
+Opened https://www.bitchute.com/signup/
+model=claude-sonnet-5-5 effort=medium
+page-text 342
+page-text 249
+page-text 1353
+page-text 130
+page-text 135
+page-text 130
+page-text 138
+page-text 62
+page-shot 118
+page-text 62
+page-shot 118
+page-text 62
+page-shot 118
+recipe saved → /root/offpage-runner/out/recipes/bitchute
+blocked_challenge  user=  url=
+Signup on BitChute did not complete. The Cloudflare "Verify you are human" checkbox in the signup modal never ticked. I clicked it three times, by coordinates and by text, and it stayed unticked, so "I Agree - Create account" stayed disabled. No account was created, so there is no public URL, no username and no website link. The site has no Google sign-in; it only offers a form.
+Steps tried:
+1. Open {signup url}, then click "Sign up" in the header to open the registration modal.
+2. Fill Username ({brand.username}), Email ({brand.email}), Password and Confirm password.
+3. Tick "Yes, I do." for the policies.
+4. Click the Cloudflare Turnstile checkbox, which did not tick.
+5. "I Agree - Create account" stayed greyed out and could not be clicked.
+I did not continue to the upload step because it needs an account.

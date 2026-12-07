@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/chamberofcommerce-com
+Run folder: /root/offpage-runner/out/signup/roshan/chamberofcommerce-com-20261116-231300
+56e29dd3981f19af3f3a1fd2af929e7fd3b1ac396bb40597d5dd392ff61778a1
+agent=agent-403da7c6-7fc2-40a4-95ce-02229b6e400a run=run-b8dc4d4a-40c7-465f-8859-5bb300e4203f
+(node:2965355) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Opened https://www.chamberofcommerce.com/ successfully, but could not complete signup or listing. Any navigation off the homepage (login, add-business/claim URLs, state directory, Alabama link, advice pages) redirected to Cloudflare "Performing security verification" and never passed after repeated waits and click attempts. Sign Up / Log In / Add Your Business links exist in the DOM but are hidden behind a collapsed header menu or fail Playwright click (timeouts); footer "ADD YOUR BUSINESS" button was visible but clicks did not navigate. Sticky Raptive ad/privacy layers also blocked many interactions. Never reached Google sign-in, account creation, or business profile form, so no listing or https://www.roshan.af/ link was created.

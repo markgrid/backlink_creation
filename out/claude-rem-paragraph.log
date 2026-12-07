@@ -1,0 +1,69 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/paragraph
+Run folder: /root/offpage-runner/out/signup/roshan/paragraph-20261117-214904
+243b1660f257f153927f564f22339144fabe9975bbaded3ee287265c76648bf1
+Opened https://paragraph.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1070
+page-text 204
+page-shot 1932
+page-text 1876
+page-text 92
+page-text 92
+page-text 204
+page-text 64
+page-text 1876
+page-text 1876
+page-text 92
+page-shot 115
+page-text 1863
+page-text 146
+page-text 79
+page-text 79
+page-text 345
+page-text 460
+page-text 434
+page-text 383
+page-text 383
+page-shot 783
+page-shot 115
+page-text 1863
+page-text 79
+page-shot 115
+page-text 1784
+page-shot 135
+page-text 79
+page-text 146
+page-text 1861
+page-shot 1929
+page-text 1886
+page-text 79
+page-text 79
+page-text 148
+page-text 148
+page-text 152
+page-shot 115
+page-text 1863
+page-text 79
+page-text 1863
+page-text 1863
+page-text 79
+recipe saved → /root/offpage-runner/out/recipes/paragraph
+blocked_challenge  user=  url=
+I could not sign in to Paragraph, so no account, profile or article was created and there is no public URL or username. The website link is not visible anywhere.
+
+What I tried:
+1. Opened https://paragraph.com/ and clicked "Start for free". That went to https://app.paragraph.com/, which showed only a skeleton page. Clicking anything in it redirected to /login, so no session existed.
+2. On /login I clicked "Continue with Google" five times. The button changed to "Signing you in…" and stayed there. No Google popup or redirect ever appeared.
+3. I signed in to Gmail with the account password. That worked, but retrying Google sign-in on Paragraph afterwards behaved the same way.
+4. I tried the email path three times: typed r.osha.n.187323@gmail.com into the email field, and once via "Other login methods" (a Privy modal), whose Google button could not be clicked. These attempts showed:
+   - "Checking that you are a human…", then "Something went wrong. You did not pass CAPTCHA. Please try again.", and a Retry that gave the same check again.
+   - "We couldn't send a code to that email."
+5. A Gmail search for "paragraph" found no mail from the site, so no code was ever sent.
+
+Reusable recipe, for another brand:
+1. Open https://app.paragraph.com/login.
+2. Click "Continue with Google" and pick {brand.email}, or type {brand.email} in the email field and submit, then enter the emailed code from Gmail.
+3. Onboard with username {brand.handle}, display name {brand.name}, and the free plan.
+4. Upload the logo.
+5. Create a new post titled "{topic}: how {brand.name} keeps Afghanistan connected". Write 300-500 words from {brand.bio} and the facts, with one link {brand.url} whose anchor text is {brand.name}, then publish.
+6. Open the public post URL and confirm the link is visible.

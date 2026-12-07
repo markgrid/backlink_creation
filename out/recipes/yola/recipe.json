@@ -1,0 +1,39 @@
+{
+  "platform": "yola",
+  "client": "roshan",
+  "saved_at": "2026-11-17T19:34:06.194Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Yola's signup never rendered, so no account or page was created and there is no public URL. The username was not chosen and the website link is not visible.\n\nWhat I tried:\n1. Opened https://www.yola.com/ and clicked \"I agree\" on the cookie banner.\n2. Clicked \"Get started\". It went to https://my.yola.com/ (\"Dashboard\"), which showed only a blue loading spinner.\n3. Reloaded my.yola.com and waited and looked several times. The spinner stayed.\n4. Opened https://www.yola.com/signup, which redirected to https://login.yola.com/signup. That page was blank white, then bounced back to my.yola.com and the spinner.\n5. Opened https://login.yola.com/ directly. It showed the same blank page, then the same redirect back to my.yola.com and the spinner.\n\nEvery attempt ended on the endless spinner or a blank page. No Google button, email form or onboarding step ever appeared. The pattern looks like a redirect loop between login.yola.com and my.yola.com, possibly because of a session or cookie state in this browser. A fresh browser profile or a retry later may help.\n\nNotes for the script: the homepage has no website field. The element it tried to fill was an animation div with aria-label \"A coach types a short request…\". The real entry point is the \"Get started\" button.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/yola-20261117-193304",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

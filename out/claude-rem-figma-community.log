@@ -1,0 +1,44 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/figma-community
+Run folder: /root/offpage-runner/out/signup/roshan/figma-community-20261118-123807
+0ea122a1492e328d75f89b56463d378756728f193d6fa7704bd3c3f7860745c5
+Opened https://www.figma.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-shot 96
+page-shot 103
+page-text 165
+page-text 1565
+page-text 1398
+page-text 1617
+page-text 1380
+page-text 1380
+page-shot 1694
+page-shot 413
+page-shot 183
+page-shot 129
+page-shot 128
+page-shot 128
+page-text 1556
+page-text 200
+page-text 1550
+page-shot 410
+page-shot 165
+page-shot 165
+page-text 218
+page-text 1554
+page-shot 412
+page-text 218
+recipe saved → /root/offpage-runner/out/recipes/figma-community
+blocked_challenge  user=  url=
+No Figma account or profile was created, and there is no public URL, username or website link. Figma's captcha never finished loading after Google sign-in, so I never got into an account. Tries:
+1. The starting URL had a trailing period, which returned "Not Found". I opened https://www.figma.com/signup, which loaded.
+2. Clicked "Continue with Google" and picked r.osha.n.187323@gmail.com. Typed the password at Google's prompt, then clicked Continue on the consent screen.
+3. Figma redirected to /finish_google_sso. The page then showed "Captcha is loading..." and later "Verifying browser..." with a spinner, and it never completed.
+4. Opened /community: it still showed Log in / Sign up, so I was not signed in.
+5. Repeated the Google sign-in twice from /login, choosing the account at Google's chooser. Both times the page stopped at /finish_google_sso, and /files redirected back to /login.
+The email form was not tried. Recipe if retried:
+1. Open {signup_url}.
+2. Click Continue with Google and choose {brand.email}.
+3. Enter the Google password if asked, then click Continue.
+4. Wait for Figma's captcha check to finish.
+5. Finish onboarding on the free plan, using username {brand.username}.
+6. Set the profile picture, bio and website link {brand.url} with the anchor text {brand.domain}.

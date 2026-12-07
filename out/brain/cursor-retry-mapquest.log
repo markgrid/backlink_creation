@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mapquest
+Run folder: /root/offpage-runner/out/signup/roshan/mapquest-20261117-015712
+b8098e545d62bb005bb2f45f8f4102a184fdd6beb4e24105630cc289d56e36b1
+agent=agent-fe29a6e2-a8c6-45fd-b806-247c43764526 run=run-80c3638a-dbf4-48c0-b60d-1b213f2984e2
+failed  user=  url=
+MapQuest (https://www.mapquest.com/) does not load. Every navigation attempt (homepage, /directions, non-www) returns Google Chrome error page with HTTP ERROR 429 (Too Many Requests / rate limiting). No signup, login, Google sign-in, or business listing flow was reachable. Reload did not help.

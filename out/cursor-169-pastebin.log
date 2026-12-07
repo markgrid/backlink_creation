@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pastebin
+Run folder: /root/offpage-runner/out/signup/roshan/pastebin-20261116-232755
+9fc31da3e858f791b003e800cf4d244dba638eab1db8b9486a0a2b6910548f11
+agent=agent-0d756369-9f8e-41df-8623-1c36a940d4ec run=run-d10f819d-159b-4840-acbf-1f494e5657e5
+(node:3009917) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshanaf  url=https://pastebin.com/u/roshanaf
+Signed in with Google and created free account username roshanaf (roshan was taken). Profile updated with website https://www.roshan.af/ via Update Profile (saved). Logo upload failed: file path not found on host. Every Create New Paste triggers Cloudflare Turnstile; checkbox at ~410,340 starts verification but page stays on Just a moment / Verifying you are human and the paste is never created (0 public pastes on https://pastebin.com/u/roshanaf). Public guest view shows empty pastebin with no Roshan content or visible website link.

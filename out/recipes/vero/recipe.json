@@ -1,0 +1,25 @@
+{
+  "platform": "vero",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:06:43.159Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "VERO has no web signup. I opened https://vero.co/, clicked Log in, then clicked \"Log in to VERO Web\", which led to https://web.vero.co/login. That page has only an email/phone and password login form, with no Google sign-in. Its \"Don't have an account?\" text says to download the VERO iOS or Android app, and the site also offers a desktop beta download. No account exists for r.osha.n.187323@gmail.com, and an account can't be created in the browser. No profile or website link was created, so there is no public URL or username.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/vero-20261118-010622",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

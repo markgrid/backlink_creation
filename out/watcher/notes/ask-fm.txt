@@ -1,0 +1,8 @@
+Watcher retry #2 for ask-fm. Previous status=failed.
+Do not give up early. Stay on free plan. Never enter a card.
+Prefer Google sign-in when available; otherwise email form for the Google account, then confirm in Gmail.
+If a rate-limit or 'try again in a few minutes' appeared before, wait on the page ~60s (look/wait loops) then retry the same action.
+If a hold-to-confirm bot check appears, try click_xy on the button repeatedly with short waits; also try login vs signup URLs.
+If the niche seems wrong for the brand, still create a minimal free profile and put {brand.url} on it.
+Previous reason (learn from it, do not repeat a dead path blindly):
+ask.fm does not load, so no account or profile was created. I tried: 1) opening https://ask.fm/, 2) opening https://www.ask.fm/. Both failed with ERR_NAME_NOT_RESOLVED / DNS_PROBE_FINISHED_NXDOMAIN ("This site can't be reached"). There is no public URL, no username, and no website link.

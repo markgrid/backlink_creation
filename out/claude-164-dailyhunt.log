@@ -1,0 +1,13 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/dailyhunt
+Run folder: /root/offpage-runner/out/signup/roshan/dailyhunt-20261118-203323
+3159436de1fa58ace45bda2f1fd7a6247274f78ff14359416a8333ba3ce6a2b1
+Opened https://m.dailyhunt.in/news/india/english/home
+model=claude-sonnet-5-5 effort=medium
+page-text 1789
+page-shot 200
+page-text 1789
+page-text 1789
+page-text 1483
+recipe saved → /root/offpage-runner/out/recipes/dailyhunt
+blocked_other  user=  url=
+Dailyhunt (m.dailyhunt.in) is a news-reader site. It has no public signup, sign-in, profile or article-submission feature on the mobile web. No account was created, no article was published, and no website link is visible. Steps tried: 1) Opened https://m.dailyhunt.in/ and found only the news feed. The header has News/Video/Viral, Home, News, Trending Topics, Sports, a More menu, a theme toggle and an app-download icon. 2) Tried clicking "Sign In" and the click timed out because no such control exists. 3) Opened the More menu (Politics, SIR In States, News and Featured, Daily Share, Her Tribe, All Hashtags) and then Daily Share. Both are read-only content feeds with no create/post option. Content on the site comes only from approved publisher partners, so there is no self-serve path for the GOAL.

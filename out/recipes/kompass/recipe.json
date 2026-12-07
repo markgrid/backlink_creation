@@ -1,0 +1,27 @@
+{
+  "platform": "kompass",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:24:18.340Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Kompass blocked access, so I created no account, listing or link. 1) I opened https://www.kompass.com/ and https://us.kompass.com/. Both returned only \"Please contact your local Kompass or support.bip@kompass.com. We apologize for any inconvenience\", plus a line showing the public IP 72.60.221.59. That looks like an IP block, and I retried the same pages with the same result. 2) I opened https://www.kompass.com/login/easybusiness/, which redirected to account.kompass.com/login. That page is only an EasyBusiness login (email and password) with \"Request a demo\" and \"Try for free\" links. EasyBusiness is a paid sales tool, not a free company listing. 3) I tried account.kompass.com/register, and it redirected back to the login page. No Google sign-in and no free listing signup were shown. Public URL: none. Username: none. Website link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/kompass-20261118-142341",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

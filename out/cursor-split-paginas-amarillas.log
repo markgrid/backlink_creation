@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/paginas-amarillas
+Run folder: /root/offpage-runner/out/signup/roshan/paginas-amarillas-20261117-024033
+35c23f3077b80618d61823260460ef8f52db8959239fba10cad02f4aec5ba55f
+agent=agent-c21519b8-60e2-4514-bc79-72bc364942be run=run-9ea8b8d2-07d9-40ca-840d-a1ba3c1d4a0a
+blocked_challenge  user=  url=
+https://www.paginasamarillas.es/ returns Imperva-style "Access Denied" Error 16: "This request was blocked by our security service" (Your IP 72.60.221.59, Proxy IP 45.60.36.114). Retried twice with the same result. No Google sign-in, registration form, or business listing flow was reachable.

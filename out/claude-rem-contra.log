@@ -1,0 +1,83 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/contra
+Run folder: /root/offpage-runner/out/signup/roshan/contra-20261118-074009
+feb8134d7dec173cb25c16f08db475c6ffe31c4890143cee70ddb85c1d7171ac
+Opened https://contra.com/sign-up.
+model=claude-sonnet-5-5 effort=medium
+page-text 187
+page-text 304
+page-text 1990
+page-text 1633
+page-text 1853
+page-text 1615
+page-text 1619
+page-shot 138
+page-shot 146
+page-text 320
+page-shot 281
+page-text 221
+page-text 321
+page-text 151
+page-shot 475
+page-text 151
+page-text 322
+page-text 323
+page-text 151
+page-text 292
+page-shot 207
+page-shot 207
+page-text 151
+page-text 177
+page-text 195
+page-text 195
+page-text 195
+page-text 229
+page-shot 377
+page-text 177
+page-text 177
+page-text 204
+page-text 200
+page-text 159
+page-shot 176
+page-text 634
+page-text 526
+page-text 572
+page-shot 777
+page-text 831
+page-text 1048
+page-text 951
+page-shot 224
+page-text 101
+page-text 168
+page-text 1043
+page-shot 1085
+page-text 884
+page-text 868
+page-text 870
+page-text 862
+page-shot 130
+page-text 101
+page-text 101
+page-shot 127
+page-text 101
+page-text 101
+page-text 101
+recipe saved → /root/offpage-runner/out/recipes/contra
+done  user=roshan_3wkw89hp  url=https://contra.com/roshan_3wkw89hp
+Account created via Google sign-in. Profile https://contra.com/roshan_3wkw89hp has the name "Roshan Telecom", the one-liner "Afghanistan's leading total communications provider" and the Roshan logo. The website link https://www.roshan.af/ is saved under Portfolio in the profile's social links and shows as a globe icon on the public profile. I did not confirm it by reading the page text, because the page text came back empty after reload.
+
+Known gaps:
+- The username could not be chosen. Contra assigned roshan_3wkw89hp, and /roshan returns 404.
+- The link text "Roshan 4G network" could not be set, because Contra only shows the bare URL.
+- The long bio did not persist. It was typed into the About box and I clicked away, but the box looked empty after reload.
+- No cover image slot was used.
+- The "Roshan" company claim (roshan.af) was submitted for review, which is not the profile itself.
+- The free plan was kept and no upsell was accepted.
+
+Recipe:
+1. Open {signup_url}. Click "Continue with Google", choose {brand.email}, type the Google password if asked, then click Continue.
+2. Onboarding step 1: upload {logo_square} (use a path that exists on the local machine), set the first name to {brand.name}, last name to a short word, one-liner to {brand.short_bio} (60 characters max), then Continue.
+3. Step 2: click "Get hired and get paid", then Continue. Step 3: click "As a company or studio", then Continue. The text click timed out, so I used coordinate clicks.
+4. Step 4: in the company search type {brand.name}, pick the result whose domain matches {brand.url}, then click "Add company". This submits a claim for review.
+5. In the workspace, dismiss the wallet prompt with "I'll do this later" and click "Profile" in the sidebar.
+6. Click "Add social links", then "Portfolio". Click into the URL field (use coordinates), type {brand.url}, and click "Add link".
+7. Reload https://contra.com/{profile_slug}/about to check the public page.

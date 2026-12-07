@@ -1,0 +1,20 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/redbubble
+Run folder: /root/offpage-runner/out/signup/roshan/redbubble-20261119-032132
+a8f229c1151813d93b72ceb29bf00cd0d58ec35fa83ce6e49164664fdaa44658
+Opened https://www.redbubble.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 706
+page-shot 106
+page-text 185
+page-text 77
+page-shot 233
+page-text 190
+page-shot 228
+page-text 185
+page-text 77
+page-text 77
+page-shot 228
+page-text 185
+recipe saved → /root/offpage-runner/out/recipes/redbubble
+blocked_challenge  user=  url=
+Redbubble's signup page never loaded because Cloudflare kept showing "Just a moment... Performing security verification" with no checkbox. I tried four times: /signup three times, /auth/signup once, with a click on the page and a wait between tries. The first try, with a trailing period in the URL, returned a 404 page instead. No account or profile was created, so there is no public URL, username or website link. Steps tried: 1) goto https://www.redbubble.com/signup; 2) look and wait; 3) goto /auth/signup; 4) reload /signup. Intended recipe once the page loads: 1) Open signup and choose Google sign-in with {brand.email}, or fill the email form. 2) Confirm via Gmail if asked. 3) Pick username {brand.handle}. 4) Set display name {brand.name}. 5) Upload logo and cover. 6) Put {brand.bio} and the {brand.url} link (text "roshan.af") in the profile. 7) Open the public profile and check the link.

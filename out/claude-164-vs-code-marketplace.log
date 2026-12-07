@@ -1,0 +1,52 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/vs-code-marketplace
+Run folder: /root/offpage-runner/out/signup/roshan/vs-code-marketplace-20261119-023521
+dbad74304a092e6e9ea83763078ad17b5e112b3797a6ee668dc642a4cc1f803c
+Opened https://marketplace.visualstudio.com/manage.
+model=claude-sonnet-5-5 effort=medium
+page-text 310
+page-shot 571
+page-text 835
+page-text 787
+page-text 928
+page-text 1013
+page-text 908
+page-text 344
+page-text 459
+page-text 433
+page-text 382
+page-text 382
+page-text 761
+page-text 589
+page-text 589
+page-text 115
+page-text 115
+page-text 163
+page-shot 338
+page-text 3225
+page-shot 377
+page-shot 593
+page-text 835
+page-text 720
+page-text 928
+page-text 1013
+page-text 984
+recipe saved → /root/offpage-runner/out/recipes/vs-code-marketplace
+blocked_other  user=  url=
+Not finished: no account, profile or website link was created. The VS Marketplace sign-in needs a Microsoft account, and Microsoft stopped sending verification codes for r.osha.n.187323@gmail.com ("You've requested too many codes today. Please try again tomorrow.").
+
+What I tried:
+1. The script's stop URL ended in a period (https://marketplace.visualstudio.com/manage.) and returned 404. I opened https://marketplace.visualstudio.com/manage instead, which redirects to the Microsoft sign-in page. That page offers only a Microsoft login or GitHub, with no Google option.
+2. I typed {brand.email} on the sign-in page. It said no Microsoft account exists for that address.
+3. I clicked "Create one!" and then Next. Microsoft showed "Verify your email" and asked for a code.
+4. I opened https://mail.google.com and signed in with the provided Google password when asked. The inbox had several Microsoft "Verify your email address" mails (codes 507386, 387072, 952985, 821419, 987799). These came from earlier attempts, including the script's, and the newest was 987799.
+5. My navigation away from the signup page lost the code-entry step. When I restarted the flow, Microsoft refused with the too-many-codes message above. I did not get to enter any code.
+
+Even with an account, a Marketplace publisher page shows a website link only after a publisher is created and an extension is published, which needs a VSIX package. The task supplied none, so I could not have finished the profile.
+
+Recipe for another brand:
+1. Open https://marketplace.visualstudio.com/manage.
+2. Type {brand.email} on the Microsoft sign-in page and press Enter.
+3. If no account is found, click "Create one!" and then Next.
+4. Get the 6-digit code from the Gmail message "Microsoft account team — Verify your email address" in the already signed-in Gmail tab. Type the Google password if Gmail asks.
+5. Keep the signup tab open and enter the code there. Do not navigate away, and do not request more than a few codes.
+6. Complete the Microsoft account details, then create a publisher with {brand.name}, then publish an extension whose description links {brand.url}.

@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/lemon8
+Run folder: /root/offpage-runner/out/signup/roshan/lemon8-20261117-220735
+bd0cbff3a607865c55f24bedbb041fcc56794aeede4a56f0bd38428791e419e4
+Opened https://www.lemon8-app.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 333
+page-text 365
+recipe saved → /root/offpage-runner/out/recipes/lemon8
+blocked_other  user=  url=
+Lemon8 web has no signup, login or upload. https://www.lemon8-app.com/ shows only a landing page with footer links and share buttons. /login redirected to /@login?region=sg, which showed "Not found" and a "Get the full app experience" prompt to use the mobile app. Posting an image needs the mobile app, so I couldn't create an account, profile or item, and no public URL or website link exists. Steps tried: 1. Opened the landing page. 2. Opened /login. Neither had a form or a Google sign-in button.

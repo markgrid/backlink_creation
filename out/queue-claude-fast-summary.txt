@@ -1,0 +1,36 @@
+start 2026-11-16T19:35:26Z parallel=1 model=claude-sonnet-5-5 effort=medium
+BEGIN pressbox 19:35:26
+END pressbox exit=1 19:38:16
+BEGIN prlog 19:38:16
+END prlog exit=0 19:40:25
+BEGIN brownbook 19:40:25
+END brownbook exit=1 19:42:09
+BEGIN substack 19:42:09
+END substack exit=0 19:43:21
+BEGIN wikimapia 19:43:21
+END wikimapia exit=1 19:45:17
+BEGIN wikidot 19:45:17
+END wikidot exit=1 19:46:37
+BEGIN threads 19:46:37
+END threads exit=0 19:47:30
+BEGIN ukit 19:47:30
+END ukit exit=0 19:48:08
+BEGIN flickr 19:48:08
+END flickr exit=1 19:52:13
+BEGIN bit-ai 19:52:13
+END bit-ai exit=1 19:53:32
+batch done 2026-11-16T19:53:32Z
+start 2026-11-16T19:55:11Z count=6 parallel=1 model=claude-sonnet-5-5 effort=medium turns=150
+BEGIN pressbox 19:55:11
+END pressbox exit=0 19:57:03
+BEGIN brownbook 19:57:03
+END brownbook exit=0 20:00:20
+BEGIN wikimapia 20:00:20
+END wikimapia exit=0 20:02:47
+BEGIN wikidot 20:02:47
+END wikidot exit=0 20:05:00
+BEGIN flickr 20:05:00
+END flickr exit=0 20:10:08
+BEGIN bit-ai 20:10:08
+END bit-ai exit=0 20:11:37
+batch done 2026-11-16T20:11:37Z

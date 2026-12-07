@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/baidu-tieba
+Run folder: /root/offpage-runner/out/signup/roshan/baidu-tieba-20261118-202810
+a8e2e6267fa65aa3c8f1d0acd0e8da62e13f2b780563a229ba33e8a235dfc5e1
+Opened https://passport.baidu.com/error.html
+model=claude-sonnet-5-5 effort=medium
+page-shot 133
+page-text 183
+recipe saved → /root/offpage-runner/out/recipes/baidu-tieba
+blocked_phone  user=  url=
+Baidu signup needs a mainland-style phone number and an SMS verification code. There is no Google sign-in and no email option. 1. The script left the browser on https://passport.baidu.com/error.html, a 404 page. 2. I reopened https://passport.baidu.com/v2/?reg. It loaded the form "注册百度账号" with these fields: username, phone number, password, captcha, and a user agreement checkbox. 3. Nothing else is offered, so I could not create the account, profile or article. No public URL, no username, and the website link is not visible. Recipe for another brand: 1. Open https://passport.baidu.com/v2/?reg. 2. Look for an email or Google option. If only phone and SMS are offered, stop with blocked_phone.

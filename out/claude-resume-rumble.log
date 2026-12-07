@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/rumble
+Run folder: /root/offpage-runner/out/signup/roshan/rumble-20261116-172029
+e47567e2e76a429eba0d0cfae6b3f90b4672c9694bf9ae1804f624431e6543e5
+blocked_challenge  user=  url=
+Rumble's signup (auth.rumble.com/signup) never got past the Cloudflare "Performing security verification" page. I clicked the "Verify you are human" checkbox three times across two page loads (Ray IDs a5b82ad08be0faff, a5b82b2a6954faff, a5b82b95ed11faff). Each time it showed "Verifying you are human. This may take a few seconds." and then reset to the checkbox. The signup form never loaded, so no account, profile or upload was created. I did not use any captcha-solving workaround.

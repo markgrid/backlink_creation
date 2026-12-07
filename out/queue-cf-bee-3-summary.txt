@@ -1,0 +1,8 @@
+start 2026-11-17T07:05:32Z proxy=scrapingbee browser=local parallel=1
+BEGIN diigo 07:05:32
+END diigo exit=1 07:12:33
+BEGIN feedspot 07:12:33
+END feedspot exit=1 07:13:20
+BEGIN brownbook 07:13:20
+END brownbook exit=1 07:14:45
+batch done 2026-11-17T07:14:46Z

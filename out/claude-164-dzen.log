@@ -1,0 +1,17 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/dzen
+Run folder: /root/offpage-runner/out/signup/roshan/dzen-20261118-203115
+1804dac59b177418431ed43709e4b00f7be3b9af5199c862e444c9218140f419
+Opened https://dzen.ru/
+model=claude-sonnet-5-5 effort=medium
+page-text 1766
+page-text 1795
+page-text 703
+page-text 972
+page-shot 663
+page-text 972
+page-text 899
+page-text 787
+page-text 798
+recipe saved → /root/offpage-runner/out/recipes/dzen
+blocked_phone  user=  url=
+Dzen has no Google or email sign-in, so no account or article was made and there is no public URL, username or website link. The login dialog offers only a phone number or Yandex ID. 1. On dzen.ru I clicked "Войти" and then "Войти через Яндекс ID". 2. The Yandex ID page offered only Email (an existing Yandex login), Phone number, QR code, or Create ID. 3. I clicked Create ID, chose "For myself", and clicked Continue. I then clicked "Not now" on the Gosuslugi verification offer. 4. The registration page that followed asked only for a phone number (+91 placeholder). Its only alternative, "Other login method", led back to the login page. No email-only or Google registration path was shown. Phone verification is required and I have no phone number to use, so I stopped. Reusable recipe: 1. Open {site}. 2. Click Войти, then Войти через Яндекс ID. 3. Click Create ID, then For myself, then Continue. 4. Click Not now. 5. The page requires a phone number, so the run is blocked for any brand ({brand.email} cannot be used).

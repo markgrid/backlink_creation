@@ -1,0 +1,57 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/salesforce-trailblazer-community
+Run folder: /root/offpage-runner/out/signup/roshan/salesforce-trailblazer-community-20261118-170604
+af1e16f4bcabf7963c806f917fb28ca0a1a62a81b84400bc0d2a807aa88ef675
+Opened https://www.salesforce.com/company/be-a-trailblazer/?sfdc-redirect=387
+model=claude-sonnet-5-5 effort=medium
+page-text 1334
+page-text 153
+page-text 1717
+page-shot 287
+page-shot 287
+page-shot 287
+page-shot 287
+page-shot 287
+page-shot 400
+page-shot 287
+page-shot 346
+page-shot 300
+page-shot 287
+page-shot 287
+page-shot 287
+page-shot 287
+page-shot 287
+page-shot 287
+page-shot 300
+page-shot 287
+page-shot 287
+page-shot 215
+page-shot 140
+page-shot 140
+page-shot 140
+page-shot 140
+page-shot 140
+page-shot 140
+page-shot 140
+page-shot 140
+page-shot 140
+page-shot 140
+page-shot 138
+page-shot 127
+page-shot 127
+page-shot 178
+page-shot 178
+page-shot 199
+page-shot 178
+page-shot 178
+page-shot 178
+recipe saved → /root/offpage-runner/out/recipes/salesforce-trailblazer-community
+done  user=roshanaf  url=https://www.salesforce.com/trailblazer/roshanaf
+Profile https://www.salesforce.com/trailblazer/roshanaf (handle "roshanaf"; "roshan" was already taken by another user) is set up and public. Name shows as "Roshan Team", with the title and short bio filled in. The website link https://www.roshan.af/ is saved in the "My Website" field. It shows as a link-icon button next to the Facebook icon, not as text reading "Roshan", so the anchor text could not be set. I did not click the icon or the publicly viewable page to confirm the saved URL. The profile picture upload was saved and showed a loading state afterward, but I did not confirm the new picture appeared. No cover image slot was used and no Telecommunications category field exists. Skipped: X and LinkedIn socials (LinkedIn field takes /in/ personal URLs only) and Company Website (to keep one website link). Location is still the default India/Maharashtra. Free account, no card.
+Recipe:
+1. Already signed in via Google; go to https://www.salesforce.com/trailblazer/profile/ and click the pencil (Edit profile).
+2. Fill First Name={brand.name}, Last Name=Team, My Title={brand.author_title}, Short Bio={brand.short_bio}.
+3. Set the URL slug to {handle}. If the save silently fails, the slug is taken, so try the next candidate. Check by reloading the profile.
+4. Scroll down, fill My Website={brand.url} and Facebook={brand.facebook handle}, then click Save.
+5. Go to https://www.salesforce.com/trailblazer/settings and select Public under Profile Privacy.
+6. Back on the profile, click the camera icon, upload the logo with the file input (input[type=file]), then click Save.
+7. Open https://www.salesforce.com/trailblazer/{handle} to view the public profile.

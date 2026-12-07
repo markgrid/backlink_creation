@@ -1,0 +1,176 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/velog
+Run folder: /root/offpage-runner/out/signup/roshan/velog-20261118-201438
+3ab6a1a73e0888d04da9991d5015a547f211c57b69ffa1ac21a48c14c0771d0b
+Opened https://velog.io/
+model=claude-sonnet-5-5 effort=medium
+page-text 997
+page-shot 107
+page-text 916
+page-text 51
+page-shot 107
+page-text 1570
+page-text 1683
+page-text 1619
+page-text 1465
+page-text 1465
+page-shot 1701
+page-shot 128
+page-text 138
+page-text 138
+page-text 138
+page-text 138
+page-shot 115
+page-text 87
+page-text 190
+page-shot 164
+page-text 108
+page-shot 231
+page-text 108
+page-shot 231
+page-text 108
+page-text 190
+page-shot 231
+page-shot 231
+page-text 190
+page-text 190
+page-text 174
+page-shot 270
+page-shot 324
+page-shot 317
+page-shot 271
+page-text 4108
+page-text 1922
+page-text 1922
+page-shot 154
+page-text 111
+page-text 375
+page-text 375
+page-shot 154
+page-shot 154
+page-shot 154
+page-text 107
+page-text 107
+page-shot 163
+page-text 109
+page-text 111
+page-text 111
+page-text 402
+page-text 402
+page-text 111
+page-text 111
+page-text 97
+page-text 109
+page-text 130
+page-text 109
+page-shot 153
+page-text 495
+page-text 483
+page-text 483
+page-text 109
+page-text 109
+page-text 97
+page-text 111
+page-text 113
+page-text 111
+page-text 343
+page-text 329
+page-text 329
+page-text 111
+page-text 111
+page-text 97
+page-text 113
+page-text 115
+page-text 113
+page-text 113
+page-text 365
+page-text 365
+page-text 113
+page-text 113
+page-text 97
+page-text 115
+page-text 117
+page-text 115
+page-shot 220
+page-text 97
+page-text 115
+page-text 127
+page-text 127
+page-text 127
+page-shot 154
+page-shot 156
+page-text 119
+page-shot 175
+page-text 119
+page-text 119
+page-text 127
+page-text 127
+page-text 127
+page-shot 154
+page-shot 156
+page-text 123
+page-shot 179
+page-shot 179
+page-text 97
+page-shot 179
+page-text 720
+page-text 395
+page-text 395
+page-text 123
+page-text 123
+page-text 97
+page-text 125
+page-text 127
+page-text 424
+page-text 97
+page-shot 480
+page-text 527
+page-text 662
+page-shot 204
+page-text 148
+page-shot 204
+page-text 148
+page-text 527
+page-text 662
+page-shot 204
+page-shot 204
+page-shot 204
+page-text 148
+page-shot 204
+page-text 527
+page-text 662
+page-shot 204
+recipe saved → /root/offpage-runner/out/recipes/velog
+blocked_challenge  user=roshan  url=https://velog.io/@roshan
+The account was created and the article is written, but it is not published. Velog's publish dialog has a Cloudflare Turnstile check that failed on every try.
+
+Result:
+- Username: roshan (profile https://velog.io/@roshan).
+- Account created through Google sign-in (r.osha.n.187323@gmail.com).
+- Article draft saved at https://velog.io/write?id=4b6f9c41-dd5a-4bb0-94f5-6406cc1dbe90. It is private, so no public URL exists.
+- Website link visible on a public page: no. The draft body has one link, [roshan.af](https://www.roshan.af/), but it was never published.
+- Article length is about 340 words, probably under the 300-500 target. The closing "Written by Roshan Team" line was not added.
+- No tags were added and no thumbnail was uploaded.
+- Profile picture and cover image were not uploaded.
+
+What the page showed at the block: after clicking 출간하기 and then 출간하기 in the publish dialog, the dialog showed the Cloudflare widget as "Verification failed / Troubleshoot". The dialog's own 출간하기 button stayed greyed out.
+
+I tried four times:
+1. Clicked the widget and read the Troubleshoot popup.
+2. Cancelled and reopened the dialog. It showed "Verifying…", then a red error circle.
+3. Clicked the red circle.
+4. Reloaded the draft URL and reopened the dialog. It showed "Verification failed" again.
+
+Next step: the draft is saved, so someone can retry the final publish step from a network or browser where Cloudflare passes.
+
+Recipe, reusable for another brand:
+1. Open https://velog.io/ and click 로그인 (top right). In the modal, click the Google icon.
+2. Choose {brand.email}. If asked, type the Google password, click Next, then Continue on the consent screen.
+3. On /register?social=1, set the profile name to {brand.name}. Set the user ID to "roshan", falling back to the other handles in order. Fill 한 줄 소개 (one-line intro) with {brand.bio}. Tick the terms box and click 가입.
+4. Open https://velog.io/write. Type the title {brand.title} into the title textarea.
+5. The browser_type tool does not enter text into the body editor (CodeMirror). Work around it per paragraph:
+   - Type the paragraph into the title textarea. Newlines get flattened, so do one paragraph at a time.
+   - Click the title, then Ctrl+A and Ctrl+X.
+   - Click the body, press Ctrl+End, Enter, Enter, then Ctrl+V.
+   - Press Ctrl+Home so the title stays on screen.
+   - Repeat for each paragraph, then retype the title. Include [{brand.anchor}]({brand.url}) once in the last paragraph.
+6. Click 출간하기 (top bar), then 출간하기 in the dialog. This is where the Cloudflare Turnstile check blocks.

@@ -1,0 +1,39 @@
+{
+  "platform": "gelbe-seiten",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:41:23.926Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "I did not create the listing. Gelbe Seiten only accepts German business addresses, and Roshan's Kabul postal code (1001) is rejected. I did not enter a made-up German postcode, because that would misstate where the company is.\n\nWhat I tried:\n1. Opened https://www.gelbeseiten.de/ and clicked \"Firmeneintrag erstellen\", which leads to /starteintrag.\n2. Declined the cookie banner. The free \"Grundeintrag\" option has an \"Eintragen\" button, which I clicked to reach /starteintrag/form?step=1.\n3. Ticked \"Ich möchte mein eigenes Unternehmen eintragen\" and clicked Weiter to reach step 2/12.\n4. Typed \"Roshan\" as the company name (the field showed a green tick) and 1001 as the postal code.\n5. The Weiter button stayed greyed out and could not be clicked. The form needs a 5-digit German PLZ.\n\nNo account or login was needed to get this far. No listing, profile or website link exists, and there is no public URL or username.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/gelbe-seiten-20261118-143636",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

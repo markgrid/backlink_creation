@@ -1,0 +1,33 @@
+{
+  "platform": "framer",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:39:48.823Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Framer login did not work, so no account, page or link was created. Opening https://www.framer.com/ and clicking Sign up goes to framer.com/login, which shows only \"Continue with Google\" and an email field with \"Continue\". I tried 4 times, including a fresh load of /login:\n1. Click \"Continue with Google\". The page showed \"Cannot log you in / Please try again\" with a \"Back to login\" button each time.\n2. Click \"Back to login\" and retry.\n3. Type the email, then click \"Continue\" (email path). The result was the same error. I could not confirm the typed email was entered.\nGoogle's own account chooser never appeared. The page may be blocking the automated browser. No profile or public URL exists, so the website link is not visible.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/framer-20261117-203905",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,43 @@
+{
+  "platform": "envato-market",
+  "client": "roshan",
+  "saved_at": "2026-11-19T03:26:45.402Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "roshan",
+  "link_added": false,
+  "reason": "The Envato account exists, but the profile and website link are not done. Cloudflare blocks themeforest.net, where the Marketplace shop profile lives. Link visible: no. No public profile URL. Username: roshan, taken from the Google account, not chosen by me.\n\nWhat happened:\n1. The script's URL had a trailing period and returned 404. I opened https://account.envato.com/sign_up without the period.\n2. I clicked \"Continue with Google\" and chose r.osha.n.187323@gmail.com. I typed the Google password when asked, then clicked Continue on the consent screen.\n3. Envato showed \"Confirmation sent\". Gmail had no confirmation mail, only \"Your Envato and Google accounts are now connected\".\n4. https://account.envato.com/ then showed the dashboard with \"Free account\" and username roshan. The Edit profile page (/account/edit) only has first name, last name, email and username. It has no bio, logo or website fields.\n5. I opened https://themeforest.net/ and https://themeforest.net/user/roshan several times. Each time the page stayed on \"Just a moment... Performing security verification\" with no checkbox to click. The Ray IDs were a5cc1ccf0eb34707, a5cc1cee3f034707 and a5cc1d301a564707.\n\nRecipe for another brand:\n1. Open https://account.envato.com/sign_up.\n2. Click \"Continue with Google\".\n3. Pick {brand.email} and type the Google password if asked.\n4. Click Continue on the consent screen.\n5. Check that https://account.envato.com/ shows \"Free account\".\n6. Open https://themeforest.net/user/{username}. The profile edit screen (bio, avatar, website link) is on themeforest.net, and the Cloudflare check must clear first. This needs a proxy or a local-PC browser, as in LOCAL-HANDOFF.md.\n7. Set the display name to {brand.name}, the bio to {brand.bio}, the logo, and the link {brand.url} with anchor text \"{brand.name} Afghanistan\".",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/envato-market-20261119-032501",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

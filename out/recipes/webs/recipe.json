@@ -1,0 +1,23 @@
+{
+  "platform": "webs",
+  "client": "roshan",
+  "saved_at": "2026-11-17T19:34:09.956Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Webs.com is retired. https://webs.com/ redirects to https://www.vistaprint.com/digital-marketing/webs-shutdown, which says \"Webs is retired\" and only promotes a new Vista x Wix website builder. There is no Webs signup or profile page, so I created no account, page or link. Steps tried: 1. Opened the signup URL, which landed on the shutdown page. 2. Read the page and found no signup, login or profile option for Webs. The Vista x Wix offer is a different service from the one assigned, so I did not use it.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/webs-20261117-193351",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

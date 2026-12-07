@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/piktochart
+Run folder: /root/offpage-runner/out/signup/roshan/piktochart-20261116-215412
+58baaed60a9896efd83827ebc488f240446dc8e4d28ae363f56ea0df22d134b6
+agent=agent-b529d4bb-0da7-49f1-a347-6f452af093c1 run=run-e880de6f-8d6d-4371-b3b3-67dc66538dae
+(node:2761611) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

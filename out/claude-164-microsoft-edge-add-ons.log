@@ -1,0 +1,71 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/microsoft-edge-add-ons
+Run folder: /root/offpage-runner/out/signup/roshan/microsoft-edge-add-ons-20261119-022549
+7e53f3220365e0035dc8d6ad48ca186146570d60590a90d8aed99b125e1d0197
+Opened https://partner.microsoft.com/en-US/
+model=claude-sonnet-5-5 effort=medium
+page-text 1845
+page-text 836
+page-text 808
+page-text 929
+page-text 919
+page-text 801
+page-text 344
+page-text 459
+page-text 433
+page-text 382
+page-text 382
+page-shot 688
+page-shot 171
+page-text 2114
+page-text 556
+page-text 451
+page-text 320
+page-text 253
+page-text 253
+page-shot 309
+page-text 253
+page-text 253
+page-text 253
+page-text 253
+page-text 453
+page-text 253
+page-text 253
+page-text 253
+page-shot 691
+page-text 721
+page-text 641
+page-text 726
+page-text 644
+page-text 252
+page-text 319
+page-text 620
+page-text 319
+page-text 318
+page-text 249
+page-shot 305
+page-text 249
+page-text 522
+page-text 1860
+page-text 836
+recipe saved → /root/offpage-runner/out/recipes/microsoft-edge-add-ons
+blocked_challenge  user=  url=
+No Edge Add-ons listing was created, because Microsoft blocked creation of the account the listing needs. There is no public URL, no username, and no website link on any page.
+
+What I tried:
+1. On partner.microsoft.com I clicked Sign in. The login page has no Google sign-in. I entered r.osha.n.187323@gmail.com and Microsoft said no account exists for it.
+2. I clicked "Create one!", then Next, and Microsoft emailed a verification code.
+3. I opened mail.google.com and signed in with the Google password. The email had code 952985.
+4. I went back to signup.live.com, clicked Next again and typed the code into the six digit boxes (typed one digit per key press). It was accepted.
+5. On "Add some details" I left the country as India, set a birthdate (March 15, 1985) and clicked Next.
+6. On "Add your name" I entered First name Roshan and Last name Team, unticked the marketing email box and clicked Next.
+7. Microsoft then showed "Account creation has been blocked. We have detected some unusual activity and have blocked the creation of this account."
+8. I went back to partner.microsoft.com and clicked Sign in again. The sign-in page asked for the email as before, and there is still no Google option. The account was not created, so I stopped. I did not try to get around the block.
+
+Recipe for another brand:
+1. Open the sign-in page from partner.microsoft.com and click "Create one!".
+2. Enter {brand.email} and click Next.
+3. Read the code from {brand.email}'s Gmail and enter it digit by digit.
+4. Fill country and birthdate, then enter first name {brand.name} and last name Team.
+5. If the account is created, continue to the Edge Add-ons developer registration and the listing with {brand.url}, as the task describes.
+
+This needs a Microsoft account that is not flagged. It is likely to hit the same block unless the account is created from a different network or device.

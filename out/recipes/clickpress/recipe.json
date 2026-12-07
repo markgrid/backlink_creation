@@ -1,0 +1,37 @@
+{
+  "platform": "clickpress",
+  "client": "roshan",
+  "saved_at": "2026-11-18T15:14:23.167Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "I couldn't create the account, so there is no profile, no public URL and no website link. Registration is stuck on a security check that I can't see or answer.\n\n1. https://www.clickpress.com/ only shows \"New site is coming soon\". Its \"here\" link goes to the archive at https://archive.clickpress.com/releases/.\n2. From the archive I clicked Register (https://archive.clickpress.com/register). The form has only Email and Username fields and a newsletter checkbox.\n3. I filled Email with r.osha.n.187323@gmail.com and Username with \"roshan\", then clicked \"Register »\". I did this on two separate loads of the page.\n4. Each time the page returned \"Please complete the security question\". No question or captcha widget appears in the page text, and the tool gave me no screenshot, so I could not see or answer it. Pressing Enter and clicking Register again changed nothing.\n5. I did not try the other usernames, because the username was never the problem.\n6. I toggled the newsletter checkbox off once by mistake while looking for the security field. It was not turned back on.\n\nThe archive has no Google sign-in. I never reached email confirmation, onboarding or any profile fields, so the logo and the \"Roshan 4G network\" link were never added.\n\nReusable recipe, for a site like this:\n1. Open {brand.url_signup}. If it only shows a coming-soon page, follow the \"archive\" link.\n2. Click Register.\n3. Fill Email with {brand.email} and Username with {brand.username}.\n4. Click \"Register »\".\n5. Answer the security question if one is shown. This is the step that blocked me.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/clickpress-20261118-151319",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

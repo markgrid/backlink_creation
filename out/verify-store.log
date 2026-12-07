@@ -1,0 +1,24 @@
+buttondown: verify error Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://buttondown.com/kunaltomar597/archive/building-mobile-connectivity-in-afghanistan-a-look-at-roshan/", waiting until "domcontentloaded"
+
+cloudflare-pages: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/cloudflare-pages-20261117-050201.png
+dev-to: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/dev-to-20261117-050207.png
+firebase-hosting: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/firebase-hosting-20261117-050214.png
+giphy: PROBLEM rel=dofollow noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'www.roshan.af' -> out/evidence/roshan/giphy-20261117-050218.png
+gitbook: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/gitbook-20261117-050227.png
+hackmd: PROBLEM rel=nofollow ugc noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/hackmd-20261117-050236.png
+issuu: OK rel=nofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'https://www.roshan.af/\n(opens in a new tab)' -> out/evidence/roshan/issuu-20261117-050245.png
+linktree: PROBLEM rel=dofollow noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/linktree-20261117-050252.png
+mastodon: OK rel=dofollow noindex=False http=200 3 link(s) to www.roshan.af, anchor text 'https://www.\nroshan.af/' -> out/evidence/roshan/mastodon-20261117-050259.png
+mataroa: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/mataroa-20261117-050307.png
+miro-public-boards: PROBLEM rel=- noindex=True http=200 0 link(s) to www.roshan.af -> out/evidence/roshan/miro-public-boards-20261117-050312.png
+mix: PROBLEM rel=- noindex=False http=200 0 link(s) to www.roshan.af -> out/evidence/roshan/mix-20261117-050326.png
+netlify: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/netlify-20261117-050337.png
+raindrop-io: PROBLEM rel=- noindex=False http=404 0 link(s) to www.roshan.af -> out/evidence/roshan/raindrop-io-20261117-050343.png
+slides-com: OK rel=nofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'roshan.af' -> out/evidence/roshan/slides-com-20261117-050349.png
+sourcehut-pages: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'roshan.af' -> out/evidence/roshan/sourcehut-pages-20261117-050355.png
+surge-sh: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/surge-sh-20261117-050400.png
+telegra-ph: OK rel=dofollow noindex=False http=200 3 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/telegra-ph-20261117-050408.png
+tumblr: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/tumblr-20261117-050414.png
+vercel: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/vercel-20261117-050430.png

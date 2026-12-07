@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/rumble
+Run folder: /root/offpage-runner/out/signup/roshan/rumble-20261117-233123
+b1331d4d41b56cfa67f9137baf80b019e3559b3dd721fa0728f24da1e68dc5ce
+Opened https://auth.rumble.com/signup?theme=s&redirect_uri=https%3A%2F%2Frumble.com%2Fregister%2F%3Fref%3D&lang=en_US
+blocked_challenge  url=
+The signup page is a human-check or a block. The script stopped before calling Sonnet.

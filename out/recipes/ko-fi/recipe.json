@@ -1,0 +1,31 @@
+{
+  "platform": "ko-fi",
+  "client": "roshan",
+  "saved_at": "2026-11-17T23:57:47.273Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Ko-fi is behind a Cloudflare \"Just a moment... Performing security verification\" check that never completes. Steps tried: 1) The script's URL had a trailing dot (https://ko-fi.com/account/register.), which gave a 404. 2) Opened https://ko-fi.com/account/register: Cloudflare check, waited and re-looked, it stayed on the check. 3) Reloaded register: same check, blank page. 4) Opened https://ko-fi.com/account/login: same check, unchanged after waiting. No form was ever shown, so no account, profile or website link was created. Nothing was changed on the Google account.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/ko-fi-20261117-235720",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

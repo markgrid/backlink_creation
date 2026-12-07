@@ -1,0 +1,25 @@
+{
+  "platform": "figshare",
+  "client": "roshan",
+  "saved_at": "2026-11-19T03:46:26.745Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "figshare.com returned a bare \"403 Forbidden\" page for every request. I tried https://figshare.com/account/register twice and the homepage https://figshare.com/ once, and all three gave the same result. The signup form never loaded, so no account, profile or website link was created. No username was obtained and the link is not visible. Recipe attempted: 1. Open {signup_url}. 2. Look for the Google sign-in or the form. 3. Fill the name, email and bio. Only step 1 was reached, and it was blocked by the 403, which looks like an IP or WAF block. It probably needs a different network or proxy, as described in LOCAL-HANDOFF.md.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/figshare-20261119-034605",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

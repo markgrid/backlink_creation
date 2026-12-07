@@ -1,0 +1,67 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/goodreads
+Run folder: /root/offpage-runner/out/signup/roshan/goodreads-20261117-230403
+cf68b205c945502a90f745eab48f0287fbd71c263d8d0991ce9894d7314c92a8
+Opened https://www.goodreads.com/user/sign_up.
+model=claude-sonnet-5-5 effort=medium
+page-text 572
+page-text 399
+page-text 804
+page-text 601
+page-text 597
+page-text 600
+page-text 609
+page-text 532
+page-text 532
+page-text 385
+page-text 343
+page-text 458
+page-text 432
+page-text 381
+page-text 131
+page-text 131
+page-text 725
+page-shot 282
+page-text 2006
+page-text 385
+page-text 227
+page-text 313
+page-text 379
+page-text 565
+page-text 1054
+page-shot 1106
+page-shot 212
+page-shot 223
+page-shot 225
+page-text 92
+page-text 1102
+page-text 1098
+page-shot 227
+page-shot 227
+page-text 175
+page-text 104
+page-shot 228
+page-shot 160
+page-text 104
+page-text 104
+page-shot 160
+page-text 1297
+page-text 1123
+page-text 165
+page-text 94
+page-text 1097
+page-text 1224
+recipe saved → /root/offpage-runner/out/recipes/goodreads
+done  user=roshanaf  url=https://www.goodreads.com/roshanaf
+The Goodreads profile exists and the website link https://www.roshan.af/ shows on it. The profile has the logo as its photo, but no bio. The bio and city did not save because those fields would not take input; Goodreads also disables URLs in About Me. The country is still "United States". The username is roshanaf, because "roshan" was already taken. I did not add the cover banner, as the page has no slot for one. The visible link text is the raw URL, not the anchor "Roshan", because the website field takes only a URL.
+
+Recipe:
+1. Open https://www.goodreads.com/user/sign_up (no trailing dot) and click "Sign up with email". Goodreads offers no Google sign-in.
+2. On the Amazon-style register form, fill name {brand.name}, email {brand.email} and a password you choose, twice. Submit with the page's submit button via a CSS selector, because the "Create account" text click did nothing.
+3. Open Gmail in a new tab and sign in with the Google password if asked. Open the "Verify your Goodreads email" message and copy the 6-digit OTP.
+4. Back on the /ap/cvf/request page, enter the OTP and submit. Then click "Skip this step" on each onboarding page.
+5. Go to https://www.goodreads.com/user/edit. Choose the logo with browser_upload using the local path (the /app/... path did not exist) and click "Upload Photo".
+6. Fill "Profile URL" (#user_user_name) with the first free username from the list. A taken name returns "User name already taken", and the form then needs refilling.
+7. Fill "My Web Site" with {brand.url}. Press End, then click "Save Profile Settings".
+8. Open https://www.goodreads.com/{username} and check that the Website link shows.
+
+Public URL: https://www.goodreads.com/roshanaf (canonical https://www.goodreads.com/user/show/206502820-roshan)

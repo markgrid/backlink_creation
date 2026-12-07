@@ -1,0 +1,29 @@
+{
+  "platform": "naver-blog",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:09:45.062Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Naver signup cannot be finished with email and a company name. The page needs a real personal name, a birthdate and then a mobile-phone verification. There is no Google sign-in and no email-only route. I did not make up a birthdate or a phone number, so no account, profile, article or link was created. Steps tried: 1. The URL the script left, https://nid.naver.com/user2/V2Join. (with a trailing period), gave a 404. 2. I opened https://nid.naver.com/user2/V2Join, which redirected to /account/signup/term. 3. I clicked 'agree to all' (전체 동의하기) and then Next. 4. The name step took '{brand.name}'. 5. The next step asked for an 8-digit birthdate (생년월일), and phone verification follows after that, so I stopped there. No public URL, no username. The website link is not visible.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/naver-blog-20261118-200844",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

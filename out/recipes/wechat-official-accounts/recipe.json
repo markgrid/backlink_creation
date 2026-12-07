@@ -1,0 +1,33 @@
+{
+  "platform": "wechat-official-accounts",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:38:36.487Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No account or article was created on WeChat Official Accounts, so there is no public URL, no username and no website link. Login on mp.weixin.qq.com only works by scanning a QR code with the WeChat mobile app. There is no Google sign-in. Registration for an enterprise Official Account requires an email plus mainland-China phone/SMS verification and a Chinese business licence and admin identity check through WeChat. I did not get as far as the signup form to confirm each of these requirements on screen; they are based on what I know of the site. The email, brand logo and brand text could not be used for any of them.\n\nWhat I tried:\n1. Opened https://mp.weixin.qq.com/. The page showed only the QR login and a 立即注册 (register) link.\n2. Clicked 立即注册. The account-type page appeared (公众号 / 服务号 / 小程序).\n3. Clicked 公众号. A 选择主体类型 dialog appeared with 政府 / 媒体 / 企业 / 其他组织 / 个人.\n4. Selected 企业. The page then said to choose the type exactly as on the business licence.\n5. Clicked 确定 several times, by text and by coordinates. The dialog did not move on to a signup form. I also reloaded the register URL directly and got the account-type page again.\n\nRecipe, if this is retried by someone with a WeChat account and a Chinese phone: 1. Open https://mp.weixin.qq.com/ and click 立即注册. 2. Choose 公众号, then a subject type, then 确定. 3. Enter {brand.email} and a password. 4. Verify the email and the mainland phone number. 5. Complete the business licence and WeChat admin identity check. 6. Set the display name to {brand.name}. 7. Create an article that links {brand.url} with the anchor {brand.name}.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/wechat-official-accounts-20261118-203623",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

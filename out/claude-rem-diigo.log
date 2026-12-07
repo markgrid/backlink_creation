@@ -1,0 +1,17 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/diigo
+Run folder: /root/offpage-runner/out/signup/roshan/diigo-20261118-125429
+3622eb2f9b9cf18bfaa7735a602f22a11c2a4ee46111b9cf805b7078c2e07d41
+Opened https://www.diigo.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1420
+page-text 178
+page-text 74
+page-shot 225
+page-text 178
+page-shot 225
+page-text 178
+page-text 74
+page-shot 225
+recipe saved → /root/offpage-runner/out/recipes/diigo
+blocked_challenge  user=  url=
+Diigo's sign-up page (https://www.diigo.com/sign-up) stays on a Cloudflare "Just a moment... Performing security verification" interstitial. No checkbox or form ever appeared. Steps tried: 1) Clicked "Sign up" on the home page. 2) Reloaded the sign-up URL 3 times, with waits. 3) Clicked on the page body. The challenge never cleared, so no account, profile or link was created. Public URL: none. Username: none. Link visible: no.

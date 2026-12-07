@@ -1,0 +1,44 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/deno-deploy
+Run folder: /root/offpage-runner/out/signup/roshan/deno-deploy-20261117-203241
+28592a4a4a61fee6d11ae17f38787011037af2eb7a16293ecb967367f1dc8bbe
+Opened https://console.deno.com/login?redirect=%252F
+locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByText(/continue with google|sign in with google|sign up with google|log in with google/i).first()
+    - locator resolved to <button disabled type="submit" value="google" name="provider" aria-label="Sign in with Google" class="flex items-center justify-center text-center rounded-lg whitespace-nowrap transition-all duration-100 ease-in-out cursor-pointer disabled:cursor-not-allowed disabled:opacity-80 disabled:bg-neutral-100 disabled:dark:bg-neutral-500 disabled:text-neutral-400 disabled:dark:text-neutral-700 disabled:border-neutral-300 disabled:dark:border-neutral-700 disabled:shadow-neutral-300 disabled:dark:shadow-neutral…>…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    56 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+model=claude-sonnet-5-5 effort=medium
+page-text 394
+page-shot 146
+page-text 90
+page-text 408
+page-text 104
+page-text 394
+page-text 90
+page-text 90
+page-shot 146
+page-text 90
+page-text 90
+page-text 408
+recipe saved → /root/offpage-runner/out/recipes/deno-deploy
+blocked_challenge  user=  url=
+I could not sign in, so no account, profile or page was created and there is no public URL or username. The link is not visible anywhere. The login page at https://console.deno.com/login has a Cloudflare "Verify you are human" checkbox. "Sign in with Google" stays disabled until it passes. I clicked the checkbox several times by coordinates and reloaded the page. Each time the checkbox stayed unchecked. When I clicked Sign in with Google anyway, the page returned to /login?error=captcha. The page also says Deno Deploy is shutting down in April 2027.
+Steps tried:
+1. Open https://console.deno.com/login (dash.deno.com redirects here).
+2. Click the Cloudflare checkbox at about (551,481).
+3. Click "Sign in with Google". It was disabled or returned error=captcha.
+4. Reload the page and repeat steps 2 and 3 several times with the same result.
+Recipe for another brand: open the login URL, pass the Cloudflare checkbox, click "Sign in with Google", pick {brand.email}, enter the password if asked, then do onboarding with username {brand.username}. I never got past the checkbox.

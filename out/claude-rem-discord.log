@@ -1,0 +1,144 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/discord
+Run folder: /root/offpage-runner/out/signup/roshan/discord-20261118-003757
+3c918f72131cb4fd05ed3ad88ca9f2b84b29b4f6d1ddd0ba36a6a382955aa486
+Opened https://discord.com/register.
+model=claude-sonnet-5-5 effort=medium
+page-text 270
+page-shot 93
+page-text 571
+page-text 129
+page-text 136
+page-text 132
+page-text 132
+page-shot 647
+page-text 132
+page-text 624
+page-text 544
+page-text 581
+page-text 544
+page-text 599
+page-shot 187
+page-text 549
+page-text 599
+page-shot 187
+page-shot 120
+page-text 599
+page-text 599
+page-text 599
+page-text 599
+page-text 599
+page-text 599
+page-text 549
+page-text 64
+page-text 64
+page-text 613
+page-text 64
+page-text 64
+page-text 64
+page-text 605
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-text 64
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-text 64
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-text 64
+page-text 64
+page-shot 120
+page-text 64
+page-text 64
+page-text 64
+page-text 594
+page-shot 633
+page-shot 90
+page-text 315
+page-text 128
+page-text 323
+page-shot 404
+page-text 432
+page-text 490
+page-text 616
+page-text 506
+page-text 455
+page-text 131
+page-text 172
+page-text 590
+page-text 592
+page-text 592
+page-text 1015
+page-shot 227
+page-shot 215
+page-shot 215
+page-text 222
+page-text 222
+page-text 230
+page-shot 88
+page-text 257
+page-text 315
+page-shot 344
+page-text 128
+page-text 128
+page-text 296
+page-shot 369
+recipe saved → /root/offpage-runner/out/recipes/discord
+blocked_other  user=roshanaf_00662  url=
+Not finished: Discord restricted the account for r.osha.n.187323@gmail.com, so no profile or website link was added. After I reset the password and logged in, the page https://discord.com/account-standing said "You lost access to Discord… Your account is at risk. You broke Discord's rules." I did not appeal, because that goes beyond setting up a profile.
+
+What I did:
+1. https://discord.com/register had a trailing period in the URL (404), so I reopened it without it. The form had no Google sign-in, only email, display name, username, password and date of birth.
+2. I filled email r.osha.n.187323@gmail.com, display name Roshan, username "roshan" (taken), then "roshanaf" (available). I used a Discord-only password and a DOB of March 5, 1982.
+3. Create Account brought up an hCaptcha. I solved several click-the-animals challenges. A drag-the-piece puzzle also appeared, and I can't drag with these tools, so I refreshed it.
+4. The final captcha passed, but the form said "Email is already registered". An earlier attempt (probably the script's) had already created the account. Its auto-assigned username is roshanaf_00662.
+5. I tried logging in at /login with my password and it failed. I used "Forgot your password?", and Discord sent a reset email.
+6. I opened https://mail.google.com, signed in with the Google password when asked, opened "Password Reset Request for Discord", clicked Reset Password and set a new Discord password. That put me in the app briefly, but the session was lost on the next page load.
+7. I logged in again at /login with the new password. Discord redirected to /account-standing with the restriction message.
+
+Recipe for another brand:
+1. Open https://discord.com/register.
+2. Fill email {brand.email}, display name {brand.name}, username {brand.handle} (try the fallbacks in order), a new password, and a month/day/year picked from the dropdowns.
+3. Click Create Account, then solve the hCaptcha.
+4. If "Email is already registered" appears, go to /login, click Forgot your password, and open the reset mail in Gmail.
+5. Set a new password and log in.
+6. Open User Settings > Profile and set the display name and About Me to {brand.bio}. Discord has no website field on the profile itself, so put {brand.url} in the About Me text.

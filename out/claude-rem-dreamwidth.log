@@ -1,0 +1,13 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/dreamwidth
+Run folder: /root/offpage-runner/out/signup/roshan/dreamwidth-20261117-214450
+1caef880a41a3ec3e0c1769f55a71dfe44dc6329b61432df83283239fc9658ba
+Opened https://www.dreamwidth.org/create.
+model=claude-sonnet-5-5 effort=medium
+page-shot 118
+page-shot 117
+page-text 942
+page-shot 117
+page-shot 123
+recipe saved → /root/offpage-runner/out/recipes/dreamwidth
+blocked_other  user=  url=
+The Dreamwidth signup page returned a plain "403 Forbidden" every time, so no account, profile or article was made and there is no public URL or username. The homepage https://www.dreamwidth.org/ loads normally. Steps tried: 1) Reloaded https://www.dreamwidth.org/create and got 403. 2) Opened the homepage and clicked "Create Free Account", which went to /create and got 403. 3) Tried /create?code= and got 403. The block looks like it is applied to the /create path (possibly by IP or bot filtering). It is not a phone or paid-plan requirement. The website link is not visible anywhere because nothing was published.

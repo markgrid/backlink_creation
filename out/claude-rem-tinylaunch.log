@@ -1,0 +1,95 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tinylaunch
+Run folder: /root/offpage-runner/out/signup/roshan/tinylaunch-20261118-133836
+207b1696e39ceaf94a605c17584e3f93c324472290726b39be2673b0b72b3214
+Opened https://www.tinylaunch.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/website|web site|url|homepage/i).first()
+    - locator resolved to <a target="_blank" rel="nofollow noopener" href="https://valuethewebsite.com/?ref=tinylaunch" aria-label="Open product page for ValueTheWebsite">…</a>
+    - fill("https://www.roshan.af/")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1175
+page-text 240
+page-text 1713
+page-text 1473
+page-text 1697
+page-text 1455
+page-text 1455
+page-shot 1705
+page-text 1060
+page-text 1183
+page-shot 158
+page-text 217
+page-text 564
+page-text 179
+page-text 175
+page-text 499
+page-text 391
+page-text 921
+page-text 921
+page-text 922
+page-text 185
+page-shot 241
+page-shot 248
+page-text 893
+page-text 114
+page-text 893
+page-shot 170
+page-text 114
+page-shot 284
+page-text 114
+page-text 114
+page-text 114
+page-shot 170
+page-text 114
+page-text 114
+page-text 893
+page-text 114
+page-text 249
+page-text 250
+page-text 375
+page-text 110
+page-shot 134
+page-text 249
+page-text 250
+page-text 375
+page-text 1208
+page-text 249
+page-text 375
+page-text 110
+page-text 537
+page-text 249
+page-text 232
+page-text 190
+page-text 201
+page-text 231
+page-text 232
+page-text 1768
+page-text 1799
+page-shot 179
+page-text 1768
+page-shot 179
+page-text 1799
+page-text 1810
+page-text 1808
+page-text 1759
+page-text 1759
+page-text 1759
+page-text 249
+page-text 250
+page-text 459
+page-shot 140
+recipe saved → /root/offpage-runner/out/recipes/tinylaunch
+blocked_other  user=roshan  url=https://www.tinylaunch.com/dashboard/startups
+Account, maker profile and startup listing were created on the free plan. The listing is not public yet, so I could not confirm the website link on a public page. The dashboard shows "Waiting for approval. If approved, goes live December 21, 2026 at midnight PT". The public page /launch/36484-roshan returns "This launch doesn't exist" until then (startup id 36484). I never saw the public URL, so that path is a guess. The link https://www.roshan.af/ is saved in the listing's Website URL field and the dashboard "Visit" button opens it. I could not check how the link renders on the public page. Username: roshan (maker handle; the handle was submitted but I did not re-open the profile to confirm it saved). Category: no Telecommunications option existed. I tried to pick Community & Networking, but did not re-check that it was selected. The Create Startup click went through. Logo: the upload gave no error, but I did not confirm it attached. No cover image slot existed.
+Recipe:
+1. Open the site, click Sign In, then "Login with Google", choose {brand.email}, enter the Google password, click Continue on the consent page.
+2. Open /dashboard/profile. Fill First Name {brand.name} and Handle {handle, 5-20 chars}, click Save Profile.
+3. Open /dashboard/startups and click New Startup.
+4. Fill Startup Name {brand.name}, Tagline (max 60 chars), Website URL {brand.url}. Type the description into the rich-text editor after clicking it. Upload the logo with browser_upload using the real local path. The path in the task (/app/...) did not exist, so use the working-directory path instead.
+5. Open the Category dropdown, pick the closest option, tick the upvote-policy checkbox, click Create Startup.
+6. On /dashboard/startups click Launch. Pick a Monday that shows "Free available" (the earliest ones were full). Choose Standard, set AI audit to "None — $0", click Schedule Free Launch, then "Continue with free launch" on the upsell.
+7. The listing then shows "Waiting for approval". The public page appears at /launch/{id}-{slug} after it goes live.

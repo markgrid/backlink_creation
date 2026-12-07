@@ -1,0 +1,83 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/zenn
+Run folder: /root/offpage-runner/out/signup/roshan/zenn-20261118-201008
+876ebc58e2c37b5d01fd256e527d294bee50315b251c06617ced24c6dc426d80
+Opened https://zenn.dev/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 262
+page-text 192
+page-text 1706
+page-text 1503
+page-text 1750
+page-text 1503
+page-shot 1693
+page-shot 90
+page-text 187
+page-text 136
+page-text 134
+page-text 71
+page-text 350
+page-shot 123
+page-text 126
+page-text 979
+page-text 211
+page-text 216
+page-text 153
+page-text 148
+page-shot 206
+page-text 78
+page-text 228
+page-text 216
+page-text 266
+page-text 104
+page-text 398
+page-text 132
+page-text 132
+page-text 132
+page-text 132
+page-text 198
+page-text 198
+page-shot 115
+page-text 132
+page-text 132
+page-text 184
+page-text 184
+page-text 273
+page-text 325
+page-text 520
+page-text 141
+page-shot 197
+page-text 520
+page-text 516
+page-text 542
+page-text 605
+page-text 141
+page-text 1239
+page-shot 115
+page-text 157
+page-text 302
+page-text 275
+page-text 90
+page-text 208
+page-text 325
+page-text 520
+page-text 141
+page-text 520
+page-text 516
+page-text 542
+page-text 605
+page-shot 197
+page-shot 197
+page-text 1064
+recipe saved → /root/offpage-runner/out/recipes/zenn
+done  user=roshan  url=https://zenn.dev/roshan/articles/a1ecf0c317a0cc
+Published at https://zenn.dev/roshan/articles/a1ecf0c317a0cc (username roshan; profile https://zenn.dev/roshan). The site link "Roshan" → https://www.roshan.af/ is in the article body. The profile website field is also set to https://www.roshan.af/, plus the X handle RoshanConnects. I did not re-open the saved profile to confirm the avatar. The logo upload only succeeded with the /root/offpage-runner/... path and I didn't see a preview. I did not set a cover image because Zenn has no slot for one. The article page text I got back showed only the last line (the link line) of the body, so I didn't check all five paragraphs on the public page.
+
+Recipe:
+1. Open https://zenn.dev/enter (the /signup URL had a trailing period and gave a 404). Click "Googleでログイン", choose {brand.email}, type the Google password, click Next, then Continue on the consent screen.
+2. On the Welcome form, fill ユーザー名 = {brand.username} and 表示名 = {brand.name}. Tick the terms checkbox, click 次へ進む, then click Zennをはじめる. Nothing was paid for or upsold.
+3. Open https://zenn.dev/settings/profile. Fill 自己紹介 = {brand.short_bio}, X username, and あなたのウェブサイト = {brand.url}. Upload the logo as the avatar and click 更新する.
+4. Open https://zenn.dev/dashboard, click 投稿する, then 記事を作成. The editor opens at /articles/{id}/edit.
+5. Click the Title field first and type {title}. Then click the markdown pane and type the body with one [{brand.name}]({brand.url}) link. If you type the body before the title, it all lands in the title.
+6. Click the sliders icon. Pick category Idea and add one topic (e.g. telecom), pressing Enter.
+7. Toggle 公開する, then click the blue 公開する button, then 公開する in the confirm dialog. The check items in that dialog are only text links, not checkboxes, so don't click them.
+8. The article is public at https://zenn.dev/{username}/articles/{id}. If the editor reloads, use 差分を確認 → 自動保存を復元する to restore the body. The title does not come back and must be retyped.

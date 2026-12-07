@@ -1,0 +1,32 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pratilipi
+Run folder: /root/offpage-runner/out/signup/roshan/pratilipi-20261118-203426
+9fe1e65c0aa156fca8efd90c91bb6031fc1338c97d81c8d3d619b1d566f1d273
+Opened https://www.pratilipi.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1664
+page-text 1736
+page-text 98
+page-text 1097
+page-text 783
+page-shot 154
+page-text 384
+page-text 533
+page-text 451
+page-text 317
+page-text 317
+page-shot 839
+page-text 1070
+page-text 783
+page-text 98
+page-text 98
+page-text 98
+page-shot 218
+page-text 98
+page-text 98
+page-shot 268
+page-text 98
+page-shot 221
+page-text 98
+recipe saved → /root/offpage-runner/out/recipes/pratilipi
+blocked_challenge  user=  url=
+No account or article was created. Pratilipi's main page (pratilipi.com) is a corporate landing page, so I went through Pratilipi Literature > Hindi to hindi.pratilipi.com/login. The login page offers Facebook, Google and an email field. Steps tried: 1) Clicked Google, picked r.osha.n.187323@gmail.com, and typed the Google password on the password screen. The page then returned to hindi.pratilipi.com/login still signed out. A second Google click did nothing visible. 2) The email field would not take text; the click timed out on the page (the typing call said "Element is not an <input>", then the click timed out). Enter did nothing. Every click on the login page timed out after 30s, and a fresh load of hindi.pratilipi.com still showed "साइन इन" (signed out). Pratilipi also appears to be a story/novel site with no blog or article posting that I could reach. Recipe if it works for another brand: 1) Open pratilipi.com, click Pratilipi Literature, pick a language. 2) Click साइन इन, then Google. 3) Choose {brand.email} and enter the password. 4) Go to लिखिए (Write) and publish the article with {brand.url} as the single link.

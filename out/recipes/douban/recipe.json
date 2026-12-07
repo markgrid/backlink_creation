@@ -1,0 +1,31 @@
+{
+  "platform": "douban",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:28:08.100Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Douban cannot be signed up with email or Google. No account or article was created, so there is no public URL, no username, and the website link is not visible.\nWhat I tried:\n1. The register URL left by the script ended in a stray \".\", which gave a 404. I reopened https://accounts.douban.com/passport/register without it.\n2. The page was blank at first. On reload it showed only \"set password\" and \"set nickname\" fields. I filled them and clicked 确定. It returned \"注册流程异常，请重新开始\" (the registration flow is invalid, start again). This form comes after a phone SMS step.\n3. I opened https://accounts.douban.com/passport/login. It offers only SMS-code login/registration with a +86 phone number, or third-party login through WeChat or Weibo. There is no email or Google option.\nThe brief says not to connect other social accounts or use throwaway SMS numbers, so I stopped. Reuse note: for douban, check the signup page first for an email option. If it shows only a phone or SMS code, stop with blocked_phone.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/douban-20261118-202737",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,34 @@
+{
+  "platform": "redbubble",
+  "client": "roshan",
+  "saved_at": "2026-11-19T03:22:11.304Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Redbubble's signup page never loaded because Cloudflare kept showing \"Just a moment... Performing security verification\" with no checkbox. I tried four times: /signup three times, /auth/signup once, with a click on the page and a wait between tries. The first try, with a trailing period in the URL, returned a 404 page instead. No account or profile was created, so there is no public URL, username or website link. Steps tried: 1) goto https://www.redbubble.com/signup; 2) look and wait; 3) goto /auth/signup; 4) reload /signup. Intended recipe once the page loads: 1) Open signup and choose Google sign-in with {brand.email}, or fill the email form. 2) Confirm via Gmail if asked. 3) Pick username {brand.handle}. 4) Set display name {brand.name}. 5) Upload logo and cover. 6) Put {brand.bio} and the {brand.url} link (text \"roshan.af\") in the profile. 7) Open the public profile and check the link.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/redbubble-20261119-032132",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

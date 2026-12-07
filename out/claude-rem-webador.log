@@ -1,0 +1,92 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/webador
+Run folder: /root/offpage-runner/out/signup/roshan/webador-20261117-202230
+456265c850d657b9e5dbe5407e575793e6604ee2a2f94ebec6b33bbbdc497ee8
+Opened https://www.webador.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1727
+page-text 198
+page-text 1727
+page-text 129
+page-text 211
+page-text 1806
+page-shot 185
+page-text 1786
+page-text 222
+page-text 1823
+page-text 222
+page-text 217
+page-shot 1890
+page-text 1393
+page-text 1747
+page-text 231
+page-text 1826
+page-text 1786
+page-text 222
+page-text 1823
+page-text 222
+page-text 217
+page-text 1908
+page-text 865
+page-shot 678
+page-shot 811
+page-shot 170
+page-shot 566
+page-shot 566
+page-shot 566
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 238
+page-shot 170
+page-shot 238
+page-shot 170
+page-shot 238
+page-shot 170
+page-shot 170
+page-shot 291
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 170
+page-shot 566
+page-shot 566
+page-shot 170
+page-shot 237
+page-shot 566
+page-shot 171
+page-shot 929
+page-shot 1534
+page-text 297
+page-text 865
+page-text 884
+recipe saved → /root/offpage-runner/out/recipes/webador
+blocked_paid  user=r.osha.n.187323@gmail.com  url=
+The Roshan site is built and the website link is in the editor, but it is not public. Webador would not publish it without registering a paid domain, and I did not buy one.
+
+What the page showed: clicking "Publish website" opened "Register a domain name to publish your website". The only options were registering a domain (roshan.com, .net, .org, .eu and .online were already taken) or linking a domain through a Pro or Business plan. I saw no free webador.com subdomain option. The site is visible only in the logged-in editor and preview.
+
+Account: a Webador account for r.osha.n.187323@gmail.com already existed, so I logged in. The site is "Roshan" (site id 8850969), which the AI builder had already created with the Roshan logo and a multi-page layout. No username or handle was asked for. Public URL: none. Website link visible publicly: no. In the editor, the home page hero text now reads "Roshan Afghanistan", linked to https://www.roshan.af/. I never uploaded the cover banner file.
+
+Recipe (reusable for another brand):
+1. On https://www.webador.com/, type {brand.bio} into "Describe your business" and click "Build my website".
+2. In the signup modal, pick the "Website" type, then Continue.
+3. Enter {brand.name} as the website title, then Continue.
+4. On the email and password step, enter {brand.email} and the password. "Sign up with Google" failed with Google error 400 redirect_uri_mismatch, so the email form is the only route. If it says the account already exists, open https://www.webador.com/login. It went straight to /v2/dashboard because the browser was already signed in.
+5. On the dashboard, click Edit to open the editor, then Close checklist and OK.
+6. Click the hero paragraph, press Ctrl+A and Delete, then type the text. browser_type does not work in the editor, so use browser_press one key at a time.
+7. Ctrl+A to select the text, click the link icon in the toolbar, open the "Webpage" tab, enter {brand.url}, and click Save.
+8. Click "Publish website". It asks for a domain registration, which is paid, so the run stops here with blocked_paid.

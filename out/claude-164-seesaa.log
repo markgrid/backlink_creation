@@ -1,0 +1,14 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/seesaa
+Run folder: /root/offpage-runner/out/signup/roshan/seesaa-20261118-195131
+d2687c72e527553ff97fe91eef7d163c8293f893df98a7ee19a9be271308fd33
+Opened https://blog.seesaa.jp/pages/signup/
+model=claude-sonnet-5-5 effort=medium
+page-text 245
+page-text 1297
+page-text 1220
+page-text 288
+page-text 159
+page-text 101
+recipe saved → /root/offpage-runner/out/recipes/seesaa
+blocked_other  user=  url=
+Signup is unreachable. 1) https://blog.seesaa.jp/pages/signup/ returned 404. 2) I opened blog.seesaa.jp, clicked "ブログをはじめよう", then "新規登録してブログをはじめる". That led to https://ssl.seesaa.jp/pages/welcome/regist/input, which returned "403 Forbidden" (サーバのアクセス権限がありません). I retried that URL with and without the next_path parameter, and both gave the same 403. No account, profile or article was created, so there is no public URL and no username, and the website link is not visible.

@@ -1,0 +1,22 @@
+buttondown: PROBLEM rel=dofollow noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/buttondown-20261126-075305.png
+cloudflare-pages: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/cloudflare-pages-20261126-075311.png
+dev-to: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/dev-to-20261126-075316.png
+firebase-hosting: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/firebase-hosting-20261126-075322.png
+giphy: PROBLEM rel=dofollow noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'www.roshan.af' -> out/evidence/roshan/giphy-20261126-075327.png
+gitbook: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/gitbook-20261126-075335.png
+hackmd: PROBLEM rel=nofollow ugc noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/hackmd-20261126-075345.png
+issuu: OK rel=nofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'https://www.roshan.af/\n(opens in a new tab)' -> out/evidence/roshan/issuu-20261126-075352.png
+linktree: PROBLEM rel=dofollow noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/linktree-20261126-075359.png
+mastodon: OK rel=dofollow noindex=False http=200 3 link(s) to www.roshan.af, anchor text 'https://www.\nroshan.af/' -> out/evidence/roshan/mastodon-20261126-075408.png
+mataroa: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/mataroa-20261126-075415.png
+miro-public-boards: PROBLEM rel=- noindex=True http=200 0 link(s) to www.roshan.af -> out/evidence/roshan/miro-public-boards-20261126-075419.png
+mix: PROBLEM rel=- noindex=False http=200 0 link(s) to www.roshan.af -> out/evidence/roshan/mix-20261126-075434.png
+netlify: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/netlify-20261126-075445.png
+raindrop-io: PROBLEM rel=- noindex=False http=404 0 link(s) to www.roshan.af -> out/evidence/roshan/raindrop-io-20261126-075450.png
+slides-com: OK rel=nofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'roshan.af' -> out/evidence/roshan/slides-com-20261126-075456.png
+sourcehut-pages: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'roshan.af' -> out/evidence/roshan/sourcehut-pages-20261126-075502.png
+surge-sh: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/surge-sh-20261126-075507.png
+telegra-ph: OK rel=dofollow noindex=False http=200 3 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/telegra-ph-20261126-075516.png
+tumblr: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/tumblr-20261126-075522.png
+vercel: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/vercel-20261126-075538.png
+VERIFY_DONE

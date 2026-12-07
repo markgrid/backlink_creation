@@ -1,0 +1,24 @@
+{
+  "platform": "apple-support-communities",
+  "client": "roshan",
+  "saved_at": "2026-11-18T19:41:27.402Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "The Apple Support Community is closing permanently on November 20, 2026. A banner on the page says that, as of today (2026-11-18), the site accepts no new posts and is read-only. The page has no Sign in control, and the \"Sign in\" click timed out. The site also uses only an Apple Account, with no Google sign-in. I could not create an account, a profile or a website link, so there is no public URL or username and the link is not visible. Steps tried: 1) Opened https://discussions.apple.com/welcome. 2) Looked for a sign-in or sign-up entry and clicked \"Sign in\", which failed. Recipe for another brand: open the signup URL, look for sign-in or sign-up, and if the site is read-only or closed, stop and report it.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/apple-support-communities-20261118-194039",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

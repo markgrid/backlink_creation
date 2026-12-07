@@ -1,0 +1,985 @@
+# Never-touched 164 — URLs from catalog/known-164-urls.yaml
+neocities:
+  home: https://neocities.org/
+  signup: https://neocities.org/sign_up
+  capability: can_build_page
+  backlink_type: Static site hosting
+  label: Neocities
+hatena-blog:
+  home: https://blog.hatena.ne.jp/
+  signup: https://www.hatena.ne.jp/register
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Hatena Blog
+note-com:
+  home: https://note.com/
+  signup: https://note.com/signup
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: note.com
+seesaa:
+  home: https://blog.seesaa.jp/
+  signup: https://blog.seesaa.jp/pages/signup/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Seesaa
+livedoor-blog:
+  home: https://blog.livedoor.com/
+  signup: https://member.livedoor.com/register/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Livedoor Blog
+fc2:
+  home: https://blog.fc2.com/
+  signup: https://id.fc2.com/signup.php
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: FC2
+ameba-blog:
+  home: https://ameblo.jp/
+  signup: https://www.ameba.jp/register
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Ameba Blog
+tistory:
+  home: https://www.tistory.com/
+  signup: https://www.tistory.com/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Tistory
+naver-blog:
+  home: https://blog.naver.com/
+  signup: https://nid.naver.com/user2/V2Join
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Naver Blog
+qiita:
+  home: https://qiita.com/
+  signup: https://qiita.com/signup
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Qiita
+zenn:
+  home: https://zenn.dev/
+  signup: https://zenn.dev/signup
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Zenn
+velog:
+  home: https://velog.io/
+  signup: https://velog.io/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Velog
+habr:
+  home: https://habr.com/
+  signup: https://account.habr.com/register/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Habr
+juejin:
+  home: https://juejin.cn/
+  signup: https://juejin.cn/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Juejin
+csdn:
+  home: https://www.csdn.net/
+  signup: https://passport.csdn.net/account/register
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: CSDN
+jianshu:
+  home: https://www.jianshu.com/
+  signup: https://www.jianshu.com/sign_up
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Jianshu
+zhihu:
+  home: https://www.zhihu.com/
+  signup: https://www.zhihu.com/signup
+  capability: can_post_article
+  backlink_type: Article submission
+  label: Zhihu
+douban:
+  home: https://www.douban.com/
+  signup: https://accounts.douban.com/passport/register
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Douban
+baidu-tieba:
+  home: https://tieba.baidu.com/
+  signup: https://passport.baidu.com/v2/?reg
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Baidu Tieba
+pikabu:
+  home: https://pikabu.ru/
+  signup: https://pikabu.ru/register
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Pikabu
+dzen:
+  home: https://dzen.ru/
+  signup: https://dzen.ru/
+  capability: can_post_article
+  backlink_type: Article submission
+  label: Dzen
+liveinternet:
+  home: https://www.liveinternet.ru/
+  signup: https://www.liveinternet.ru/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: LiveInternet
+taringa:
+  home: https://www.taringa.net/
+  signup: https://www.taringa.net/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Taringa
+wykop:
+  home: https://wykop.pl/
+  signup: https://wykop.pl/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Wykop
+dailyhunt:
+  home: https://m.dailyhunt.in/
+  signup: https://m.dailyhunt.in/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Dailyhunt
+pratilipi:
+  home: https://www.pratilipi.com/
+  signup: https://www.pratilipi.com/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Pratilipi
+yourstory:
+  home: https://yourstory.com/
+  signup: https://yourstory.com/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: YourStory
+weibo:
+  home: https://weibo.com/
+  signup: https://weibo.com/signup
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: Weibo
+wechat-official-accounts:
+  home: https://mp.weixin.qq.com/
+  signup: https://mp.weixin.qq.com/
+  capability: can_post_article
+  backlink_type: Blog submission
+  label: WeChat Official Accounts
+xiaohongshu:
+  home: https://www.xiaohongshu.com/
+  signup: https://www.xiaohongshu.com/
+  capability: can_post_article
+  backlink_type: Image submission
+  label: Xiaohongshu
+bilibili:
+  home: https://www.bilibili.com/
+  signup: https://passport.bilibili.com/register
+  capability: can_post_article
+  backlink_type: Video submission
+  label: Bilibili
+linkedin:
+  home: https://www.linkedin.com/
+  signup: https://www.linkedin.com/signup
+  capability: profile_link_only
+  backlink_type: Profile creation
+  label: LinkedIn
+instagram:
+  home: https://www.instagram.com/
+  signup: https://www.instagram.com/accounts/emailsignup/
+  capability: media_upload
+  backlink_type: Image submission
+  label: Instagram
+github:
+  home: https://github.com/
+  signup: https://github.com/signup
+  capability: profile_link_only
+  backlink_type: Code repository
+  label: GitHub
+gitlab:
+  home: https://gitlab.com/
+  signup: https://gitlab.com/users/sign_up
+  capability: profile_link_only
+  backlink_type: Code repository
+  label: GitLab
+bitbucket:
+  home: https://bitbucket.org/
+  signup: https://bitbucket.org/account/signup/
+  capability: profile_link_only
+  backlink_type: Code repository
+  label: Bitbucket
+npm:
+  home: https://www.npmjs.com/
+  signup: https://www.npmjs.com/signup
+  capability: listing_form
+  backlink_type: Package listing
+  label: npm
+pypi:
+  home: https://pypi.org/
+  signup: https://pypi.org/account/register/
+  capability: listing_form
+  backlink_type: Package listing
+  label: PyPI
+docker-hub:
+  home: https://hub.docker.com/
+  signup: https://hub.docker.com/signup
+  capability: listing_form
+  backlink_type: Package listing
+  label: Docker Hub
+codepen:
+  home: https://codepen.io/
+  signup: https://codepen.io/accounts/signup/user/free
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: CodePen
+stackblitz:
+  home: https://stackblitz.com/
+  signup: https://stackblitz.com/
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: StackBlitz
+jsfiddle:
+  home: https://jsfiddle.net/
+  signup: https://jsfiddle.net/user/login/
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: JSFiddle
+github-gist:
+  home: https://gist.github.com/
+  signup: https://gist.github.com/
+  capability: profile_link_only
+  backlink_type: Code snippet
+  label: GitHub Gist
+observable:
+  home: https://observablehq.com/
+  signup: https://observablehq.com/
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: Observable
+kaggle:
+  home: https://www.kaggle.com/
+  signup: https://www.kaggle.com/account/login
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: Kaggle
+hugging-face:
+  home: https://huggingface.co/
+  signup: https://huggingface.co/join
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: Hugging Face
+itch-io:
+  home: https://itch.io/
+  signup: https://itch.io/register
+  capability: listing_form
+  backlink_type: Game / asset listing
+  label: itch.io
+open-hub:
+  home: https://www.openhub.net/
+  signup: https://www.openhub.net/accounts/new
+  capability: listing_form
+  backlink_type: Project listing
+  label: Open Hub
+packagist:
+  home: https://packagist.org/
+  signup: https://packagist.org/register/
+  capability: listing_form
+  backlink_type: Package listing
+  label: Packagist
+rubygems:
+  home: https://rubygems.org/
+  signup: https://rubygems.org/sign_up
+  capability: listing_form
+  backlink_type: Package listing
+  label: RubyGems
+crates-io:
+  home: https://crates.io/
+  signup: https://crates.io/
+  capability: listing_form
+  backlink_type: Package listing
+  label: crates.io
+wordpress-org-plugin-directory:
+  home: https://wordpress.org/plugins/
+  signup: https://login.wordpress.org/?action=register
+  capability: listing_form
+  backlink_type: Package listing
+  label: WordPress.org plugin directory
+deviantart:
+  home: https://www.deviantart.com/
+  signup: https://www.deviantart.com/join
+  capability: media_upload
+  backlink_type: Image submission
+  label: DeviantArt
+artstation:
+  home: https://www.artstation.com/
+  signup: https://www.artstation.com/users/sign_up
+  capability: media_upload
+  backlink_type: Image submission
+  label: ArtStation
+pixiv:
+  home: https://www.pixiv.net/
+  signup: https://accounts.pixiv.net/signup
+  capability: media_upload
+  backlink_type: Image submission
+  label: Pixiv
+newgrounds:
+  home: https://www.newgrounds.com/
+  signup: https://www.newgrounds.com/account/join
+  capability: media_upload
+  backlink_type: Image submission
+  label: Newgrounds
+sketchfab:
+  home: https://sketchfab.com/
+  signup: https://sketchfab.com/signup
+  capability: profile_link_only
+  backlink_type: 3D model submission
+  label: Sketchfab
+getapp:
+  home: https://www.getapp.com/
+  signup: https://www.getapp.com/
+  capability: can_build_page
+  backlink_type: Review site profile
+  label: GetApp
+software-advice:
+  home: https://www.softwareadvice.com/
+  signup: https://www.softwareadvice.com/
+  capability: can_build_page
+  backlink_type: Review site profile
+  label: Software Advice
+trustradius:
+  home: https://www.trustradius.com/
+  signup: https://www.trustradius.com/
+  capability: can_build_page
+  backlink_type: Review site profile
+  label: TrustRadius
+saasworthy:
+  home: https://www.saasworthy.com/
+  signup: https://www.saasworthy.com/
+  capability: listing_form
+  backlink_type: Software listing
+  label: SaaSworthy
+financesonline:
+  home: https://financesonline.com/
+  signup: https://financesonline.com/
+  capability: listing_form
+  backlink_type: Software listing
+  label: FinancesOnline
+softpedia:
+  home: https://www.softpedia.com/
+  signup: https://www.softpedia.com/
+  capability: listing_form
+  backlink_type: Software listing
+  label: Softpedia
+softwaresuggest:
+  home: https://www.softwaresuggest.com/
+  signup: https://www.softwaresuggest.com/
+  capability: listing_form
+  backlink_type: Software listing
+  label: SoftwareSuggest
+techjockey:
+  home: https://www.techjockey.com/
+  signup: https://www.techjockey.com/
+  capability: listing_form
+  backlink_type: Software listing
+  label: Techjockey
+firefox-add-ons:
+  home: https://addons.mozilla.org/
+  signup: https://addons.mozilla.org/firefox/users/register
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: Firefox Add-ons
+microsoft-edge-add-ons:
+  home: https://microsoftedge.microsoft.com/addons/
+  signup: https://partner.microsoft.com/
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: Microsoft Edge Add-ons
+microsoft-store:
+  home: https://apps.microsoft.com/
+  signup: https://partner.microsoft.com/dashboard
+  capability: listing_form
+  backlink_type: App listing
+  label: Microsoft Store
+atlassian-marketplace:
+  home: https://marketplace.atlassian.com/
+  signup: https://id.atlassian.com/signup
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: Atlassian Marketplace
+slack-app-directory:
+  home: https://slack.com/apps
+  signup: https://api.slack.com/apps
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: Slack App Directory
+hubspot-app-marketplace:
+  home: https://ecosystem.hubspot.com/marketplace
+  signup: https://app.hubspot.com/signup-hubspot
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: HubSpot App Marketplace
+zapier-integrations:
+  home: https://zapier.com/apps
+  signup: https://zapier.com/sign-up
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: Zapier Integrations
+vs-code-marketplace:
+  home: https://marketplace.visualstudio.com/
+  signup: https://marketplace.visualstudio.com/manage
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: VS Code Marketplace
+jetbrains-marketplace:
+  home: https://plugins.jetbrains.com/
+  signup: https://plugins.jetbrains.com/
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: JetBrains Marketplace
+joomla-extensions-directory:
+  home: https://extensions.joomla.org/
+  signup: https://extensions.joomla.org/
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: Joomla Extensions Directory
+drupal-org:
+  home: https://www.drupal.org/
+  signup: https://www.drupal.org/user/register
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: Drupal.org
+prestashop-addons:
+  home: https://addons.prestashop.com/
+  signup: https://addons.prestashop.com/
+  capability: listing_form
+  backlink_type: Extension / plugin listing
+  label: PrestaShop Addons
+unity-asset-store:
+  home: https://assetstore.unity.com/
+  signup: https://id.unity.com/
+  capability: listing_form
+  backlink_type: Game / asset listing
+  label: Unity Asset Store
+unreal-engine-marketplace:
+  home: https://www.unrealengine.com/marketplace
+  signup: https://www.unrealengine.com/id/register
+  capability: listing_form
+  backlink_type: Game / asset listing
+  label: Unreal Engine Marketplace
+game-jolt:
+  home: https://gamejolt.com/
+  signup: https://gamejolt.com/join
+  capability: listing_form
+  backlink_type: Game / asset listing
+  label: Game Jolt
+avvo:
+  home: https://www.avvo.com/
+  signup: https://www.avvo.com/
+  capability: listing_form
+  backlink_type: Professional directory
+  label: Avvo
+justia:
+  home: https://www.justia.com/
+  signup: https://lawyers.justia.com/
+  capability: listing_form
+  backlink_type: Professional directory
+  label: Justia
+healthgrades:
+  home: https://www.healthgrades.com/
+  signup: https://www.healthgrades.com/
+  capability: listing_form
+  backlink_type: Professional directory
+  label: Healthgrades
+vitals:
+  home: https://www.vitals.com/
+  signup: https://www.vitals.com/
+  capability: listing_form
+  backlink_type: Professional directory
+  label: Vitals
+ratemds:
+  home: https://www.ratemds.com/
+  signup: https://www.ratemds.com/
+  capability: listing_form
+  backlink_type: Professional directory
+  label: RateMDs
+realtor-com:
+  home: https://www.realtor.com/
+  signup: https://www.realtor.com/
+  capability: listing_form
+  backlink_type: Agent / dealer profile
+  label: Realtor.com
+zillow:
+  home: https://www.zillow.com/
+  signup: https://www.zillow.com/
+  capability: listing_form
+  backlink_type: Agent / dealer profile
+  label: Zillow
+trulia:
+  home: https://www.trulia.com/
+  signup: https://www.trulia.com/
+  capability: listing_form
+  backlink_type: Agent / dealer profile
+  label: Trulia
+urban-company:
+  home: https://www.urbancompany.com/
+  signup: https://www.urbancompany.com/
+  capability: listing_form
+  backlink_type: Professional directory
+  label: Urban Company
+yellow-pages-india:
+  home: https://www.yellowpages.co.in/
+  signup: https://www.yellowpages.co.in/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: Yellow Pages India
+quikr:
+  home: https://www.quikr.com/
+  signup: https://www.quikr.com/
+  capability: listing_form
+  backlink_type: Classified ad
+  label: Quikr
+olx:
+  home: https://www.olx.in/
+  signup: https://www.olx.in/
+  capability: listing_form
+  backlink_type: Classified ad
+  label: OLX
+99acres:
+  home: https://www.99acres.com/
+  signup: https://www.99acres.com/
+  capability: listing_form
+  backlink_type: Classified ad
+  label: 99acres
+magicbricks:
+  home: https://www.magicbricks.com/
+  signup: https://www.magicbricks.com/
+  capability: listing_form
+  backlink_type: Classified ad
+  label: MagicBricks
+housing-com:
+  home: https://housing.com/
+  signup: https://housing.com/
+  capability: listing_form
+  backlink_type: Classified ad
+  label: Housing.com
+tradekey:
+  home: https://www.tradekey.com/
+  signup: https://www.tradekey.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: TradeKey
+go4worldbusiness:
+  home: https://www.go4worldbusiness.com/
+  signup: https://www.go4worldbusiness.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: Go4WorldBusiness
+made-in-china:
+  home: https://www.made-in-china.com/
+  signup: https://login.made-in-china.com/join/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: Made-in-China
+ec21:
+  home: https://www.ec21.com/
+  signup: https://www.ec21.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: EC21
+exporthub:
+  home: https://www.exporthub.com/
+  signup: https://www.exporthub.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: ExportHub
+tradewheel:
+  home: https://www.tradewheel.com/
+  signup: https://www.tradewheel.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: Tradewheel
+dhgate:
+  home: https://www.dhgate.com/
+  signup: https://www.dhgate.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: DHgate
+globalspec:
+  home: https://www.globalspec.com/
+  signup: https://www.globalspec.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: GlobalSpec
+mfg-com:
+  home: https://www.mfg.com/
+  signup: https://www.mfg.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: MFG.com
+industrystock:
+  home: https://www.industrystock.com/
+  signup: https://www.industrystock.com/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: Industrystock
+wlw-wer-liefert-was:
+  home: https://www.wlw.de/
+  signup: https://www.wlw.de/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: wlw (Wer liefert was)
+ecplaza:
+  home: https://www.ecplaza.net/
+  signup: https://www.ecplaza.net/
+  capability: listing_form
+  backlink_type: B2B directory
+  label: ECPlaza
+fiverr:
+  home: https://www.fiverr.com/
+  signup: https://www.fiverr.com/join
+  capability: profile_link_only
+  backlink_type: Marketplace profile
+  label: Fiverr
+upwork:
+  home: https://www.upwork.com/
+  signup: https://www.upwork.com/nx/signup/
+  capability: profile_link_only
+  backlink_type: Marketplace profile
+  label: Upwork
+freelancer-com:
+  home: https://www.freelancer.com/
+  signup: https://www.freelancer.com/signup
+  capability: profile_link_only
+  backlink_type: Marketplace profile
+  label: Freelancer.com
+peopleperhour:
+  home: https://www.peopleperhour.com/
+  signup: https://www.peopleperhour.com/signup
+  capability: profile_link_only
+  backlink_type: Marketplace profile
+  label: PeoplePerHour
+99designs:
+  home: https://99designs.com/
+  signup: https://99designs.com/signup
+  capability: profile_link_only
+  backlink_type: Marketplace profile
+  label: 99designs
+guru:
+  home: https://www.guru.com/
+  signup: https://www.guru.com/register/
+  capability: profile_link_only
+  backlink_type: Marketplace profile
+  label: Guru
+toptal:
+  home: https://www.toptal.com/
+  signup: https://www.toptal.com/developers/apply
+  capability: profile_link_only
+  backlink_type: Marketplace profile
+  label: Toptal
+redbubble:
+  home: https://www.redbubble.com/
+  signup: https://www.redbubble.com/signup
+  capability: profile_link_only
+  backlink_type: Marketplace shop profile
+  label: Redbubble
+society6:
+  home: https://society6.com/
+  signup: https://society6.com/
+  capability: profile_link_only
+  backlink_type: Marketplace shop profile
+  label: Society6
+zazzle:
+  home: https://www.zazzle.com/
+  signup: https://www.zazzle.com/
+  capability: profile_link_only
+  backlink_type: Marketplace shop profile
+  label: Zazzle
+threadless:
+  home: https://www.threadless.com/
+  signup: https://www.threadless.com/
+  capability: profile_link_only
+  backlink_type: Marketplace shop profile
+  label: Threadless
+creative-market:
+  home: https://creativemarket.com/
+  signup: https://creativemarket.com/sign-up
+  capability: profile_link_only
+  backlink_type: Marketplace shop profile
+  label: Creative Market
+envato-market:
+  home: https://themeforest.net/
+  signup: https://account.envato.com/sign_up
+  capability: profile_link_only
+  backlink_type: Marketplace shop profile
+  label: Envato Market
+themeforest:
+  home: https://themeforest.net/
+  signup: https://account.envato.com/sign_up
+  capability: profile_link_only
+  backlink_type: Marketplace shop profile
+  label: ThemeForest
+amazon-author-central:
+  home: https://author.amazon.com/
+  signup: https://author.amazon.com/
+  capability: profile_link_only
+  backlink_type: Author profile
+  label: Amazon Author Central
+smashwords:
+  home: https://www.smashwords.com/
+  signup: https://www.smashwords.com/register
+  capability: profile_link_only
+  backlink_type: Author profile
+  label: Smashwords
+draft2digital:
+  home: https://www.draft2digital.com/
+  signup: https://www.draft2digital.com/
+  capability: profile_link_only
+  backlink_type: Author profile
+  label: Draft2Digital
+royal-road:
+  home: https://www.royalroad.com/
+  signup: https://www.royalroad.com/account/register
+  capability: profile_link_only
+  backlink_type: Author profile
+  label: Royal Road
+archive-of-our-own:
+  home: https://archiveofourown.org/
+  signup: https://archiveofourown.org/users/login
+  capability: profile_link_only
+  backlink_type: Author profile
+  label: Archive of Our Own
+fanfiction-net:
+  home: https://www.fanfiction.net/
+  signup: https://www.fanfiction.net/
+  capability: profile_link_only
+  backlink_type: Author profile
+  label: FanFiction.net
+inkitt:
+  home: https://www.inkitt.com/
+  signup: https://www.inkitt.com/
+  capability: profile_link_only
+  backlink_type: Author profile
+  label: Inkitt
+scribophile:
+  home: https://www.scribophile.com/
+  signup: https://www.scribophile.com/
+  capability: profile_link_only
+  backlink_type: Author profile
+  label: Scribophile
+udemy:
+  home: https://www.udemy.com/
+  signup: https://www.udemy.com/join/signup/
+  capability: profile_link_only
+  backlink_type: Course / instructor profile
+  label: Udemy
+coursera:
+  home: https://www.coursera.org/
+  signup: https://www.coursera.org/
+  capability: profile_link_only
+  backlink_type: Course / instructor profile
+  label: Coursera
+skillshare:
+  home: https://www.skillshare.com/
+  signup: https://www.skillshare.com/
+  capability: profile_link_only
+  backlink_type: Course / instructor profile
+  label: Skillshare
+teachable:
+  home: https://teachable.com/
+  signup: https://sso.teachable.com/secure/teachable_accounts/sign_up
+  capability: profile_link_only
+  backlink_type: Course / instructor profile
+  label: Teachable
+thinkific:
+  home: https://www.thinkific.com/
+  signup: https://www.thinkific.com/
+  capability: profile_link_only
+  backlink_type: Course / instructor profile
+  label: Thinkific
+podia:
+  home: https://www.podia.com/
+  signup: https://www.podia.com/
+  capability: profile_link_only
+  backlink_type: Course / instructor profile
+  label: Podia
+payhip:
+  home: https://payhip.com/
+  signup: https://payhip.com/register
+  capability: profile_link_only
+  backlink_type: Creator profile
+  label: Payhip
+buy-me-a-coffee:
+  home: https://www.buymeacoffee.com/
+  signup: https://www.buymeacoffee.com/signup
+  capability: profile_link_only
+  backlink_type: Creator profile
+  label: Buy Me a Coffee
+open-collective:
+  home: https://opencollective.com/
+  signup: https://opencollective.com/create-account
+  capability: can_build_page
+  backlink_type: Crowdfunding / campaign page
+  label: Open Collective
+liberapay:
+  home: https://liberapay.com/
+  signup: https://liberapay.com/sign-up
+  capability: can_build_page
+  backlink_type: Crowdfunding / campaign page
+  label: Liberapay
+zenodo:
+  home: https://zenodo.org/
+  signup: https://zenodo.org/signup/
+  capability: profile_link_only
+  backlink_type: Research upload
+  label: Zenodo
+figshare:
+  home: https://figshare.com/
+  signup: https://figshare.com/account/register
+  capability: profile_link_only
+  backlink_type: Research upload
+  label: Figshare
+ssrn:
+  home: https://www.ssrn.com/
+  signup: https://www.ssrn.com/
+  capability: profile_link_only
+  backlink_type: Research upload
+  label: SSRN
+osf:
+  home: https://osf.io/
+  signup: https://osf.io/register
+  capability: profile_link_only
+  backlink_type: Research upload
+  label: OSF
+mendeley:
+  home: https://www.mendeley.com/
+  signup: https://www.mendeley.com/
+  capability: profile_link_only
+  backlink_type: Research profile
+  label: Mendeley
+orcid:
+  home: https://orcid.org/
+  signup: https://orcid.org/register
+  capability: profile_link_only
+  backlink_type: Research profile
+  label: ORCID
+semantic-scholar:
+  home: https://www.semanticscholar.org/
+  signup: https://www.semanticscholar.org/
+  capability: profile_link_only
+  backlink_type: Research profile
+  label: Semantic Scholar
+google-scholar:
+  home: https://scholar.google.com/
+  signup: https://scholar.google.com/
+  capability: profile_link_only
+  backlink_type: Research profile
+  label: Google Scholar
+preprints-org:
+  home: https://www.preprints.org/
+  signup: https://www.preprints.org/
+  capability: profile_link_only
+  backlink_type: Research upload
+  label: Preprints.org
+cran:
+  home: https://cran.r-project.org/
+  signup: https://cran.r-project.org/
+  capability: listing_form
+  backlink_type: Package listing
+  label: CRAN
+hackster-io:
+  home: https://www.hackster.io/
+  signup: https://www.hackster.io/users/sign_up
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: Hackster.io
+instructables:
+  home: https://www.instructables.com/
+  signup: https://www.instructables.com/
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: Instructables
+thingiverse:
+  home: https://www.thingiverse.com/
+  signup: https://accounts.thingiverse.com/register
+  capability: profile_link_only
+  backlink_type: 3D model submission
+  label: Thingiverse
+printables:
+  home: https://www.printables.com/
+  signup: https://www.printables.com/
+  capability: profile_link_only
+  backlink_type: 3D model submission
+  label: Printables
+hackaday-io:
+  home: https://hackaday.io/
+  signup: https://hackaday.io/
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: Hackaday.io
+arduino-project-hub:
+  home: https://projecthub.arduino.cc/
+  signup: https://id.arduino.cc/
+  capability: profile_link_only
+  backlink_type: Project submission
+  label: Arduino Project Hub
+codesandbox:
+  home: https://codesandbox.io/
+  signup: https://codesandbox.io/signin
+  capability: profile_link_only
+  backlink_type: Code repository
+  label: CodeSandbox
+codeberg:
+  home: https://codeberg.org/
+  signup: https://codeberg.org/user/sign_up
+  capability: profile_link_only
+  backlink_type: Code repository
+  label: Codeberg
+sourcehut:
+  home: https://sourcehut.org/
+  signup: https://meta.sr.ht/register
+  capability: profile_link_only
+  backlink_type: Code repository
+  label: SourceHut
+gitee:
+  home: https://gitee.com/
+  signup: https://gitee.com/signup
+  capability: profile_link_only
+  backlink_type: Code repository
+  label: Gitee
+launchpad:
+  home: https://launchpad.net/
+  signup: https://login.launchpad.net/+new_account
+  capability: profile_link_only
+  backlink_type: Code repository
+  label: Launchpad
+nuget:
+  home: https://www.nuget.org/
+  signup: https://www.nuget.org/users/account/LogOn
+  capability: listing_form
+  backlink_type: Package listing
+  label: NuGet
+maven-central:
+  home: https://central.sonatype.com/
+  signup: https://central.sonatype.com/
+  capability: listing_form
+  backlink_type: Package listing
+  label: Maven Central
+hex-pm:
+  home: https://hex.pm/
+  signup: https://hex.pm/
+  capability: listing_form
+  backlink_type: Package listing
+  label: Hex.pm
+snapcraft:
+  home: https://snapcraft.io/
+  signup: https://snapcraft.io/
+  capability: listing_form
+  backlink_type: Package listing
+  label: Snapcraft

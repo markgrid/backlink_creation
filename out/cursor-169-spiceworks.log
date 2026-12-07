@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/spiceworks
+Run folder: /root/offpage-runner/out/signup/roshan/spiceworks-20261116-205856
+91d0029f8eb5ac37917aba55d685d98685c224e478d050f11d3e322f8399f37d
+agent=agent-c4730b96-1fe9-4ef1-8964-e45f8890fb41 run=run-e6b268a7-39e6-4900-b4b9-f1e197ef2156
+(node:2617822) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not create or access a Spiceworks account for r.osha.n.187323@gmail.com, so brand profile setup was not possible. Google sign-in on accounts.spiceworks.com authenticates but returns: "There is no account associated with that Google account. Please create a new account or contact us." The join page (accounts.spiceworks.com/join) has no Google button—only email/password. Multiple signup attempts with r.osha.n.187323@gmail.com, a compliant password (Roshan@Spice2026), and the 18+ Terms checkbox checked did not advance the page or send mail. Login with the same credentials shows "Email or password is incorrect." Forgot-password for that email did not confirm an existing account. The signup form uses Google reCAPTCHA (badge visible on join); submissions appear blocked by that human-verification step. Next step for a human: complete join in a normal browser (solve reCAPTCHA if prompted) or contact Spiceworks support, then set community profile, upload logo, and add website link https://www.roshan.af/ with anchor text roshan.af.

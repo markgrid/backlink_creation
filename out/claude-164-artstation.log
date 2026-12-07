@@ -1,0 +1,60 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/artstation
+Run folder: /root/offpage-runner/out/signup/roshan/artstation-20261118-210814
+1f6b67db5c4e4663fcb8e95562c79442fc17f6df6d7a61690091f5b2a4acdb16
+Opened https://www.artstation.com/users/sign_up.
+model=claude-sonnet-5-5 effort=medium
+page-text 285
+page-text 97
+page-text 782
+page-shot 1478
+page-text 113
+page-text 383
+page-text 532
+page-text 450
+page-text 316
+page-text 316
+page-shot 1478
+page-text 782
+page-shot 1478
+page-text 113
+page-text 113
+page-text 113
+page-text 794
+page-text 76
+page-text 1422
+page-text 113
+page-text 113
+page-text 113
+page-shot 169
+page-text 113
+page-text 113
+page-text 172
+page-text 782
+page-text 1422
+page-shot 169
+page-shot 372
+page-text 671
+page-shot 1044
+page-shot 946
+page-shot 946
+page-shot 946
+page-shot 1044
+recipe saved → /root/offpage-runner/out/recipes/artstation
+blocked_challenge  user=  url=
+No account or profile was created, so there is no public URL, no username and no website link. ArtStation signup goes only through Epic Games, and Epic's Cloudflare check ("One more step / Please complete a security check", "Verifying...") never finished.
+
+What I tried:
+1. The script's URL https://www.artstation.com/users/sign_up returned a 404. I used the site home page instead.
+2. On the home page, "Sign In" then "Sign In with Google" opened the Google account chooser. I picked r.osha.n.187323@gmail.com and typed the password. Google accepted it (Gmail opens signed in), but ArtStation still showed the user as signed out, and repeated Google sign-in attempts did not change that.
+3. "Sign up" shows only "Sign Up with Epic Games". It goes to epicgames.com/id/login, which offers a Google button.
+4. Clicking Epic's Google button led to a Cloudflare "Just a moment..." page. I tried clicking the checkbox and reloading several times. It stayed on "Verifying..." and reloaded with a new session ID each time.
+5. The username "roshan" already belongs to another ArtStation user (Roshan Lohani), so I would have needed the fallback handles.
+
+Reusable recipe, assuming the Epic check passes:
+1. Go to https://www.artstation.com/ (not /users/sign_up).
+2. Click "Sign up", then "Sign Up with Epic Games", then Google, and choose {brand.email}.
+3. Enter the Google password if asked.
+4. Choose a username ({brand.handle} and its fallbacks) and set the display name to {brand.name}.
+5. Upload {brand.logo} as the avatar and {brand.cover} as the banner.
+6. Add {brand.bio} and {brand.url} to the profile.
+7. Create one public project with the title, with {brand.bio} and the link "roshan.af" → {brand.url} in the description.

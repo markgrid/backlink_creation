@@ -1,0 +1,9 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pixelfed
+Run folder: /root/offpage-runner/out/signup/roshan/pixelfed-20261118-074000
+35372636ee67c4e228fd637bdcacd90b71e80c408829df1381054ac97a3abbe3
+Opened https://pixelfed.social/
+model=claude-sonnet-5-5 effort=medium
+page-text 1166
+recipe saved → /root/offpage-runner/out/recipes/pixelfed
+blocked_other  user=  url=
+I did not create an account. The pixelfed.social home page lists "No AI Agents or LLMs" under Server Rules, so an automated signup would break the site's rules. I only opened and read the landing page, which shows Login, Sign up and Create account. I filled in no forms, set no username, and added no profile or link. The website link is not visible anywhere because no profile exists. Steps tried: 1. Opened https://pixelfed.social/. 2. Read the page text and found the rule. 3. Stopped.

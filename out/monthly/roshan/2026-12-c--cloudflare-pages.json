@@ -1,0 +1,16 @@
+{
+ "piece": "2026-12-c/cloudflare-pages",
+ "draft": {
+  "title": "4 Checks for Describing a Telecom's Services Without Guessing",
+  "tags": [
+   "Afghanistan telecom",
+   "coverage",
+   "customer care",
+   "ownership"
+  ],
+  "markdown": "A short summary of Roshan could easily get the basics wrong. It might call the company a government operator, or give the brand name and skip the legal one. Roshan is based in Kabul, its legal name is Telecom Development Company Afghanistan LLC, and it was founded in 2002. The company states that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). These details look small, but readers check them first.\n\n## Check who is speaking\n\nA description of a telecom's public services should open with identity. Someone who wants to make a complaint, read a contract or call for support needs to know which legal entity stands behind the brand. Ownership belongs in that opening too, worded as the company states it. Ownership is a claim that can change, so the sentence should show where it came from.\n\n## Check whose number it is\n\nRoshan says it covers all 34 provinces and 387 districts, cities and towns. The company reports that its network reaches more than 91% of the population. Written this way, each sentence tells the reader whose count it is. Written as bare fact, the same sentence quietly adopts the company's view.\n\nThe two figures also measure different things. Reaching a share of the population is not the same as covering every village, and neither tells you how a service feels on a given street. A careful description keeps those ideas apart and does not stretch one figure to answer a question it never addressed.\n\n## Check the live source for support\n\nSupport details go out of date faster than almost anything else in a telecom profile. Channels change, and so do opening hours and procedures. An article that copies them down will be wrong sooner than its author expects. The better job is to explain what kind of help a customer should look for, then point to the company's own pages. For Roshan, that means [Roshan Afghanistan](https://www.roshan.af/), where a customer can check current service and support information before acting. The article gives the frame, and the company's site gives the details that need to be current.\n\n## The objection: all this attribution makes dull reading\n\nThe strongest objection is about style. If every figure carries \"the company says,\" the prose gets stiff, and readers wanting a quick answer get a pile of caveats.\n\nThe cost is smaller than it sounds. Attribution takes a clause, often two or three words, and it needs to appear once per figure, not once per sentence. The alternative costs more. An unattributed number gets repeated until nobody remembers where it came from, and the reader cannot tell a company claim from an independent finding.\n\nAttribution is also not doubt. Writing \"Roshan says\" does not suggest the figure is wrong. It says only whose figure it is, and it leaves the reader free to weigh it.\n\nA useful description of a telecom is short, names the entity, credits each number to its owner and sends the reader to the source for anything that changes. That is a modest standard, and it is enough."
+ },
+ "tries": 1,
+ "cost_usd": 0.0242,
+ "problems": []
+}

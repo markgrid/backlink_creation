@@ -1,0 +1,22 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/douban
+Run folder: /root/offpage-runner/out/signup/roshan/douban-20261118-202737
+4735b7f9edf14a4aefad4e230028bce0a6b4e6d5f7e6c6959cd98b095acfd6a9
+Opened https://accounts.douban.com/passport/register.
+model=claude-sonnet-5-5 effort=medium
+page-shot 154
+page-shot 135
+page-text 152
+page-text 144
+page-text 144
+page-text 168
+page-text 1472
+page-shot 104
+page-text 146
+recipe saved → /root/offpage-runner/out/recipes/douban
+blocked_phone  user=  url=
+Douban cannot be signed up with email or Google. No account or article was created, so there is no public URL, no username, and the website link is not visible.
+What I tried:
+1. The register URL left by the script ended in a stray ".", which gave a 404. I reopened https://accounts.douban.com/passport/register without it.
+2. The page was blank at first. On reload it showed only "set password" and "set nickname" fields. I filled them and clicked 确定. It returned "注册流程异常，请重新开始" (the registration flow is invalid, start again). This form comes after a phone SMS step.
+3. I opened https://accounts.douban.com/passport/login. It offers only SMS-code login/registration with a +86 phone number, or third-party login through WeChat or Weibo. There is no email or Google option.
+The brief says not to connect other social accounts or use throwaway SMS numbers, so I stopped. Reuse note: for douban, check the signup page first for an email option. If it shows only a phone or SMS code, stop with blocked_phone.

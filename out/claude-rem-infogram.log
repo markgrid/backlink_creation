@@ -1,0 +1,77 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/infogram
+Run folder: /root/offpage-runner/out/signup/roshan/infogram-20261118-125349
+bd50489d01b45ab5b0c50c0fb8927527dc711a54c0271764832e3c606462ee5b
+Opened https://infogram.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1124
+page-text 377
+page-text 104
+page-text 104
+page-text 104
+page-shot 230
+page-shot 225
+page-shot 228
+page-text 104
+page-text 171
+page-text 104
+page-text 171
+page-text 104
+page-text 171
+page-text 396
+page-text 104
+page-text 171
+page-text 104
+page-text 104
+page-text 374
+page-text 72
+page-text 72
+page-text 72
+page-text 139
+page-text 139
+page-shot 128
+page-text 411
+page-text 377
+page-shot 227
+page-text 171
+page-text 171
+page-text 104
+page-text 171
+page-text 104
+page-text 171
+page-text 104
+page-text 171
+page-text 396
+page-text 104
+page-text 374
+page-text 72
+page-text 377
+page-text 104
+page-text 104
+page-text 104
+page-text 171
+page-shot 160
+page-text 104
+page-text 171
+page-text 104
+page-text 171
+page-shot 160
+page-text 396
+page-text 104
+page-shot 160
+recipe saved → /root/offpage-runner/out/recipes/infogram
+blocked_other  user=  url=
+I could not create the Infogram account, so there is no profile, no document and no public URL. The website link is not visible anywhere. No username was set.
+
+What I tried:
+1. Opened https://infogram.com/signup. Clicking "Sign up with Google" (by text and by coordinates) did nothing. No popup or redirect appeared and the page stayed unchanged.
+2. Filled the email form: First name "Roshan", email r.osha.n.187323@gmail.com, password nopassword143. I clicked each field and then typed, and a screenshot confirmed all three fields were filled. Clicking "Sign up" returned the inline error "E-mail not correct" under the email field. I got the same error on 3 attempts.
+3. Tried https://infogram.com/login with the same email and password. It returned "Please check your email and password", so no account exists yet. "Log in with Google" on that page also did nothing.
+
+The site rejects this email address on the signup form, and its Google sign-in button does not open anything in this browser. I did not try other sign-in routes (Facebook, LinkedIn) because the rules say not to connect other accounts.
+
+Reusable recipe, with the blocker marked:
+1. Go to {signup_url}.
+2. Click "Sign up with Google". It did not open on infogram.
+3. Otherwise click each field and type: First name = {brand.name}, Email = {brand.email}, Password = {password}.
+4. Click "Sign up". It returned "E-mail not correct" for {brand.email}.
+5. Not reached: onboarding, free plan, profile picture, upload of the overview file, public sharing.

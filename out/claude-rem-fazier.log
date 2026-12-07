@@ -1,0 +1,59 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/fazier
+Run folder: /root/offpage-runner/out/signup/roshan/fazier-20261118-133339
+2c0f20555635b5320e9670df734b7a61d2ed1cdab1b2d5cdec13bd6f2f810eeb
+Opened https://fazier.com/
+Clicked Google sign-in.
+Chose the Roshan Google account.
+model=claude-sonnet-5-5 effort=medium
+page-text 1221
+page-text 101
+page-text 101
+page-text 161
+page-text 1199
+page-shot 1255
+page-text 2125
+page-text 1735
+page-text 1955
+page-text 1717
+page-text 1717
+page-shot 1674
+page-shot 138
+page-text 1219
+page-text 1278
+page-text 1324
+page-text 107
+page-text 107
+page-text 166
+page-text 1278
+page-text 1324
+page-text 107
+page-text 107
+page-shot 163
+page-text 107
+page-shot 163
+page-text 159
+page-text 1276
+page-shot 163
+page-text 107
+page-shot 163
+page-text 160
+recipe saved → /root/offpage-runner/out/recipes/fazier
+blocked_paid  user=roshan  url=
+No Roshan listing was created and no public URL exists. The Google account is signed in on Fazier, but the free launch path can't be completed within the rules.
+
+What I did:
+1. Opened https://fazier.com/ and clicked "Sign up with Google".
+2. Chose r.osha.n.187323@gmail.com. Google asked for the password, so I typed it, then clicked Continue on the consent screen. The header then showed a logged-in avatar "R".
+3. Opened https://fazier.com/submit and clicked "Submit" under the free Basic plan. This went to https://fazier.com/launch.
+
+What the page showed:
+- The free launch has three required steps. Step 1 is leaving 3 helpful comments on other people's products, which the task forbids.
+- Step 2 is a product link field. Step 3 is embedding a Fazier badge on the live website and ticking "Verify Badge". I can't edit roshan.af.
+- The only way to skip steps 1 and 3 is the Lite plan ($29), which is paid.
+- I found no profile, username, or onboarding page. https://fazier.com/dashboard, /settings and /submit-product all returned 404, and the avatar menu didn't open. I never saw the username or a profile page with a website-link field, so no username was set and no link was added.
+
+Reusable recipe:
+1. Go to {site.url} and click "Sign up with Google".
+2. Pick {brand.email} and enter the Google password if asked. Click Continue on the consent screen.
+3. Go to /submit and click "Submit" under Basic (Free). This lands on /launch.
+4. On /launch, the free path needs 3 comments on others' products, {brand.url} in the "Product link" field, and a Fazier badge embedded on {brand.url}. Without the comments and badge, the only skip is the paid Lite plan.

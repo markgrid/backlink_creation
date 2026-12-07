@@ -1,0 +1,66 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/alibaba
+Run folder: /root/offpage-runner/out/signup/roshan/alibaba-20261118-142907
+cfa3a70d080ae37763f787af4ca07c9341b8ab9f777625fc5f543b390db106b7
+Opened https://login.alibaba.com/reg/union_reg.htm.
+model=claude-sonnet-5-5 effort=medium
+page-text 1050
+page-shot 193
+page-text 542
+page-shot 213
+page-text 1528
+page-text 1640
+page-text 1576
+page-text 1422
+page-text 1422
+page-shot 1708
+page-text 291
+page-text 291
+page-shot 206
+page-text 729
+page-text 289
+page-text 150
+page-shot 276
+page-shot 275
+page-text 317
+page-text 150
+page-text 217
+page-text 289
+page-text 150
+page-text 500
+page-text 359
+page-text 291
+page-text 729
+page-text 289
+page-text 150
+page-text 217
+page-text 150
+page-text 217
+page-text 150
+page-shot 206
+page-text 150
+page-text 150
+page-text 150
+recipe saved → /root/offpage-runner/out/recipes/alibaba
+blocked_challenge  user=  url=
+Blocked at the slider captcha on Alibaba registration. No account, profile or website link was created, and there is no public URL or username.
+
+The page showed "Please slide to verify" with a drag handle, and "Create an account" stayed disabled with a spinner. My tools can only click and type, so I could not drag the slider. Clicking the handle, clicking the far end of the track and pressing Enter all left the page unchanged.
+
+The site also appears to have no business-listing step I could reach before this check.
+
+What I did:
+1. The script's starting URL (with a trailing period) gave "page not found". I opened https://login.alibaba.com/reg/union_reg.htm without the period, got an error page, and clicked Sign in.
+2. On the Sign in page I clicked "Continue with Google" and chose r.osha.n.187323@gmail.com.
+3. Google asked for the password. I typed the supplied one and clicked Next, then Continue on the consent screen.
+4. That landed on the "Set up your account" form with the email prefilled. The Country dropdown defaulted to United States, so I opened it and chose Afghanistan.
+5. I typed Roshan and Team into First name and Last name. My first attempt did not register in the Last name field. Clicking the field first and then typing worked.
+6. Clicking "Create an account" brought up the slider captcha.
+7. After a reload, i.alibaba.com showed the sign-in page, so the account had not been created. I repeated the Google sign-in and registration form, and the slider appeared again.
+
+Recipe for another brand:
+1. Open https://login.alibaba.com/newlogin/icbuLogin.htm.
+2. Click "Continue with Google" at the screen position, because clicking by text timed out. Choose {brand.email} and enter the Google password.
+3. Click Continue on the Google consent screen.
+4. On "Set up your account", open the Country dropdown and choose {brand.country}. Alibaba says this cannot be changed later.
+5. Click into First name and type {brand.name}. Click into Last name and type a surname, for example "Team".
+6. Click "Create an account". This is where a drag-to-verify slider appears, so it needs a tool that can drag.

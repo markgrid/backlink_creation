@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bloglovin
+Run folder: /root/offpage-runner/out/signup/roshan/bloglovin-20261117-215510
+3ea4d9cea8062605330c1e221dbb3687cab2352b9e9cfc53ace97c7282391a4d
+Opened https://www.bloglovin.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 126
+page-text 85
+recipe saved → /root/offpage-runner/out/recipes/bloglovin
+blocked_other  user=  url=
+Bloglovin' shows only a "Coming soon" page ("The blogs you love, reimagined."). No signup, login or form exists. I tried 1) opening https://www.bloglovin.com/ and 2) opening /signup. Both returned the same Coming soon page. No account, profile or link was created.

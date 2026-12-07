@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/hashnode
+Run folder: /root/offpage-runner/out/signup/roshan/hashnode-20261116-230411
+763c60bd4bb0e1809c8ac43e5922c7f7921a1572d3745c61973d56255a96437d
+agent=agent-94dd9ffc-50b6-4b55-a474-aa53f46992c9 run=run-a9f7c79b-c27d-4045-8b5d-325a91ced72a
+(node:2940860) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshanaf (availability confirmed on onboard form only; account not created)  url=
+Could not create or sign into a Hashnode account. The onboarding form at https://hashnode.com/onboard loads and accepted handle @roshanaf as available, but clicking Next returns "Unauthorized" without an authenticated session. Every sign-in path (https://hashnode.com/login, "Start your blog, free", Write/draft/settings links, /api/auth/signin/google) is gated by Vercel Security Checkpoint, which ends in "Failed to verify your browser" (Code 11) after "We're verifying your browser"—no Google "Continue with Google" UI appears. Gmail search for "hashnode" had no messages, so no email magic link was available. Logo upload failed (ENOENT for the provided path in the browser upload environment). Without passing login, onboarding step 2, article publish, and public profile with https://www.roshan.af/ could not be completed.

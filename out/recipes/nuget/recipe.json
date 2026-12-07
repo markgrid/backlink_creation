@@ -1,0 +1,30 @@
+{
+  "platform": "nuget",
+  "client": "roshan",
+  "saved_at": "2026-11-19T04:19:26.283Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No NuGet account or profile was created, so there is no public URL and no website link. NuGet only offers \"Sign in with Microsoft\", with no Google sign-in and no email form. Microsoft would not create an account for r.osha.n.187323@gmail.com because it had already sent too many verification codes that day.\n\nWhat I tried:\n1. The first load of https://www.nuget.org/users/account/LogOn returned \"Not Found\". A reload showed the \"NuGet Gallery | Sign In\" page.\n2. I clicked \"Sign in with Microsoft\" and entered r.osha.n.187323@gmail.com. Microsoft said \"We couldn't find an account with that username.\"\n3. I clicked \"Create one!\" on the Microsoft sign-in page. That opened signup.live.com with the gmail address pre-filled, and I clicked Next.\n4. Microsoft showed \"You've requested too many codes today. Please try again tomorrow.\" I did not retry, because the limit is time-based.\n\nRecipe for another brand once Microsoft allows new codes:\n1. Open the NuGet sign-in URL and click \"Sign in with Microsoft\".\n2. Enter {brand.email}. If no account exists, click \"Create one!\" and then Next.\n3. Take the emailed verification code from Gmail and set up the Microsoft account.\n4. Back on NuGet, choose the username {brand.username}.\n5. Open the profile, add the bio {brand.bio}, and add the link \"{brand.name}\" → {brand.url}.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/nuget-20261119-041838",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

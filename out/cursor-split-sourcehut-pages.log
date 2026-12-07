@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sourcehut-pages
+Run folder: /root/offpage-runner/out/signup/roshan/sourcehut-pages-20261117-032231
+2a6a4bdfcfa46d4872c1abc10a49a1352a726e9549ea3f6e0d05711839b3a565
+agent=agent-81ff0173-98e0-4748-9550-e3ad44a31de8 run=run-039ad053-9062-41b2-87cd-f20b85dc0970
+(node:3566005) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshanaf  url=https://roshanaf.srht.site/
+Opened meta.sr.ht/register; session was already signed in as roshanaf (no Google login needed). Skipped profile/billing edits per instructions. Confirmed free-tier account (no paid plan selected; builds submit shows payment wall but pages does not require it). Public site https://roshanaf.srht.site/ is live with title, Roshan logo (roshan-logo.png), and one content paragraph ending with anchor text roshan.af linking to https://www.roshan.af/ (verified in page source and logged-in browse). OAuth shows an existing pages publish token from prior setup; no further changes made.

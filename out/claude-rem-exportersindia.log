@@ -1,0 +1,151 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/exportersindia
+Run folder: /root/offpage-runner/out/signup/roshan/exportersindia-20261118-142623
+a486e934c5e3e7d727105faa6ff939dde630f3e380847d3fff6d6cb07aa4917c
+Opened https://www.exportersindia.com/free-listing/
+model=claude-sonnet-5-5 effort=medium
+page-text 1506
+page-text 1868
+page-text 210
+page-text 213
+page-text 214
+page-shot 270
+page-text 141
+page-text 1821
+page-text 1874
+page-shot 264
+page-text 141
+page-text 208
+page-text 1544
+page-text 344
+page-text 380
+page-text 433
+page-text 382
+page-text 382
+page-text 188
+page-text 157
+page-text 170
+page-text 118
+page-text 231
+page-text 200
+page-text 613
+page-text 621
+page-text 115
+page-text 621
+page-text 1046
+page-text 1868
+page-text 210
+page-text 213
+page-text 214
+page-text 1821
+page-text 1874
+page-text 141
+page-text 208
+page-text 1544
+page-text 208
+page-text 141
+page-text 141
+page-shot 197
+page-text 141
+page-text 141
+page-text 141
+page-text 1553
+page-text 141
+page-text 659
+page-text 1469
+page-text 1868
+page-text 210
+page-text 213
+page-text 214
+page-text 1821
+page-text 1874
+page-text 141
+page-text 208
+page-text 1544
+page-text 141
+page-text 141
+page-text 141
+page-text 141
+page-text 1553
+page-text 141
+page-text 160
+page-text 164
+page-text 170
+page-text 118
+page-text 665
+page-text 640
+page-shot 704
+page-text 1868
+page-text 210
+page-text 213
+page-text 214
+page-text 1821
+page-text 1874
+page-text 141
+page-text 208
+page-text 1544
+page-text 141
+page-text 141
+page-text 141
+page-text 141
+page-text 1553
+page-shot 197
+page-text 141
+page-text 141
+page-text 141
+page-text 141
+page-shot 197
+page-text 141
+page-text 1503
+page-text 1473
+page-text 84
+page-text 84
+page-text 1503
+page-text 1868
+page-text 210
+page-text 213
+page-text 214
+page-text 1821
+page-text 1874
+page-text 141
+page-text 208
+page-text 1544
+page-text 137
+page-text 653
+page-text 2260
+page-text 2260
+page-shot 220
+page-shot 203
+page-text 1868
+page-text 210
+page-text 213
+page-text 214
+page-text 1821
+page-text 1874
+page-text 141
+page-text 208
+page-text 1544
+page-text 141
+page-text 141
+page-text 141
+page-text 141
+page-text 1553
+recipe saved → /root/offpage-runner/out/recipes/exportersindia
+blocked_challenge  user=  url=
+Not finished. No account, profile or website link was created on ExportersIndia. Public URL: none. Username: none. Website link visible: no.
+
+Why it stopped: the email OTP step could not be completed in this single-tab browser. The signup shows a "Verify your E-mail ID" modal asking for a 4-digit code. Each "Create Account" submit emails a new code. The modal is lost whenever I leave the page to read Gmail. Every code I typed afterwards came back "Invalid OTP !!!". Alt+Left and Ctrl+T did not restore the page or open a second tab. I tried this about five times.
+
+What I tried:
+1. https://www.exportersindia.com/free-listing/ returned "Page Not Found". The header link "List Your Business" opens https://www.exportersindia.com/register-business-online, which is the real signup form.
+2. Filled Your Name=Roshan, Company Name=Roshan, Email=r.osha.n.187323@gmail.com. Opened the country dropdown ("India +91"), chose Afghanistan (+93), and typed the mobile number 799971333 into the field at about (1130,370). Clicked Create Account. The OTP modal appeared.
+3. Opened https://mail.google.com in the same tab and signed in with the Google password. The OTP mails arrived (codes 3306, 6833, 1981 and 7115).
+4. Went back to the signup page. The form was empty, so I refilled it and submitted again. That sent a new code each time, and the codes I typed were rejected.
+5. https://www.exportersindia.com/login.php returned "Page Not Found". The Sign In popup did not lead anywhere I could use.
+
+Reusable recipe, if a second tab or window can be opened:
+1. Open https://www.exportersindia.com/register-business-online.
+2. Fill Your Name={brand.name}, Company Name={brand.name}, Email={brand.email}. Choose the country code, then type the phone number.
+3. Click Create Account. Keep this tab open on the OTP modal.
+4. In a second tab open Gmail, open the newest "OTP for email verification." mail, and read the 4-digit code.
+5. Back in the first tab, click the first OTP box and type the digits (it auto-submits on the 4th).
+6. Then continue with onboarding, the free listing details, and {brand.url} with the anchor text.

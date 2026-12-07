@@ -1,0 +1,24 @@
+{
+  "platform": "orcid",
+  "client": "roshan",
+  "saved_at": "2026-11-19T03:56:53.887Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "I stopped before creating an account. The script's last page was https://orcid.org/404, so I opened https://orcid.org/register. It loaded the \"Create your ORCID iD\" form (Step 1 of 5: given names, family names, primary email). The form says: \"Per ORCID's terms of use, you may only register for an ORCID iD for yourself.\" ORCID iDs are for individual researchers. Roshan is a company, so registering it would break the site's terms. No account, profile or website link was created, and I filled in nothing. Steps tried: 1. Opened {signup_url}. 2. Read the form and its terms notice. 3. Stopped. If you want a presence on ORCID, a named individual at {brand.name} would have to register under their own name.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/orcid-20261119-035632",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

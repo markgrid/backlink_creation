@@ -1,0 +1,64 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/godly
+Run folder: /root/offpage-runner/out/signup/roshan/godly-20261118-132745
+0ab96f7c25e31abf490e0a24a6e402c6418381197dfe6b79ce32b98b10f23b9e
+Opened https://recent.design/?ref=godly
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a href="/i/yud52ty-bioluminescent-creature-scan" aria-label="View post: Bioluminescent Creature Scan" class="xsm0vga x10a8y8t x10l6tqk x1vjfegm xrxeq1n x7s97pk x9v5kkp x784prv x1huxd7x"></a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 672
+page-text 465
+page-shot 718
+page-text 815
+page-text 1576
+page-text 1686
+page-text 1622
+page-text 1468
+page-text 1613
+page-text 466
+page-text 157
+page-text 455
+page-text 532
+page-shot 134
+page-text 532
+page-text 78
+page-shot 134
+page-text 594
+page-shot 134
+page-text 522
+page-text 145
+page-text 522
+page-shot 713
+page-shot 142
+page-text 78
+page-shot 142
+page-text 532
+page-text 532
+page-text 78
+page-shot 134
+page-text 532
+page-shot 666
+page-text 522
+page-text 641
+recipe saved → /root/offpage-runner/out/recipes/godly
+blocked_other  user=Roshan  url=
+Account created and name set, but no public profile with a website link exists, and the avatar upload failed. The website link is not visible on any public page.
+
+What happened:
+- godly.website redirects to recent.design (the script's opening URL was recent.design/?ref=godly). The earlier script failure came from the home page having no bio field.
+- Account: signed up with Google as r.osha.n.187323@gmail.com. Username: none. The site has no handle or username field, so I could not use roshan or its fallbacks. The account name is "Roshan". No public profile URL was found.
+- Settings (avatar menu → Settings) only offers Avatar, Name, Email, Cursors and Delete. There is no bio, website, category, plan or cover field. The site has no paid-plan step.
+- Avatar: the logo upload failed. The first path I tried (/app/out/...) did not exist. The /root/offpage-runner/... path then timed out because no file input was reachable.
+- Website submission: "+" → Submit → Website → entered https://www.roshan.af/ → Submit. The site replied that the submission is under review and will be featured only if approved. No public page shows the link yet. The review outcome is unknown.
+
+Recipe for another brand:
+1. Open {brand.url_of_signup}; it may redirect to recent.design. Click "Sign up", then "Sign up with Google".
+2. Choose {brand.email}, type the Google password, click Next, then Continue on the consent page.
+3. Open the avatar (top left) → Settings → Name → Edit, type {brand.name}, press Enter.
+4. Click "+" → Website, type {brand.url} in the URL field, click Submit.
+5. The site shows the "under review" message. There is no profile bio or link field to fill.

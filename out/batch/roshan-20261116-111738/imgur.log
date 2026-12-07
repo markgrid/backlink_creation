@@ -1,0 +1,24 @@
+INFO     [browser_use.agent.service] Task: You are setting up Roshan's official presence on imgur (https://imgur.com/, a "Image submission" site).
+Roshan is a real company and has authorised this. Work like a careful marketing assistant.
+
+GOAL (workspace /app/out/signup/roshan/imgur-20261116-112126)
+INFO     [browser_use.agent.loop] step 1: new_tab("https://imgur.com/register")
+INFO     [browser_use.agent.loop] step 2: click_at_xy(720,292)
+INFO     [browser_use.agent.loop] step 3: switch_tab('1B96280EA724759E5B46072A84F9EF3D')
+INFO     [browser_use.agent.loop] step 4: click_at_xy(150,242)
+INFO     [browser_use.agent.loop] step 5: print(js("return document.body.innerText"))
+INFO     [browser_use.agent.loop] step 6: click_at_xy(433,494)
+INFO     [browser_use.agent.loop] step 7: goto_url("https://imgur.com/"); wait_for_load(); time.sleep(3)
+INFO     [browser_use.agent.loop] step 8: goto_url("https://imgur.com/signin"); wait_for_load(); time.sleep(2)
+INFO     [browser_use.agent.loop] step 9: click_at_xy(720,292); time.sleep(3)
+INFO     [browser_use.agent.loop] step 10: switch_tab('3C8D9F7F2DA9003B3C3D194F383D18AE')
+INFO     [browser_use.agent.loop] step 11: print(drain_events()[-15:] if False else '')
+INFO     [browser_use.agent.loop] step 12: goto_url("https://imgur.com/register"); wait_for_load(); time.sleep(2)
+INFO     [browser_use.agent.loop] step 13: cdp('Network.enable')
+INFO     [browser_use.agent.loop] step 14: for e in ev:
+INFO     [browser_use.agent.loop] step 15: def attempt():
+INFO     [browser_use.agent.loop] step 16: time.sleep(60); print(attempt())
+INFO     [browser_use.agent.service] completed in 17 steps, 364s
+imgur: blocked_other  user=None  url=None  link_added=False
+  Google sign-in for r.osha.n.187323@gmail.com completed (account chosen and consent given). But Imgur's POST https://imgur.com/signin/google_auth2 returned HTTP 403 with 'Imgur is temporarily over capacity. Please try again later.' I tried 6 times over several minutes and got the same result each time. No session was created (is_authed=0), so I couldn't onboard, upload or post. No captcha, phone or payment prompt appeared.
+  model=anthropic/claude-sonnet-5.5  cost_usd=0.6841719999999999

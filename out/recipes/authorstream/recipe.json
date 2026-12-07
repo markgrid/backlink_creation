@@ -1,0 +1,25 @@
+{
+  "platform": "authorstream",
+  "client": "roshan",
+  "saved_at": "2026-11-18T12:45:41.178Z",
+  "status": "failed",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "The site never loaded, so no account, profile or document was made and there is no public URL or username. The website link is not visible anywhere.\n1. The script's first load of http://www.authorstream.com/ failed with net::ERR_BLOCKED_BY_CLIENT.\n2. I opened https://www.authorstream.com/. It timed out after 90s and the screenshot also timed out.\n3. I opened https://authorstream.com/. It timed out after 90s and Chrome showed \"This site can't be reached ... took too long to respond\" (ERR_CONNECTION_TIMED_OUT).\nI did not retry further. Next time, check network access to the site, or use a proxy, before the signup steps.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/authorstream-20261118-124034",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,59 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/alignable
+Run folder: /root/offpage-runner/out/signup/roshan/alignable-20261118-141159
+0a30740aab713ee95f72a9f03ee69c6f9303cf6b6a7b66c1861cb0e67b80933f
+Opened https://www.alignable.com/join.
+model=claude-sonnet-5-5 effort=medium
+page-shot 146
+page-text 1768
+page-shot 1824
+page-text 281
+page-text 193
+page-text 128
+page-shot 132
+page-shot 1770
+page-text 240
+page-text 152
+page-shot 143
+page-text 87
+page-text 87
+page-shot 143
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-shot 143
+page-text 87
+page-text 87
+page-text 87
+page-text 87
+page-shot 128
+page-shot 128
+page-shot 128
+page-shot 116
+page-shot 128
+page-text 345
+page-text 294
+page-text 434
+page-text 450
+page-text 383
+page-text 383
+page-text 137
+page-text 594
+page-shot 128
+page-text 613
+recipe saved → /root/offpage-runner/out/recipes/alignable
+blocked_other  user=  url=
+Alignable is available only in the US and Canada, so I could not finish the profile. No account or public profile was created, and there is no profile URL, username or website link.
+
+The signup form took the email and I solved the reCAPTCHA. It then went to /onboarding?invite_code=website, which stayed blank on every reload. Gmail showed no Alignable confirmation email. Opening /login redirected to alignable.com/biz/foreign_signups, which says "Alignable is available only in the US and Canada." The Terms of Service also say membership is limited to businesses in the US or Canada. Roshan is in Kabul, Afghanistan.
+
+Steps tried:
+1. The script's URL had a trailing period and returned "Page Not Found". I opened https://www.alignable.com/join instead. It redirected to a local community page.
+2. Clicked "Join Today!", which opened /onboarding/welcome.
+3. Typed {brand.email} into Email and ticked the Terms of Service checkbox.
+4. Ticked the reCAPTCHA box and solved the image challenge, then clicked "Sign Up, It's Free".
+5. The next page was blank. I reloaded it several times.
+6. Signed in to Gmail with the provided password and checked the inbox. There was no Alignable email.
+7. Opened /login, which redirected to the US/Canada-only notice.
+
+I did not change the Google account.

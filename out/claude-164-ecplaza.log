@@ -1,0 +1,22 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ecplaza
+Run folder: /root/offpage-runner/out/signup/roshan/ecplaza-20261119-030359
+12a36457a1080bc473e9cca8b0fde04ebb6d4b72e6013bcff5ef85f85ebbfa90
+page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://www.ecplaza.net/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+Bright Data / CDP connect failed (try 1/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9301
+  - <ws connecting> ws://127.0.0.1:9301/devtools/browser/919ee055-4c02-4763-a38d-d397fc042a2a
+  - <ws connected> ws://127.0.0.1:9301/devtools/browser/919ee055-4c02-4763-a38d-d397fc042a2a
+
+page-text 232
+page-shot 96
+page-shot 96
+page-shot 96
+recipe saved → /root/offpage-runner/out/recipes/ecplaza
+failed  user=  url=
+ecplaza.net did not load. I tried 3 times (https://www.ecplaza.net/ twice and https://ecplaza.net/ once), and each time the navigation timed out after 90s. Chrome showed "This site can't be reached ... took too long to respond. ERR_CONNECTION_TIMED_OUT". The earlier script run hit the same timeout. No account, profile or link was created. Steps tried: 1. Open {brand.signup_url}. 2. Retry with and without www. Neither loaded. This looks like a network block or a proxy problem, since the site never responded.
+Terminated

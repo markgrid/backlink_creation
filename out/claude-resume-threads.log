@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/threads
+Run folder: /root/offpage-runner/out/signup/roshan/threads-20261116-172134
+1b081ba21eac49330abc94a1d34a26dbd8fd2067e7ab01973dd15237f88bf843
+blocked_other  user=  url=
+Threads offers no Google sign-in or email signup on the web. The only path is "Continue with Instagram", which needs an Instagram account, and connecting one is against the rules. Clicking it led to instagram.com with HTTP ERROR 429, and a reload gave the same error. The /login page showed only a "Scan to get the app" QR code (mobile app signup). No account, profile or website link was created.

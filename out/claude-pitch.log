@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pitch
+Run folder: /root/offpage-runner/out/signup/roshan/pitch-20261116-130215
+b0413c5a8b017dec09eb13767dee5437f358925f89c39266875f2f9d577ffe91
+done  user=roshan  url=https://pitch.com/v/roshan-company-overview-szq2r8
+Signed in with the Google account and created the workspace "Roshan" on the free plan. The profile-photo, cover-image and category steps never came up (Pitch asked only for workspace, role, company size and email opt-in). I imported roshan-overview.pptx, titled it "Roshan: Company Overview" and made a public view link. The public URL loaded with the right page title, but I did not see the slides render. The website link sits on slide 5 as a hyperlink whose anchor text is "Roshan Afghanistan", not exactly "Roshan". My attempt to edit it failed, so I left it. I did not check where it points. The deck has no description field, and the short bio isn't separately added. The username shown by Pitch is "roshan" (account creator).

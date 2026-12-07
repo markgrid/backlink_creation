@@ -1,0 +1,45 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/stackblitz
+Run folder: /root/offpage-runner/out/signup/roshan/stackblitz-20261118-205112
+0be130a1de93d3921d9fe5f5b41a68e3840d792ce9f0d46d76652e6903b6d94c
+Opened https://stackblitz.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1340
+page-shot 109
+page-text 1640
+page-text 1447
+page-text 1687
+page-text 1447
+page-text 1447
+page-shot 1499
+page-shot 502
+page-text 688
+page-text 69
+page-text 659
+page-text 83
+page-text 153
+page-text 152
+page-text 153
+page-shot 139
+page-text 153
+page-text 621
+page-text 784
+page-text 155
+page-text 423
+page-text 368
+page-text 83
+page-text 147
+page-text 146
+page-text 151
+page-text 147
+page-text 83
+page-shot 139
+page-text 446
+recipe saved → /root/offpage-runner/out/recipes/stackblitz
+done  user=r.osha.n.187323  url=https://stackblitz.com/@r.osha.n.187323
+Profile saved at https://stackblitz.com/@r.osha.n.187323 (username r.osha.n.187323, auto-assigned; no handle field). Name "Roshan", location Kabul, and website https://www.roshan.af/ are visible on the public profile. The bio was saved but did not show in the page text. The link shows as the raw URL, because the site has no anchor-text field. There is no logo upload (the avatar comes from Gravatar), so the logo and cover were not uploaded.
+Recipe:
+1. On {site}, click Sign in, then Continue with Google, pick {brand.email} and enter the Google password. Click Continue on the consent screen.
+2. Open https://stackblitz.com/@{username}. In the welcome modal choose "Work-related projects", then fill first name {brand.name}, last name "Team" and the work email. Gmail was rejected as a work email, so I used {brand.public_email}. Click Continue.
+3. On the next step fill Company Name {brand.name}. Leave the phone blank and click Go to StackBlitz.
+4. Click Edit Profile (https://stackblitz.com/settings/profile/edit). Fill NAME {brand.name}, BIO {brand.bio}, LOCATION {brand.city}, SITE {brand.url}, then press Enter to save. The Save button greys out once it is saved.
+5. Open https://stackblitz.com/@{username} and check that the website link is shown.

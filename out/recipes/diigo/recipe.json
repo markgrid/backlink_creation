@@ -1,0 +1,32 @@
+{
+  "platform": "diigo",
+  "client": "roshan",
+  "saved_at": "2026-11-18T12:55:07.009Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Diigo's sign-up page (https://www.diigo.com/sign-up) stays on a Cloudflare \"Just a moment... Performing security verification\" interstitial. No checkbox or form ever appeared. Steps tried: 1) Clicked \"Sign up\" on the home page. 2) Reloaded the sign-up URL 3 times, with waits. 3) Clicked on the page body. The challenge never cleared, so no account, profile or link was created. Public URL: none. Username: none. Link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/diigo-20261118-125429",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

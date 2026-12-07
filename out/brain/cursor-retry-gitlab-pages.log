@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/gitlab-pages
+Run folder: /root/offpage-runner/out/signup/roshan/gitlab-pages-20261117-033959
+838d3f77ea1b149574724ecc06f196ea9fba680696ba921f00611b89a50d1061
+agent=agent-e135bc5c-97d7-4757-8f26-1b129f2d2a7b run=run-d11ce4b9-090c-4639-bb77-a035527cffb0
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

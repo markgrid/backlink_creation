@@ -1,0 +1,48 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/das-oertliche
+Run folder: /root/offpage-runner/out/signup/roshan/das-oertliche-20261118-143638
+affea87a852c5047bc08a41280583e32c7d33fa99d35b7ecda2017048b4355aa
+Opened https://www.dasoertliche.de/
+model=claude-sonnet-5-5 effort=medium
+page-text 984
+page-text 1773
+page-text 547
+page-text 246
+page-shot 313
+page-shot 312
+page-shot 299
+page-shot 298
+page-text 176
+page-shot 313
+page-shot 312
+page-text 176
+page-text 243
+page-text 176
+page-text 243
+page-text 176
+page-text 243
+page-text 176
+page-text 243
+page-text 176
+page-text 176
+page-shot 299
+recipe saved → /root/offpage-runner/out/recipes/das-oertliche
+blocked_other  user=  url=
+I did not create a listing on das-oertliche. The free "Grundeintrag" form only accepts German addresses, so Roshan's Kabul address can't be entered. I did not enter a made-up German postcode, because that would put false data on a public listing. No account was created and no website link was placed.
+
+What I tried:
+1. On https://www.dasoertliche.de/ I clicked "Kostenfreier Eintragsservice". That opened services.dasoertliche.de/services/schnupperpaket/sp/, which offers a free Grundeintrag (0 €), a paid Starteintrag and a Premium listing.
+2. I clicked "Los geht's" on the free Grundeintrag. This opened "Schritt 1 von 4 Unternehmensdaten".
+3. A cookie consent banner was blocking the form. I clicked "Ablehnen" to decline it.
+4. I filled Firmenname "Roshan", street "Across Shahr-e-Naw Park" with house number "PD10", and postcode/city "1001" / "Kabul".
+5. The postcode field turned red, so 1001 was rejected (German postcodes have 5 digits). The phone fields, website, email, social URL fields, Branche and the "weiter" button all stayed greyed out and disabled.
+
+There is no Google sign-in on this flow, and the page showed no account or profile step before the 4-step form. Only the first form step was reachable.
+
+Recipe for another brand:
+1. Open {site.url} and click "Kostenfreier Eintragsservice".
+2. Click "Los geht's" under the free Grundeintrag.
+3. Click "Ablehnen" on the cookie banner.
+4. Fill Firmenname {brand.name}, street and house number from {brand.address}, and postcode and city. A valid 5-digit German postcode is needed or the later fields stay disabled.
+5. Then fill the phone, Website {brand.url}, E-Mail {brand.email} and Branche fields, and click "weiter".
+
+Steps 4 and 5 only work for brands with a German address.

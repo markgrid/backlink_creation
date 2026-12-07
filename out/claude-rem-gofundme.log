@@ -1,0 +1,87 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/gofundme
+Run folder: /root/offpage-runner/out/signup/roshan/gofundme-20261118-173147
+a6913832b81ab79215d6c7b376d8d935205c9b39087a8dbe15835a41b3cb670e
+Opened https://www.gofundme.com/sign-up.
+model=claude-sonnet-5-5 effort=medium
+page-text 807
+page-text 114
+page-text 114
+page-text 114
+page-text 114
+page-shot 115
+page-shot 115
+page-shot 108
+page-shot 121
+page-shot 121
+page-shot 108
+page-text 1595
+page-text 1424
+page-text 1646
+page-text 1406
+page-text 1406
+page-shot 1701
+page-shot 304
+page-shot 115
+page-shot 115
+page-shot 108
+page-shot 108
+page-shot 167
+page-shot 108
+page-shot 108
+page-shot 108
+page-shot 108
+page-shot 134
+page-shot 1979
+page-text 1961
+page-text 896
+page-shot 1314
+page-text 1143
+page-text 1286
+page-text 1288
+page-text 1301
+page-text 667
+page-text 896
+page-text 93
+page-shot 225
+page-text 924
+page-text 883
+page-text 896
+page-text 924
+page-text 883
+page-text 165
+page-text 896
+page-text 93
+page-text 896
+page-text 850
+page-text 1097
+page-text 117
+page-text 117
+page-text 448
+page-text 850
+page-text 1152
+page-text 1097
+page-text 117
+page-text 117
+page-shot 173
+page-text 896
+page-text 924
+page-text 883
+page-text 896
+page-text 850
+page-shot 1153
+page-text 1353
+page-text 1233
+page-text 1233
+page-text 1376
+recipe saved → /root/offpage-runner/out/recipes/gofundme
+done  user=2bb55503-801e-4a58-a5fe-e8370de185a8  url=https://www.gofundme.com/u/2bb55503-801e-4a58-a5fe-e8370de185a8
+Profile is public at https://www.gofundme.com/u/2bb55503-801e-4a58-a5fe-e8370de185a8. The URL is a UUID, and I did not use the Edit option next to Profile URL, so no username was set. The display name is "Roshan". The website link shows as plain text in the bio ("https://www.roshan.af/"), not as an anchor reading "Roshan". GoFundMe has no website field, and the featured-causes box only takes GoFundMe links, so the bio was the only place for it. I did not check whether the URL is clickable. The page shows no sign of a render or save problem, but I did not recheck it logged out. The last save returned the page showing the bio with the URL. I did not set a category (none is offered), did not try the username list because GoFundMe has no handle field, and did not set cover image (see step 8).
+Recipe:
+1. Open https://www.gofundme.com/sign-in. The /sign-up URL stayed on a loading spinner, and a trailing "." in the script's URL gave a 404.
+2. Click "Sign in with Google" at its coordinates, since text clicks timed out. Choose {brand.email} and type the Google password. Click Continue on the consent screen.
+3. On the "Create an account" form, First Name was pre-filled from Google. Set it to {brand.name} and fill Last Name, which is required (I used "Telecom"). Click Sign up. The page shows "Success! You're in".
+4. Click the account menu, then Profile. This opens /u/{uuid}, which is private by default.
+5. Click "Add intro" and close the welcome modal first if it shows. Type {brand.short_bio} (max 160 chars). Click Save.
+6. Open /u/profile/edit. Select the "Public" radio. Use browser_upload with the logo path (a path under the working directory worked, /app/... did not). Click Save in the crop dialog, then Save at the bottom.
+7. Back on the profile, click "Write a short intro" in the setup modal. Append {brand.url} to the bio and click Save.
+8. The cover image upload went to the profile photo slot instead. The first file input is the profile photo, so I re-uploaded the logo to restore it. The cover banner was not set.

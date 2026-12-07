@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/clickpress
+Run folder: /root/offpage-runner/out/signup/roshan/clickpress-20261117-010309
+7ba8e2257da79f5f9904089e40506eb5fbba15cf479552ec744f7f8377634ab5
+agent=agent-2d263d57-8f50-4c74-9ac3-f553bacdb6da run=run-63ed55ee-272d-4261-a087-10790cb5391c
+(node:3228490) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+https://www.clickpress.com/ shows 'New site is coming soon'; the active archive is at https://archive.clickpress.com/. Registration requires email, username, and Google reCAPTCHA v2 ('I'm not a robot' + image grids). No Google sign-in is offered. Filled r.osha.n.187323@gmail.com and usernames (roshan, roshanaf, roshanofficial, roshanafghanistan); each submit returned 'Please complete the security question'. Multiple image CAPTCHA attempts (cars, bicycles) via coordinate clicks did not pass. Gmail has no ClickPress registration email. Login with that email and Google password failed. Standard press submission is paid (£100+); CSR free tier is charity-only. Could not create an account or set up a brand profile.

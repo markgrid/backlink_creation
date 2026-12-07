@@ -1,0 +1,58 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/atlassian-marketplace
+Run folder: /root/offpage-runner/out/signup/roshan/atlassian-marketplace-20261119-022847
+66238da764848acd52a7acf8aa7113d77fc4707fed8ef7f5a78332b3bc02e176
+Opened https://id.atlassian.com/login
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <span role="img" data-testid="inline-message-icon" aria-label="More info about Remember Me." class="_1e0c1o8l _vchhusvi _1o9zidpf _vwz4kb7n _y4ti1igz _bozg1mb9 _12va1onz _jcxd1r8n">…</span>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 313
+page-text 1859
+page-text 1926
+page-text 1909
+page-text 1755
+page-shot 490
+page-text 1734
+page-text 135
+page-text 135
+page-text 392
+page-shot 686
+page-shot 217
+page-shot 217
+page-text 512
+page-text 190
+page-text 159
+page-text 118
+page-text 141
+page-text 597
+page-shot 217
+page-text 507
+page-shot 677
+page-text 148
+page-text 595
+page-text 453
+page-text 1734
+page-shot 492
+page-text 457
+page-text 1630
+page-text 1576
+recipe saved → /root/offpage-runner/out/recipes/atlassian-marketplace
+blocked_other  user=  url=
+The Atlassian account exists and is signed in, but I could not create a Marketplace listing or put the website link on any public page. Marketplace listings are only for approved vendors who publish an app. Access has to be requested through a support ticket, so there is no free self-serve brand or company profile. No public URL exists and no link was added. Username: none, since Atlassian accounts have no handle (the account display name is "roshan").
+
+What I tried:
+1. On https://id.atlassian.com/login I clicked Google, chose r.osha.n.187323@gmail.com and typed the Google password. This landed on home.atlassian.com, logged in.
+2. I opened https://marketplace.atlassian.com/. There is no brand or company signup, only app browsing.
+3. I tried the vendor URLs /vendors/create, /manage/vendors/create and /manage. /manage/vendors/create redirected to an email verification step. I read the 8-digit code in Gmail and entered it at the "Verify your identity" step. The redirect that followed was a "We couldn't find the page" error. /manage showed the same error, and /manage/vendors went back to the home page.
+4. The Marketplace "Partner connect" link went to the Atlassian partner portal login.
+5. The page at https://developer.atlassian.com/platform/marketplace/become-a-partner/ says: "Eligibility: To request access, submit a ticket to our Developer and Marketplace support team." The Marketplace guide describes the listing as something you create to link a Forge app.
+
+Recipe for another brand:
+1. Open https://id.atlassian.com/login, click Google, pick {brand.email} and enter the Google password.
+2. Open https://marketplace.atlassian.com/manage/vendors/create. Enter the emailed 8-digit code from Gmail at the "Verify your identity" step.
+3. If a vendor creation form appears, fill in {brand.name}, {brand.url}, {brand.bio} and the logo. In my run no form appeared, because vendor access is approval-only.

@@ -1,0 +1,136 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/freehostia
+Run folder: /root/offpage-runner/out/signup/roshan/freehostia-20261117-201457
+03f474512af899fae071c0b1dbb326d7d3d6dfcb201080fa292b318204914982
+Opened https://www.freehostia.com/signup.html.
+model=claude-sonnet-5-5 effort=medium
+page-text 680
+page-text 1945
+page-shot 184
+page-text 934
+page-text 918
+page-text 75
+page-shot 131
+page-shot 112
+page-text 1012
+page-text 983
+page-text 150
+page-text 984
+page-text 150
+page-text 964
+page-text 150
+page-text 1020
+page-text 150
+page-text 985
+page-text 150
+page-text 1002
+page-text 150
+page-text 1002
+page-text 150
+page-text 992
+page-shot 206
+page-text 915
+page-text 83
+page-shot 253
+page-text 83
+page-text 83
+page-shot 206
+page-text 83
+page-text 83
+page-text 83
+page-text 83
+page-text 931
+page-text 915
+page-text 931
+page-text 1008
+page-shot 1048
+page-text 931
+page-text 915
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-text 931
+page-shot 971
+page-text 931
+page-text 1008
+page-shot 1020
+page-text 83
+page-text 980
+page-shot 1020
+page-text 915
+page-text 83
+page-text 931
+page-text 149
+page-shot 1048
+page-text 149
+page-text 915
+page-shot 139
+page-text 83
+page-shot 139
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-shot 139
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-shot 139
+page-text 83
+page-shot 139
+page-text 964
+page-text 83
+page-text 83
+page-text 83
+page-shot 139
+recipe saved → /root/offpage-runner/out/recipes/freehostia
+blocked_other  user=  url=
+No account was created, so there is no public URL, no username and no website link. The Freehostia signup form rejects the required email r.osha.n.187323@gmail.com.
+
+What I tried:
+1. https://www.freehostia.com/signup.html returned "Page was not found". I opened the homepage and clicked "SIGN UP NOW FOR FREE", which led to /cart/. That page offers the free plan at $0.00.
+2. I clicked Continue and reached /cart/payment/, the "Account Details" form. It asks for Organization, First and Last name, Email, Country, Address, City, Province, Zip and Phone, and has a terms checkbox and a reCAPTCHA. It is the free cloud hosting plan, with no card and no Google sign-in.
+3. I filled these fields:
+   - Organization: {brand.legal_name}
+   - First name: {brand.name}
+   - Last name: Team
+   - Address: {brand.address}
+   - City: {brand.city}
+   - Province: {brand.city}
+   - Zip: {brand.postal}
+   - Country: Afghanistan, picked by clicking the select and pressing "A" then Enter. Clicking the option list directly did not work, and the End key changed the country to Zimbabwe until I fixed it.
+   - Phone: {brand.phone}. The form reformats this field and dropped a digit once, so check it.
+   - Email: {brand.email}
+4. All fields except the email turned green. The email field stayed red with the tooltip "Valid email address, e.g. you@my-best-domain.com". I retyped it several times, blurred the field and re-entered it key by key, and it never validated.
+5. I ticked the terms checkbox and solved the reCAPTCHA image challenges (cars, then fire hydrants). I clicked Continue twice. Both times the page stayed on /cart/payment/ and the reCAPTCHA reset to "Verification expired. Check the checkbox again."
+
+The site's client-side email validator seems to reject this address, which has several dots and digits. I did not use a different email, since the task fixes it. A reusable recipe would have to wait until the validator accepts the email, or the site changes.

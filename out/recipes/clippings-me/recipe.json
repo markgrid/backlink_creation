@@ -1,0 +1,26 @@
+{
+  "platform": "clippings-me",
+  "client": "roshan",
+  "saved_at": "2026-11-17T22:04:09.947Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Cloudflare hard-blocked the signup page. 1) Opened https://www.clippings.me/ (loaded fine). 2) Clicked SIGN UP, which went to /users/sign_up. 3) The page showed \"Sorry, you have been blocked. You are unable to access clippings.me\" (Cloudflare Attention Required, Ray ID a5c2075b19f11c71). 4) Reloaded /users/sign_up directly and got the same block. There is no captcha or challenge to complete, only an IP block. No account or profile was created, so there is no public URL, no username, and no website link. A different IP or proxy is needed (see LOCAL-HANDOFF.md).",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/clippings-me-20261117-220318",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

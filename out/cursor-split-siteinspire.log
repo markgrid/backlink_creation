@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/siteinspire
+Run folder: /root/offpage-runner/out/signup/roshan/siteinspire-20261117-030642
+8d0a0bc5e4bb7eb4db8b982a39b19abd9f22c14075112024d2bbac11d7647f0e
+agent=agent-94cfde5e-99f1-4044-b229-e855af2c3878 run=run-2a8b76d0-7f1b-4783-8289-5683d818999c
+(node:3529855) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshan  url=https://www.siteinspire.com/profile/29982-roshan
+Signed up/logged in via email magic code (r.osha.n.187323@gmail.com); no Google SSO on Siteinspire. Created agency profile "Roshan" with long bio, website https://www.roshan.af/, contact media.relations@roshan.af, and official X/Instagram/LinkedIn/Facebook fields. Account name set to Roshan Team. No paid plan required. Logo file path was missing on the server and the profile form has no image upload field. Public profile shows anchor text "roshan.af" linking to the official site.

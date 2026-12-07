@@ -1,0 +1,813 @@
+# The 171 sites marked 'no real fit' in the workbook. Not part of catalog/platforms.yaml.
+# The 171 queue sets OFFPAGE_CATALOG to this file. The other queue does not.
+
+firebase-hosting:
+  home: "https://firebase.google.com/products/hosting"
+  signup: "https://console.firebase.google.com/"
+  capability: can_build_page
+  backlink_type: "Static site hosting"
+surge-sh:
+  home: "https://surge.sh/"
+  signup: "https://surge.sh/signup"
+  capability: can_build_page
+  backlink_type: "Static site hosting"
+render:
+  home: "https://render.com/"
+  signup: "https://dashboard.render.com/register"
+  capability: can_build_page
+  backlink_type: "Static site hosting"
+replit:
+  home: "https://replit.com/"
+  signup: "https://replit.com/signup"
+  capability: can_build_page
+  backlink_type: "Free hosting site"
+infinityfree:
+  home: "https://www.infinityfree.com/"
+  signup: "https://app.infinityfree.com/register"
+  capability: can_build_page
+  backlink_type: "Free hosting site"
+  extra_domains: ["infinityfree.net"]
+awardspace:
+  home: "https://www.awardspace.com/"
+  signup: "https://www.awardspace.com/signup/"
+  capability: can_build_page
+  backlink_type: "Free hosting site"
+byethost:
+  home: "https://byet.host/"
+  signup: "https://byet.host/signup"
+  capability: can_build_page
+  backlink_type: "Free hosting site"
+x10hosting:
+  home: "https://www.x10hosting.com/"
+  signup: "https://www.x10hosting.com/signup"
+  capability: can_build_page
+  backlink_type: "Free hosting site"
+freehostia:
+  home: "https://www.freehostia.com/"
+  signup: "https://www.freehostia.com/signup.html"
+  capability: can_build_page
+  backlink_type: "Free hosting site"
+deno-deploy:
+  home: "https://deno.com/deploy"
+  signup: "https://dash.deno.com/"
+  capability: can_build_page
+  backlink_type: "Static site hosting"
+koyeb:
+  home: "https://www.koyeb.com/"
+  signup: "https://app.koyeb.com/auth/signup"
+  capability: can_build_page
+  backlink_type: "Static site hosting"
+sourcehut-pages:
+  home: "https://sr.ht/"
+  signup: "https://meta.sr.ht/register"
+  capability: can_build_page
+  backlink_type: "Static site hosting"
+steemit:
+  home: "https://steemit.com/"
+  signup: "https://signup.steemit.com/"
+  capability: can_post_article
+  backlink_type: "Blog submission"
+edublogs:
+  home: "https://edublogs.org/"
+  signup: "https://edublogs.org/signup/"
+  capability: can_post_article
+  backlink_type: "Blog submission"
+wattpad:
+  home: "https://www.wattpad.com/"
+  signup: "https://www.wattpad.com/signup"
+  capability: can_post_article
+  backlink_type: "Article submission"
+skyrock:
+  home: "https://skyrock.com/"
+  signup: "https://skyrock.com/signup.php"
+  capability: can_post_article
+  backlink_type: "Blog submission"
+blog-hu:
+  home: "https://www.blog.hu/"
+  signup: "https://www.blog.hu/regisztracio"
+  capability: can_post_article
+  backlink_type: "Blog submission"
+mirror-xyz:
+  home: "https://mirror.xyz/"
+  capability: can_post_article
+  backlink_type: "Blog submission"
+publish0x:
+  home: "https://www.publish0x.com/"
+  capability: can_post_article
+  backlink_type: "Blog submission"
+read-cash:
+  home: "https://read.cash/"
+  signup: "https://read.cash/signup"
+  capability: can_post_article
+  backlink_type: "Blog submission"
+diaryland:
+  home: "https://diaryland.com/"
+  signup: "https://members.diaryland.com/signup/"
+  capability: can_post_article
+  backlink_type: "Blog submission"
+journoportfolio:
+  home: "https://journoportfolio.com/"
+  capability: profile_link_only
+  backlink_type: "Portfolio submission"
+muck-rack:
+  home: "https://muckrack.com/"
+  signup: "https://muckrack.com/account/signup"
+  capability: profile_link_only
+  backlink_type: "Portfolio submission"
+clippings-me:
+  home: "https://www.clippings.me/"
+  capability: profile_link_only
+  backlink_type: "Portfolio submission"
+authory:
+  home: "https://authory.com/"
+  signup: "https://authory.com/signup"
+  capability: profile_link_only
+  backlink_type: "Portfolio submission"
+lemon8:
+  home: "https://www.lemon8-app.com/"
+  capability: media_upload
+  backlink_type: "Image submission"
+goodreads:
+  home: "https://www.goodreads.com/"
+  signup: "https://www.goodreads.com/user/sign_up"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+last-fm:
+  home: "https://www.last.fm/"
+  signup: "https://www.last.fm/join"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+letterboxd:
+  home: "https://letterboxd.com/"
+  signup: "https://letterboxd.com/create-account/"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+strava:
+  home: "https://www.strava.com/"
+  signup: "https://www.strava.com/register/free"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+twitch:
+  home: "https://www.twitch.tv/"
+  signup: "https://www.twitch.tv/signup"
+  capability: media_upload
+  backlink_type: "Video submission"
+bandcamp:
+  home: "https://bandcamp.com/"
+  signup: "https://bandcamp.com/signup"
+  capability: media_upload
+  backlink_type: "Music / artist profile"
+spotify-for-podcasters:
+  home: "https://podcasters.spotify.com/"
+  capability: media_upload
+  backlink_type: "Podcast submission"
+gumroad:
+  home: "https://gumroad.com/"
+  signup: "https://gumroad.com/signup"
+  capability: profile_link_only
+  backlink_type: "Creator profile"
+ko-fi:
+  home: "https://ko-fi.com/"
+  signup: "https://ko-fi.com/account/register"
+  capability: profile_link_only
+  backlink_type: "Creator profile"
+patreon:
+  home: "https://www.patreon.com/"
+  signup: "https://www.patreon.com/signup"
+  capability: profile_link_only
+  backlink_type: "Creator profile"
+snapchat:
+  home: "https://www.snapchat.com/"
+  signup: "https://accounts.snapchat.com/accounts/signup"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+gab:
+  home: "https://gab.com/"
+  signup: "https://gab.com/auth/sign_up"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+mewe:
+  home: "https://mewe.com/"
+  signup: "https://mewe.com/register"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+ello:
+  home: "https://ello.co/"
+  signup: "https://ello.co/join"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+care2:
+  home: "https://www.care2.com/"
+  signup: "https://www.care2.com/signup"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+vero:
+  home: "https://vero.co/"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+truth-social:
+  home: "https://truthsocial.com/"
+  signup: "https://truthsocial.com/signup"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+clubhouse:
+  home: "https://www.clubhouse.com/"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+kick:
+  home: "https://kick.com/"
+  capability: media_upload
+  backlink_type: "Video submission"
+sharechat:
+  home: "https://sharechat.com/"
+  capability: profile_link_only
+  backlink_type: "Profile creation"
+viber:
+  home: "https://www.viber.com/"
+  capability: channel_post
+  backlink_type: "Social channel / group"
+line:
+  home: "https://line.me/"
+  capability: channel_post
+  backlink_type: "Social channel / group"
+wechat:
+  home: "https://www.wechat.com/"
+  capability: channel_post
+  backlink_type: "Social channel / group"
+peerlist:
+  home: "https://peerlist.io/"
+  signup: "https://peerlist.io/signup"
+  capability: profile_link_only
+  backlink_type: "Portfolio submission"
+polywork:
+  home: "https://www.polywork.com/"
+  capability: profile_link_only
+  backlink_type: "Portfolio submission"
+contra:
+  home: "https://contra.com/"
+  signup: "https://contra.com/sign-up"
+  capability: profile_link_only
+  backlink_type: "Portfolio submission"
+credly:
+  home: "https://www.credly.com/"
+  signup: "https://www.credly.com/users/sign_up"
+  capability: profile_link_only
+  backlink_type: "Course / instructor profile"
+niconico:
+  home: "https://www.nicovideo.jp/"
+  signup: "https://account.nicovideo.jp/register"
+  capability: media_upload
+  backlink_type: "Video submission"
+figma-community:
+  home: "https://www.figma.com/community"
+  signup: "https://www.figma.com/signup"
+  capability: other
+  backlink_type: "Resource submission"
+airtable-universe:
+  home: "https://www.airtable.com/universe"
+  signup: "https://airtable.com/signup"
+  capability: can_build_page
+  backlink_type: "Public page / paste"
+readme:
+  home: "https://readme.com/"
+  signup: "https://readme.com/signup"
+  capability: can_build_page
+  backlink_type: "Public page / paste"
+read-the-docs:
+  home: "https://readthedocs.org/"
+  signup: "https://readthedocs.org/accounts/signup/"
+  capability: can_build_page
+  backlink_type: "Public page / paste"
+overleaf:
+  home: "https://www.overleaf.com/"
+  signup: "https://www.overleaf.com/register"
+  capability: can_build_page
+  backlink_type: "Public page / paste"
+slashdot:
+  home: "https://slashdot.org/"
+  signup: "https://slashdot.org/my/newuser"
+  capability: community_post
+  backlink_type: "Forum / community posting"
+hacker-news:
+  home: "https://news.ycombinator.com/"
+  signup: "https://news.ycombinator.com/login"
+  capability: community_post
+  backlink_type: "Forum / community posting"
+lobsters:
+  home: "https://lobste.rs/"
+  signup: "https://lobste.rs/signup"
+  capability: community_post
+  backlink_type: "Forum / community posting"
+stack-exchange:
+  home: "https://stackexchange.com/"
+  signup: "https://stackexchange.com/users/signup"
+  capability: community_post
+  backlink_type: "Q&A submission"
+product-hunt:
+  home: "https://www.producthunt.com/"
+  signup: "https://www.producthunt.com/signup"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+indie-hackers:
+  home: "https://www.indiehackers.com/"
+  signup: "https://www.indiehackers.com/sign-up"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+betalist:
+  home: "https://betalist.com/"
+  signup: "https://betalist.com/users/sign_up"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+alternativeto:
+  home: "https://alternativeto.net/"
+  signup: "https://alternativeto.net/user/register/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+saashub:
+  home: "https://www.saashub.com/"
+  signup: "https://www.saashub.com/users/sign_up"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+stackshare:
+  home: "https://stackshare.io/"
+  signup: "https://stackshare.io/users/sign_up"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+slant:
+  home: "https://www.slant.co/"
+  signup: "https://www.slant.co/users/sign_up"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+sourceforge:
+  home: "https://sourceforge.net/"
+  signup: "https://sourceforge.net/user/registration"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+f6s:
+  home: "https://www.f6s.com/"
+  signup: "https://www.f6s.com/signup"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+crozdesk:
+  home: "https://crozdesk.com/"
+  signup: "https://crozdesk.com/users/sign_up"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+launching-next:
+  home: "https://www.launchingnext.com/"
+  signup: "https://www.launchingnext.com/users/sign_up"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+designer-news:
+  home: "https://www.designernews.co/"
+  capability: community_post
+  backlink_type: "Forum / community posting"
+css-design-awards:
+  home: "https://www.cssdesignawards.com/"
+  signup: "https://www.cssdesignawards.com/register"
+  capability: other
+  backlink_type: "Website showcase submission"
+siteinspire:
+  home: "https://www.siteinspire.com/"
+  signup: "https://www.siteinspire.com/signup"
+  capability: other
+  backlink_type: "Website showcase submission"
+land-book:
+  home: "https://land-book.com/"
+  signup: "https://land-book.com/signup"
+  capability: other
+  backlink_type: "Website showcase submission"
+lapa-ninja:
+  home: "https://www.lapa.ninja/"
+  capability: other
+  backlink_type: "Website showcase submission"
+landingfolio:
+  home: "https://www.landingfolio.com/"
+  capability: other
+  backlink_type: "Website showcase submission"
+godly:
+  home: "https://godly.website/"
+  capability: other
+  backlink_type: "Website showcase submission"
+uneed:
+  home: "https://www.uneed.best/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+startup-stash:
+  home: "https://startupstash.com/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+fazier:
+  home: "https://fazier.com/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+tinylaunch:
+  home: "https://www.tinylaunch.com/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+microlaunch:
+  home: "https://microlaunch.net/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+dang-ai:
+  home: "https://dang.ai/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+there-s-an-ai-for-that:
+  home: "https://theresanaiforthat.com/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+futurepedia:
+  home: "https://www.futurepedia.io/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+toolify:
+  home: "https://www.toolify.ai/"
+  capability: listing_form
+  backlink_type: "Product / startup listing"
+yelp:
+  home: "https://biz.yelp.com/"
+  signup: "https://biz.yelp.com/signup"
+  capability: listing_form
+  backlink_type: "Venue listing"
+yellow-pages:
+  home: "https://www.yellowpages.com/"
+  signup: "https://marketing.yellowpages.com/"
+  capability: listing_form
+  backlink_type: "Business listing"
+manta:
+  home: "https://www.manta.com/"
+  signup: "https://www.manta.com/member/register"
+  capability: listing_form
+  backlink_type: "Business listing"
+superpages:
+  home: "https://www.superpages.com/"
+  capability: listing_form
+  backlink_type: "Business listing"
+merchantcircle:
+  home: "https://www.merchantcircle.com/"
+  signup: "https://www.merchantcircle.com/signup"
+  capability: listing_form
+  backlink_type: "Business listing"
+elocal:
+  home: "https://www.elocal.com/"
+  capability: listing_form
+  backlink_type: "Business listing"
+bbb:
+  home: "https://www.bbb.org/"
+  capability: profile_link_only
+  backlink_type: "Business profile"
+g2:
+  home: "https://www.g2.com/"
+  signup: "https://www.g2.com/claim"
+  capability: listing_form
+  backlink_type: "Review site profile"
+capterra:
+  home: "https://www.capterra.com/"
+  signup: "https://www.capterra.com/vendors/sign-up"
+  capability: listing_form
+  backlink_type: "Review site profile"
+clutch:
+  home: "https://clutch.co/"
+  signup: "https://clutch.co/get-listed"
+  capability: listing_form
+  backlink_type: "Review site profile"
+goodfirms:
+  home: "https://www.goodfirms.co/"
+  signup: "https://www.goodfirms.co/get-listed"
+  capability: listing_form
+  backlink_type: "Review site profile"
+nextdoor:
+  home: "https://business.nextdoor.com/"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+alignable:
+  home: "https://www.alignable.com/"
+  signup: "https://www.alignable.com/join"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+thumbtack:
+  home: "https://www.thumbtack.com/"
+  signup: "https://www.thumbtack.com/pro"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+angi:
+  home: "https://www.angi.com/"
+  signup: "https://www.angi.com/pro"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+houzz:
+  home: "https://www.houzz.com/"
+  signup: "https://www.houzz.com/pro"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+tripadvisor:
+  home: "https://www.tripadvisor.com/"
+  signup: "https://www.tripadvisor.com/Owners"
+  capability: listing_form
+  backlink_type: "Venue listing"
+yell-com:
+  home: "https://www.yell.com/"
+  signup: "https://www.yell.com/free-listing"
+  capability: listing_form
+  backlink_type: "Business listing"
+freeindex:
+  home: "https://www.freeindex.co.uk/"
+  signup: "https://www.freeindex.co.uk/register.htm"
+  capability: listing_form
+  backlink_type: "Business listing"
+thomson-local:
+  home: "https://www.thomsonlocal.com/"
+  capability: listing_form
+  backlink_type: "Business listing"
+thomasnet:
+  home: "https://www.thomasnet.com/"
+  signup: "https://www.thomasnet.com/suppliers/"
+  capability: listing_form
+  backlink_type: "B2B directory"
+justdial:
+  home: "https://www.justdial.com/"
+  signup: "https://www.justdial.com/Free-Listing"
+  capability: listing_form
+  backlink_type: "Business listing"
+sulekha:
+  home: "https://www.sulekha.com/"
+  signup: "https://www.sulekha.com/free-listing"
+  capability: listing_form
+  backlink_type: "Business listing"
+indiamart:
+  home: "https://www.indiamart.com/"
+  signup: "https://seller.indiamart.com/"
+  capability: listing_form
+  backlink_type: "Business listing"
+tradeindia:
+  home: "https://www.tradeindia.com/"
+  signup: "https://www.tradeindia.com/free-listing/"
+  capability: listing_form
+  backlink_type: "Business listing"
+exportersindia:
+  home: "https://www.exportersindia.com/"
+  signup: "https://www.exportersindia.com/free-listing/"
+  capability: listing_form
+  backlink_type: "Business listing"
+alibaba:
+  home: "https://www.alibaba.com/"
+  signup: "https://login.alibaba.com/reg/union_reg.htm"
+  capability: listing_form
+  backlink_type: "Business listing"
+local-chamber-of-commerce-sites:
+  home: "https://www.chamberofcommerce.com/"
+  signup: "https://www.chamberofcommerce.com/register"
+  capability: listing_form
+  backlink_type: "Chamber / member listing"
+insider-pages:
+  home: "https://www.insiderpages.com/"
+  capability: listing_form
+  backlink_type: "Business listing"
+ezlocal:
+  home: "https://ezlocal.com/"
+  signup: "https://ezlocal.com/add-listing"
+  capability: listing_form
+  backlink_type: "Business listing"
+whitepages:
+  home: "https://www.whitepages.com/"
+  capability: listing_form
+  backlink_type: "Business listing"
+yellow-pages-canada:
+  home: "https://www.yellowpages.ca/"
+  capability: listing_form
+  backlink_type: "Business listing"
+yellow-pages-australia:
+  home: "https://www.yellowpages.com.au/"
+  capability: listing_form
+  backlink_type: "Business listing"
+true-local:
+  home: "https://www.truelocal.com.au/"
+  capability: listing_form
+  backlink_type: "Business listing"
+pages-jaunes:
+  home: "https://www.pagesjaunes.fr/"
+  capability: listing_form
+  backlink_type: "Business listing"
+gelbe-seiten:
+  home: "https://www.gelbeseiten.de/"
+  capability: listing_form
+  backlink_type: "Business listing"
+das-oertliche:
+  home: "https://www.dasoertliche.de/"
+  capability: listing_form
+  backlink_type: "Business listing"
+paginas-amarillas:
+  home: "https://www.paginasamarillas.es/"
+  capability: listing_form
+  backlink_type: "Business listing"
+yandex-business:
+  home: "https://yandex.com/business/"
+  capability: listing_form
+  backlink_type: "Map listing"
+  extra_domains: ["yandex.ru"]
+2gis:
+  home: "https://2gis.com/"
+  signup: "https://account.2gis.com/"
+  capability: listing_form
+  backlink_type: "Map listing"
+baidu-maps:
+  home: "https://map.baidu.com/"
+  capability: listing_form
+  backlink_type: "Map listing"
+  extra_domains: ["baidu.com"]
+naver-place:
+  home: "https://smartplace.naver.com/"
+  capability: listing_form
+  backlink_type: "Map listing"
+  extra_domains: ["naver.com"]
+tabelog:
+  home: "https://tabelog.com/"
+  capability: listing_form
+  backlink_type: "Venue listing"
+zomato:
+  home: "https://www.zomato.com/"
+  signup: "https://www.zomato.com/partner-with-us"
+  capability: listing_form
+  backlink_type: "Venue listing"
+opentable:
+  home: "https://www.opentable.com/"
+  signup: "https://www.opentable.com/restaurant-solutions"
+  capability: listing_form
+  backlink_type: "Venue listing"
+upcity:
+  home: "https://upcity.com/"
+  signup: "https://upcity.com/claim"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+designrush:
+  home: "https://www.designrush.com/"
+  signup: "https://www.designrush.com/submit"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+sortlist:
+  home: "https://www.sortlist.com/"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+the-manifest:
+  home: "https://themanifest.com/"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+bark:
+  home: "https://www.bark.com/"
+  signup: "https://www.bark.com/sellers/"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+porch:
+  home: "https://pro.porch.com/"
+  capability: listing_form
+  backlink_type: "Service provider listing"
+  extra_domains: ["porch.com"]
+digital-point:
+  home: "https://www.digitalpoint.com/"
+  signup: "https://www.digitalpoint.com/register"
+  capability: community_post
+  backlink_type: "Forum posting"
+sitepoint-forums:
+  home: "https://www.sitepoint.com/community/"
+  signup: "https://www.sitepoint.com/community/register"
+  capability: community_post
+  backlink_type: "Forum posting"
+webmasterworld:
+  home: "https://www.webmasterworld.com/"
+  signup: "https://www.webmasterworld.com/register.php"
+  capability: community_post
+  backlink_type: "Forum posting"
+warrior-forum:
+  home: "https://www.warriorforum.com/"
+  signup: "https://www.warriorforum.com/register.php"
+  capability: community_post
+  backlink_type: "Forum posting"
+biggerpockets:
+  home: "https://www.biggerpockets.com/"
+  signup: "https://www.biggerpockets.com/signup"
+  capability: community_post
+  backlink_type: "Forum posting"
+audiomack:
+  home: "https://audiomack.com/"
+  signup: "https://audiomack.com/signup"
+  capability: media_upload
+  backlink_type: "Audio submission"
+audius:
+  home: "https://audius.co/"
+  signup: "https://audius.co/signup"
+  capability: media_upload
+  backlink_type: "Audio submission"
+reverbnation:
+  home: "https://www.reverbnation.com/"
+  signup: "https://www.reverbnation.com/signup"
+  capability: media_upload
+  backlink_type: "Music / artist profile"
+genius:
+  home: "https://genius.com/"
+  signup: "https://genius.com/signup"
+  capability: profile_link_only
+  backlink_type: "Artist profile"
+musixmatch:
+  home: "https://www.musixmatch.com/"
+  capability: profile_link_only
+  backlink_type: "Artist profile"
+iheartradio:
+  home: "https://www.iheart.com/"
+  capability: media_upload
+  backlink_type: "Podcast submission"
+apple-podcasts:
+  home: "https://podcastsconnect.apple.com/"
+  capability: media_upload
+  backlink_type: "Podcast submission"
+  extra_domains: ["apple.com"]
+bitchute:
+  home: "https://www.bitchute.com/"
+  signup: "https://www.bitchute.com/signup/"
+  capability: media_upload
+  backlink_type: "Video submission"
+moz-community:
+  home: "https://moz.com/community"
+  signup: "https://moz.com/community/q/account/signup"
+  capability: community_post
+  backlink_type: "Forum posting"
+google-search-central-community:
+  home: "https://support.google.com/webmasters/community"
+  capability: community_post
+  backlink_type: "Forum posting"
+webflow-forum:
+  home: "https://discourse.webflow.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["webflow.com"]
+shopify-community:
+  home: "https://community.shopify.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["shopify.com"]
+wordpress-org-forums:
+  home: "https://wordpress.org/support/forums/"
+  signup: "https://login.wordpress.org/register"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["wordpress.com"]
+microsoft-tech-community:
+  home: "https://techcommunity.microsoft.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["live.com", "microsoftonline.com"]
+atlassian-community:
+  home: "https://community.atlassian.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["atlassian.com"]
+hubspot-community:
+  home: "https://community.hubspot.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["hubspot.com"]
+salesforce-trailblazer-community:
+  home: "https://www.salesforce.com/trailblazer/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["salesforce.com", "force.com"]
+apple-support-communities:
+  home: "https://discussions.apple.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["apple.com"]
+adobe-community:
+  home: "https://community.adobe.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["adobe.com"]
+figma-forum:
+  home: "https://forum.figma.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["figma.com"]
+airtable-community:
+  home: "https://community.airtable.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["airtable.com"]
+zapier-community:
+  home: "https://community.zapier.com/"
+  capability: community_post
+  backlink_type: "Forum posting"
+  extra_domains: ["zapier.com"]
+kickstarter:
+  home: "https://www.kickstarter.com/"
+  signup: "https://www.kickstarter.com/signup"
+  capability: other
+  backlink_type: "Crowdfunding / campaign page"
+indiegogo:
+  home: "https://www.indiegogo.com/"
+  signup: "https://www.indiegogo.com/signup"
+  capability: other
+  backlink_type: "Crowdfunding / campaign page"
+gofundme:
+  home: "https://www.gofundme.com/"
+  signup: "https://www.gofundme.com/sign-up"
+  capability: other
+  backlink_type: "Crowdfunding / campaign page"

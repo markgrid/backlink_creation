@@ -1,0 +1,26 @@
+{
+  "platform": "zillow",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:52:31.404Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Zillow home page shows a \"Before we continue... Press & Hold to confirm you are a human\" overlay that blocks the Sign in button. I tried a plain click on the Press & Hold button and then retried clicking Sign in. Both attempts left the page unchanged, because my tools can't hold a mouse button down. No account or profile was created, so there is no public URL, username or link. Zillow also has no public agent/company profile that takes a free website link without a verified real-estate agent account.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/zillow-20261119-025048",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

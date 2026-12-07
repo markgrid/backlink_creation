@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yellow-pages-india
+Run folder: /root/offpage-runner/out/signup/roshan/yellow-pages-india-20261119-025334
+6c4bbcf5462d3fdd9ee5655840993dec3e52287bc6b46de087e6c0706f906a86
+Opened https://www.yellowpages.co.in/
+model=claude-sonnet-5-5 effort=medium
+page-shot 88
+page-shot 88
+page-shot 88
+recipe saved → /root/offpage-runner/out/recipes/yellow-pages-india
+failed  user=  url=
+The site is not live. https://www.yellowpages.co.in/ shows a registrar parking page: "This is a temporary Parking Page for yellowpages.co.in. To point this domain name to its actual destination, Login to your Control Panel and change the name-servers". The only content is ad-link lists. There is no signup, login or listing form. I opened the URL, reloaded it twice and got the same parking page each time. No account, profile or link was created, so there is no public URL, no username, and the website link is not visible.

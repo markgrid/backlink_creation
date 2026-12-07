@@ -1,0 +1,30 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bibsonomy
+Run folder: /root/offpage-runner/out/signup/roshan/bibsonomy-20261116-173843
+038c87cec012c7736eef6aaa70d93f41ebf2b1fcf156cf4b292ac2c3e8b52ead
+page-text
+page-text
+page-text
+page-text
+page-text
+page-text
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+page-shot
+blocked_challenge  user=  url=
+No account or profile was created. BibSonomy's registration form (username roshan, email, homepage and real name filled in) requires a Cloudflare Turnstile "Verify you are human" captcha. I tried it on two separate page loads and each time it showed "Verification failed", with Cloudflare error code 600010. Without a passing captcha the form can't be submitted. The site offers only local registration or OpenID, with no Google sign-in. The initial proof-of-work page did pass.

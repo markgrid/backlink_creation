@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bing-places
+Run folder: /root/offpage-runner/out/signup/roshan/bing-places-20261116-213057
+e7864419302cb613f7912ff165a1d1b59dac358611f0caf4fc897c40b4ed5f71
+agent=agent-59c1eebe-41a0-499f-a068-147ffac7be22 run=run-7288e039-806d-4082-ae0a-c7df1bd85233
+(node:2698261) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

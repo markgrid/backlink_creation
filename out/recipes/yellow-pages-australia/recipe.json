@@ -1,0 +1,25 @@
+{
+  "platform": "yellow-pages-australia",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:36:33.961Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Not completed. The free listing form needs an Australian ABN (required field) and an Australian business address. Roshan is an Afghan company with no ABN, and I won't invent one. No account or profile was created, and there is no Google sign-in option. Steps tried: 1) On https://www.yellowpages.com.au/ I clicked \"Get a free listing\" in the footer. 2) That opened https://view.yellow.com.au/online-signup, which asks for Business name*, ABN*, Business Address*, Phone*, Email*, Website URL, Category*, First and Last name*, and agreement to the Thryv Customer Terms, with reCAPTCHA. The page also mentions \"a minimum period of 6 months applies to these products\", which may be a paid term. Recipe if a brand has an ABN: 1) Click \"Get a free listing\" in the footer. 2) Fill {brand.name}, {brand.abn}, {brand.address}, {brand.phone}, {brand.email}, {brand.url}, and the category. 3) Fill the contact first and last name. 4) Tick the terms box and click \"Create Listing\". 5) Confirm by email if asked.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/yellow-pages-australia-20261118-143604",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

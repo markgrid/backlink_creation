@@ -1,0 +1,51 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/imgur
+Run folder: /root/offpage-runner/out/signup/roshan/imgur-20261117-224315
+61502230bd44935df8f0670b967ed2d213a7a287e10eecbd5fb23649f37b513b
+Opened https://imgur.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1018
+page-text 170
+page-text 1997
+page-text 2004
+page-text 1864
+page-text 1623
+page-shot 1500
+page-shot 254
+page-shot 114
+page-text 170
+page-text 1997
+page-text 1444
+page-text 1201
+page-text 125
+page-text 204
+page-text 1995
+page-text 1443
+page-shot 288
+page-text 110
+page-text 195
+page-text 170
+page-text 1995
+page-text 1443
+page-shot 254
+page-text 170
+recipe saved → /root/offpage-runner/out/recipes/imgur
+blocked_other  user=  url=
+Imgur login did not complete, so no account, profile or upload was made. Link not visible, no public URL, no username.
+
+What I tried (3 times, same result each time):
+1. Opened https://imgur.com/register and clicked "Continue with Google".
+2. In the Google popup I chose r.osha.n.187323@gmail.com. The first time it asked for a password and I typed it. The later two times it went straight to the consent screen.
+3. On the "Sign in to imgur.com" screen I clicked Continue (tried by text, by CSS selector and by coordinates).
+4. Each time the popup closed, the parent page stayed on the register or sign-in screen, and imgur.com/upload and imgur.com/user still showed "Sign in / Sign up" (not logged in).
+
+Imgur has no email signup form. It offers only Google and Apple, so there was no other route. I did not try Apple, since it would mean connecting another account.
+
+Likely cause: the Google popup does not hand the sign-in result back to imgur.com in this browser setup. That is my guess, not something the page said.
+
+If you retry, the intended recipe is:
+1. Go to {signup_url} and click "Continue with Google".
+2. Pick {brand.email} and type the Google password if asked.
+3. Click Continue on the consent screen and give the popup handoff time to finish.
+4. Pick the username {brand.username}, with the fallbacks in order.
+5. Open https://imgur.com/upload, choose the logo file, and set the title to {brand.name} and the description to "{brand.bio} {brand.url}".
+6. Post it publicly and check that the link shows.

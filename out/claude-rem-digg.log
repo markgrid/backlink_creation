@@ -1,0 +1,58 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/digg
+Run folder: /root/offpage-runner/out/signup/roshan/digg-20261118-130022
+a828b0aec58a89628d0e4e4d303708bf9ae94d556bed506c159cc5c4cb5f7153
+Opened https://digg.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1030
+page-text 360
+page-text 1560
+page-text 1486
+page-text 1622
+page-text 1468
+page-shot 1633
+page-text 449
+page-text 303
+page-text 169
+page-shot 139
+page-text 1905
+page-shot 372
+page-shot 359
+page-text 452
+page-text 333
+page-text 930
+page-text 1014
+page-text 252
+page-shot 139
+page-text 245
+page-text 228
+page-text 82
+page-text 96
+page-text 215
+page-text 228
+page-text 1906
+page-text 439
+page-text 293
+page-text 413
+page-text 294
+page-text 242
+page-text 215
+page-text 96
+recipe saved → /root/offpage-runner/out/recipes/digg
+blocked_challenge  user=  url=
+Signup did not complete, so there is no profile, no board and no public URL. Username: none. Website link visible: no.
+
+What I tried:
+1. On https://digg.com/ I clicked Sign up, then Continue with Google.
+2. I picked r.osha.n.187323@gmail.com, typed the Google password and pressed Enter. On Google's "You're signing back in to digg.com" page I clicked Continue.
+3. Digg then went to /sign-up/sso-callback, then /sign-up/protect-check. That page shows "Verifying your request. Please wait while we verify your request." and never finishes. No captcha or button appeared.
+4. I repeated the Google sign-in three times and reloaded the page several times. The result was the same each time.
+5. Opening /login afterwards showed "The External Account was not found." The account was never created.
+
+Digg's signup page also says "Accounts that exist to promote a business or post links are removed." That would conflict with this task even if signup worked.
+
+Reusable recipe, which stalls at step 4 on this site:
+1. Open {site.url} and click Sign up.
+2. Click Continue with Google and choose {brand.email}.
+3. Type the Google password, press Enter, then click Continue on the consent page.
+4. Wait on /sign-up/protect-check. This is where it stalls.
+5. Then complete onboarding: username, display name {brand.name}, bio {brand.bio}, and a board or bookmark linking to {brand.url} with the anchor text {brand.name}.

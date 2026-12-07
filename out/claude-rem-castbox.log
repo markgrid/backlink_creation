@@ -1,0 +1,43 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/castbox
+Run folder: /root/offpage-runner/out/signup/roshan/castbox-20261118-153954
+781019d38afcef41c14cd7f96154ca38a9e91931b95bab29c4b5d3d5a8e2ba5b
+Opened https://castbox.fm/
+model=claude-sonnet-5-5 effort=medium
+page-text 757
+page-text 909
+page-text 519
+page-text 316
+page-text 395
+page-text 511
+page-text 377
+page-text 909
+page-text 116
+page-text 116
+page-text 757
+page-text 909
+page-text 116
+page-text 116
+page-shot 172
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-text 757
+page-text 621
+page-text 289
+page-text 132
+page-text 132
+recipe saved → /root/offpage-runner/out/recipes/castbox
+blocked_other  user=  url=
+Not finished: no account was created and nothing was published. The "Sign in with Google" button on castbox.fm does nothing, so I never got signed in.
+Steps tried:
+1. Clicked Sign in, then "Sign in with Google". This opened accounts.google.com, which asked me to add the account.
+2. Entered r.osha.n.187323@gmail.com and the supplied password. Google accepted them and returned me to castbox.fm, but the site still showed "Sign in" (signed out).
+3. Retried the Google button several times, on the home-page modal and on https://castbox.fm/login?country=us. It never opened a popup or redirect, and the page stayed unchanged. The email and other social icons in the modal also did nothing.
+4. Opened https://castbox.fm/podcasters-tools/ and clicked "Enter Creator Studio". It went to the login page, so I hit the same block.
+Castbox has no profile page or logo-and-link item to fill in. Its only publishing route is Creator Studio, which is for podcasts and needs audio or an RSS feed. I have no audio for Roshan.
+Public URL: none. Username: none. Website link visible: no.
+Recipe, if the Google button works for another brand:
+1. Open {brand.url_signup}, click Sign in, then Sign in with Google.
+2. Enter {brand.email}, then the Google password, then Next.
+3. Open /podcasters-tools/, click Enter Creator Studio, and create a podcast with {brand.name}, {brand.bio} and {brand.url} in the description. This needs an audio or RSS source.

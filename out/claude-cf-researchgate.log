@@ -1,0 +1,15 @@
+Browser: Bright Data Scraping Browser
+Run folder: /root/offpage-runner/out/signup/roshan/researchgate-20261117-062521
+page.goto: Protocol error (Page.navigate): Requested URL (https://www.researchgate.net/signup.SignUp.html.) is restricted in accordance with robots.txt. To get full access to target domains without robots.txt restrictions, start a KYC application: https://docs.brightdata.com/products/residential/network-access#kyc-verification. If you have any issues with the KYC process, contact compliance@brightdata.com (brob). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#access-and-permissions
+Call log:
+  - navigating to "https://www.researchgate.net/signup.SignUp.html.", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=low
+page-shot 69
+page-text 802
+page-shot 903
+page-shot 158
+page-text 102
+page-shot 158
+page-text 843
+page-text 102

@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/craft-co
+Run folder: /root/offpage-runner/out/signup/roshan/craft-co-20261118-143416
+58762854d3692351e63837193b797fcfe2b80490197f2bc2ebde16c86898e8f9
+Opened https://global.craft.co/
+model=claude-sonnet-5-5 effort=medium
+page-text 1759
+page-shot 142
+page-text 177
+page-text 1759
+recipe saved → /root/offpage-runner/out/recipes/craft-co
+blocked_other  user=  url=
+No self-serve signup on craft.co. It now redirects to global.craft.co, an enterprise supplier-intelligence marketing site. The only account options are "Request a Demo" and "Login". Login (auth.craft.co/login/...) has Email/Password fields and "Log in with single sign-on (SSO)". There is no Google button, no "Sign up" link and no public company-listing creation. Steps tried: 1) opened https://craft.co/ (redirected to global.craft.co); 2) clicked Login; 3) re-opened craft.co with the same result. No account was created, no profile exists, and no website link was added.

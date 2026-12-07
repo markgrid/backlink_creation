@@ -1,0 +1,35 @@
+{
+  "platform": "moz-community",
+  "client": "roshan",
+  "saved_at": "2026-11-18T16:17:53.378Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No account or profile was created. Moz's Cloudflare \"Just a moment… Performing security verification\" check never cleared on the signup page, so no signup form was reachable. Steps tried: 1) Opened https://moz.com/community/q/account/signup, with and without the trailing period. Both gave a \"Not Found\" page. 2) Opened https://moz.com/community and clicked \"Sign up\", which went to https://moz.com/community/join. 3) Reloaded /community/join four times and re-read the page several times. Each time it showed the Cloudflare check, with no checkbox or other control to click, and the page stayed blank. The public forum at /community/q loads, but it has no signup form. Nothing was filled in, no website link was added, and there is no public profile URL.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/moz-community-20261118-161709",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

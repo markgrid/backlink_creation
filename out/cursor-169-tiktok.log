@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tiktok
+Run folder: /root/offpage-runner/out/signup/roshan/tiktok-20261116-234853
+d0165a694c8bb02b1ebf4f3b053fd189214d0f45971bf039c7f3b6c214c7c716
+agent=agent-4452c8fc-c642-4be7-927d-596ba7d2fa2d run=run-c377d73a-ddda-4302-bd17-e500b31f4f5e
+(node:3068909) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=  url=
+Opened https://www.tiktok.com/signup, /login, /explore, /tiktokstudio/upload, and ads.tiktok.com/business. All routes redirected to the TikTok India shutdown page at https://www.tiktok.com/in/about showing: "Dear Users, Ensuring the privacy and security of all our users in India remains our utmost priority. TikTok India Team." with only "Watch now" and legal footer links—no Google/email signup, login, or creator tools. TikTok For Business showed a similar India partner message. Environment appears India-geolocated where TikTok consumer and business signup are unavailable; cannot create account, set profile, upload logo, or add https://www.roshan.af/ link.

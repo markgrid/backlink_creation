@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/castbox
+Run folder: /root/offpage-runner/out/signup/roshan/castbox-20261116-222235
+3c961298e614403a05fd3af27b69ae83249c0c870a195e75e9e3bf927d1ecc8f
+agent=agent-4afa4416-90fc-4275-a652-b2c61019cb0c run=run-8bf44553-ce51-42ec-9588-db0526ea9e63
+(node:2833368) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

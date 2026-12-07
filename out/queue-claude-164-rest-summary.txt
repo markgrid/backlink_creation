@@ -1,0 +1,420 @@
+start 2026-11-19T02:19:46Z count=106 parallel=3 max_turns=250 timeout_sec=1800 catalog=/app/catalog/platforms-164.yaml queue=out/queue-claude-164-rest.txt
+BEGIN trustradius 02:19:46
+BEGIN software-advice 02:19:46
+BEGIN saasworthy 02:19:46
+END software-advice exit=125 02:19:48
+BEGIN financesonline 02:19:48
+END trustradius exit=125 02:19:48
+END saasworthy exit=125 02:19:48
+BEGIN softpedia 02:19:48
+BEGIN softwaresuggest 02:19:48
+END financesonline exit=125 02:19:50
+BEGIN techjockey 02:19:50
+END softwaresuggest exit=125 02:19:50
+END softpedia exit=125 02:19:50
+BEGIN firefox-add-ons 02:19:51
+BEGIN microsoft-edge-add-ons 02:19:51
+END techjockey exit=125 02:19:53
+BEGIN microsoft-store 02:19:53
+END microsoft-edge-add-ons exit=125 02:19:53
+END firefox-add-ons exit=125 02:19:53
+BEGIN atlassian-marketplace 02:19:53
+BEGIN slack-app-directory 02:19:53
+END atlassian-marketplace exit=125 02:19:55
+END microsoft-store exit=125 02:19:55
+BEGIN hubspot-app-marketplace 02:19:55
+BEGIN zapier-integrations 02:19:55
+END slack-app-directory exit=125 02:19:55
+BEGIN vs-code-marketplace 02:19:55
+END hubspot-app-marketplace exit=125 02:19:57
+END vs-code-marketplace exit=125 02:19:57
+BEGIN jetbrains-marketplace 02:19:57
+END zapier-integrations exit=125 02:19:57
+BEGIN joomla-extensions-directory 02:19:57
+BEGIN drupal-org 02:19:57
+END jetbrains-marketplace exit=125 02:19:59
+BEGIN prestashop-addons 02:19:59
+END joomla-extensions-directory exit=125 02:19:59
+END drupal-org exit=125 02:19:59
+BEGIN unity-asset-store 02:19:59
+BEGIN unreal-engine-marketplace 02:19:59
+END prestashop-addons exit=125 02:20:01
+END unity-asset-store exit=125 02:20:01
+END unreal-engine-marketplace exit=125 02:20:02
+BEGIN avvo 02:20:02
+BEGIN game-jolt 02:20:02
+BEGIN justia 02:20:02
+END avvo exit=125 02:20:05
+END game-jolt exit=125 02:20:05
+BEGIN healthgrades 02:20:06
+END justia exit=125 02:20:06
+BEGIN vitals 02:20:06
+BEGIN ratemds 02:20:06
+END vitals exit=125 02:20:08
+BEGIN realtor-com 02:20:08
+END healthgrades exit=125 02:20:08
+END ratemds exit=125 02:20:08
+BEGIN zillow 02:20:08
+BEGIN trulia 02:20:08
+END realtor-com exit=125 02:20:10
+END trulia exit=125 02:20:10
+BEGIN urban-company 02:20:10
+END zillow exit=125 02:20:10
+BEGIN yellow-pages-india 02:20:10
+BEGIN quikr 02:20:10
+END yellow-pages-india exit=125 02:20:12
+END quikr exit=125 02:20:12
+END urban-company exit=125 02:20:12
+BEGIN olx 02:20:12
+BEGIN 99acres 02:20:12
+BEGIN magicbricks 02:20:12
+END olx exit=125 02:20:14
+END 99acres exit=125 02:20:14
+BEGIN housing-com 02:20:14
+BEGIN tradekey 02:20:14
+END magicbricks exit=125 02:20:14
+BEGIN go4worldbusiness 02:20:14
+END tradekey exit=137 02:20:15
+END housing-com exit=137 02:20:15
+END go4worldbusiness exit=137 02:20:15
+BEGIN made-in-china 02:20:15
+BEGIN ec21 02:20:15
+BEGIN exporthub 02:20:15
+END exporthub exit=125 02:20:17
+END made-in-china exit=125 02:20:17
+BEGIN tradewheel 02:20:17
+BEGIN dhgate 02:20:17
+END ec21 exit=125 02:20:17
+BEGIN globalspec 02:20:17
+END dhgate exit=125 02:20:19
+END globalspec exit=125 02:20:19
+BEGIN mfg-com 02:20:19
+END tradewheel exit=125 02:20:19
+BEGIN industrystock 02:20:19
+BEGIN wlw-wer-liefert-was 02:20:19
+END mfg-com exit=125 02:20:21
+BEGIN ecplaza 02:20:21
+END wlw-wer-liefert-was exit=125 02:20:21
+END industrystock exit=125 02:20:21
+BEGIN fiverr 02:20:21
+BEGIN upwork 02:20:21
+END fiverr exit=125 02:20:23
+END ecplaza exit=125 02:20:23
+END upwork exit=125 02:20:23
+BEGIN freelancer-com 02:20:23
+BEGIN peopleperhour 02:20:23
+BEGIN 99designs 02:20:23
+END freelancer-com exit=125 02:20:25
+END 99designs exit=125 02:20:25
+BEGIN guru 02:20:25
+END peopleperhour exit=125 02:20:25
+BEGIN toptal 02:20:25
+BEGIN redbubble 02:20:25
+END toptal exit=125 02:20:28
+END redbubble exit=125 02:20:28
+END guru exit=125 02:20:28
+BEGIN society6 02:20:28
+BEGIN zazzle 02:20:28
+BEGIN threadless 02:20:28
+END society6 exit=125 02:20:30
+BEGIN creative-market 02:20:30
+END zazzle exit=125 02:20:30
+END threadless exit=125 02:20:30
+BEGIN envato-market 02:20:30
+BEGIN themeforest 02:20:30
+END creative-market exit=125 02:20:32
+END envato-market exit=125 02:20:32
+BEGIN amazon-author-central 02:20:32
+BEGIN smashwords 02:20:32
+END themeforest exit=125 02:20:32
+BEGIN draft2digital 02:20:32
+END amazon-author-central exit=125 02:20:34
+END smashwords exit=125 02:20:34
+BEGIN royal-road 02:20:34
+BEGIN archive-of-our-own 02:20:34
+END draft2digital exit=125 02:20:34
+BEGIN fanfiction-net 02:20:34
+END fanfiction-net exit=125 02:20:36
+END royal-road exit=125 02:20:36
+END archive-of-our-own exit=125 02:20:36
+BEGIN inkitt 02:20:36
+BEGIN scribophile 02:20:36
+BEGIN udemy 02:20:36
+END udemy exit=125 02:20:38
+END scribophile exit=125 02:20:38
+END inkitt exit=125 02:20:38
+BEGIN coursera 02:20:38
+BEGIN skillshare 02:20:38
+BEGIN teachable 02:20:38
+END coursera exit=125 02:20:40
+END teachable exit=125 02:20:40
+BEGIN thinkific 02:20:40
+BEGIN podia 02:20:40
+END skillshare exit=125 02:20:40
+BEGIN payhip 02:20:40
+END thinkific exit=125 02:20:42
+BEGIN buy-me-a-coffee 02:20:42
+END podia exit=125 02:20:42
+BEGIN open-collective 02:20:42
+END payhip exit=125 02:20:42
+BEGIN liberapay 02:20:42
+END buy-me-a-coffee exit=125 02:20:44
+BEGIN zenodo 02:20:44
+END open-collective exit=125 02:20:44
+BEGIN figshare 02:20:44
+END liberapay exit=125 02:20:44
+BEGIN ssrn 02:20:44
+END zenodo exit=125 02:20:46
+BEGIN osf 02:20:46
+END figshare exit=125 02:20:46
+BEGIN mendeley 02:20:46
+END ssrn exit=125 02:20:47
+BEGIN orcid 02:20:47
+END osf exit=125 02:20:48
+BEGIN semantic-scholar 02:20:48
+END mendeley exit=125 02:20:49
+BEGIN google-scholar 02:20:49
+END orcid exit=125 02:20:49
+BEGIN preprints-org 02:20:49
+END semantic-scholar exit=125 02:20:51
+BEGIN cran 02:20:51
+END google-scholar exit=125 02:20:51
+BEGIN hackster-io 02:20:51
+END preprints-org exit=125 02:20:51
+BEGIN instructables 02:20:51
+END cran exit=125 02:20:53
+BEGIN thingiverse 02:20:53
+END hackster-io exit=125 02:20:53
+BEGIN printables 02:20:53
+END instructables exit=125 02:20:53
+BEGIN hackaday-io 02:20:53
+END thingiverse exit=125 02:20:55
+BEGIN arduino-project-hub 02:20:55
+END printables exit=125 02:20:55
+BEGIN codesandbox 02:20:55
+END hackaday-io exit=125 02:20:55
+BEGIN codeberg 02:20:55
+END arduino-project-hub exit=125 02:20:57
+BEGIN sourcehut 02:20:57
+END codesandbox exit=125 02:20:57
+BEGIN gitee 02:20:57
+END codeberg exit=125 02:20:57
+BEGIN launchpad 02:20:57
+END sourcehut exit=125 02:20:59
+BEGIN nuget 02:20:59
+END gitee exit=125 02:20:59
+BEGIN maven-central 02:20:59
+END launchpad exit=125 02:20:59
+BEGIN hex-pm 02:20:59
+END nuget exit=125 02:21:01
+BEGIN snapcraft 02:21:01
+END maven-central exit=125 02:21:01
+END hex-pm exit=125 02:21:01
+END snapcraft exit=125 02:21:03
+RESTART after image rebuild 2026-11-19T02:22:48Z prior_wave_was_exit125_only
+start 2026-11-19T02:22:48Z count=102 parallel=3 max_turns=250 timeout_sec=1800 catalog=/app/catalog/platforms-164.yaml queue=out/queue-claude-164-rest.txt
+BEGIN software-advice 02:22:48
+BEGIN trustradius 02:22:48
+BEGIN saasworthy 02:22:48
+END software-advice exit=0 02:22:57
+BEGIN financesonline 02:22:57
+END saasworthy exit=0 02:23:46
+BEGIN softpedia 02:23:46
+END trustradius exit=0 02:23:55
+BEGIN softwaresuggest 02:23:55
+END softpedia exit=0 02:23:55
+BEGIN techjockey 02:23:55
+END financesonline exit=0 02:24:11
+BEGIN firefox-add-ons 02:24:11
+END firefox-add-ons exit=0 02:25:47
+BEGIN microsoft-edge-add-ons 02:25:47
+END techjockey exit=0 02:28:25
+BEGIN microsoft-store 02:28:25
+END softwaresuggest exit=0 02:28:45
+BEGIN atlassian-marketplace 02:28:45
+END microsoft-edge-add-ons exit=0 02:30:24
+BEGIN slack-app-directory 02:30:24
+END atlassian-marketplace exit=0 02:32:33
+BEGIN hubspot-app-marketplace 02:32:33
+END microsoft-store exit=0 02:33:18
+BEGIN zapier-integrations 02:33:18
+END slack-app-directory exit=0 02:35:18
+BEGIN vs-code-marketplace 02:35:18
+END vs-code-marketplace exit=0 02:37:28
+BEGIN jetbrains-marketplace 02:37:28
+END zapier-integrations exit=0 02:40:51
+BEGIN joomla-extensions-directory 02:40:51
+END hubspot-app-marketplace exit=0 02:41:13
+BEGIN drupal-org 02:41:13
+END drupal-org exit=0 02:41:22
+BEGIN prestashop-addons 02:41:22
+END prestashop-addons exit=0 02:41:31
+BEGIN unity-asset-store 02:41:31
+END joomla-extensions-directory exit=0 02:44:35
+BEGIN unreal-engine-marketplace 02:44:35
+END unreal-engine-marketplace exit=0 02:45:17
+BEGIN game-jolt 02:45:17
+END game-jolt exit=0 02:48:55
+BEGIN avvo 02:48:55
+END avvo exit=0 02:49:05
+BEGIN justia 02:49:05
+END justia exit=0 02:49:14
+BEGIN healthgrades 02:49:14
+END healthgrades exit=0 02:49:34
+BEGIN vitals 02:49:34
+END vitals exit=0 02:49:43
+BEGIN ratemds 02:49:43
+END ratemds exit=0 02:50:07
+BEGIN realtor-com 02:50:07
+END realtor-com exit=0 02:50:46
+BEGIN zillow 02:50:46
+END unity-asset-store exit=0 02:52:19
+BEGIN trulia 02:52:19
+END zillow exit=0 02:52:32
+BEGIN urban-company 02:52:32
+END urban-company exit=0 02:53:32
+BEGIN yellow-pages-india 02:53:32
+END yellow-pages-india exit=0 02:53:56
+BEGIN quikr 02:53:56
+END trulia exit=0 02:54:20
+BEGIN olx 02:54:20
+END olx exit=0 02:54:40
+BEGIN 99acres 02:54:40
+END 99acres exit=0 02:56:16
+BEGIN magicbricks 02:56:16
+END quikr exit=0 02:56:40
+BEGIN made-in-china 02:56:40
+END magicbricks exit=0 02:57:14
+BEGIN ec21 02:57:14
+END ec21 exit=0 02:57:22
+BEGIN exporthub 02:57:22
+END exporthub exit=0 02:57:31
+BEGIN tradewheel 02:57:31
+END tradewheel exit=0 02:58:41
+BEGIN dhgate 02:58:41
+END jetbrains-marketplace exit=0 03:01:25
+BEGIN globalspec 03:01:25
+END globalspec exit=0 03:01:34
+BEGIN mfg-com 03:01:34
+END dhgate exit=0 03:03:39
+BEGIN industrystock 03:03:39
+END industrystock exit=0 03:03:47
+BEGIN wlw-wer-liefert-was 03:03:48
+END wlw-wer-liefert-was exit=0 03:03:57
+BEGIN ecplaza 03:03:57
+END made-in-china exit=0 03:06:59
+BEGIN fiverr 03:06:59
+END fiverr exit=0 03:08:05
+BEGIN upwork 03:08:05
+END upwork exit=0 03:08:14
+BEGIN freelancer-com 03:08:14
+END freelancer-com exit=0 03:15:56
+BEGIN peopleperhour 03:15:56
+END mfg-com exit=0 03:16:43
+BEGIN 99designs 03:16:43
+END 99designs exit=0 03:18:51
+BEGIN guru 03:18:51
+END peopleperhour exit=0 03:21:05
+BEGIN toptal 03:21:05
+END toptal exit=0 03:21:30
+BEGIN redbubble 03:21:30
+END redbubble exit=0 03:22:11
+BEGIN society6 03:22:11
+END guru exit=0 03:22:22
+BEGIN zazzle 03:22:22
+END society6 exit=0 03:24:51
+BEGIN threadless 03:24:51
+END zazzle exit=0 03:24:55
+BEGIN creative-market 03:24:56
+END threadless exit=0 03:24:59
+BEGIN envato-market 03:24:59
+END creative-market exit=0 03:25:08
+BEGIN themeforest 03:25:08
+END themeforest exit=0 03:26:35
+BEGIN amazon-author-central 03:26:35
+END envato-market exit=0 03:26:45
+BEGIN smashwords 03:26:45
+END smashwords exit=0 03:29:09
+BEGIN draft2digital 03:29:09
+END amazon-author-central exit=0 03:32:40
+BEGIN royal-road 03:32:41
+END royal-road exit=0 03:32:49
+BEGIN archive-of-our-own 03:32:49
+END ecplaza exit=124 03:33:58
+BEGIN fanfiction-net 03:33:58
+END fanfiction-net exit=0 03:34:07
+BEGIN inkitt 03:34:07
+END inkitt exit=0 03:36:04
+BEGIN scribophile 03:36:04
+END archive-of-our-own exit=0 03:36:50
+BEGIN udemy 03:36:50
+END draft2digital exit=0 03:37:20
+BEGIN coursera 03:37:20
+END udemy exit=0 03:37:25
+BEGIN skillshare 03:37:25
+END skillshare exit=0 03:37:33
+BEGIN teachable 03:37:33
+END teachable exit=0 03:37:42
+BEGIN thinkific 03:37:42
+END thinkific exit=0 03:37:50
+BEGIN podia 03:37:50
+END coursera exit=0 03:39:07
+BEGIN payhip 03:39:07
+END payhip exit=0 03:39:16
+BEGIN buy-me-a-coffee 03:39:16
+END podia exit=0 03:40:04
+BEGIN open-collective 03:40:05
+END buy-me-a-coffee exit=0 03:45:06
+BEGIN liberapay 03:45:06
+END liberapay exit=0 03:46:03
+BEGIN zenodo 03:46:03
+END open-collective exit=0 03:46:03
+BEGIN figshare 03:46:03
+END figshare exit=0 03:46:27
+BEGIN ssrn 03:46:27
+END ssrn exit=0 03:52:13
+BEGIN osf 03:52:13
+END scribophile exit=0 03:53:46
+BEGIN mendeley 03:53:46
+END mendeley exit=0 03:56:31
+BEGIN orcid 03:56:31
+END orcid exit=0 03:56:54
+BEGIN semantic-scholar 03:56:54
+END semantic-scholar exit=0 03:58:26
+BEGIN google-scholar 03:58:26
+END zenodo exit=0 03:58:40
+BEGIN preprints-org 03:58:40
+END google-scholar exit=0 04:01:38
+BEGIN cran 04:01:38
+END cran exit=0 04:03:08
+BEGIN hackster-io 04:03:08
+END hackster-io exit=0 04:03:37
+BEGIN instructables 04:03:37
+END preprints-org exit=0 04:08:44
+BEGIN thingiverse 04:08:44
+END thingiverse exit=0 04:09:19
+BEGIN printables 04:09:19
+END printables exit=0 04:09:27
+BEGIN hackaday-io 04:09:27
+END hackaday-io exit=0 04:10:24
+BEGIN arduino-project-hub 04:10:24
+END arduino-project-hub exit=0 04:14:54
+BEGIN codesandbox 04:14:54
+END codesandbox exit=0 04:15:08
+BEGIN sourcehut 04:15:09
+END instructables exit=0 04:15:24
+BEGIN gitee 04:15:24
+END osf exit=0 04:16:16
+BEGIN launchpad 04:16:16
+END gitee exit=0 04:18:36
+BEGIN nuget 04:18:36
+END nuget exit=0 04:19:26
+BEGIN maven-central 04:19:26
+END sourcehut exit=0 04:20:26
+BEGIN hex-pm 04:20:26
+END hex-pm exit=0 04:21:23
+BEGIN snapcraft 04:21:23
+END maven-central exit=0 04:21:55
+END launchpad exit=0 04:22:04
+END snapcraft exit=0 04:29:22
+batch done 2026-11-19T04:29:22Z

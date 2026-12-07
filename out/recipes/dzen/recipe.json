@@ -1,0 +1,31 @@
+{
+  "platform": "dzen",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:32:32.904Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Dzen has no Google or email sign-in, so no account or article was made and there is no public URL, username or website link. The login dialog offers only a phone number or Yandex ID. 1. On dzen.ru I clicked \"Войти\" and then \"Войти через Яндекс ID\". 2. The Yandex ID page offered only Email (an existing Yandex login), Phone number, QR code, or Create ID. 3. I clicked Create ID, chose \"For myself\", and clicked Continue. I then clicked \"Not now\" on the Gosuslugi verification offer. 4. The registration page that followed asked only for a phone number (+91 placeholder). Its only alternative, \"Other login method\", led back to the login page. No email-only or Google registration path was shown. Phone verification is required and I have no phone number to use, so I stopped. Reusable recipe: 1. Open {site}. 2. Click Войти, then Войти через Яндекс ID. 3. Click Create ID, then For myself, then Continue. 4. Click Not now. 5. The page requires a phone number, so the run is blocked for any brand ({brand.email} cannot be used).",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/dzen-20261118-203115",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

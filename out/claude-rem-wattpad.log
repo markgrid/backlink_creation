@@ -1,0 +1,59 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wattpad
+Run folder: /root/offpage-runner/out/signup/roshan/wattpad-20261117-213835
+b514fe7fed83128e4686a9762e2e4185563e75f5a5968f2d86f40472b557c636
+Opened https://www.wattpad.com/user/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 274
+page-text 736
+page-shot 704
+page-text 468
+page-text 286
+page-text 525
+page-shot 136
+page-text 427
+page-text 466
+page-text 427
+page-text 466
+page-text 564
+page-text 107
+page-text 107
+page-text 465
+page-text 569
+page-text 1011
+page-text 454
+page-text 419
+page-text 454
+page-text 762
+page-text 454
+page-text 615
+page-text 1011
+page-text 454
+page-text 713
+page-text 1011
+page-shot 174
+page-text 118
+page-shot 174
+page-text 454
+page-text 645
+page-text 454
+page-text 576
+page-text 1011
+page-shot 174
+page-text 118
+page-shot 174
+page-text 419
+page-text 286
+page-text 427
+page-text 80
+recipe saved → /root/offpage-runner/out/recipes/wattpad
+blocked_other  user=roshanaf  url=https://www.wattpad.com/user/roshanaf
+The article is still a draft, so it is not public and I could not confirm the link on a public page. The account exists (logged in as roshanaf, display name Roshan). The profile page https://www.wattpad.com/user/roshanaf shows the bio, Kabul, and the website link "www.roshan.af/" (the Wattpad website field shows the bare URL, not the anchor text "Roshan 4G network"). The draft is at https://www.wattpad.com/story/419797393 (part 1672201295), titled "Mobile connectivity: how Roshan keeps Afghanistan connected". The title deviates from the required pattern: it should read "{topic}: how Roshan keeps Afghanistan connected" and "Mobile connectivity" is the topic, so it does fit. Username: roshanaf.
+
+What went wrong: I retyped the article body (the editor counted about 282 words, so it is under the 300-word target). In the editor, Publish opens the "Edit Story Details" form. That form was already filled: Nonfiction, category Informational and Guide, 8 tags, English, All Rights Reserved. Clicking "Save & Publish" there (tried about 4 times) returns to the editor and the story still shows "Draft". The editor's preview and published view show only the last paragraph, which contains the link line "Roshan 4G network (https://www.roshan.af/)". I could not tell whether the rest of the body saved. The page showed no error message. The My Stories page still says "Updated Nov 16".
+
+Recipe for another brand:
+1. Open https://www.wattpad.com/user/{username} and confirm the profile shows {brand.short bio}, the location and the {brand.url} website field.
+2. Go to https://www.wattpad.com/myworks, dismiss the "Create series" tip with "Got it", then open the draft's dropdown and choose the part.
+3. In the editor, type the article body ({brand.article}) with one link line "{anchor} ({brand.url})". Note that browser_type replaces the whole field.
+4. Click Publish, check that the details form is filled (type, category, tags, description), then click "Save & Publish".
+5. Check https://www.wattpad.com/story/{id} for the Draft label to go away. In my run it did not.

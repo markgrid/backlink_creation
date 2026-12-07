@@ -1,0 +1,77 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/airtable-community
+Run folder: /root/offpage-runner/out/signup/roshan/airtable-community-20261118-171535
+c8cddb035583ae91e7e7af1363fe61ac52bfefe74f0756f592e8b9faa1cc7b79
+Opened https://community.airtable.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/website|web site|url|homepage/i).first()
+    - locator resolved to <a href="/" target="_self" track="[object Object]" aria-label="Go to homepage" class="header-navigation_logo-anchor">…</a>
+    - fill("https://www.roshan.af/")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1289
+page-text 1289
+page-text 185
+page-text 1289
+page-text 1289
+page-text 1289
+page-text 941
+page-shot 1024
+page-shot 167
+page-text 968
+page-text 111
+page-text 968
+page-shot 167
+page-text 968
+page-text 968
+page-shot 149
+page-text 325
+page-text 1846
+page-text 1660
+page-text 1882
+page-text 1642
+page-text 1642
+page-text 937
+page-shot 250
+page-text 126
+page-text 126
+page-shot 338
+page-text 1173
+page-text 376
+page-text 309
+page-shot 290
+page-text 1102
+page-text 261
+page-shot 140
+page-text 1043
+page-text 983
+page-shot 260
+page-text 185
+page-text 187
+page-text 198
+page-text 182
+page-text 185
+page-text 118
+page-text 118
+page-text 193
+page-text 983
+page-text 118
+page-shot 174
+page-text 983
+page-text 893
+page-text 1002
+page-text 1144
+recipe saved → /root/offpage-runner/out/recipes/airtable-community
+done  user=roshanaf  url=https://community.airtable.com/members/roshanaf-111125
+The profile exists and the website URL shows on it as plain text in the Signature field. It is not a clickable "Roshan" anchor, because the site has no website field. The public page lists Company Roshan, Job Title Communications Team, City Kabul, Country Afghanistan, and Signature "Roshan - https://www.roshan.af/". The short bio was typed into "A bit about yourself", but the About section does not display it. The logo was uploaded and applied. I did not confirm that it shows on the profile page. No cover image slot exists. "roshan" was already taken, so the username is roshanaf.
+
+Recipe:
+1. Open the community home page, click Create topic, then click the Login button in the header.
+2. In the popup click "Log in with Airtable SSO". The Airtable login page opens. Click Agree on the cookie banner, then "Continue with Google".
+3. Choose {brand.email} and type the Google password if asked, then click Next.
+4. On the "Set username" form, type {brand.username} (try the fallbacks in order if it says the name exists), tick "I accept the terms of use", and click Save. Use coordinate clicks if text clicks time out.
+5. Open the avatar menu, then Settings. Click Edit under Profile picture, upload the logo file from the local working directory (the /app/... path did not exist), and click Apply.
+6. Fill Company with {brand.name}, Job Title with the author title, "A bit about yourself" with {brand.bio}, City, Country, and Forum signature with "{brand.name} - {brand.url}". Click "Save changes".
+7. Open My profile at /members/{username}-{id} and check that the Signature shows the link.

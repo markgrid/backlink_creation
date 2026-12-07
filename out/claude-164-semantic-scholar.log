@@ -1,0 +1,30 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/semantic-scholar
+Run folder: /root/offpage-runner/out/signup/roshan/semantic-scholar-20261119-035655
+517f9b4967f2634bae42f1f1cf8ed6479aaf22adc046f00c5a0efc1b3e4a3a1a
+Opened https://www.semanticscholar.org/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a href="/about" aria-label="About Us" class="flex-row about-link">About Us</a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1131
+page-text 1308
+page-text 104
+page-text 1630
+page-text 1441
+page-text 1671
+page-text 1423
+page-shot 1717
+page-shot 158
+page-text 568
+page-text 186
+page-text 187
+page-text 192
+page-text 588
+recipe saved → /root/offpage-runner/out/recipes/semantic-scholar
+blocked_other  user=  url=
+Account created via Google and website saved in private account settings (Academic Website). The site has no public company profile, bio or logo field, and author pages need a claimed paper, so no public link exists. Recipe: 1. Create Free Account, tick terms, Sign Up With Google with {brand.email}, enter password, Continue. 2. Open /me/account/manage. 3. Fill Given Name {brand.name}, Family Name, Academic Website {brand.url}, Submit (Successfully saved).

@@ -1,0 +1,45 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/rubygems
+Run folder: /root/offpage-runner/out/signup/roshan/rubygems-20261118-205852
+97cd903de17319ceab5cf6ca841774b429711428d5e3e627571edeecf5c5f99b
+Opened https://rubygems.org/sign_up.
+model=claude-sonnet-5-5 effort=medium
+page-text 153
+page-text 463
+page-text 174
+page-text 178
+page-text 173
+page-text 173
+page-shot 161
+page-text 586
+page-text 172
+page-text 176
+page-text 171
+page-text 171
+page-text 150
+page-text 345
+page-text 460
+page-text 434
+page-text 383
+page-text 383
+page-text 172
+page-text 723
+page-text 748
+page-text 748
+page-text 1239
+page-shot 244
+page-text 555
+page-text 271
+page-text 555
+page-text 472
+page-text 182
+page-text 173
+page-text 617
+page-text 691
+page-text 182
+page-text 182
+page-text 733
+recipe saved → /root/offpage-runner/out/recipes/rubygems
+blocked_other</parameter>
+</invoke>
+  user=  url=
+Account roshanaf created and verified; RubyGems has no website field, so link not added.

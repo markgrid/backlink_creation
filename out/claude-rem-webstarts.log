@@ -1,0 +1,65 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/webstarts
+Run folder: /root/offpage-runner/out/signup/roshan/webstarts-20261117-202817
+7bbe69771cd544bb02ce5edfe86eaf80589729a7e1f6cf29e9e546fa9ea30d64
+Opened https://www.webstarts.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a href="/about" class="footer-li" aria-label="About Us">↵                  About Us↵                </a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1703
+page-text 474
+page-text 114
+page-shot 170
+page-text 317
+page-shot 246
+page-shot 250
+page-shot 245
+page-text 121
+page-text 188
+page-text 121
+page-text 188
+page-text 121
+page-text 188
+page-text 121
+page-text 121
+page-shot 433
+page-text 317
+page-text 121
+page-shot 433
+page-text 317
+page-text 121
+page-text 188
+page-text 121
+page-text 188
+page-text 121
+page-text 188
+page-text 121
+page-shot 433
+page-text 317
+page-text 121
+page-text 315
+page-text 110
+page-shot 166
+page-text 177
+page-text 110
+page-text 177
+page-text 110
+page-shot 166
+page-shot 431
+recipe saved → /root/offpage-runner/out/recipes/webstarts
+blocked_challenge  user=  url=
+Blocked at signup by reCAPTCHA. No account, page or link was created. Every submit of the WebStarts signup form (and the login form) showed "Captcha verification failed. Please try again." I tried about 5 times, including a page reload and re-entering the fields. The captcha is invisible, so there was nothing on the page to solve. I did not reach the account, username, or page steps. No public URL, username "roshan" never requested, website link not placed (link_added false).
+
+What I tried:
+1. From the home page, clicked "Sign Up - It's Free". It opened /templates.
+2. Clicked the "Start from scratch" template card. It opened /signup?tid=4637.
+3. Clicked each field by coordinates, then typed {brand.name} as Full Name, {brand.email} as Email, and a new site password. Selector-based fills time out on this form, so click-then-type works better.
+4. Clicked "Sign Up". Result: captcha verification failed. Retried several times, reloaded, and tried Enter. Same result.
+5. Tried /login with the same email and password. The captcha error came back there too.
+
+For a reusable recipe, this site needs a browser session that passes reCAPTCHA v3. After that: signup form -> pick a template -> open the editor -> add title, paragraphs, logo and a link "roshan.af" -> {brand.url} -> publish on the free subdomain.

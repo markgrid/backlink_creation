@@ -1,0 +1,21 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/moz-community
+Run folder: /root/offpage-runner/out/signup/roshan/moz-community-20261118-161709
+8d11da4c03b4a404966ec653e3a972bf0c0b0c008496fab1b579435cc9792758
+Opened https://moz.com/community/q/account/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 1820
+page-text 98
+page-text 1832
+page-text 173
+page-text 1826
+page-shot 104
+page-text 173
+page-shot 226
+page-text 173
+page-text 75
+page-shot 226
+page-text 173
+page-text 75
+recipe saved → /root/offpage-runner/out/recipes/moz-community
+blocked_challenge  user=  url=
+No account or profile was created. Moz's Cloudflare "Just a moment… Performing security verification" check never cleared on the signup page, so no signup form was reachable. Steps tried: 1) Opened https://moz.com/community/q/account/signup, with and without the trailing period. Both gave a "Not Found" page. 2) Opened https://moz.com/community and clicked "Sign up", which went to https://moz.com/community/join. 3) Reloaded /community/join four times and re-read the page several times. Each time it showed the Cloudflare check, with no checkbox or other control to click, and the page stayed blank. The public forum at /community/q loads, but it has no signup form. Nothing was filled in, no website link was added, and there is no public profile URL.

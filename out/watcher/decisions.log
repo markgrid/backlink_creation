@@ -1,0 +1,1929 @@
+2026-11-17T19:35:37Z watcher start parallel=3 max_attempts=8 max_turns=250
+2026-11-17T19:35:37Z monitor primary alive=True batch_done_marker=False outcomes=8 success_so_far=0
+2026-11-17T19:36:37Z monitor primary alive=True batch_done_marker=False outcomes=8 success_so_far=0
+2026-11-17T19:37:37Z monitor primary alive=True batch_done_marker=False outcomes=9 success_so_far=0
+2026-11-17T19:38:37Z monitor primary alive=True batch_done_marker=False outcomes=9 success_so_far=0
+2026-11-17T19:39:37Z monitor primary alive=True batch_done_marker=False outcomes=10 success_so_far=1
+2026-11-17T19:40:37Z monitor primary alive=True batch_done_marker=False outcomes=10 success_so_far=1
+2026-11-17T19:41:37Z monitor primary alive=True batch_done_marker=False outcomes=11 success_so_far=2
+2026-11-17T19:42:37Z monitor primary alive=True batch_done_marker=False outcomes=11 success_so_far=2
+2026-11-17T19:43:37Z monitor primary alive=True batch_done_marker=False outcomes=11 success_so_far=2
+2026-11-17T19:44:37Z monitor primary alive=True batch_done_marker=False outcomes=11 success_so_far=2
+2026-11-17T19:45:37Z monitor primary alive=True batch_done_marker=False outcomes=11 success_so_far=2
+2026-11-17T19:46:37Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:47:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:48:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:49:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:50:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:51:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:52:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:53:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:54:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:55:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:56:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:57:38Z monitor primary alive=True batch_done_marker=False outcomes=12 success_so_far=2
+2026-11-17T19:58:39Z monitor primary alive=True batch_done_marker=False outcomes=14 success_so_far=2
+2026-11-17T19:59:39Z monitor primary alive=True batch_done_marker=False outcomes=14 success_so_far=2
+2026-11-17T20:00:39Z monitor primary alive=True batch_done_marker=False outcomes=14 success_so_far=2
+2026-11-17T20:01:39Z monitor primary alive=True batch_done_marker=False outcomes=15 success_so_far=2
+2026-11-17T20:02:39Z monitor primary alive=True batch_done_marker=False outcomes=15 success_so_far=2
+2026-11-17T20:03:39Z monitor primary alive=True batch_done_marker=False outcomes=15 success_so_far=2
+2026-11-17T20:04:39Z monitor primary alive=True batch_done_marker=False outcomes=17 success_so_far=3
+2026-11-17T20:05:39Z monitor primary alive=True batch_done_marker=False outcomes=17 success_so_far=3
+2026-11-17T20:06:39Z monitor primary alive=True batch_done_marker=False outcomes=17 success_so_far=3
+2026-11-17T20:07:39Z monitor primary alive=True batch_done_marker=False outcomes=17 success_so_far=3
+2026-11-17T20:08:39Z monitor primary alive=True batch_done_marker=False outcomes=17 success_so_far=3
+2026-11-17T20:09:39Z monitor primary alive=True batch_done_marker=False outcomes=17 success_so_far=3
+2026-11-17T20:10:40Z monitor primary alive=True batch_done_marker=False outcomes=18 success_so_far=3
+2026-11-17T20:11:40Z monitor primary alive=True batch_done_marker=False outcomes=18 success_so_far=3
+2026-11-17T20:12:40Z monitor primary alive=True batch_done_marker=False outcomes=18 success_so_far=3
+2026-11-17T20:13:40Z monitor primary alive=True batch_done_marker=False outcomes=19 success_so_far=3
+2026-11-17T20:14:40Z monitor primary alive=True batch_done_marker=False outcomes=20 success_so_far=3
+2026-11-17T20:15:40Z monitor primary alive=True batch_done_marker=False outcomes=21 success_so_far=3
+2026-11-17T20:16:40Z monitor primary alive=True batch_done_marker=False outcomes=21 success_so_far=3
+2026-11-17T20:17:40Z monitor primary alive=True batch_done_marker=False outcomes=21 success_so_far=3
+2026-11-17T20:18:40Z monitor primary alive=True batch_done_marker=False outcomes=22 success_so_far=4
+2026-11-17T20:19:40Z monitor primary alive=True batch_done_marker=False outcomes=24 success_so_far=4
+2026-11-17T20:20:40Z monitor primary alive=True batch_done_marker=False outcomes=24 success_so_far=4
+2026-11-17T20:21:40Z monitor primary alive=True batch_done_marker=False outcomes=24 success_so_far=4
+2026-11-17T20:22:41Z monitor primary alive=True batch_done_marker=False outcomes=27 success_so_far=4
+2026-11-17T20:23:41Z monitor primary alive=True batch_done_marker=False outcomes=27 success_so_far=4
+2026-11-17T20:24:41Z monitor primary alive=True batch_done_marker=False outcomes=27 success_so_far=4
+2026-11-17T20:25:41Z monitor primary alive=True batch_done_marker=False outcomes=27 success_so_far=4
+2026-11-17T20:26:41Z monitor primary alive=True batch_done_marker=False outcomes=27 success_so_far=4
+2026-11-17T20:27:41Z monitor primary alive=True batch_done_marker=False outcomes=27 success_so_far=4
+2026-11-17T20:28:41Z monitor primary alive=True batch_done_marker=False outcomes=28 success_so_far=4
+2026-11-17T20:29:41Z monitor primary alive=True batch_done_marker=False outcomes=28 success_so_far=4
+2026-11-17T20:30:41Z monitor primary alive=True batch_done_marker=False outcomes=28 success_so_far=4
+2026-11-17T20:31:41Z monitor primary alive=True batch_done_marker=False outcomes=29 success_so_far=4
+2026-11-17T20:32:41Z monitor primary alive=True batch_done_marker=False outcomes=30 success_so_far=4
+2026-11-17T20:33:42Z monitor primary alive=True batch_done_marker=False outcomes=31 success_so_far=4
+2026-11-17T20:34:42Z monitor primary alive=True batch_done_marker=False outcomes=31 success_so_far=4
+2026-11-17T20:35:42Z monitor primary alive=True batch_done_marker=False outcomes=33 success_so_far=4
+2026-11-17T20:36:42Z monitor primary alive=True batch_done_marker=False outcomes=34 success_so_far=5
+2026-11-17T20:37:42Z monitor primary alive=True batch_done_marker=False outcomes=34 success_so_far=5
+2026-11-17T20:38:42Z monitor primary alive=True batch_done_marker=False outcomes=34 success_so_far=5
+2026-11-17T20:39:42Z monitor primary alive=True batch_done_marker=False outcomes=35 success_so_far=5
+2026-11-17T20:40:42Z monitor primary alive=True batch_done_marker=False outcomes=37 success_so_far=5
+2026-11-17T20:41:42Z monitor primary alive=True batch_done_marker=False outcomes=38 success_so_far=5
+2026-11-17T20:42:42Z monitor primary alive=True batch_done_marker=False outcomes=38 success_so_far=5
+2026-11-17T20:43:43Z monitor primary alive=True batch_done_marker=False outcomes=40 success_so_far=6
+2026-11-17T20:44:43Z monitor primary alive=True batch_done_marker=False outcomes=45 success_so_far=6
+2026-11-17T20:45:43Z monitor primary alive=True batch_done_marker=False outcomes=45 success_so_far=6
+2026-11-17T20:46:43Z monitor primary alive=True batch_done_marker=False outcomes=45 success_so_far=6
+2026-11-17T20:47:43Z monitor primary alive=True batch_done_marker=False outcomes=46 success_so_far=6
+2026-11-17T20:48:43Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:49:43Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:50:43Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:51:43Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:52:43Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:53:44Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:54:44Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:55:44Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:56:44Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:57:44Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:58:44Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T20:59:44Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T21:00:44Z monitor primary alive=True batch_done_marker=False outcomes=47 success_so_far=6
+2026-11-17T21:01:44Z monitor primary alive=True batch_done_marker=False outcomes=49 success_so_far=7
+2026-11-17T21:02:45Z monitor primary alive=True batch_done_marker=False outcomes=52 success_so_far=8
+2026-11-17T21:03:45Z monitor primary alive=True batch_done_marker=False outcomes=52 success_so_far=8
+2026-11-17T21:04:45Z monitor primary alive=True batch_done_marker=False outcomes=52 success_so_far=8
+2026-11-17T21:05:45Z monitor primary alive=True batch_done_marker=False outcomes=52 success_so_far=8
+2026-11-17T21:06:45Z monitor primary alive=True batch_done_marker=False outcomes=52 success_so_far=8
+2026-11-17T21:07:45Z monitor primary alive=True batch_done_marker=False outcomes=52 success_so_far=8
+2026-11-17T21:08:45Z monitor primary alive=True batch_done_marker=False outcomes=54 success_so_far=8
+2026-11-17T21:09:45Z monitor primary alive=True batch_done_marker=False outcomes=54 success_so_far=8
+2026-11-17T21:10:45Z monitor primary alive=True batch_done_marker=False outcomes=54 success_so_far=8
+2026-11-17T21:11:46Z monitor primary alive=True batch_done_marker=False outcomes=54 success_so_far=8
+2026-11-17T21:12:46Z monitor primary alive=True batch_done_marker=False outcomes=54 success_so_far=8
+2026-11-17T21:13:46Z monitor primary alive=True batch_done_marker=False outcomes=55 success_so_far=9
+2026-11-17T21:14:46Z monitor primary alive=True batch_done_marker=False outcomes=55 success_so_far=9
+2026-11-17T21:15:46Z monitor primary alive=True batch_done_marker=False outcomes=55 success_so_far=9
+2026-11-17T21:16:46Z monitor primary alive=True batch_done_marker=False outcomes=55 success_so_far=9
+2026-11-17T21:17:46Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:18:46Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:19:46Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:20:46Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:21:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:22:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:23:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:24:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:25:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:26:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:27:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:28:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:29:47Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:30:48Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:31:48Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:32:48Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:33:48Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:34:48Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:35:48Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:36:48Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:37:48Z monitor primary alive=True batch_done_marker=False outcomes=57 success_so_far=9
+2026-11-17T21:38:48Z monitor primary alive=True batch_done_marker=False outcomes=58 success_so_far=9
+2026-11-17T21:39:49Z monitor primary alive=True batch_done_marker=False outcomes=58 success_so_far=9
+2026-11-17T21:40:49Z monitor primary alive=True batch_done_marker=False outcomes=58 success_so_far=9
+2026-11-17T21:41:49Z monitor primary alive=True batch_done_marker=False outcomes=58 success_so_far=9
+2026-11-17T21:42:49Z monitor primary alive=True batch_done_marker=False outcomes=58 success_so_far=9
+2026-11-17T21:43:49Z monitor primary alive=True batch_done_marker=False outcomes=58 success_so_far=9
+2026-11-17T21:44:49Z monitor primary alive=True batch_done_marker=False outcomes=61 success_so_far=9
+2026-11-17T21:45:49Z monitor primary alive=True batch_done_marker=False outcomes=62 success_so_far=9
+2026-11-17T21:46:49Z monitor primary alive=True batch_done_marker=False outcomes=62 success_so_far=9
+2026-11-17T21:47:49Z monitor primary alive=True batch_done_marker=False outcomes=62 success_so_far=9
+2026-11-17T21:48:50Z monitor primary alive=True batch_done_marker=False outcomes=62 success_so_far=9
+2026-11-17T21:49:50Z monitor primary alive=True batch_done_marker=False outcomes=63 success_so_far=9
+2026-11-17T21:50:50Z monitor primary alive=True batch_done_marker=False outcomes=63 success_so_far=9
+2026-11-17T21:51:50Z monitor primary alive=True batch_done_marker=False outcomes=63 success_so_far=9
+2026-11-17T21:52:50Z monitor primary alive=True batch_done_marker=False outcomes=63 success_so_far=9
+2026-11-17T21:53:50Z monitor primary alive=True batch_done_marker=False outcomes=65 success_so_far=9
+2026-11-17T21:54:50Z monitor primary alive=True batch_done_marker=False outcomes=67 success_so_far=9
+2026-11-17T21:55:50Z monitor primary alive=True batch_done_marker=False outcomes=71 success_so_far=9
+2026-11-17T21:56:50Z monitor primary alive=True batch_done_marker=False outcomes=71 success_so_far=9
+2026-11-17T21:57:51Z monitor primary alive=True batch_done_marker=False outcomes=72 success_so_far=9
+2026-11-17T21:58:51Z monitor primary alive=True batch_done_marker=False outcomes=73 success_so_far=9
+2026-11-17T21:59:51Z monitor primary alive=True batch_done_marker=False outcomes=74 success_so_far=9
+2026-11-17T22:00:51Z monitor primary alive=True batch_done_marker=False outcomes=74 success_so_far=9
+2026-11-17T22:01:51Z monitor primary alive=True batch_done_marker=False outcomes=74 success_so_far=9
+2026-11-17T22:02:51Z monitor primary alive=True batch_done_marker=False outcomes=74 success_so_far=9
+2026-11-17T22:03:51Z monitor primary alive=True batch_done_marker=False outcomes=76 success_so_far=9
+2026-11-17T22:04:51Z monitor primary alive=True batch_done_marker=False outcomes=77 success_so_far=9
+2026-11-17T22:05:52Z monitor primary alive=True batch_done_marker=False outcomes=77 success_so_far=9
+2026-11-17T22:06:52Z monitor primary alive=True batch_done_marker=False outcomes=77 success_so_far=9
+2026-11-17T22:07:52Z monitor primary alive=True batch_done_marker=False outcomes=78 success_so_far=9
+2026-11-17T22:08:52Z monitor primary alive=True batch_done_marker=False outcomes=79 success_so_far=9
+2026-11-17T22:09:52Z monitor primary alive=True batch_done_marker=False outcomes=79 success_so_far=9
+2026-11-17T22:10:52Z monitor primary alive=True batch_done_marker=False outcomes=79 success_so_far=9
+2026-11-17T22:11:52Z monitor primary alive=True batch_done_marker=False outcomes=79 success_so_far=9
+2026-11-17T22:12:52Z monitor primary alive=True batch_done_marker=False outcomes=81 success_so_far=9
+2026-11-17T22:13:53Z monitor primary alive=True batch_done_marker=False outcomes=81 success_so_far=9
+2026-11-17T22:14:53Z monitor primary alive=True batch_done_marker=False outcomes=81 success_so_far=9
+2026-11-17T22:15:53Z monitor primary alive=True batch_done_marker=False outcomes=81 success_so_far=9
+2026-11-17T22:16:53Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:17:53Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:18:53Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:19:53Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:20:53Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:21:54Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:22:54Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:23:54Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:24:54Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:25:54Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:26:54Z monitor primary alive=True batch_done_marker=False outcomes=83 success_so_far=9
+2026-11-17T22:27:54Z monitor primary alive=True batch_done_marker=False outcomes=84 success_so_far=9
+2026-11-17T22:28:54Z monitor primary alive=True batch_done_marker=False outcomes=85 success_so_far=9
+2026-11-17T22:29:55Z monitor primary alive=True batch_done_marker=False outcomes=85 success_so_far=9
+2026-11-17T22:30:55Z monitor primary alive=True batch_done_marker=False outcomes=85 success_so_far=9
+2026-11-17T22:31:55Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:32:55Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:33:55Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:34:55Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:35:55Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:36:56Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:37:56Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:38:56Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:39:56Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:40:56Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:41:56Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:42:56Z monitor primary alive=True batch_done_marker=False outcomes=87 success_so_far=9
+2026-11-17T22:43:56Z monitor primary alive=True batch_done_marker=False outcomes=88 success_so_far=9
+2026-11-17T22:44:57Z monitor primary alive=True batch_done_marker=False outcomes=88 success_so_far=9
+2026-11-17T22:45:57Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:46:57Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:47:57Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:48:57Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:49:57Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:50:57Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:51:58Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:52:58Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:53:58Z monitor primary alive=True batch_done_marker=False outcomes=89 success_so_far=9
+2026-11-17T22:54:58Z monitor primary alive=True batch_done_marker=False outcomes=90 success_so_far=10
+2026-11-17T22:55:58Z monitor primary alive=True batch_done_marker=False outcomes=90 success_so_far=10
+2026-11-17T22:56:58Z monitor primary alive=True batch_done_marker=False outcomes=90 success_so_far=10
+2026-11-17T22:57:58Z monitor primary alive=True batch_done_marker=False outcomes=90 success_so_far=10
+2026-11-17T22:58:58Z monitor primary alive=True batch_done_marker=False outcomes=91 success_so_far=10
+2026-11-17T22:59:59Z monitor primary alive=True batch_done_marker=False outcomes=95 success_so_far=10
+2026-11-17T23:00:59Z monitor primary alive=True batch_done_marker=False outcomes=96 success_so_far=10
+2026-11-17T23:01:59Z monitor primary alive=True batch_done_marker=False outcomes=96 success_so_far=10
+2026-11-17T23:02:59Z monitor primary alive=True batch_done_marker=False outcomes=96 success_so_far=10
+2026-11-17T23:03:59Z monitor primary alive=True batch_done_marker=False outcomes=97 success_so_far=10
+2026-11-17T23:04:59Z monitor primary alive=True batch_done_marker=False outcomes=98 success_so_far=10
+2026-11-17T23:05:59Z monitor primary alive=True batch_done_marker=False outcomes=98 success_so_far=10
+2026-11-17T23:07:00Z monitor primary alive=True batch_done_marker=False outcomes=98 success_so_far=10
+2026-11-17T23:08:00Z monitor primary alive=True batch_done_marker=False outcomes=98 success_so_far=10
+2026-11-17T23:09:00Z monitor primary alive=True batch_done_marker=False outcomes=98 success_so_far=10
+2026-11-17T23:10:00Z monitor primary alive=True batch_done_marker=False outcomes=98 success_so_far=10
+2026-11-17T23:11:00Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:12:00Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:13:01Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:14:01Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:15:01Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:16:01Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:17:01Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:18:02Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:19:02Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:20:02Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:21:02Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:22:03Z monitor primary alive=True batch_done_marker=False outcomes=99 success_so_far=11
+2026-11-17T23:23:03Z monitor primary alive=True batch_done_marker=False outcomes=101 success_so_far=12
+2026-11-17T23:24:03Z monitor primary alive=True batch_done_marker=False outcomes=101 success_so_far=12
+2026-11-17T23:25:03Z monitor primary alive=True batch_done_marker=False outcomes=101 success_so_far=12
+2026-11-17T23:26:03Z monitor primary alive=True batch_done_marker=False outcomes=101 success_so_far=12
+2026-11-17T23:27:03Z monitor primary alive=True batch_done_marker=False outcomes=101 success_so_far=12
+2026-11-17T23:28:04Z monitor primary alive=True batch_done_marker=False outcomes=102 success_so_far=12
+2026-11-17T23:29:04Z monitor primary alive=True batch_done_marker=False outcomes=102 success_so_far=12
+2026-11-17T23:30:04Z monitor primary alive=True batch_done_marker=False outcomes=102 success_so_far=12
+2026-11-17T23:31:04Z monitor primary alive=True batch_done_marker=False outcomes=102 success_so_far=12
+2026-11-17T23:32:04Z monitor primary alive=True batch_done_marker=False outcomes=104 success_so_far=13
+2026-11-17T23:33:04Z monitor primary alive=True batch_done_marker=False outcomes=104 success_so_far=13
+2026-11-17T23:34:05Z monitor primary alive=True batch_done_marker=False outcomes=104 success_so_far=13
+2026-11-17T23:35:05Z monitor primary alive=True batch_done_marker=False outcomes=105 success_so_far=14
+2026-11-17T23:36:05Z monitor primary alive=True batch_done_marker=False outcomes=106 success_so_far=15
+2026-11-17T23:37:05Z monitor primary alive=True batch_done_marker=False outcomes=106 success_so_far=15
+2026-11-17T23:38:05Z monitor primary alive=True batch_done_marker=False outcomes=106 success_so_far=15
+2026-11-17T23:39:05Z monitor primary alive=True batch_done_marker=False outcomes=106 success_so_far=15
+2026-11-17T23:40:05Z monitor primary alive=True batch_done_marker=False outcomes=106 success_so_far=15
+2026-11-17T23:41:06Z monitor primary alive=True batch_done_marker=False outcomes=106 success_so_far=15
+2026-11-17T23:42:06Z monitor primary alive=True batch_done_marker=False outcomes=107 success_so_far=15
+2026-11-17T23:43:06Z monitor primary alive=True batch_done_marker=False outcomes=107 success_so_far=15
+2026-11-17T23:44:06Z monitor primary alive=True batch_done_marker=False outcomes=107 success_so_far=15
+2026-11-17T23:45:06Z monitor primary alive=True batch_done_marker=False outcomes=107 success_so_far=15
+2026-11-17T23:46:06Z monitor primary alive=True batch_done_marker=False outcomes=107 success_so_far=15
+2026-11-17T23:47:06Z monitor primary alive=True batch_done_marker=False outcomes=109 success_so_far=15
+2026-11-17T23:48:07Z monitor primary alive=True batch_done_marker=False outcomes=109 success_so_far=15
+2026-11-17T23:49:07Z monitor primary alive=True batch_done_marker=False outcomes=109 success_so_far=15
+2026-11-17T23:50:07Z monitor primary alive=True batch_done_marker=False outcomes=109 success_so_far=15
+2026-11-17T23:51:07Z monitor primary alive=True batch_done_marker=False outcomes=109 success_so_far=15
+2026-11-17T23:52:07Z monitor primary alive=True batch_done_marker=False outcomes=109 success_so_far=15
+2026-11-17T23:53:07Z monitor primary alive=True batch_done_marker=False outcomes=109 success_so_far=15
+2026-11-17T23:54:07Z monitor primary alive=True batch_done_marker=False outcomes=109 success_so_far=15
+2026-11-17T23:55:08Z monitor primary alive=True batch_done_marker=False outcomes=111 success_so_far=15
+2026-11-17T23:56:08Z monitor primary alive=True batch_done_marker=False outcomes=111 success_so_far=15
+2026-11-17T23:57:08Z monitor primary alive=True batch_done_marker=False outcomes=111 success_so_far=15
+2026-11-17T23:58:08Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-17T23:59:08Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:00:09Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:01:09Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:02:09Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:03:09Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:04:09Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:05:09Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:06:10Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:07:10Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:08:10Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:09:10Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:10:10Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:11:10Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:12:10Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:13:11Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:14:11Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:15:11Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:16:11Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:17:11Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:18:11Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:19:11Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:20:12Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:21:12Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:22:12Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:23:12Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:24:12Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:25:12Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:26:12Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:27:13Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:28:13Z monitor primary alive=True batch_done_marker=False outcomes=113 success_so_far=16
+2026-11-18T00:29:13Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:30:13Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:31:13Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:32:13Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:33:14Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:34:14Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:35:14Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:36:14Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:37:14Z monitor primary alive=True batch_done_marker=False outcomes=114 success_so_far=16
+2026-11-18T00:38:14Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:39:14Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:40:15Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:41:15Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:42:15Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:43:15Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:44:15Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:45:15Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:46:15Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:47:16Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:48:16Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:49:16Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:50:16Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:51:16Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:52:16Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:53:16Z monitor primary alive=True batch_done_marker=False outcomes=115 success_so_far=16
+2026-11-18T00:54:17Z monitor primary alive=True batch_done_marker=False outcomes=117 success_so_far=16
+2026-11-18T00:55:17Z monitor primary alive=True batch_done_marker=False outcomes=117 success_so_far=16
+2026-11-18T00:56:17Z monitor primary alive=True batch_done_marker=False outcomes=117 success_so_far=16
+2026-11-18T00:57:17Z monitor primary alive=True batch_done_marker=False outcomes=117 success_so_far=16
+2026-11-18T00:58:17Z monitor primary alive=True batch_done_marker=False outcomes=117 success_so_far=16
+2026-11-18T00:59:17Z monitor primary alive=True batch_done_marker=False outcomes=117 success_so_far=16
+2026-11-18T01:00:17Z monitor primary alive=True batch_done_marker=False outcomes=117 success_so_far=16
+2026-11-18T01:01:18Z monitor primary alive=True batch_done_marker=False outcomes=117 success_so_far=16
+2026-11-18T01:02:18Z monitor primary alive=True batch_done_marker=False outcomes=119 success_so_far=17
+2026-11-18T01:03:18Z monitor primary alive=True batch_done_marker=False outcomes=119 success_so_far=17
+2026-11-18T01:04:18Z monitor primary alive=True batch_done_marker=False outcomes=119 success_so_far=17
+2026-11-18T01:05:18Z monitor primary alive=True batch_done_marker=False outcomes=120 success_so_far=17
+2026-11-18T01:06:18Z monitor primary alive=True batch_done_marker=False outcomes=120 success_so_far=17
+2026-11-18T01:07:18Z monitor primary alive=True batch_done_marker=False outcomes=122 success_so_far=17
+2026-11-18T01:08:19Z monitor primary alive=True batch_done_marker=False outcomes=122 success_so_far=17
+2026-11-18T01:09:19Z monitor primary alive=True batch_done_marker=False outcomes=124 success_so_far=17
+2026-11-18T01:10:19Z monitor primary alive=True batch_done_marker=False outcomes=124 success_so_far=17
+2026-11-18T01:11:19Z monitor primary alive=True batch_done_marker=False outcomes=124 success_so_far=17
+2026-11-18T01:12:19Z monitor primary alive=True batch_done_marker=False outcomes=126 success_so_far=17
+2026-11-18T01:13:19Z monitor primary alive=True batch_done_marker=False outcomes=126 success_so_far=17
+2026-11-18T01:14:19Z monitor primary alive=True batch_done_marker=False outcomes=128 success_so_far=17
+2026-11-18T01:15:20Z monitor primary alive=True batch_done_marker=False outcomes=130 success_so_far=17
+2026-11-18T01:16:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:17:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:18:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:19:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:20:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:21:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:22:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:23:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:24:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:25:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:26:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:27:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:28:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:29:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:30:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:31:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:32:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:33:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:34:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:35:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:36:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:37:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:38:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:39:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:40:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:41:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:42:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:43:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:44:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:45:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:46:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:47:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:48:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:49:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:50:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:51:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:52:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:53:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:54:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:55:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:56:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:57:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:58:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T01:59:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:00:27Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:01:27Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:02:27Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:03:27Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:04:27Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:05:27Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:06:28Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:07:28Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:08:28Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:09:28Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:10:28Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:11:28Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:12:28Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:13:29Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:14:29Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:15:29Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:16:29Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:17:29Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:18:29Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:19:30Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:20:30Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:21:30Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:22:30Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:23:30Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:24:30Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:25:31Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:26:31Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:27:31Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:28:31Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:29:31Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:30:31Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:31:31Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:32:32Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:33:32Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:34:32Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:35:32Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:36:32Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:37:32Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:38:33Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:39:33Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:40:33Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:41:33Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:42:33Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:43:33Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:44:34Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:45:34Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:46:34Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:47:34Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:48:34Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:49:34Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:50:35Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:51:35Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:52:35Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:53:35Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:54:35Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:55:35Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:56:35Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:57:36Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:58:36Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T02:59:36Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:00:36Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:01:36Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:02:36Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:03:37Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:04:37Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:05:37Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:06:37Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:07:37Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:08:37Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:09:38Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:10:38Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:11:38Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:12:38Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:13:38Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:14:38Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:15:38Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:16:39Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:17:39Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:18:39Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:19:39Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:20:39Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:21:39Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:22:40Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:23:40Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:24:40Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:25:40Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:26:40Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:27:40Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:28:41Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:29:41Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:30:41Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:31:41Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:32:41Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:33:41Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:34:41Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:35:42Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:36:42Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:37:42Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:38:42Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:39:42Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:40:42Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:41:43Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:42:43Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:43:43Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:44:43Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:45:43Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:46:43Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:47:44Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:48:44Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:49:44Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:50:44Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:51:44Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:52:44Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:53:45Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:54:45Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:55:45Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:56:45Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:57:45Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:58:45Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T03:59:45Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:00:46Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:01:46Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:02:46Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:03:46Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:04:46Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:05:46Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:06:47Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:07:47Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:08:47Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:09:47Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:10:47Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:11:47Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:12:48Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:13:48Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:14:48Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:15:48Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:16:48Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:17:48Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:18:49Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:19:49Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:20:49Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:21:49Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:22:49Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:23:49Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:24:50Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:25:50Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:26:50Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:27:50Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:28:50Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:29:50Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:30:51Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:31:51Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:32:51Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:33:51Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:34:51Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:35:51Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:36:51Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:37:52Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:38:52Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:39:52Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:40:52Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:41:52Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:42:52Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:43:53Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:44:53Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:45:53Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:46:53Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:47:53Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:48:54Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:49:54Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:50:54Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:51:54Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:52:54Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:53:54Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:54:54Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:55:55Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:56:55Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:57:55Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:58:55Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T04:59:55Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:00:55Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:01:56Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:02:56Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:03:56Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:04:56Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:05:56Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:06:56Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:07:57Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:08:57Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:09:57Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:10:57Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:11:57Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:12:58Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:13:58Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:14:58Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:15:58Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:16:58Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:17:58Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:18:59Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:19:59Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:20:59Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:21:59Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:22:59Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:23:59Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:25:00Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:26:00Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:27:00Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:28:00Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:29:00Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:30:01Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:31:01Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:32:02Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:33:02Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:34:02Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:35:03Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:36:03Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:37:03Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:38:04Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:39:04Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:40:04Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:41:04Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:42:04Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:43:05Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:44:05Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:45:05Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:46:05Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:47:05Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:48:06Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:49:06Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:50:06Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:51:06Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:52:06Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:53:07Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:54:07Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:55:07Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:56:07Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:57:07Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:58:08Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T05:59:08Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:00:09Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:01:09Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:02:09Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:03:09Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:04:09Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:05:09Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:06:10Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:07:10Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:08:10Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:09:10Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:10:10Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:11:11Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:12:11Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:13:11Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:14:11Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:15:11Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:16:12Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:17:12Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:18:12Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:19:12Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:20:12Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:21:13Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:22:13Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:23:13Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:24:13Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:25:13Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:26:13Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:27:14Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:28:14Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:29:14Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:30:14Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:31:14Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:32:14Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:33:15Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:34:15Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:35:15Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:36:15Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:37:15Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:38:16Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:39:16Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:40:16Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:41:16Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:42:16Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:43:16Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:44:17Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:45:17Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:46:17Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:47:17Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:48:17Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:49:18Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:50:18Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:51:18Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:52:18Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:53:18Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:54:18Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:55:19Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:56:19Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:57:19Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:58:19Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T06:59:19Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:00:19Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:01:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:02:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:03:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:04:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:05:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:06:20Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:07:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:08:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:09:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:10:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:11:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:12:21Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:13:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:14:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:15:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:16:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:17:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:18:22Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:19:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:20:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:21:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:22:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:23:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:24:23Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:25:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:26:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:27:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:28:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:29:24Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:30:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:31:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:32:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:33:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:34:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:35:25Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:36:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:37:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:38:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:39:26Z monitor primary alive=True batch_done_marker=False outcomes=132 success_so_far=17
+2026-11-18T07:40:26Z monitor primary alive=True batch_done_marker=False outcomes=135 success_so_far=17
+2026-11-18T07:41:26Z monitor primary alive=True batch_done_marker=False outcomes=136 success_so_far=17
+2026-11-18T07:42:27Z monitor primary alive=True batch_done_marker=False outcomes=136 success_so_far=17
+2026-11-18T07:43:27Z monitor primary alive=True batch_done_marker=False outcomes=136 success_so_far=17
+2026-11-18T07:44:27Z monitor primary alive=True batch_done_marker=False outcomes=136 success_so_far=17
+2026-11-18T07:45:27Z monitor primary alive=True batch_done_marker=False outcomes=136 success_so_far=17
+2026-11-18T07:47:27Z monitor primary alive=True batch_done_marker=False outcomes=137 success_so_far=18
+2026-11-18T07:48:28Z monitor primary alive=True batch_done_marker=False outcomes=137 success_so_far=18
+2026-11-18T07:49:28Z monitor primary alive=True batch_done_marker=False outcomes=138 success_so_far=18
+2026-11-18T07:50:28Z monitor primary alive=True batch_done_marker=False outcomes=138 success_so_far=18
+2026-11-18T07:51:28Z monitor primary alive=False batch_done_marker=True outcomes=139 success_so_far=19
+2026-11-18T07:51:28Z primary batch finished → entering retry phase
+2026-11-18T07:52:44Z watcher start parallel=3 max_attempts=8 max_turns=250
+2026-11-18T07:52:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T07:54:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T07:56:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T07:58:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:00:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:02:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:04:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:06:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:08:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:10:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:12:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:14:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:16:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:18:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:20:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:22:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:24:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:26:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:28:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:30:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:32:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:34:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:36:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:38:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:40:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:42:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:44:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:46:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:48:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:50:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:52:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:54:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:56:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T08:58:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:00:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:02:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:04:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:06:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:08:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:10:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:12:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:14:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:16:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:18:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:20:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:22:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:24:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:26:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:28:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:30:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:32:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:34:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:36:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:38:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:40:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:42:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:44:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:46:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:48:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:50:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:52:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:54:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:56:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T09:58:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:00:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:02:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:04:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:06:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:08:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:10:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:12:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:14:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:16:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:18:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:20:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:22:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:24:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:26:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:28:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:30:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:32:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:34:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:36:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:38:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:40:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:42:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:44:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:46:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:48:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:50:44Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:52:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:54:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:56:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T10:58:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:00:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:02:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:04:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:06:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:08:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:10:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:12:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:14:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:16:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:18:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:20:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:22:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:24:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:26:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:28:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:30:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:32:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:34:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:36:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:38:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:40:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:42:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:44:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:46:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:48:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:50:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:52:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:54:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:56:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T11:58:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:00:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:02:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:04:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:06:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:08:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:10:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:12:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:14:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:16:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:18:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:20:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:22:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:24:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:26:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:28:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:30:45Z PAUSED flag present — sleeping (no retries)
+2026-11-18T12:32:45Z monitor primary alive=True batch_done_marker=True outcomes=2 success_so_far=0
+2026-11-18T12:32:45Z primary batch finished → entering retry phase
+2026-11-18T12:33:45Z primary still alive — staying hands-off
+2026-11-18T12:34:00Z monitor primary alive=True batch_done_marker=True outcomes=2 success_so_far=0
+2026-11-18T12:34:00Z primary batch finished → entering retry phase
+2026-11-18T12:35:00Z primary still alive — staying hands-off
+2026-11-18T12:35:15Z monitor primary alive=True batch_done_marker=True outcomes=5 success_so_far=0
+2026-11-18T12:35:15Z primary batch finished → entering retry phase
+2026-11-18T12:36:16Z primary still alive — staying hands-off
+2026-11-18T12:36:31Z monitor primary alive=True batch_done_marker=True outcomes=5 success_so_far=0
+2026-11-18T12:36:31Z primary batch finished → entering retry phase
+2026-11-18T12:37:31Z primary still alive — staying hands-off
+2026-11-18T12:37:46Z monitor primary alive=True batch_done_marker=True outcomes=6 success_so_far=0
+2026-11-18T12:37:46Z primary batch finished → entering retry phase
+2026-11-18T12:38:46Z primary still alive — staying hands-off
+2026-11-18T12:39:01Z monitor primary alive=True batch_done_marker=True outcomes=8 success_so_far=0
+2026-11-18T12:39:01Z primary batch finished → entering retry phase
+2026-11-18T12:40:01Z primary still alive — staying hands-off
+2026-11-18T12:40:17Z monitor primary alive=True batch_done_marker=True outcomes=10 success_so_far=0
+2026-11-18T12:40:17Z primary batch finished → entering retry phase
+2026-11-18T12:41:17Z primary still alive — staying hands-off
+2026-11-18T12:41:32Z monitor primary alive=True batch_done_marker=True outcomes=11 success_so_far=0
+2026-11-18T12:41:32Z primary batch finished → entering retry phase
+2026-11-18T12:42:32Z primary still alive — staying hands-off
+2026-11-18T12:42:47Z monitor primary alive=True batch_done_marker=True outcomes=12 success_so_far=0
+2026-11-18T12:42:47Z primary batch finished → entering retry phase
+2026-11-18T12:43:47Z primary still alive — staying hands-off
+2026-11-18T12:44:02Z monitor primary alive=True batch_done_marker=True outcomes=12 success_so_far=0
+2026-11-18T12:44:02Z primary batch finished → entering retry phase
+2026-11-18T12:45:02Z primary still alive — staying hands-off
+2026-11-18T12:45:18Z monitor primary alive=True batch_done_marker=True outcomes=13 success_so_far=0
+2026-11-18T12:45:18Z primary batch finished → entering retry phase
+2026-11-18T12:46:18Z primary still alive — staying hands-off
+2026-11-18T12:46:33Z monitor primary alive=True batch_done_marker=True outcomes=15 success_so_far=1
+2026-11-18T12:46:33Z primary batch finished → entering retry phase
+2026-11-18T12:47:33Z primary still alive — staying hands-off
+2026-11-18T12:47:48Z monitor primary alive=True batch_done_marker=True outcomes=17 success_so_far=1
+2026-11-18T12:47:48Z primary batch finished → entering retry phase
+2026-11-18T12:48:48Z primary still alive — staying hands-off
+2026-11-18T12:49:03Z monitor primary alive=True batch_done_marker=True outcomes=17 success_so_far=1
+2026-11-18T12:49:03Z primary batch finished → entering retry phase
+2026-11-18T12:50:04Z primary still alive — staying hands-off
+2026-11-18T12:50:19Z monitor primary alive=True batch_done_marker=True outcomes=18 success_so_far=2
+2026-11-18T12:50:19Z primary batch finished → entering retry phase
+2026-11-18T12:51:19Z primary still alive — staying hands-off
+2026-11-18T12:51:34Z monitor primary alive=True batch_done_marker=True outcomes=18 success_so_far=2
+2026-11-18T12:51:34Z primary batch finished → entering retry phase
+2026-11-18T12:52:34Z primary still alive — staying hands-off
+2026-11-18T12:52:49Z monitor primary alive=True batch_done_marker=True outcomes=18 success_so_far=2
+2026-11-18T12:52:49Z primary batch finished → entering retry phase
+2026-11-18T12:53:49Z primary still alive — staying hands-off
+2026-11-18T12:54:05Z monitor primary alive=True batch_done_marker=True outcomes=28 success_so_far=2
+2026-11-18T12:54:05Z primary batch finished → entering retry phase
+2026-11-18T12:55:05Z primary still alive — staying hands-off
+2026-11-18T12:55:20Z monitor primary alive=True batch_done_marker=True outcomes=30 success_so_far=2
+2026-11-18T12:55:20Z primary batch finished → entering retry phase
+2026-11-18T12:56:20Z primary still alive — staying hands-off
+2026-11-18T12:56:35Z monitor primary alive=True batch_done_marker=True outcomes=30 success_so_far=2
+2026-11-18T12:56:35Z primary batch finished → entering retry phase
+2026-11-18T12:57:35Z primary still alive — staying hands-off
+2026-11-18T12:57:50Z monitor primary alive=True batch_done_marker=True outcomes=30 success_so_far=2
+2026-11-18T12:57:50Z primary batch finished → entering retry phase
+2026-11-18T12:58:50Z primary still alive — staying hands-off
+2026-11-18T12:59:05Z monitor primary alive=True batch_done_marker=True outcomes=30 success_so_far=2
+2026-11-18T12:59:05Z primary batch finished → entering retry phase
+2026-11-18T13:00:06Z primary still alive — staying hands-off
+2026-11-18T13:00:21Z monitor primary alive=True batch_done_marker=True outcomes=32 success_so_far=2
+2026-11-18T13:00:21Z primary batch finished → entering retry phase
+2026-11-18T13:01:21Z primary still alive — staying hands-off
+2026-11-18T13:01:36Z monitor primary alive=True batch_done_marker=True outcomes=32 success_so_far=2
+2026-11-18T13:01:36Z primary batch finished → entering retry phase
+2026-11-18T13:02:36Z primary still alive — staying hands-off
+2026-11-18T13:02:51Z monitor primary alive=True batch_done_marker=True outcomes=33 success_so_far=2
+2026-11-18T13:02:51Z primary batch finished → entering retry phase
+2026-11-18T13:03:51Z primary still alive — staying hands-off
+2026-11-18T13:04:06Z monitor primary alive=True batch_done_marker=True outcomes=36 success_so_far=3
+2026-11-18T13:04:07Z primary batch finished → entering retry phase
+2026-11-18T13:05:07Z primary still alive — staying hands-off
+2026-11-18T13:05:22Z monitor primary alive=True batch_done_marker=True outcomes=37 success_so_far=4
+2026-11-18T13:05:22Z primary batch finished → entering retry phase
+2026-11-18T13:06:22Z primary still alive — staying hands-off
+2026-11-18T13:06:37Z monitor primary alive=True batch_done_marker=True outcomes=42 success_so_far=5
+2026-11-18T13:06:37Z primary batch finished → entering retry phase
+2026-11-18T13:07:37Z primary still alive — staying hands-off
+2026-11-18T13:07:52Z monitor primary alive=True batch_done_marker=True outcomes=42 success_so_far=5
+2026-11-18T13:07:52Z primary batch finished → entering retry phase
+2026-11-18T13:08:52Z primary still alive — staying hands-off
+2026-11-18T13:09:07Z monitor primary alive=True batch_done_marker=True outcomes=42 success_so_far=5
+2026-11-18T13:09:07Z primary batch finished → entering retry phase
+2026-11-18T13:10:08Z primary still alive — staying hands-off
+2026-11-18T13:10:23Z monitor primary alive=True batch_done_marker=True outcomes=42 success_so_far=5
+2026-11-18T13:10:23Z primary batch finished → entering retry phase
+2026-11-18T13:11:23Z primary still alive — staying hands-off
+2026-11-18T13:11:38Z monitor primary alive=True batch_done_marker=True outcomes=42 success_so_far=5
+2026-11-18T13:11:38Z primary batch finished → entering retry phase
+2026-11-18T13:12:38Z primary still alive — staying hands-off
+2026-11-18T13:12:53Z monitor primary alive=True batch_done_marker=True outcomes=45 success_so_far=6
+2026-11-18T13:12:53Z primary batch finished → entering retry phase
+2026-11-18T13:13:53Z primary still alive — staying hands-off
+2026-11-18T13:14:08Z monitor primary alive=True batch_done_marker=True outcomes=45 success_so_far=6
+2026-11-18T13:14:08Z primary batch finished → entering retry phase
+2026-11-18T13:15:08Z primary still alive — staying hands-off
+2026-11-18T13:15:24Z monitor primary alive=True batch_done_marker=True outcomes=45 success_so_far=6
+2026-11-18T13:15:24Z primary batch finished → entering retry phase
+2026-11-18T13:16:24Z primary still alive — staying hands-off
+2026-11-18T13:16:39Z monitor primary alive=True batch_done_marker=True outcomes=50 success_so_far=6
+2026-11-18T13:16:39Z primary batch finished → entering retry phase
+2026-11-18T13:17:39Z primary still alive — staying hands-off
+2026-11-18T13:17:54Z monitor primary alive=True batch_done_marker=True outcomes=51 success_so_far=6
+2026-11-18T13:17:54Z primary batch finished → entering retry phase
+2026-11-18T13:18:54Z primary still alive — staying hands-off
+2026-11-18T13:19:09Z monitor primary alive=True batch_done_marker=True outcomes=51 success_so_far=6
+2026-11-18T13:19:09Z primary batch finished → entering retry phase
+2026-11-18T13:20:09Z primary still alive — staying hands-off
+2026-11-18T13:20:25Z monitor primary alive=True batch_done_marker=True outcomes=53 success_so_far=7
+2026-11-18T13:20:25Z primary batch finished → entering retry phase
+2026-11-18T13:21:25Z primary still alive — staying hands-off
+2026-11-18T13:21:40Z monitor primary alive=True batch_done_marker=True outcomes=53 success_so_far=7
+2026-11-18T13:21:40Z primary batch finished → entering retry phase
+2026-11-18T13:22:40Z primary still alive — staying hands-off
+2026-11-18T13:22:55Z monitor primary alive=True batch_done_marker=True outcomes=53 success_so_far=7
+2026-11-18T13:22:55Z primary batch finished → entering retry phase
+2026-11-18T13:23:55Z primary still alive — staying hands-off
+2026-11-18T13:24:10Z monitor primary alive=True batch_done_marker=True outcomes=54 success_so_far=7
+2026-11-18T13:24:10Z primary batch finished → entering retry phase
+2026-11-18T13:25:10Z primary still alive — staying hands-off
+2026-11-18T13:25:26Z monitor primary alive=True batch_done_marker=True outcomes=55 success_so_far=8
+2026-11-18T13:25:26Z primary batch finished → entering retry phase
+2026-11-18T13:26:26Z primary still alive — staying hands-off
+2026-11-18T13:26:41Z monitor primary alive=True batch_done_marker=True outcomes=57 success_so_far=8
+2026-11-18T13:26:41Z primary batch finished → entering retry phase
+2026-11-18T13:27:41Z primary still alive — staying hands-off
+2026-11-18T13:27:56Z monitor primary alive=True batch_done_marker=True outcomes=60 success_so_far=9
+2026-11-18T13:27:56Z primary batch finished → entering retry phase
+2026-11-18T13:28:56Z primary still alive — staying hands-off
+2026-11-18T13:29:11Z monitor primary alive=True batch_done_marker=True outcomes=61 success_so_far=9
+2026-11-18T13:29:11Z primary batch finished → entering retry phase
+2026-11-18T13:30:11Z primary still alive — staying hands-off
+2026-11-18T13:30:27Z monitor primary alive=True batch_done_marker=True outcomes=61 success_so_far=9
+2026-11-18T13:30:27Z primary batch finished → entering retry phase
+2026-11-18T13:31:27Z primary still alive — staying hands-off
+2026-11-18T13:31:42Z monitor primary alive=True batch_done_marker=True outcomes=61 success_so_far=9
+2026-11-18T13:31:42Z primary batch finished → entering retry phase
+2026-11-18T13:32:42Z primary still alive — staying hands-off
+2026-11-18T13:32:57Z monitor primary alive=True batch_done_marker=True outcomes=61 success_so_far=9
+2026-11-18T13:32:57Z primary batch finished → entering retry phase
+2026-11-18T13:33:57Z primary still alive — staying hands-off
+2026-11-18T13:34:12Z monitor primary alive=True batch_done_marker=True outcomes=63 success_so_far=10
+2026-11-18T13:34:12Z primary batch finished → entering retry phase
+2026-11-18T13:35:13Z primary still alive — staying hands-off
+2026-11-18T13:35:28Z monitor primary alive=True batch_done_marker=True outcomes=63 success_so_far=10
+2026-11-18T13:35:28Z primary batch finished → entering retry phase
+2026-11-18T13:36:28Z primary still alive — staying hands-off
+2026-11-18T13:36:43Z monitor primary alive=True batch_done_marker=True outcomes=63 success_so_far=10
+2026-11-18T13:36:43Z primary batch finished → entering retry phase
+2026-11-18T13:37:43Z primary still alive — staying hands-off
+2026-11-18T13:37:58Z monitor primary alive=True batch_done_marker=True outcomes=63 success_so_far=10
+2026-11-18T13:37:58Z primary batch finished → entering retry phase
+2026-11-18T13:38:58Z primary still alive — staying hands-off
+2026-11-18T13:39:13Z monitor primary alive=True batch_done_marker=True outcomes=64 success_so_far=10
+2026-11-18T13:39:14Z primary batch finished → entering retry phase
+2026-11-18T13:40:14Z primary still alive — staying hands-off
+2026-11-18T13:40:29Z monitor primary alive=True batch_done_marker=True outcomes=64 success_so_far=10
+2026-11-18T13:40:29Z primary batch finished → entering retry phase
+2026-11-18T13:41:29Z primary still alive — staying hands-off
+2026-11-18T13:41:44Z monitor primary alive=True batch_done_marker=True outcomes=64 success_so_far=10
+2026-11-18T13:41:44Z primary batch finished → entering retry phase
+2026-11-18T13:42:44Z primary still alive — staying hands-off
+2026-11-18T13:42:59Z monitor primary alive=True batch_done_marker=True outcomes=64 success_so_far=10
+2026-11-18T13:42:59Z primary batch finished → entering retry phase
+2026-11-18T13:43:59Z primary still alive — staying hands-off
+2026-11-18T13:44:15Z monitor primary alive=True batch_done_marker=True outcomes=64 success_so_far=10
+2026-11-18T13:44:15Z primary batch finished → entering retry phase
+2026-11-18T13:45:15Z primary still alive — staying hands-off
+2026-11-18T13:45:30Z monitor primary alive=True batch_done_marker=True outcomes=65 success_so_far=10
+2026-11-18T13:45:30Z primary batch finished → entering retry phase
+2026-11-18T13:46:30Z primary still alive — staying hands-off
+2026-11-18T13:46:45Z monitor primary alive=True batch_done_marker=True outcomes=65 success_so_far=10
+2026-11-18T13:46:45Z primary batch finished → entering retry phase
+2026-11-18T13:47:45Z primary still alive — staying hands-off
+2026-11-18T13:48:00Z monitor primary alive=True batch_done_marker=True outcomes=66 success_so_far=10
+2026-11-18T13:48:00Z primary batch finished → entering retry phase
+2026-11-18T13:49:00Z primary still alive — staying hands-off
+2026-11-18T13:49:16Z monitor primary alive=True batch_done_marker=True outcomes=66 success_so_far=10
+2026-11-18T13:49:16Z primary batch finished → entering retry phase
+2026-11-18T13:50:16Z primary still alive — staying hands-off
+2026-11-18T13:50:31Z monitor primary alive=True batch_done_marker=True outcomes=68 success_so_far=10
+2026-11-18T13:50:31Z primary batch finished → entering retry phase
+2026-11-18T13:51:31Z primary still alive — staying hands-off
+2026-11-18T13:51:46Z monitor primary alive=True batch_done_marker=True outcomes=70 success_so_far=10
+2026-11-18T13:51:46Z primary batch finished → entering retry phase
+2026-11-18T13:52:46Z primary still alive — staying hands-off
+2026-11-18T13:53:02Z monitor primary alive=True batch_done_marker=True outcomes=71 success_so_far=10
+2026-11-18T13:53:02Z primary batch finished → entering retry phase
+2026-11-18T13:54:02Z primary still alive — staying hands-off
+2026-11-18T13:54:17Z monitor primary alive=True batch_done_marker=True outcomes=71 success_so_far=10
+2026-11-18T13:54:17Z primary batch finished → entering retry phase
+2026-11-18T13:55:17Z primary still alive — staying hands-off
+2026-11-18T13:55:32Z monitor primary alive=True batch_done_marker=True outcomes=72 success_so_far=11
+2026-11-18T13:55:32Z primary batch finished → entering retry phase
+2026-11-18T13:56:32Z primary still alive — staying hands-off
+2026-11-18T13:56:47Z monitor primary alive=True batch_done_marker=True outcomes=74 success_so_far=11
+2026-11-18T13:56:48Z primary batch finished → entering retry phase
+2026-11-18T13:57:48Z primary still alive — staying hands-off
+2026-11-18T13:58:03Z monitor primary alive=True batch_done_marker=True outcomes=79 success_so_far=11
+2026-11-18T13:58:03Z primary batch finished → entering retry phase
+2026-11-18T13:59:03Z primary still alive — staying hands-off
+2026-11-18T13:59:18Z monitor primary alive=True batch_done_marker=True outcomes=81 success_so_far=11
+2026-11-18T13:59:18Z primary batch finished → entering retry phase
+2026-11-18T14:00:18Z primary still alive — staying hands-off
+2026-11-18T14:00:33Z monitor primary alive=True batch_done_marker=True outcomes=83 success_so_far=11
+2026-11-18T14:00:34Z primary batch finished → entering retry phase
+2026-11-18T14:01:34Z primary still alive — staying hands-off
+2026-11-18T14:01:49Z monitor primary alive=True batch_done_marker=True outcomes=83 success_so_far=11
+2026-11-18T14:01:49Z primary batch finished → entering retry phase
+2026-11-18T14:02:49Z primary still alive — staying hands-off
+2026-11-18T14:03:04Z monitor primary alive=True batch_done_marker=True outcomes=83 success_so_far=11
+2026-11-18T14:03:04Z primary batch finished → entering retry phase
+2026-11-18T14:04:04Z primary still alive — staying hands-off
+2026-11-18T14:04:19Z monitor primary alive=True batch_done_marker=True outcomes=83 success_so_far=11
+2026-11-18T14:04:19Z primary batch finished → entering retry phase
+2026-11-18T14:05:19Z primary still alive — staying hands-off
+2026-11-18T14:05:35Z monitor primary alive=True batch_done_marker=True outcomes=83 success_so_far=11
+2026-11-18T14:05:35Z primary batch finished → entering retry phase
+2026-11-18T14:06:35Z primary still alive — staying hands-off
+2026-11-18T14:06:50Z monitor primary alive=True batch_done_marker=True outcomes=83 success_so_far=11
+2026-11-18T14:06:50Z primary batch finished → entering retry phase
+2026-11-18T14:07:50Z primary still alive — staying hands-off
+2026-11-18T14:08:05Z monitor primary alive=True batch_done_marker=True outcomes=86 success_so_far=11
+2026-11-18T14:08:05Z primary batch finished → entering retry phase
+2026-11-18T14:09:05Z primary still alive — staying hands-off
+2026-11-18T14:09:20Z monitor primary alive=True batch_done_marker=True outcomes=87 success_so_far=12
+2026-11-18T14:09:21Z primary batch finished → entering retry phase
+2026-11-18T14:10:21Z primary still alive — staying hands-off
+2026-11-18T14:10:36Z monitor primary alive=True batch_done_marker=True outcomes=87 success_so_far=12
+2026-11-18T14:10:36Z primary batch finished → entering retry phase
+2026-11-18T14:11:36Z primary still alive — staying hands-off
+2026-11-18T14:11:51Z monitor primary alive=True batch_done_marker=True outcomes=88 success_so_far=12
+2026-11-18T14:11:51Z primary batch finished → entering retry phase
+2026-11-18T14:12:51Z primary still alive — staying hands-off
+2026-11-18T14:13:06Z monitor primary alive=True batch_done_marker=True outcomes=89 success_so_far=12
+2026-11-18T14:13:06Z primary batch finished → entering retry phase
+2026-11-18T14:14:06Z primary still alive — staying hands-off
+2026-11-18T14:14:22Z monitor primary alive=True batch_done_marker=True outcomes=89 success_so_far=12
+2026-11-18T14:14:22Z primary batch finished → entering retry phase
+2026-11-18T14:15:22Z primary still alive — staying hands-off
+2026-11-18T14:15:37Z monitor primary alive=True batch_done_marker=True outcomes=90 success_so_far=12
+2026-11-18T14:15:37Z primary batch finished → entering retry phase
+2026-11-18T14:16:37Z primary still alive — staying hands-off
+2026-11-18T14:16:52Z monitor primary alive=True batch_done_marker=True outcomes=93 success_so_far=12
+2026-11-18T14:16:52Z primary batch finished → entering retry phase
+2026-11-18T14:17:52Z primary still alive — staying hands-off
+2026-11-18T14:18:08Z monitor primary alive=True batch_done_marker=True outcomes=94 success_so_far=12
+2026-11-18T14:18:08Z primary batch finished → entering retry phase
+2026-11-18T14:19:08Z primary still alive — staying hands-off
+2026-11-18T14:19:23Z monitor primary alive=True batch_done_marker=True outcomes=94 success_so_far=12
+2026-11-18T14:19:23Z primary batch finished → entering retry phase
+2026-11-18T14:20:23Z primary still alive — staying hands-off
+2026-11-18T14:20:38Z monitor primary alive=True batch_done_marker=True outcomes=94 success_so_far=12
+2026-11-18T14:20:38Z primary batch finished → entering retry phase
+2026-11-18T14:21:38Z primary still alive — staying hands-off
+2026-11-18T14:21:53Z monitor primary alive=True batch_done_marker=True outcomes=94 success_so_far=12
+2026-11-18T14:21:54Z primary batch finished → entering retry phase
+2026-11-18T14:22:54Z primary still alive — staying hands-off
+2026-11-18T14:23:09Z monitor primary alive=True batch_done_marker=True outcomes=96 success_so_far=12
+2026-11-18T14:23:09Z primary batch finished → entering retry phase
+2026-11-18T14:24:09Z primary still alive — staying hands-off
+2026-11-18T14:24:24Z monitor primary alive=True batch_done_marker=True outcomes=99 success_so_far=12
+2026-11-18T14:24:24Z primary batch finished → entering retry phase
+2026-11-18T14:25:24Z primary still alive — staying hands-off
+2026-11-18T14:25:39Z monitor primary alive=True batch_done_marker=True outcomes=102 success_so_far=12
+2026-11-18T14:25:39Z primary batch finished → entering retry phase
+2026-11-18T14:26:40Z primary still alive — staying hands-off
+2026-11-18T14:26:55Z monitor primary alive=True batch_done_marker=True outcomes=105 success_so_far=12
+2026-11-18T14:26:55Z primary batch finished → entering retry phase
+2026-11-18T14:27:55Z primary still alive — staying hands-off
+2026-11-18T14:28:10Z monitor primary alive=True batch_done_marker=True outcomes=105 success_so_far=12
+2026-11-18T14:28:10Z primary batch finished → entering retry phase
+2026-11-18T14:29:10Z primary still alive — staying hands-off
+2026-11-18T14:29:25Z monitor primary alive=True batch_done_marker=True outcomes=106 success_so_far=12
+2026-11-18T14:29:25Z primary batch finished → entering retry phase
+2026-11-18T14:30:25Z primary still alive — staying hands-off
+2026-11-18T14:30:41Z monitor primary alive=True batch_done_marker=True outcomes=108 success_so_far=12
+2026-11-18T14:30:41Z primary batch finished → entering retry phase
+2026-11-18T14:31:41Z primary still alive — staying hands-off
+2026-11-18T14:31:56Z monitor primary alive=True batch_done_marker=True outcomes=111 success_so_far=12
+2026-11-18T14:31:56Z primary batch finished → entering retry phase
+2026-11-18T14:32:56Z primary still alive — staying hands-off
+2026-11-18T14:33:11Z monitor primary alive=True batch_done_marker=True outcomes=112 success_so_far=12
+2026-11-18T14:33:11Z primary batch finished → entering retry phase
+2026-11-18T14:34:11Z primary still alive — staying hands-off
+2026-11-18T14:34:27Z monitor primary alive=True batch_done_marker=True outcomes=115 success_so_far=12
+2026-11-18T14:34:27Z primary batch finished → entering retry phase
+2026-11-18T14:35:27Z primary still alive — staying hands-off
+2026-11-18T14:35:42Z monitor primary alive=True batch_done_marker=True outcomes=119 success_so_far=12
+2026-11-18T14:35:42Z primary batch finished → entering retry phase
+2026-11-18T14:36:42Z primary still alive — staying hands-off
+2026-11-18T14:36:57Z monitor primary alive=True batch_done_marker=True outcomes=124 success_so_far=12
+2026-11-18T14:36:57Z primary batch finished → entering retry phase
+2026-11-18T14:37:58Z primary still alive — staying hands-off
+2026-11-18T14:38:13Z monitor primary alive=True batch_done_marker=True outcomes=126 success_so_far=12
+2026-11-18T14:38:13Z primary batch finished → entering retry phase
+2026-11-18T14:39:13Z primary still alive — staying hands-off
+2026-11-18T14:39:28Z monitor primary alive=True batch_done_marker=True outcomes=126 success_so_far=12
+2026-11-18T14:39:28Z primary batch finished → entering retry phase
+2026-11-18T14:40:28Z primary still alive — staying hands-off
+2026-11-18T14:40:43Z monitor primary alive=True batch_done_marker=True outcomes=127 success_so_far=12
+2026-11-18T14:40:44Z primary batch finished → entering retry phase
+2026-11-18T14:41:44Z primary still alive — staying hands-off
+2026-11-18T14:41:59Z monitor primary alive=True batch_done_marker=True outcomes=130 success_so_far=12
+2026-11-18T14:41:59Z primary batch finished → entering retry phase
+2026-11-18T14:42:59Z primary still alive — staying hands-off
+2026-11-18T14:43:14Z monitor primary alive=True batch_done_marker=True outcomes=137 success_so_far=12
+2026-11-18T14:43:14Z primary batch finished → entering retry phase
+2026-11-18T14:44:14Z primary still alive — staying hands-off
+2026-11-18T14:44:30Z monitor primary alive=True batch_done_marker=True outcomes=142 success_so_far=12
+2026-11-18T14:44:30Z primary batch finished → entering retry phase
+2026-11-18T14:45:30Z primary still alive — staying hands-off
+2026-11-18T14:45:45Z monitor primary alive=True batch_done_marker=True outcomes=142 success_so_far=12
+2026-11-18T14:45:45Z primary batch finished → entering retry phase
+2026-11-18T14:46:45Z primary still alive — staying hands-off
+2026-11-18T14:47:00Z monitor primary alive=True batch_done_marker=True outcomes=142 success_so_far=12
+2026-11-18T14:47:01Z primary batch finished → entering retry phase
+2026-11-18T14:48:01Z primary still alive — staying hands-off
+2026-11-18T14:48:16Z monitor primary alive=True batch_done_marker=True outcomes=142 success_so_far=12
+2026-11-18T14:48:16Z primary batch finished → entering retry phase
+2026-11-18T14:49:16Z primary still alive — staying hands-off
+2026-11-18T14:49:31Z monitor primary alive=True batch_done_marker=True outcomes=142 success_so_far=12
+2026-11-18T14:49:31Z primary batch finished → entering retry phase
+2026-11-18T14:50:31Z primary still alive — staying hands-off
+2026-11-18T14:50:47Z monitor primary alive=True batch_done_marker=True outcomes=142 success_so_far=12
+2026-11-18T14:50:47Z primary batch finished → entering retry phase
+2026-11-18T14:51:47Z primary still alive — staying hands-off
+2026-11-18T14:52:02Z monitor primary alive=True batch_done_marker=True outcomes=142 success_so_far=12
+2026-11-18T14:52:02Z primary batch finished → entering retry phase
+2026-11-18T14:53:02Z primary still alive — staying hands-off
+2026-11-18T14:53:18Z monitor primary alive=True batch_done_marker=True outcomes=142 success_so_far=12
+2026-11-18T14:53:18Z primary batch finished → entering retry phase
+2026-11-18T14:54:18Z primary still alive — staying hands-off
+2026-11-18T14:54:33Z monitor primary alive=True batch_done_marker=True outcomes=143 success_so_far=12
+2026-11-18T14:54:33Z primary batch finished → entering retry phase
+2026-11-18T14:55:33Z primary still alive — staying hands-off
+2026-11-18T14:55:48Z monitor primary alive=True batch_done_marker=True outcomes=144 success_so_far=12
+2026-11-18T14:55:48Z primary batch finished → entering retry phase
+2026-11-18T14:56:49Z primary still alive — staying hands-off
+2026-11-18T14:57:04Z monitor primary alive=True batch_done_marker=True outcomes=144 success_so_far=12
+2026-11-18T14:57:04Z primary batch finished → entering retry phase
+2026-11-18T14:58:04Z primary still alive — staying hands-off
+2026-11-18T14:58:19Z monitor primary alive=True batch_done_marker=True outcomes=144 success_so_far=12
+2026-11-18T14:58:19Z primary batch finished → entering retry phase
+2026-11-18T14:59:19Z primary still alive — staying hands-off
+2026-11-18T14:59:35Z monitor primary alive=True batch_done_marker=True outcomes=146 success_so_far=13
+2026-11-18T14:59:35Z primary batch finished → entering retry phase
+2026-11-18T15:00:35Z primary still alive — staying hands-off
+2026-11-18T15:00:50Z monitor primary alive=True batch_done_marker=True outcomes=146 success_so_far=13
+2026-11-18T15:00:50Z primary batch finished → entering retry phase
+2026-11-18T15:01:50Z primary still alive — staying hands-off
+2026-11-18T15:02:05Z monitor primary alive=True batch_done_marker=True outcomes=146 success_so_far=13
+2026-11-18T15:02:06Z primary batch finished → entering retry phase
+2026-11-18T15:03:06Z primary still alive — staying hands-off
+2026-11-18T15:03:21Z monitor primary alive=True batch_done_marker=True outcomes=146 success_so_far=13
+2026-11-18T15:03:21Z primary batch finished → entering retry phase
+2026-11-18T15:04:21Z primary still alive — staying hands-off
+2026-11-18T15:04:36Z monitor primary alive=True batch_done_marker=True outcomes=146 success_so_far=13
+2026-11-18T15:04:36Z primary batch finished → entering retry phase
+2026-11-18T15:05:36Z primary still alive — staying hands-off
+2026-11-18T15:05:52Z monitor primary alive=True batch_done_marker=True outcomes=146 success_so_far=13
+2026-11-18T15:05:52Z primary batch finished → entering retry phase
+2026-11-18T15:06:52Z primary still alive — staying hands-off
+2026-11-18T15:07:07Z monitor primary alive=True batch_done_marker=True outcomes=149 success_so_far=14
+2026-11-18T15:07:07Z primary batch finished → entering retry phase
+2026-11-18T15:08:07Z primary still alive — staying hands-off
+2026-11-18T15:08:22Z monitor primary alive=True batch_done_marker=True outcomes=150 success_so_far=14
+2026-11-18T15:08:23Z primary batch finished → entering retry phase
+2026-11-18T15:09:23Z primary still alive — staying hands-off
+2026-11-18T15:09:38Z monitor primary alive=True batch_done_marker=True outcomes=151 success_so_far=14
+2026-11-18T15:09:38Z primary batch finished → entering retry phase
+2026-11-18T15:10:38Z primary still alive — staying hands-off
+2026-11-18T15:10:53Z monitor primary alive=True batch_done_marker=True outcomes=151 success_so_far=14
+2026-11-18T15:10:53Z primary batch finished → entering retry phase
+2026-11-18T15:11:53Z primary still alive — staying hands-off
+2026-11-18T15:12:09Z monitor primary alive=True batch_done_marker=True outcomes=151 success_so_far=14
+2026-11-18T15:12:09Z primary batch finished → entering retry phase
+2026-11-18T15:13:09Z primary still alive — staying hands-off
+2026-11-18T15:13:24Z monitor primary alive=True batch_done_marker=True outcomes=152 success_so_far=14
+2026-11-18T15:13:24Z primary batch finished → entering retry phase
+2026-11-18T15:14:24Z primary still alive — staying hands-off
+2026-11-18T15:14:39Z monitor primary alive=True batch_done_marker=True outcomes=153 success_so_far=14
+2026-11-18T15:14:40Z primary batch finished → entering retry phase
+2026-11-18T15:15:40Z primary still alive — staying hands-off
+2026-11-18T15:15:55Z monitor primary alive=True batch_done_marker=True outcomes=153 success_so_far=14
+2026-11-18T15:15:55Z primary batch finished → entering retry phase
+2026-11-18T15:16:55Z primary still alive — staying hands-off
+2026-11-18T15:17:10Z monitor primary alive=True batch_done_marker=True outcomes=154 success_so_far=14
+2026-11-18T15:17:10Z primary batch finished → entering retry phase
+2026-11-18T15:18:10Z primary still alive — staying hands-off
+2026-11-18T15:18:26Z monitor primary alive=True batch_done_marker=True outcomes=154 success_so_far=14
+2026-11-18T15:18:26Z primary batch finished → entering retry phase
+2026-11-18T15:19:26Z primary still alive — staying hands-off
+2026-11-18T15:19:41Z monitor primary alive=True batch_done_marker=True outcomes=154 success_so_far=14
+2026-11-18T15:19:41Z primary batch finished → entering retry phase
+2026-11-18T15:20:41Z primary still alive — staying hands-off
+2026-11-18T15:20:56Z monitor primary alive=True batch_done_marker=True outcomes=154 success_so_far=14
+2026-11-18T15:20:57Z primary batch finished → entering retry phase
+2026-11-18T15:21:57Z primary still alive — staying hands-off
+2026-11-18T15:22:12Z monitor primary alive=True batch_done_marker=True outcomes=155 success_so_far=14
+2026-11-18T15:22:12Z primary batch finished → entering retry phase
+2026-11-18T15:23:12Z primary still alive — staying hands-off
+2026-11-18T15:23:27Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:23:27Z primary batch finished → entering retry phase
+2026-11-18T15:24:27Z primary still alive — staying hands-off
+2026-11-18T15:24:43Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:24:43Z primary batch finished → entering retry phase
+2026-11-18T15:25:43Z primary still alive — staying hands-off
+2026-11-18T15:25:58Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:25:58Z primary batch finished → entering retry phase
+2026-11-18T15:26:58Z primary still alive — staying hands-off
+2026-11-18T15:27:13Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:27:14Z primary batch finished → entering retry phase
+2026-11-18T15:28:14Z primary still alive — staying hands-off
+2026-11-18T15:28:29Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:28:29Z primary batch finished → entering retry phase
+2026-11-18T15:29:29Z primary still alive — staying hands-off
+2026-11-18T15:29:44Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:29:44Z primary batch finished → entering retry phase
+2026-11-18T15:30:45Z primary still alive — staying hands-off
+2026-11-18T15:31:00Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:31:00Z primary batch finished → entering retry phase
+2026-11-18T15:32:00Z primary still alive — staying hands-off
+2026-11-18T15:32:15Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:32:15Z primary batch finished → entering retry phase
+2026-11-18T15:33:15Z primary still alive — staying hands-off
+2026-11-18T15:33:31Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:33:31Z primary batch finished → entering retry phase
+2026-11-18T15:34:31Z primary still alive — staying hands-off
+2026-11-18T15:34:46Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:34:46Z primary batch finished → entering retry phase
+2026-11-18T15:35:46Z primary still alive — staying hands-off
+2026-11-18T15:36:02Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:36:02Z primary batch finished → entering retry phase
+2026-11-18T15:37:02Z primary still alive — staying hands-off
+2026-11-18T15:37:17Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:37:17Z primary batch finished → entering retry phase
+2026-11-18T15:38:17Z primary still alive — staying hands-off
+2026-11-18T15:38:33Z monitor primary alive=True batch_done_marker=True outcomes=156 success_so_far=14
+2026-11-18T15:38:33Z primary batch finished → entering retry phase
+2026-11-18T15:39:33Z primary still alive — staying hands-off
+2026-11-18T15:39:48Z monitor primary alive=True batch_done_marker=True outcomes=157 success_so_far=14
+2026-11-18T15:39:48Z primary batch finished → entering retry phase
+2026-11-18T15:40:48Z primary still alive — staying hands-off
+2026-11-18T15:41:03Z monitor primary alive=True batch_done_marker=True outcomes=158 success_so_far=14
+2026-11-18T15:41:04Z primary batch finished → entering retry phase
+2026-11-18T15:42:04Z primary still alive — staying hands-off
+2026-11-18T15:42:19Z monitor primary alive=True batch_done_marker=True outcomes=159 success_so_far=14
+2026-11-18T15:42:19Z primary batch finished → entering retry phase
+2026-11-18T15:43:19Z primary still alive — staying hands-off
+2026-11-18T15:43:34Z monitor primary alive=True batch_done_marker=True outcomes=159 success_so_far=14
+2026-11-18T15:43:34Z primary batch finished → entering retry phase
+2026-11-18T15:44:34Z primary still alive — staying hands-off
+2026-11-18T15:44:50Z monitor primary alive=True batch_done_marker=True outcomes=159 success_so_far=14
+2026-11-18T15:44:50Z primary batch finished → entering retry phase
+2026-11-18T15:45:50Z primary still alive — staying hands-off
+2026-11-18T15:46:05Z monitor primary alive=True batch_done_marker=True outcomes=159 success_so_far=14
+2026-11-18T15:46:05Z primary batch finished → entering retry phase
+2026-11-18T15:47:05Z primary still alive — staying hands-off
+2026-11-18T15:47:21Z monitor primary alive=True batch_done_marker=True outcomes=160 success_so_far=14
+2026-11-18T15:47:21Z primary batch finished → entering retry phase
+2026-11-18T15:48:21Z primary still alive — staying hands-off
+2026-11-18T15:48:36Z monitor primary alive=True batch_done_marker=True outcomes=160 success_so_far=14
+2026-11-18T15:48:36Z primary batch finished → entering retry phase
+2026-11-18T15:49:36Z primary still alive — staying hands-off
+2026-11-18T15:49:51Z monitor primary alive=True batch_done_marker=True outcomes=162 success_so_far=14
+2026-11-18T15:49:52Z primary batch finished → entering retry phase
+2026-11-18T15:50:52Z primary still alive — staying hands-off
+2026-11-18T15:51:07Z monitor primary alive=True batch_done_marker=True outcomes=162 success_so_far=14
+2026-11-18T15:51:07Z primary batch finished → entering retry phase
+2026-11-18T15:52:07Z primary still alive — staying hands-off
+2026-11-18T15:52:22Z monitor primary alive=True batch_done_marker=True outcomes=162 success_so_far=14
+2026-11-18T15:52:22Z primary batch finished → entering retry phase
+2026-11-18T15:53:23Z primary still alive — staying hands-off
+2026-11-18T15:53:38Z monitor primary alive=True batch_done_marker=True outcomes=162 success_so_far=14
+2026-11-18T15:53:38Z primary batch finished → entering retry phase
+2026-11-18T15:54:38Z primary still alive — staying hands-off
+2026-11-18T15:54:53Z monitor primary alive=True batch_done_marker=True outcomes=162 success_so_far=14
+2026-11-18T15:54:53Z primary batch finished → entering retry phase
+2026-11-18T15:55:53Z primary still alive — staying hands-off
+2026-11-18T15:56:09Z monitor primary alive=True batch_done_marker=True outcomes=162 success_so_far=14
+2026-11-18T15:56:09Z primary batch finished → entering retry phase
+2026-11-18T15:57:09Z primary still alive — staying hands-off
+2026-11-18T15:57:24Z monitor primary alive=True batch_done_marker=True outcomes=164 success_so_far=15
+2026-11-18T15:57:24Z primary batch finished → entering retry phase
+2026-11-18T15:58:24Z primary still alive — staying hands-off
+2026-11-18T15:58:39Z monitor primary alive=True batch_done_marker=True outcomes=164 success_so_far=15
+2026-11-18T15:58:40Z primary batch finished → entering retry phase
+2026-11-18T15:59:40Z primary still alive — staying hands-off
+2026-11-18T15:59:55Z monitor primary alive=True batch_done_marker=True outcomes=164 success_so_far=15
+2026-11-18T15:59:55Z primary batch finished → entering retry phase
+2026-11-18T16:00:55Z primary still alive — staying hands-off
+2026-11-18T16:01:10Z monitor primary alive=True batch_done_marker=True outcomes=165 success_so_far=16
+2026-11-18T16:01:10Z primary batch finished → entering retry phase
+2026-11-18T16:02:11Z primary still alive — staying hands-off
+2026-11-18T16:02:26Z monitor primary alive=True batch_done_marker=True outcomes=166 success_so_far=16
+2026-11-18T16:02:26Z primary batch finished → entering retry phase
+2026-11-18T16:03:26Z primary still alive — staying hands-off
+2026-11-18T16:03:41Z monitor primary alive=True batch_done_marker=True outcomes=166 success_so_far=16
+2026-11-18T16:03:41Z primary batch finished → entering retry phase
+2026-11-18T16:04:41Z primary still alive — staying hands-off
+2026-11-18T16:04:57Z monitor primary alive=True batch_done_marker=True outcomes=166 success_so_far=16
+2026-11-18T16:04:57Z primary batch finished → entering retry phase
+2026-11-18T16:05:57Z primary still alive — staying hands-off
+2026-11-18T16:06:12Z monitor primary alive=True batch_done_marker=True outcomes=167 success_so_far=16
+2026-11-18T16:06:12Z primary batch finished → entering retry phase
+2026-11-18T16:07:12Z primary still alive — staying hands-off
+2026-11-18T16:07:27Z monitor primary alive=True batch_done_marker=True outcomes=168 success_so_far=16
+2026-11-18T16:07:28Z primary batch finished → entering retry phase
+2026-11-18T16:08:28Z primary still alive — staying hands-off
+2026-11-18T16:08:43Z monitor primary alive=True batch_done_marker=True outcomes=168 success_so_far=16
+2026-11-18T16:08:43Z primary batch finished → entering retry phase
+2026-11-18T16:09:43Z primary still alive — staying hands-off
+2026-11-18T16:09:58Z monitor primary alive=True batch_done_marker=True outcomes=169 success_so_far=16
+2026-11-18T16:09:58Z primary batch finished → entering retry phase
+2026-11-18T16:10:58Z primary still alive — staying hands-off
+2026-11-18T16:11:14Z monitor primary alive=True batch_done_marker=True outcomes=170 success_so_far=16
+2026-11-18T16:11:14Z primary batch finished → entering retry phase
+2026-11-18T16:12:14Z primary still alive — staying hands-off
+2026-11-18T16:12:29Z monitor primary alive=True batch_done_marker=True outcomes=170 success_so_far=16
+2026-11-18T16:12:29Z primary batch finished → entering retry phase
+2026-11-18T16:13:29Z primary still alive — staying hands-off
+2026-11-18T16:13:44Z monitor primary alive=True batch_done_marker=True outcomes=170 success_so_far=16
+2026-11-18T16:13:45Z primary batch finished → entering retry phase
+2026-11-18T16:14:45Z primary still alive — staying hands-off
+2026-11-18T16:15:00Z monitor primary alive=True batch_done_marker=True outcomes=170 success_so_far=16
+2026-11-18T16:15:00Z primary batch finished → entering retry phase
+2026-11-18T16:16:00Z primary still alive — staying hands-off
+2026-11-18T16:16:15Z monitor primary alive=True batch_done_marker=True outcomes=170 success_so_far=16
+2026-11-18T16:16:15Z primary batch finished → entering retry phase
+2026-11-18T16:17:16Z primary still alive — staying hands-off
+2026-11-18T16:17:31Z monitor primary alive=True batch_done_marker=True outcomes=171 success_so_far=17
+2026-11-18T16:17:31Z primary batch finished → entering retry phase
+2026-11-18T16:18:31Z primary still alive — staying hands-off
+2026-11-18T16:18:46Z monitor primary alive=True batch_done_marker=True outcomes=172 success_so_far=17
+2026-11-18T16:18:46Z primary batch finished → entering retry phase
+2026-11-18T16:19:46Z primary still alive — staying hands-off
+2026-11-18T16:20:02Z monitor primary alive=True batch_done_marker=True outcomes=173 success_so_far=17
+2026-11-18T16:20:02Z primary batch finished → entering retry phase
+2026-11-18T16:21:02Z primary still alive — staying hands-off
+2026-11-18T16:21:17Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:21:18Z primary batch finished → entering retry phase
+2026-11-18T16:22:18Z primary still alive — staying hands-off
+2026-11-18T16:22:33Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:22:33Z primary batch finished → entering retry phase
+2026-11-18T16:23:33Z primary still alive — staying hands-off
+2026-11-18T16:23:48Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:23:48Z primary batch finished → entering retry phase
+2026-11-18T16:24:49Z primary still alive — staying hands-off
+2026-11-18T16:25:04Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:25:04Z primary batch finished → entering retry phase
+2026-11-18T16:26:04Z primary still alive — staying hands-off
+2026-11-18T16:26:19Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:26:20Z primary batch finished → entering retry phase
+2026-11-18T16:27:20Z primary still alive — staying hands-off
+2026-11-18T16:27:35Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:27:35Z primary batch finished → entering retry phase
+2026-11-18T16:28:35Z primary still alive — staying hands-off
+2026-11-18T16:28:50Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:28:50Z primary batch finished → entering retry phase
+2026-11-18T16:29:50Z primary still alive — staying hands-off
+2026-11-18T16:30:06Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:30:06Z primary batch finished → entering retry phase
+2026-11-18T16:31:06Z primary still alive — staying hands-off
+2026-11-18T16:31:22Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:31:22Z primary batch finished → entering retry phase
+2026-11-18T16:32:22Z primary still alive — staying hands-off
+2026-11-18T16:32:37Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:32:37Z primary batch finished → entering retry phase
+2026-11-18T16:33:37Z primary still alive — staying hands-off
+2026-11-18T16:33:53Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:33:53Z primary batch finished → entering retry phase
+2026-11-18T16:34:53Z primary still alive — staying hands-off
+2026-11-18T16:35:08Z monitor primary alive=True batch_done_marker=True outcomes=174 success_so_far=17
+2026-11-18T16:35:08Z primary batch finished → entering retry phase
+2026-11-18T16:36:08Z primary still alive — staying hands-off
+2026-11-18T16:36:23Z monitor primary alive=True batch_done_marker=True outcomes=175 success_so_far=17
+2026-11-18T16:36:24Z primary batch finished → entering retry phase
+2026-11-18T16:37:24Z primary still alive — staying hands-off
+2026-11-18T16:37:39Z monitor primary alive=True batch_done_marker=True outcomes=175 success_so_far=17
+2026-11-18T16:37:39Z primary batch finished → entering retry phase
+2026-11-18T16:38:39Z primary still alive — staying hands-off
+2026-11-18T16:38:54Z monitor primary alive=True batch_done_marker=True outcomes=175 success_so_far=17
+2026-11-18T16:38:54Z primary batch finished → entering retry phase
+2026-11-18T16:39:54Z primary still alive — staying hands-off
+2026-11-18T16:40:10Z monitor primary alive=True batch_done_marker=True outcomes=175 success_so_far=17
+2026-11-18T16:40:10Z primary batch finished → entering retry phase
+2026-11-18T16:41:10Z primary still alive — staying hands-off
+2026-11-18T16:41:25Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:41:25Z primary batch finished → entering retry phase
+2026-11-18T16:42:25Z primary still alive — staying hands-off
+2026-11-18T16:42:40Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:42:41Z primary batch finished → entering retry phase
+2026-11-18T16:43:41Z primary still alive — staying hands-off
+2026-11-18T16:43:56Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:43:56Z primary batch finished → entering retry phase
+2026-11-18T16:44:56Z primary still alive — staying hands-off
+2026-11-18T16:45:11Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:45:12Z primary batch finished → entering retry phase
+2026-11-18T16:46:12Z primary still alive — staying hands-off
+2026-11-18T16:46:27Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:46:27Z primary batch finished → entering retry phase
+2026-11-18T16:47:27Z primary still alive — staying hands-off
+2026-11-18T16:47:42Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:47:42Z primary batch finished → entering retry phase
+2026-11-18T16:48:42Z primary still alive — staying hands-off
+2026-11-18T16:48:58Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:48:58Z primary batch finished → entering retry phase
+2026-11-18T16:49:58Z primary still alive — staying hands-off
+2026-11-18T16:50:13Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:50:13Z primary batch finished → entering retry phase
+2026-11-18T16:51:13Z primary still alive — staying hands-off
+2026-11-18T16:51:28Z monitor primary alive=True batch_done_marker=True outcomes=176 success_so_far=17
+2026-11-18T16:51:29Z primary batch finished → entering retry phase
+2026-11-18T16:52:29Z primary still alive — staying hands-off
+2026-11-18T16:52:44Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T16:52:44Z primary batch finished → entering retry phase
+2026-11-18T16:53:44Z primary still alive — staying hands-off
+2026-11-18T16:53:59Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T16:53:59Z primary batch finished → entering retry phase
+2026-11-18T16:54:59Z primary still alive — staying hands-off
+2026-11-18T16:55:15Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T16:55:15Z primary batch finished → entering retry phase
+2026-11-18T16:56:15Z primary still alive — staying hands-off
+2026-11-18T16:56:30Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T16:56:30Z primary batch finished → entering retry phase
+2026-11-18T16:57:30Z primary still alive — staying hands-off
+2026-11-18T16:57:45Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T16:57:46Z primary batch finished → entering retry phase
+2026-11-18T16:58:46Z primary still alive — staying hands-off
+2026-11-18T16:59:01Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T16:59:01Z primary batch finished → entering retry phase
+2026-11-18T17:00:01Z primary still alive — staying hands-off
+2026-11-18T17:00:17Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T17:00:17Z primary batch finished → entering retry phase
+2026-11-18T17:01:17Z primary still alive — staying hands-off
+2026-11-18T17:01:32Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T17:01:32Z primary batch finished → entering retry phase
+2026-11-18T17:02:32Z primary still alive — staying hands-off
+2026-11-18T17:02:47Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T17:02:48Z primary batch finished → entering retry phase
+2026-11-18T17:03:48Z primary still alive — staying hands-off
+2026-11-18T17:04:03Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T17:04:03Z primary batch finished → entering retry phase
+2026-11-18T17:05:03Z primary still alive — staying hands-off
+2026-11-18T17:05:18Z monitor primary alive=True batch_done_marker=True outcomes=177 success_so_far=18
+2026-11-18T17:05:19Z primary batch finished → entering retry phase
+2026-11-18T17:06:19Z primary still alive — staying hands-off
+2026-11-18T17:06:34Z monitor primary alive=True batch_done_marker=True outcomes=178 success_so_far=18
+2026-11-18T17:06:34Z primary batch finished → entering retry phase
+2026-11-18T17:07:34Z primary still alive — staying hands-off
+2026-11-18T17:07:49Z monitor primary alive=True batch_done_marker=True outcomes=178 success_so_far=18
+2026-11-18T17:07:49Z primary batch finished → entering retry phase
+2026-11-18T17:08:49Z primary still alive — staying hands-off
+2026-11-18T17:09:05Z monitor primary alive=True batch_done_marker=True outcomes=178 success_so_far=18
+2026-11-18T17:09:05Z primary batch finished → entering retry phase
+2026-11-18T17:10:05Z primary still alive — staying hands-off
+2026-11-18T17:10:20Z monitor primary alive=True batch_done_marker=True outcomes=179 success_so_far=19
+2026-11-18T17:10:20Z primary batch finished → entering retry phase
+2026-11-18T17:11:20Z primary still alive — staying hands-off
+2026-11-18T17:11:35Z monitor primary alive=True batch_done_marker=True outcomes=180 success_so_far=19
+2026-11-18T17:11:36Z primary batch finished → entering retry phase
+2026-11-18T17:12:36Z primary still alive — staying hands-off
+2026-11-18T17:12:51Z monitor primary alive=True batch_done_marker=True outcomes=180 success_so_far=19
+2026-11-18T17:12:51Z primary batch finished → entering retry phase
+2026-11-18T17:13:51Z primary still alive — staying hands-off
+2026-11-18T17:14:06Z monitor primary alive=True batch_done_marker=True outcomes=181 success_so_far=20
+2026-11-18T17:14:06Z primary batch finished → entering retry phase
+2026-11-18T17:15:07Z primary still alive — staying hands-off
+2026-11-18T17:15:22Z monitor primary alive=True batch_done_marker=True outcomes=181 success_so_far=20
+2026-11-18T17:15:22Z primary batch finished → entering retry phase
+2026-11-18T17:16:22Z primary still alive — staying hands-off
+2026-11-18T17:16:37Z monitor primary alive=True batch_done_marker=True outcomes=182 success_so_far=20
+2026-11-18T17:16:37Z primary batch finished → entering retry phase
+2026-11-18T17:17:37Z primary still alive — staying hands-off
+2026-11-18T17:17:53Z monitor primary alive=True batch_done_marker=True outcomes=182 success_so_far=20
+2026-11-18T17:17:53Z primary batch finished → entering retry phase
+2026-11-18T17:18:53Z primary still alive — staying hands-off
+2026-11-18T17:19:08Z monitor primary alive=True batch_done_marker=True outcomes=182 success_so_far=20
+2026-11-18T17:19:08Z primary batch finished → entering retry phase
+2026-11-18T17:20:08Z primary still alive — staying hands-off
+2026-11-18T17:20:23Z monitor primary alive=True batch_done_marker=True outcomes=182 success_so_far=20
+2026-11-18T17:20:24Z primary batch finished → entering retry phase
+2026-11-18T17:21:24Z primary still alive — staying hands-off
+2026-11-18T17:21:39Z monitor primary alive=True batch_done_marker=True outcomes=183 success_so_far=21
+2026-11-18T17:21:39Z primary batch finished → entering retry phase
+2026-11-18T17:22:39Z primary still alive — staying hands-off
+2026-11-18T17:22:54Z monitor primary alive=True batch_done_marker=True outcomes=183 success_so_far=21
+2026-11-18T17:22:54Z primary batch finished → entering retry phase
+2026-11-18T17:23:54Z primary still alive — staying hands-off
+2026-11-18T17:24:10Z monitor primary alive=True batch_done_marker=True outcomes=183 success_so_far=21
+2026-11-18T17:24:10Z primary batch finished → entering retry phase
+2026-11-18T17:25:10Z primary still alive — staying hands-off
+2026-11-18T17:25:25Z monitor primary alive=True batch_done_marker=True outcomes=183 success_so_far=21
+2026-11-18T17:25:25Z primary batch finished → entering retry phase
+2026-11-18T17:26:25Z primary still alive — staying hands-off
+2026-11-18T17:26:41Z monitor primary alive=True batch_done_marker=True outcomes=185 success_so_far=22
+2026-11-18T17:26:41Z primary batch finished → entering retry phase
+2026-11-18T17:27:41Z primary still alive — staying hands-off
+2026-11-18T17:27:56Z monitor primary alive=True batch_done_marker=True outcomes=187 success_so_far=22
+2026-11-18T17:27:56Z primary batch finished → entering retry phase
+2026-11-18T17:28:56Z primary still alive — staying hands-off
+2026-11-18T17:29:11Z monitor primary alive=True batch_done_marker=True outcomes=187 success_so_far=22
+2026-11-18T17:29:12Z primary batch finished → entering retry phase
+2026-11-18T17:30:12Z primary still alive — staying hands-off
+2026-11-18T17:30:27Z monitor primary alive=True batch_done_marker=True outcomes=187 success_so_far=22
+2026-11-18T17:30:27Z primary batch finished → entering retry phase
+2026-11-18T17:31:27Z primary still alive — staying hands-off
+2026-11-18T17:31:42Z monitor primary alive=True batch_done_marker=True outcomes=187 success_so_far=22
+2026-11-18T17:31:42Z primary batch finished → entering retry phase
+2026-11-18T17:32:43Z primary still alive — staying hands-off
+2026-11-18T17:32:58Z monitor primary alive=True batch_done_marker=True outcomes=188 success_so_far=23
+2026-11-18T17:32:58Z primary batch finished → entering retry phase
+2026-11-18T17:33:58Z primary still alive — staying hands-off
+2026-11-18T17:34:13Z monitor primary alive=True batch_done_marker=True outcomes=188 success_so_far=23
+2026-11-18T17:34:13Z primary batch finished → entering retry phase
+2026-11-18T17:35:13Z primary still alive — staying hands-off
+2026-11-18T17:35:29Z monitor primary alive=True batch_done_marker=True outcomes=188 success_so_far=23
+2026-11-18T17:35:29Z primary batch finished → entering retry phase
+2026-11-18T17:36:29Z primary still alive — staying hands-off
+2026-11-18T17:36:44Z monitor primary alive=True batch_done_marker=True outcomes=188 success_so_far=23
+2026-11-18T17:36:44Z primary batch finished → entering retry phase
+2026-11-18T17:37:44Z primary still alive — staying hands-off
+2026-11-18T17:37:59Z monitor primary alive=True batch_done_marker=True outcomes=188 success_so_far=23
+2026-11-18T17:38:00Z primary batch finished → entering retry phase
+2026-11-18T17:39:00Z primary still alive — staying hands-off
+2026-11-18T17:39:15Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:39:15Z primary batch finished → entering retry phase
+2026-11-18T17:40:15Z primary still alive — staying hands-off
+2026-11-18T17:40:30Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:40:31Z primary batch finished → entering retry phase
+2026-11-18T17:41:31Z primary still alive — staying hands-off
+2026-11-18T17:41:46Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:41:46Z primary batch finished → entering retry phase
+2026-11-18T17:42:46Z primary still alive — staying hands-off
+2026-11-18T17:43:01Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:43:02Z primary batch finished → entering retry phase
+2026-11-18T17:44:02Z primary still alive — staying hands-off
+2026-11-18T17:44:17Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:44:17Z primary batch finished → entering retry phase
+2026-11-18T17:45:17Z primary still alive — staying hands-off
+2026-11-18T17:45:33Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:45:33Z primary batch finished → entering retry phase
+2026-11-18T17:46:33Z primary still alive — staying hands-off
+2026-11-18T17:46:48Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:46:48Z primary batch finished → entering retry phase
+2026-11-18T17:47:48Z primary still alive — staying hands-off
+2026-11-18T17:48:03Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:48:04Z primary batch finished → entering retry phase
+2026-11-18T17:49:04Z primary still alive — staying hands-off
+2026-11-18T17:49:19Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:49:19Z primary batch finished → entering retry phase
+2026-11-18T17:50:19Z primary still alive — staying hands-off
+2026-11-18T17:50:34Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:50:34Z primary batch finished → entering retry phase
+2026-11-18T17:51:34Z primary still alive — staying hands-off
+2026-11-18T17:51:50Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:51:50Z primary batch finished → entering retry phase
+2026-11-18T17:52:50Z primary still alive — staying hands-off
+2026-11-18T17:53:05Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:53:05Z primary batch finished → entering retry phase
+2026-11-18T17:54:05Z primary still alive — staying hands-off
+2026-11-18T17:54:21Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:54:21Z primary batch finished → entering retry phase
+2026-11-18T17:55:21Z primary still alive — staying hands-off
+2026-11-18T17:55:36Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:55:36Z primary batch finished → entering retry phase
+2026-11-18T17:56:36Z primary still alive — staying hands-off
+2026-11-18T17:56:51Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:56:52Z primary batch finished → entering retry phase
+2026-11-18T17:57:52Z primary still alive — staying hands-off
+2026-11-18T17:58:07Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:58:07Z primary batch finished → entering retry phase
+2026-11-18T17:59:07Z primary still alive — staying hands-off
+2026-11-18T17:59:22Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T17:59:22Z primary batch finished → entering retry phase
+2026-11-18T18:00:22Z primary still alive — staying hands-off
+2026-11-18T18:00:38Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:00:38Z primary batch finished → entering retry phase
+2026-11-18T18:01:38Z primary still alive — staying hands-off
+2026-11-18T18:01:53Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:01:53Z primary batch finished → entering retry phase
+2026-11-18T18:02:53Z primary still alive — staying hands-off
+2026-11-18T18:03:09Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:03:09Z primary batch finished → entering retry phase
+2026-11-18T18:04:09Z primary still alive — staying hands-off
+2026-11-18T18:04:24Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:04:24Z primary batch finished → entering retry phase
+2026-11-18T18:05:24Z primary still alive — staying hands-off
+2026-11-18T18:05:39Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:05:39Z primary batch finished → entering retry phase
+2026-11-18T18:06:40Z primary still alive — staying hands-off
+2026-11-18T18:06:55Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:06:55Z primary batch finished → entering retry phase
+2026-11-18T18:07:55Z primary still alive — staying hands-off
+2026-11-18T18:08:10Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:08:10Z primary batch finished → entering retry phase
+2026-11-18T18:09:10Z primary still alive — staying hands-off
+2026-11-18T18:09:26Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:09:26Z primary batch finished → entering retry phase
+2026-11-18T18:10:26Z primary still alive — staying hands-off
+2026-11-18T18:10:41Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:10:41Z primary batch finished → entering retry phase
+2026-11-18T18:11:41Z primary still alive — staying hands-off
+2026-11-18T18:11:56Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:11:56Z primary batch finished → entering retry phase
+2026-11-18T18:12:57Z primary still alive — staying hands-off
+2026-11-18T18:13:12Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:13:12Z primary batch finished → entering retry phase
+2026-11-18T18:14:12Z primary still alive — staying hands-off
+2026-11-18T18:14:27Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:14:27Z primary batch finished → entering retry phase
+2026-11-18T18:15:27Z primary still alive — staying hands-off
+2026-11-18T18:15:43Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:15:43Z primary batch finished → entering retry phase
+2026-11-18T18:16:43Z primary still alive — staying hands-off
+2026-11-18T18:16:58Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:16:58Z primary batch finished → entering retry phase
+2026-11-18T18:17:58Z primary still alive — staying hands-off
+2026-11-18T18:18:13Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:18:14Z primary batch finished → entering retry phase
+2026-11-18T18:19:14Z primary still alive — staying hands-off
+2026-11-18T18:19:29Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:19:29Z primary batch finished → entering retry phase
+2026-11-18T18:20:29Z primary still alive — staying hands-off
+2026-11-18T18:20:44Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:20:44Z primary batch finished → entering retry phase
+2026-11-18T18:21:45Z primary still alive — staying hands-off
+2026-11-18T18:22:00Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:22:00Z primary batch finished → entering retry phase
+2026-11-18T18:23:00Z primary still alive — staying hands-off
+2026-11-18T18:23:15Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:23:15Z primary batch finished → entering retry phase
+2026-11-18T18:24:15Z primary still alive — staying hands-off
+2026-11-18T18:24:31Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:24:31Z primary batch finished → entering retry phase
+2026-11-18T18:25:31Z primary still alive — staying hands-off
+2026-11-18T18:25:46Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:25:46Z primary batch finished → entering retry phase
+2026-11-18T18:26:46Z primary still alive — staying hands-off
+2026-11-18T18:27:02Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:27:02Z primary batch finished → entering retry phase
+2026-11-18T18:28:02Z primary still alive — staying hands-off
+2026-11-18T18:28:17Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:28:17Z primary batch finished → entering retry phase
+2026-11-18T18:29:17Z primary still alive — staying hands-off
+2026-11-18T18:29:33Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:29:33Z primary batch finished → entering retry phase
+2026-11-18T18:30:33Z primary still alive — staying hands-off
+2026-11-18T18:30:48Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:30:48Z primary batch finished → entering retry phase
+2026-11-18T18:31:48Z primary still alive — staying hands-off
+2026-11-18T18:32:03Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:32:04Z primary batch finished → entering retry phase
+2026-11-18T18:33:04Z primary still alive — staying hands-off
+2026-11-18T18:33:19Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:33:19Z primary batch finished → entering retry phase
+2026-11-18T18:34:19Z primary still alive — staying hands-off
+2026-11-18T18:34:34Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:34:35Z primary batch finished → entering retry phase
+2026-11-18T18:35:35Z primary still alive — staying hands-off
+2026-11-18T18:35:50Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:35:50Z primary batch finished → entering retry phase
+2026-11-18T18:36:50Z primary still alive — staying hands-off
+2026-11-18T18:37:05Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:37:05Z primary batch finished → entering retry phase
+2026-11-18T18:38:05Z primary still alive — staying hands-off
+2026-11-18T18:38:21Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:38:21Z primary batch finished → entering retry phase
+2026-11-18T18:39:21Z primary still alive — staying hands-off
+2026-11-18T18:39:36Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:39:36Z primary batch finished → entering retry phase
+2026-11-18T18:40:36Z primary still alive — staying hands-off
+2026-11-18T18:40:52Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:40:52Z primary batch finished → entering retry phase
+2026-11-18T18:41:52Z primary still alive — staying hands-off
+2026-11-18T18:42:07Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:42:07Z primary batch finished → entering retry phase
+2026-11-18T18:43:07Z primary still alive — staying hands-off
+2026-11-18T18:43:22Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:43:23Z primary batch finished → entering retry phase
+2026-11-18T18:44:23Z primary still alive — staying hands-off
+2026-11-18T18:44:38Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:44:38Z primary batch finished → entering retry phase
+2026-11-18T18:45:38Z primary still alive — staying hands-off
+2026-11-18T18:45:53Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:45:53Z primary batch finished → entering retry phase
+2026-11-18T18:46:54Z primary still alive — staying hands-off
+2026-11-18T18:47:09Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:47:09Z primary batch finished → entering retry phase
+2026-11-18T18:48:09Z primary still alive — staying hands-off
+2026-11-18T18:48:24Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:48:24Z primary batch finished → entering retry phase
+2026-11-18T18:49:24Z primary still alive — staying hands-off
+2026-11-18T18:49:40Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:49:40Z primary batch finished → entering retry phase
+2026-11-18T18:50:40Z primary still alive — staying hands-off
+2026-11-18T18:50:55Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:50:55Z primary batch finished → entering retry phase
+2026-11-18T18:51:55Z primary still alive — staying hands-off
+2026-11-18T18:52:10Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:52:11Z primary batch finished → entering retry phase
+2026-11-18T18:53:11Z primary still alive — staying hands-off
+2026-11-18T18:53:26Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:53:26Z primary batch finished → entering retry phase
+2026-11-18T18:54:26Z primary still alive — staying hands-off
+2026-11-18T18:54:41Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:54:42Z primary batch finished → entering retry phase
+2026-11-18T18:55:42Z primary still alive — staying hands-off
+2026-11-18T18:55:57Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:55:57Z primary batch finished → entering retry phase
+2026-11-18T18:56:57Z primary still alive — staying hands-off
+2026-11-18T18:57:12Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:57:12Z primary batch finished → entering retry phase
+2026-11-18T18:58:12Z primary still alive — staying hands-off
+2026-11-18T18:58:28Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:58:28Z primary batch finished → entering retry phase
+2026-11-18T18:59:28Z primary still alive — staying hands-off
+2026-11-18T18:59:43Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T18:59:43Z primary batch finished → entering retry phase
+2026-11-18T19:00:43Z primary still alive — staying hands-off
+2026-11-18T19:00:58Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:00:59Z primary batch finished → entering retry phase
+2026-11-18T19:01:59Z primary still alive — staying hands-off
+2026-11-18T19:02:14Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:02:14Z primary batch finished → entering retry phase
+2026-11-18T19:03:14Z primary still alive — staying hands-off
+2026-11-18T19:03:29Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:03:29Z primary batch finished → entering retry phase
+2026-11-18T19:04:30Z primary still alive — staying hands-off
+2026-11-18T19:04:45Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:04:45Z primary batch finished → entering retry phase
+2026-11-18T19:05:45Z primary still alive — staying hands-off
+2026-11-18T19:06:00Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:06:00Z primary batch finished → entering retry phase
+2026-11-18T19:07:01Z primary still alive — staying hands-off
+2026-11-18T19:07:16Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:07:16Z primary batch finished → entering retry phase
+2026-11-18T19:08:16Z primary still alive — staying hands-off
+2026-11-18T19:08:31Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:08:31Z primary batch finished → entering retry phase
+2026-11-18T19:09:31Z primary still alive — staying hands-off
+2026-11-18T19:09:47Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:09:47Z primary batch finished → entering retry phase
+2026-11-18T19:10:47Z primary still alive — staying hands-off
+2026-11-18T19:11:02Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:11:02Z primary batch finished → entering retry phase
+2026-11-18T19:12:02Z primary still alive — staying hands-off
+2026-11-18T19:12:18Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:12:18Z primary batch finished → entering retry phase
+2026-11-18T19:13:18Z primary still alive — staying hands-off
+2026-11-18T19:13:33Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:13:33Z primary batch finished → entering retry phase
+2026-11-18T19:14:33Z primary still alive — staying hands-off
+2026-11-18T19:14:48Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:14:49Z primary batch finished → entering retry phase
+2026-11-18T19:15:49Z primary still alive — staying hands-off
+2026-11-18T19:16:04Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:16:04Z primary batch finished → entering retry phase
+2026-11-18T19:17:04Z primary still alive — staying hands-off
+2026-11-18T19:17:19Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:17:19Z primary batch finished → entering retry phase
+2026-11-18T19:18:19Z primary still alive — staying hands-off
+2026-11-18T19:18:35Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:18:35Z primary batch finished → entering retry phase
+2026-11-18T19:19:35Z primary still alive — staying hands-off
+2026-11-18T19:19:50Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:19:50Z primary batch finished → entering retry phase
+2026-11-18T19:20:50Z primary still alive — staying hands-off
+2026-11-18T19:21:05Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:21:06Z primary batch finished → entering retry phase
+2026-11-18T19:22:06Z primary still alive — staying hands-off
+2026-11-18T19:22:21Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:22:21Z primary batch finished → entering retry phase
+2026-11-18T19:23:21Z primary still alive — staying hands-off
+2026-11-18T19:23:36Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:23:36Z primary batch finished → entering retry phase
+2026-11-18T19:24:37Z primary still alive — staying hands-off
+2026-11-18T19:24:52Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:24:52Z primary batch finished → entering retry phase
+2026-11-18T19:25:52Z primary still alive — staying hands-off
+2026-11-18T19:26:07Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:26:07Z primary batch finished → entering retry phase
+2026-11-18T19:27:07Z primary still alive — staying hands-off
+2026-11-18T19:27:23Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:27:23Z primary batch finished → entering retry phase
+2026-11-18T19:28:23Z primary still alive — staying hands-off
+2026-11-18T19:28:38Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:28:38Z primary batch finished → entering retry phase
+2026-11-18T19:29:38Z primary still alive — staying hands-off
+2026-11-18T19:29:53Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:29:54Z primary batch finished → entering retry phase
+2026-11-18T19:30:54Z primary still alive — staying hands-off
+2026-11-18T19:31:09Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:31:09Z primary batch finished → entering retry phase
+2026-11-18T19:32:09Z primary still alive — staying hands-off
+2026-11-18T19:32:24Z monitor primary alive=True batch_done_marker=True outcomes=189 success_so_far=24
+2026-11-18T19:32:24Z primary batch finished → entering retry phase
+2026-11-18T19:33:25Z starting retry wave size=12 parallel=3 sample=['2gis', 'academia-edu', 'airtable-universe', 'alibaba', 'alignable']
+2026-11-18T19:48:08Z retry wave finished exit=0 done=44 exhausted=0
+2026-11-18T19:48:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T19:50:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T19:52:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T19:54:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T19:56:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T19:58:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:00:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:02:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:04:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:06:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:08:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:10:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:12:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:14:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:16:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:18:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:20:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:22:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:24:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:26:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:28:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:30:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:32:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:34:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:36:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:38:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:40:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:42:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:44:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:46:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:48:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:50:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:52:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:54:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:56:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T20:58:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:00:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:02:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:04:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:06:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:08:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:10:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:12:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:14:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:16:23Z PAUSED flag present — sleeping (no retries)
+2026-11-18T21:18:23Z PAUSED flag present — sleeping (no retries)

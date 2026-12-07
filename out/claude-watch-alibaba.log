@@ -1,0 +1,55 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/alibaba
+Run folder: /root/offpage-runner/out/signup/roshan/alibaba-20261118-193333
+a5304d7a76675de1cf8b6308ae4a006f73f2310e86d0959f75bd62f00e672d50
+Opened https://login.alibaba.com/reg/union_reg.htm.
+model=claude-sonnet-5-5 effort=medium
+page-text 1050
+page-shot 193
+page-text 542
+page-shot 213
+page-text 291
+page-text 150
+page-shot 276
+page-shot 275
+page-shot 206
+page-text 150
+page-text 217
+page-text 729
+page-text 289
+page-text 150
+page-text 150
+page-text 150
+page-text 150
+page-text 500
+page-text 499
+page-shot 242
+page-text 291
+page-text 729
+page-text 289
+page-text 150
+page-text 217
+page-text 150
+page-shot 206
+page-text 150
+page-shot 206
+page-text 150
+page-shot 206
+page-text 150
+page-text 150
+recipe saved → /root/offpage-runner/out/recipes/alibaba
+blocked_challenge  user=  url=
+No account, profile or website link was created. Alibaba's signup stopped at a "Please slide to verify" slider after I clicked "Create an account". My tools can only click, not drag, so I could not pass it. Clicking the slider handle and the end of the track did nothing.
+
+What I tried:
+1. The script's URL (login.alibaba.com/reg/union_reg.htm) showed "Sorry, page not found", and reloading it gave "Something went wrong". I clicked Sign in, which opened https://login.alibaba.com/newlogin/icbuLogin.htm.
+2. "Continue with Google" worked when clicked by coordinates (it timed out when clicked by text). It opened the "Set up your account" form with the email r.osha.n.187323@gmail.com filled in. No Google password was requested.
+3. On that form I set Country to Afghanistan (it defaults to United States). Google had already filled First name with "roshan". I typed "Team" into Last name.
+4. I clicked "Create an account". The slider appeared and the account was not created.
+5. I confirmed this by loading i.alibaba.com, which redirected to the sign-in page, so the session is not signed in.
+
+Recipe for another brand:
+1. Open https://login.alibaba.com/newlogin/icbuLogin.htm and click "Continue with Google" by coordinates (about x=1081, y=208).
+2. On "Set up your account", pick the country {brand.country} from the dropdown.
+3. Fill First name {brand.name} and Last name {brand.author_last}.
+4. Click "Create an account", then drag the "Please slide to verify" slider to the right. A tool that can drag is needed here.
+5. After that, complete onboarding, add the profile and put {brand.url} on the public company page with the anchor {brand.name}. I did not reach these steps.

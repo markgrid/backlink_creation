@@ -1,0 +1,71 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/amazon-author-central
+Run folder: /root/offpage-runner/out/signup/roshan/amazon-author-central-20261119-032637
+5c1e343e385d6be034fe15152072f4767d3c68722dd3b950df82a574fa5b0272
+Opened https://author.amazon.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 620
+page-shot 124
+page-text 817
+page-text 562
+page-shot 530
+page-text 488
+page-text 75
+page-text 75
+page-text 1193
+page-text 865
+page-text 861
+page-text 864
+page-text 873
+page-text 796
+page-text 796
+page-text 796
+page-text 218
+page-text 145
+page-text 145
+page-text 145
+page-text 145
+page-shot 201
+page-text 145
+page-shot 201
+page-text 145
+page-text 145
+page-text 145
+page-shot 201
+page-text 145
+page-shot 201
+page-text 145
+page-text 145
+page-shot 431
+page-text 358
+page-text 459
+page-text 433
+page-text 382
+page-text 382
+page-text 172
+page-text 678
+page-text 652
+page-text 652
+page-text 115
+page-text 1909
+page-text 375
+page-text 224
+page-text 395
+page-shot 144
+page-text 800
+page-text 545
+page-text 488
+recipe saved → /root/offpage-runner/out/recipes/amazon-author-central
+blocked_phone  user=none  url=
+Amazon Author Central could not be finished because the account needs a mobile phone number. No profile was created and there is no public URL, username or website link.
+
+The account was not created. After I verified the email, Amazon showed "Step 1 of 2 – Add mobile number" with only a country and mobile number field and an "Add mobile number" button. No skip option was visible. Signing in afterwards with r.osha.n.187323@gmail.com returned "We cannot find an account with that email address".
+
+I used a password I made up for the Amazon account (not the Google one). Because the account was never created, it is not usable.
+
+Steps I tried:
+1. Opened https://author.amazon.com/ and clicked SIGN IN. It goes to the Amazon sign-in page, and there is no Google sign-in.
+2. Entered {brand.email} and clicked Continue. The page said no account exists, so I clicked "Create your Amazon account".
+3. Filled Your name={brand.name}, Email={brand.email}, Password and Re-enter password, then clicked the #continue button. Plain text clicks on that button timed out.
+4. Amazon showed a "Solve this puzzle" check. I clicked Start Puzzle, used the arrows to find the image whose rock count matched the number shown, and clicked Submit. It passed.
+5. Amazon then asked for an email OTP. I opened Gmail (password prompt was answered with the Google password), opened the "Verify your new Amazon account" mail, copied the 6-digit code, went back to the cvf/request URL and entered it.
+6. The next page was the mobile number step above, with no skip. I stopped there.

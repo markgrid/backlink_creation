@@ -1,0 +1,36 @@
+{
+  "platform": "weebly",
+  "client": "roshan",
+  "saved_at": "2026-11-17T19:29:00.949Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Weebly signup could not be completed, so no account, page or link exists. The URL the script left (https://www.weebly.com/signup.) had a trailing dot and returned 404. https://www.weebly.com/signup redirects to the Square signup form (app.squareup.com/signup?app=weebly...), which has no Google sign-in option. Steps tried: 1. Filled First name {Roshan}, Last name {Team}, email {brand.email}, a new password, and left Locale at India. 2. Ticked the Terms checkbox. 3. Clicked CONTINUE four times, including after closing the dialog each time. Every attempt showed the modal 'Sorry, something went wrong. If this message persists, visit https://squareup.com/help.' The form says it is protected by reCAPTCHA Enterprise, which is the likely cause. I did not try the 'Sign in' path or a different locale, and I did not check Gmail for a confirmation.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/weebly-20261117-192734",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

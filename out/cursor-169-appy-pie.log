@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/appy-pie
+Run folder: /root/offpage-runner/out/signup/roshan/appy-pie-20261116-195911
+ad26fcfa0d6114cc505cc7288aa08f0744d4b83edf0fde94d5236f3075cd8296
+agent=agent-1c795283-3341-4aa1-bde2-70efcba789fc run=run-f00701c5-4778-443e-9f60-a1e0824fa7d6
+(node:2453140) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

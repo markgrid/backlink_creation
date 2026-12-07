@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/juejin
+Run folder: /root/offpage-runner/out/signup/roshan/juejin-20261118-202226
+29e4982826e5c400e15e1808fef252ca7c945cfc75d85e2f13fd072e5c6ac508
+Opened https://juejin.cn/
+model=claude-sonnet-5-5 effort=medium
+page-text 859
+page-text 845
+page-text 51
+page-shot 915
+recipe saved → /root/offpage-runner/out/recipes/juejin
+blocked_phone  user=  url=
+Juejin cannot be signed up for with Google or email. 1. Opened https://juejin.cn/ and clicked 登录/注册. 2. The modal offers only a +86 phone number with an SMS code, QR scan login through the Juejin app, and Weibo, WeChat or GitHub. There is no Google or email signup. Password login also needs an existing account. 3. Weibo, WeChat and GitHub would mean connecting other social accounts, which is not allowed. No account, article or website link was created. Public URL: none. Username: none. Link visible: no.

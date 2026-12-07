@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/hotfrog
+Run folder: /root/offpage-runner/out/signup/roshan/hotfrog-20261117-015437
+fd1af71aac01a0cac59f8aa597468a1640490ddf9c45d18ebb7c232e5d68915b
+agent=agent-a95c34f9-b332-4393-a900-3895a37312de run=run-3fc7dcf9-4477-4f73-a455-73c474eef02a
+(node:3332621) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=r.osha.n.187323@gmail.com  url=
+Logged into Hotfrog US as r.osha.n.187323@gmail.com (session was already active; no separate username/handle on this site). Submitted the free Add Your Business form for Roshan (Communications Services & Equipment, website https://www.roshan.af/, phone +93 79 997 1333, email r.osha.n.187323@gmail.com). Submission succeeded (thanks page at /admin/add/process) and the dashboard shows listing ID AaHnQJAMcMm0tzeRQ7FYCw with status Pending. Free 'Claim for Free' → 'Confirm Free Claim' repeatedly stalls on 'Checking...' and never completes, so the listing stays Pending with no public profile URL (404 for company/listing/profile URLs). Website link is on the admin record but cannot be confirmed on a public page. Logo/bio/social fields were not available until claim completes.

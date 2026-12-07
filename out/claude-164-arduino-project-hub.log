@@ -1,0 +1,71 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/arduino-project-hub
+Run folder: /root/offpage-runner/out/signup/roshan/arduino-project-hub-20261119-041026
+e11c53d91db33235424021175ce117ae1a9595d312829bcd2335c8d22b59432a
+Opened https://login.arduino.cc/login?state=hKFo2SBHTklVQ0RtSk1SR0JMd0NZVHhKc3N3U2ppNHRnTmM1RqFupWxvZ2luo3RpZNkgWWh6UzJfVllpRG1nVUxlSVg4d0FXWFZkdzRpVGdmTXKjY2lk2SBkdHFwT1VlMDVxckx2YkdST0lXWWkyeG80M1ZQMFVyMw&client=dtqpOUe05qrLvbGROIWYi2xo43VP0Ur3&protocol=oauth2&scope=openid%20profile%20email&redirect_uri=https%3A%2F%2Fid.arduino.cc&response_type=code&response_mode=query&nonce=bFJQX1hyTzRKQVhVYlhURnZoUmZWY2VabWNsTUpIeFhuRXJMcDdXTW1DZA%3D%3D&code_challenge=xWWluWo1IQe1AagS3lhw5yX_OexdUVKFO11SAMtPmVo&code_challenge_method=S256&auth0Client=eyJuYW1lIjoiYXV0aDAtc3BhLWpzIiwidmVyc2lvbiI6IjIuMjkuMCJ9
+Typed the Google password and continued.
+model=claude-sonnet-5-5 effort=medium
+page-text 719
+page-text 639
+page-text 1566
+page-text 1370
+page-text 1594
+page-text 1352
+page-text 1650
+page-text 1143
+page-text 1215
+page-text 1669
+page-text 102
+page-text 1143
+page-shot 1271
+page-shot 704
+page-text 648
+page-text 715
+page-text 648
+page-shot 227
+page-text 648
+page-text 648
+page-text 715
+page-text 648
+page-shot 228
+page-text 206
+page-shot 106
+page-text 937
+page-text 970
+page-shot 133
+page-text 883
+page-text 819
+page-shot 220
+page-text 77
+page-text 77
+page-text 77
+page-text 144
+page-text 77
+page-text 947
+page-text 962
+page-shot 969
+page-text 77
+page-text 144
+page-text 77
+page-text 144
+page-text 77
+page-text 144
+page-text 950
+page-text 1010
+page-text 77
+page-text 958
+page-text 144
+page-text 1033
+page-text 206
+page-text 101
+page-text 101
+recipe saved → /root/offpage-runner/out/recipes/arduino-project-hub
+done  user=roshanaf  url=https://projecthub.arduino.cc/roshanaf
+Account created and profile filled in. I could not confirm that the website link shows on the public page. https://projecthub.arduino.cc/roshanaf loads, but its text shows only the username, the follower counts and "Projects". The bio and website did not appear there. The page may show them as icons, or the Project Hub may not have synced yet. The website, X and Facebook links and the bio are saved and show in the Arduino account settings at https://id.arduino.cc/. Username: roshanaf. The name "roshan" was tried first, but Arduino returned CANT_CREATE, so the second choice "roshanaf" was used. The bio text may be cut off after "stay"; the settings page showed only that much of it. The logo upload was accepted without an error, but I did not check that it saved. Plan: free, with no upsells shown. No email confirmation was needed. Google sign-in was used.
+
+Recipe:
+1. Open https://id.arduino.cc/. On the login page, click the Google button (it is an icon with no label, so use a selector like [class*=google]). Choose {brand.email}. Type the Google password and press Enter. Click Continue on the consent page.
+2. On the "Choose your username" page, click the username field and type {brand.handle}. Tick the first radio, the privacy policy and terms one, by clicking its coordinates. Clicking its text opens the terms page instead. Leave the three marketing consents unticked. Click Create account. If the page returns error=CANT_CREATE, reload https://id.arduino.cc/ and retry with the next handle.
+3. Open https://id.arduino.cc/ and close the cookie banner (REJECT, or the cross at the top right). Click the first EDIT, the profile card at the top. Upload {brand.logo_square} using the file input (the path must exist on this machine). Type {brand.bio} into the bio box and click SAVE CHANGES.
+4. Click the Social Accounts EDIT. Fill Personal website with {brand.url}, X with {brand.x} and Facebook with {brand.facebook}. Click SAVE CHANGES.
+5. Click the Account settings EDIT. Fill Full Name with {brand.name} and click SAVE CHANGES.
+6. Open https://projecthub.arduino.cc/{username} to check the public profile.

@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/read-the-docs
+Run folder: /root/offpage-runner/out/signup/roshan/read-the-docs-20261118-124706
+5c9269755accd2390b0415d83454e64f4c605070e288e2b6f9669969a3ff21e1
+Opened https://app.readthedocs.org/accounts/signup/
+blocked_challenge  url=
+The signup page is a human-check or a block. The script stopped before calling Sonnet.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/authorstream
+Run folder: /root/offpage-runner/out/signup/roshan/authorstream-20261116-234011
+6c44e50cb876e6c29eeb58ea5ec920bef5139ce63700dc18fa6e4eb8a0afd354
+agent=agent-9ed8a62a-b48e-4018-aa92-00bd898fed18 run=run-bd2cc6da-c3fb-4a43-b379-a783a99126b5
+(node:3045743) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=  url=
+authorstream.com could not be loaded after multiple attempts. Opening http://www.authorstream.com/ and http://authorstream.com/ failed with net::ERR_BLOCKED_BY_CLIENT (Chrome error page, no site content). Navigating to https://www.authorstream.com/ (direct or via Google search link) failed with ERR_CONNECTION_TIMED_OUT — Chrome showed "This site can't be reached" / "www.authorstream.com took too long to respond." No signup, login, Google sign-in, or upload UI was reachable. Username: none. Public URL: none. Website link visible: false.

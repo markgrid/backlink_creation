@@ -1,0 +1,26 @@
+{
+  "platform": "juejin",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:23:22.695Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Juejin cannot be signed up for with Google or email. 1. Opened https://juejin.cn/ and clicked 登录/注册. 2. The modal offers only a +86 phone number with an SMS code, QR scan login through the Juejin app, and Weibo, WeChat or GitHub. There is no Google or email signup. Password login also needs an existing account. 3. Weibo, WeChat and GitHub would mean connecting other social accounts, which is not allowed. No account, article or website link was created. Public URL: none. Username: none. Link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/juejin-20261118-202226",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,30 @@
+{
+  "platform": "appy-pie",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:43:48.204Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No public profile or page was created on Appy Pie, so there is no public URL, no username and no website link. Appy Pie is an AI mobile-app builder (agent.appypie.com). It has no public profile, page or free-subdomain site feature. Its own pages say publishing needs a paid plan: Basic for Google Play, Platinum for the App Store. The script's earlier bio-field error came from matching an unrelated blog link on the homepage.\n\nWhat I did:\n1. Opened https://www.appypie.com/ and clicked \"Get Started for Free\". That went to accounts.appypie.com/login, which offers \"Sign in with Google\" and \"Continue with Apple\".\n2. Clicked \"Sign in with Google\", then picked r.osha.n.187323@gmail.com. Google asked for the password, so I typed it and clicked Next.\n3. Landed signed in on https://agent.appypie.com/ (\"What should we build today?\"). The account menu shows only \"Upgrade your plan\", Help and app lists, with no profile, username or bio fields.\n\nReusable recipe, which will end at the same dead end for another brand:\n1. Open https://www.appypie.com/ and click \"Get Started for Free\".\n2. Click \"Sign in with Google\", choose {brand.email}, type the Google password if asked, and click Next.\n3. The signed-in page is the AI app builder. There is no public profile page to put {brand.url} on without a paid plan.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/appy-pie-20261117-204257",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,40 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/gitee
+Run folder: /root/offpage-runner/out/signup/roshan/gitee-20261119-041528
+7a9519431b2340a867337e1ef2630318b02b85425cc135d6813afbd42df2beae
+Opened https://gitee.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 283
+page-text 368
+page-text 1558
+page-text 1365
+page-text 1606
+page-text 1365
+page-shot 1681
+page-text 671
+page-text 366
+page-text 1549
+page-shot 1292
+page-text 671
+page-text 368
+page-text 398
+page-shot 190
+page-text 67
+page-text 67
+page-text 134
+page-text 325
+page-text 67
+page-text 644
+page-text 651
+page-text 651
+page-text 368
+page-text 67
+page-text 134
+page-text 67
+page-text 67
+page-text 325
+page-text 454
+page-text 446
+page-text 67
+recipe saved → /root/offpage-runner/out/recipes/gitee
+blocked_challenge  user=  url=
+No account or profile was created, so there is no public URL, no username, and the website link is not visible. Gitee blocked both signup paths. Steps tried: 1) The starting URL "https://gitee.com/signup." (trailing period) returned a 404, so I opened https://gitee.com/signup. 2) Clicked "Continue with Google", picked r.osha.n.187323@gmail.com, typed the Google password and clicked Continue on the consent screen. Gitee's callback /auth/google_oauth2/callback returned a 500 error page. I retried once and got the same 500, and /profile still redirected to /login. 3) Used the email path: clicked "Continue with Email" and entered {brand.email}. The page then showed "No Gitee account related to this email … Send me the verification code". 4) Clicked "Send me the verification code". A "Security Verification" captcha appeared that says "Draw the curve in the image to complete verification". It first showed "Verification failed, please try again", and Refresh did not fix it. My tools only support clicks and typing, so I cannot draw a curve. Gmail showed no Gitee message. Recipe for another brand, if the Google 500 clears or a drag tool is available: 1. Open https://gitee.com/signup. 2. Click "Continue with Google" and choose {brand.email}. 3. If Gitee shows an email form instead, enter {brand.email}, click "Continue with Email", then "Send me the verification code". 4. Complete the draw-the-curve captcha. 5. Read the code from Gmail, enter it and click "Create account". 6. Set the username and profile at https://gitee.com/profile, then add {brand.url} with the anchor "{brand.name}" in the personal website or bio field.

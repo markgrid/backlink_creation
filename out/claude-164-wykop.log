@@ -1,0 +1,58 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wykop
+Run folder: /root/offpage-runner/out/signup/roshan/wykop-20261118-203319
+3ba88b101e36c535c1bc01194ffd0b264e25107a3fc02be9432d115a8c9c4d76
+Opened https://wykop.pl/
+model=claude-sonnet-5-5 effort=medium
+page-text 1297
+page-text 990
+page-shot 960
+page-shot 178
+page-text 917
+page-text 1290
+page-text 1290
+page-shot 256
+page-text 2119
+page-text 2089
+page-text 1939
+page-text 1699
+page-text 1660
+page-shot 1502
+page-text 971
+page-text 626
+page-shot 148
+page-text 2108
+page-text 1023
+page-text 626
+page-text 1149
+page-text 626
+page-text 92
+page-text 159
+page-text 92
+page-text 626
+page-text 92
+page-text 159
+page-text 92
+page-text 92
+page-shot 148
+page-text 92
+page-text 92
+page-shot 148
+page-text 92
+page-text 92
+page-text 626
+page-shot 148
+recipe saved → /root/offpage-runner/out/recipes/wykop
+blocked_phone  user=  url=
+Wykop registration requires a phone number, and I had none to give. No account was created, so there is no profile, article or public URL, and the website link is not visible anywhere.
+
+What I tried:
+1. Opened https://wykop.pl/ and accepted the cookie banner. A full-screen OLX ad blocked clicks until I closed it by clicking its "Zamknij x" button by coordinates.
+2. Clicked "Zarejestruj się", which opens /rejestracja. The page offers Google, Facebook and Apple sign-up plus a form with Login, Password, E-mail, Phone, a terms checkbox, a newsletter checkbox and a "this account represents a company" checkbox.
+3. Tried "Sign up with Google" twice. I picked r.osha.n.187323@gmail.com, entered the Google password and clicked Continue on the consent screen. Both times the flow returned to wykop.pl still logged out and no account was created. Google also showed the account as signed out the first time.
+4. Filled the form by hand with login "roshan", a password, the Gmail address, the terms box ticked and the company box ticked, then clicked "ZAREJESTRUJ SIĘ". The Telefon field turned red with "To pole jest obowiązkowe" (this field is required). The form has no skip option or email-only alternative.
+
+Recipe, which would need an SMS-capable phone:
+1. Open https://wykop.pl/rejestracja and accept cookies.
+2. Fill Login = {brand.handle}, Password, E-mail = {brand.email}, Phone = a real number.
+3. Tick the terms box and the company-account box, then click ZAREJESTRUJ SIĘ.
+4. Confirm the SMS and email codes, then post the article with the link {brand.url} using the anchor text "{brand.name}".

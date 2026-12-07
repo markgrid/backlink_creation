@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/joomag
+Run folder: /root/offpage-runner/out/signup/roshan/joomag-20261116-203009
+008b5e6633b13d2275120f825339cc39ea91c617c4939dd911b9db8cefc195ae
+agent=agent-9edb652c-ff30-42c7-b37c-4fd335198905 run=run-62422fb7-6ba5-4414-911b-8ac473dba395
+(node:2542548) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshan  url=https://newsstand.joomag.com/en/my-library
+Signed in with Google (r.osha.n.187323@gmail.com) successfully, but Joomag only provisioned a Newsstand *reader* account (My Library at newsstand.joomag.com), not a business/publisher account needed to upload PDFs. Google login from the business signup page still redirects back to Newsstand reader. Creating a business publisher account via email at https://app.joomag.com/en/signup requires Google reCAPTCHA (checkbox plus image challenges such as crosswalk selection); automated completion could not be verified after several attempts. Without a business account there is no path to publish "Roshan: Company Overview" or add the https://www.roshan.af/ link. Public pricing emphasizes demo/contact sales rather than self-serve free publishing.

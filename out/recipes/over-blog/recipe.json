@@ -1,0 +1,26 @@
+{
+  "platform": "over-blog",
+  "client": "roshan",
+  "saved_at": "2026-11-17T21:30:44.508Z",
+  "status": "failed",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "The site did not load, so no account, article or link was created. Tries: 1) browser_look failed on the CDP connection (timeout). 2) goto https://www.over-blog.com/ timed out after 90s. 3) goto https://www.over-blog.com/ again returned chrome-error ERR_TIMED_OUT (\"www.over-blog.com took too long to respond\"). 4) goto https://over-blog.com/ timed out after 90s. The cause is likely network, proxy or Cloudflare. It needs a proxy or a retry later. Recipe once the site loads: 1. Open {signup_url}. 2. Sign in with Google as {brand.email}, or fill the signup form. 3. Confirm by email if asked. 4. Pick a username from {brand.username_options}, with display name {brand.name} and the free plan. 5. Upload {brand.logo}. 6. Create one article titled \"{topic}: how {brand.name} keeps Afghanistan connected\" with a body of 300-500 words and one link {brand.url} with anchor text {brand.name}. 7. Publish and check the link on the public page.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/over-blog-20261117-211659",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

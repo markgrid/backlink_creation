@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/hubspot-free-cms
+Run folder: /root/offpage-runner/out/signup/roshan/hubspot-free-cms-20261116-224012
+59b882667e481d51943cb8cf9d5eda13c587666970fd39f0814e3e0445ccb3cf
+agent=agent-c21ed58f-a3dd-429d-bad9-1ca8ec19d11f run=run-8bdb4776-174b-42c8-8d43-c5ba9f7a1101
+(node:2878186) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Google sign-in for r.osha.n.187323@gmail.com succeeded and HubSpot CMS signup progressed through name (roshan Team), role (Owner), company website (https://www.roshan.af/), and review (company Roshan). Account creation stopped at "Verify that you're human" with Google reCAPTCHA v2 ("I'm not a robot" checkbox inside an iframe). Multiple click attempts on the checkbox and Continue did not complete the challenge; Continue stayed disabled. No HubSpot account was created, no landing page published, and no public URL. Website link not added.

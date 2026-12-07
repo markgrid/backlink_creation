@@ -1,0 +1,12 @@
+buttondown: PROBLEM rel=dofollow noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/buttondown-20261116-070238.png
+cloudflare-pages: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/cloudflare-pages-20261116-070310.png
+dev-to: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/dev-to-20261116-070315.png
+gitbook: PROBLEM rel=- noindex=False http=200 0 link(s) to www.roshan.af -> out/evidence/roshan/gitbook-20261116-070320.png
+hackmd: PROBLEM rel=nofollow ugc noindex=True http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/hackmd-20261116-070325.png
+mastodon: OK rel=dofollow noindex=False http=200 3 link(s) to www.roshan.af, anchor text 'https://www.\nroshan.af/' -> out/evidence/roshan/mastodon-20261116-070332.png
+mataroa: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/mataroa-20261116-070338.png
+netlify: PROBLEM rel=- noindex=False http=401 0 link(s) to www.roshan.af -> out/evidence/roshan/netlify-20261116-070342.png
+raindrop-io: PROBLEM rel=- noindex=False http=404 0 link(s) to www.roshan.af -> out/evidence/roshan/raindrop-io-20261116-070347.png
+telegra-ph: OK rel=dofollow noindex=False http=200 3 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/telegra-ph-20261116-070352.png
+tumblr: PROBLEM rel=- noindex=False http=403 0 link(s) to www.roshan.af -> out/evidence/roshan/tumblr-20261116-070358.png
+vercel: OK rel=dofollow noindex=False http=200 1 link(s) to www.roshan.af, anchor text 'Roshan' -> out/evidence/roshan/vercel-20261116-070405.png

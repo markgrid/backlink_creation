@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/polywork
+Run folder: /root/offpage-runner/out/signup/roshan/polywork-20261117-024529
+7233c456f9264577e8fc19e7903ee9454e4107592256b71647322304faa6f19a
+agent=agent-72540f13-044f-4664-87cc-7d900a4f89c3 run=run-8353045d-252b-4692-b31f-a7784cb829c0
+(node:3475702) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=  url=
+https://www.polywork.com/ and https://polywork.com/ both failed to load. Chrome showed ERR_CONNECTION_TIMED_OUT: "polywork.com took too long to respond" with options to check connection/proxy/firewall. No signup, Google sign-in, or profile setup was possible.

@@ -1,0 +1,33 @@
+{
+  "platform": "merchantcircle",
+  "client": "roshan",
+  "saved_at": "2026-11-18T13:58:29.076Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Signup page unreachable. 1. Opened https://www.merchantcircle.com/signup: first got a 404 (the script's URL had a trailing period), then a 403 \"You do not have access to this page\" at the correct URL. 2. Opened the homepage and /business_homepage and clicked \"Learn more\", \"Get started\" and \"Claim my business\". Each one went to /signup and returned the same 403. 3. The header \"Log in\" button did nothing (click timed out, then a coordinate click left the page unchanged), and /login returned 404. 4. Retried /signup several times with the same 403. No account or profile was created and no website link was added.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/merchantcircle-20261118-135710",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ambitionbox
+Run folder: /root/offpage-runner/out/signup/roshan/ambitionbox-20261116-122752
+82a6b377a80b98a169ca01e1d7b1ed0d8413e8ec0bd7be0d96526eb6c62e2519
+blocked_other  user=  url=
+AmbitionBox's company-profile route doesn't accept this Google account. "Create Company Profile" on ambitionbox.com sends you to employer.ambitionbox.com/login. I chose r.osha.n.187323@gmail.com in the Google sign-in and approved it. The page then showed "Only official email addresses allowed" and stayed on the login screen. Company profiles there need a work email on the company's own domain (for example @roshan.af), a Naukri Recruiter account, or Office 365 or Google Workspace. The site doesn't offer a free path for a personal Gmail account. I didn't try to get around this with a made-up work email. I didn't create a listing, set a username, upload images or add the website link. The browser was already signed in to the regular AmbitionBox site as a reviewer account, which can't create or edit a company page. To finish, someone needs to sign in with a roshan.af address that can receive the verification email. No public URL, no username, website link not visible.
+./claude-signup.sh: line 71: unexpected EOF while looking for matching `"'

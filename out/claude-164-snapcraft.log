@@ -1,0 +1,117 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/snapcraft
+Run folder: /root/offpage-runner/out/signup/roshan/snapcraft-20261119-042125
+5e3d779aff3985e03418111fdab11e0702ac73ebe6efd9a98f1a120e70ee680e
+Opened https://snapcraft.io/
+model=claude-sonnet-5-5 effort=medium
+page-text 1536
+page-text 765
+page-text 149
+page-text 1163
+page-text 153
+page-text 152
+page-shot 215
+page-text 160
+page-text 1878
+page-text 765
+page-text 149
+page-text 1163
+page-text 153
+page-text 152
+page-shot 215
+page-text 160
+page-shot 140
+page-text 1182
+page-text 151
+page-text 1180
+page-text 764
+page-text 343
+page-text 458
+page-text 432
+page-text 381
+page-text 381
+page-text 180
+page-text 149
+page-text 141
+page-text 170
+page-text 765
+page-text 149
+page-text 84
+page-text 151
+page-text 894
+page-text 1255
+page-text 150
+page-text 150
+page-shot 206
+page-text 150
+page-shot 206
+page-text 1274
+page-text 150
+page-text 1272
+page-text 764
+page-text 137
+page-text 641
+page-shot 706
+page-text 1755
+page-text 861
+page-text 217
+page-text 150
+page-text 217
+page-text 866
+page-text 531
+page-text 151
+page-shot 650
+page-shot 139
+page-shot 139
+page-shot 139
+page-shot 139
+page-shot 139
+page-shot 139
+page-text 669
+page-text 137
+page-text 612
+page-text 1071
+page-text 515
+page-text 534
+page-text 532
+page-text 805
+page-text 840
+page-text 820
+page-text 201
+page-text 194
+page-text 808
+page-text 195
+page-text 528
+page-text 195
+page-text 473
+page-text 178
+page-text 109
+page-text 109
+page-text 194
+page-text 808
+page-text 195
+page-shot 529
+page-text 411
+page-text 109
+page-text 176
+page-text 109
+page-text 664
+page-shot 168
+page-text 746
+page-shot 201
+page-text 436
+page-text 201
+page-text 134
+page-text 427
+page-shot 175
+page-text 229
+page-text 258
+recipe saved → /root/offpage-runner/out/recipes/snapcraft
+blocked_other  user=roshanaf  url=
+The account exists, but I could not add the website link. Snapcraft only lets you edit a listing (website, description, images) after a snap revision has been uploaded, and uploading needs the snapcraft CLI, which I don't have. Public URL: none. Link visible: no. Username: roshanaf (shown in account details). I registered the snap name roshan-telecom, which is registered but not public. Registrations go through manual review of up to 30 days. Its listing page says "No published revision yet" and has no metadata form. Ubuntu One account password: RoshanSnap#2026xq. The Ubuntu One full name is Roshan. The account is signed in, but the full name and username fields on its Personal details page came up blank.
+
+Recipe:
+1. Open https://snapcraft.io/login. It redirects to Ubuntu One. Enter {brand.email}, choose "I don't have an Ubuntu One account", fill full name {brand.name}, a username, and a password typed into the visible "Choose password" field. The password field re-renders as you type, so click it first and type with nothing else focused. Tick the terms checkbox with a coordinate click, because a text click lands on the terms link. Click Create account.
+2. Open Gmail, open "Ubuntu One: Finish your registration", and click the confirmation link. If you don't know the password, use https://login.ubuntu.com/+forgot_password. Solve the reCAPTCHA (image grid, then Verify), then Continue. Open the reset mail in Gmail, follow the link and set a new password.
+3. Open https://snapcraft.io/login again. Tick "I agree to the terms and privacy notice" on /account/agreement and click Continue.
+4. Open https://snapcraft.io/register-snap. Click the Snap name field, type {brand.slug}-<suffix>, choose Public and click Register.
+5. Open https://snapcraft.io/{snap}/listing. It says "No published revision yet", so listing edits (website link, description, images) need an uploaded snap via the snapcraft CLI before they unlock.

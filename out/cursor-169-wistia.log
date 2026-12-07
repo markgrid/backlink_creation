@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wistia
+Run folder: /root/offpage-runner/out/signup/roshan/wistia-20261116-220749
+bd94799ff6daf571110d6ac1c14c8fbae137a07a86d15b4354ba1b639615d8d8
+agent=agent-bd31a083-ac83-4154-a684-28819fcd28a1 run=run-36671f56-1a49-4c36-96ff-0d907925654f
+(node:2796320) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=roshanofficial  url=https://roshanofficial.wistia.com/folders/9yc1292aee
+Logged in via Google (r.osha.n.187323@gmail.com); account already existed on Free Plan. Personalized Wistia URL to roshanofficial.wistia.com (sidebar shows handle roshanofficial). Created Shared Library folder with access 'Anyone with the link – Can view' and saved description: short bio plus 'Visit Roshan at https://www.roshan.af/' (visible on logged-in folder view at https://r-osha-n-187323.wistia.com/folders/9yc1292aee and same path on roshanofficial subdomain). Could not upload logo/cover: all provided asset paths returned ENOENT from the browser uploader. Wistia upload/import accepts video only; Import from URL with public MP4s reached folder picker but the Import confirm action repeatedly timed out, so no media item was published. Channels appear upsell/trial-gated; declined upgrades. Profile/account display name auto-filled as roshanofficial via URL change; full logo + titled video public item not completed.

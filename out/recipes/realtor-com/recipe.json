@@ -1,0 +1,26 @@
+{
+  "platform": "realtor-com",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:50:45.652Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Realtor.com did not finish loading. The homepage (https://www.realtor.com/) and /realestateagents/ both returned a blank white page with no text, even after repeated loads. /myaccount/login returned a \"couldn't find the page\" 404. I could not reach any sign-in or signup form, so no account, profile or website link was created. Realtor.com profiles are also normally for licensed real-estate agents, so a telecom company probably doesn't fit it even if the page loaded. Steps tried: 1) looked at the current page (blank); 2) reloaded https://www.realtor.com/ (blank); 3) opened /myaccount/login (404); 4) opened /realestateagents/ (blank). Public URL: none. Username: none. Website link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/realtor-com-20261119-025009",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

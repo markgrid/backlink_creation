@@ -1,0 +1,25 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/2gis
+Run folder: /root/offpage-runner/out/signup/roshan/2gis-20261118-193326
+edc8772b5892948d716aaf84b2472b961354ca3e42013e5ae5c6ce6accb522c1
+Opened https://account.2gis.com/
+Typed the Google password and continued.
+model=claude-sonnet-5-5 effort=medium
+page-text 231
+page-text 179
+page-text 66
+page-text 66
+page-shot 189
+page-text 66
+page-text 133
+page-text 66
+page-text 133
+page-text 285
+recipe saved → /root/offpage-runner/out/recipes/2gis
+blocked_other  user=  url=
+No 2GIS listing was created. The signup is not open to Roshan. account.2gis.com has only an email/phone + password login and a "СберБизнес ID" option, with no Google sign-in. Registration starts with "Укажите населенный пункт" (specify your city). I typed "Kabul" and "Кабул" and the page said "Такого города пока нет в 2ГИС" (this city isn't in 2GIS yet), so registration can't continue. I didn't pick an unrelated city because that would put false listing data on the site.
+Steps tried:
+1. Open https://account.2gis.com/.
+2. Click "Зарегистрироваться" (Register).
+3. In the city field, type {brand.city}, in both Latin and Cyrillic.
+4. The page returned the "city not in 2GIS" error.
+Public URL: none. Username: none. Website link visible: no.

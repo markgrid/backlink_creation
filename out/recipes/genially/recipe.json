@@ -1,0 +1,38 @@
+{
+  "platform": "genially",
+  "client": "roshan",
+  "saved_at": "2026-11-18T12:40:32.475Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Blocked: no Genially account or profile was created, and no document was published. Every request to https://auth.genially.com/signup returns a bare \"403 Forbidden\" page, so signup can't finish. Nothing was uploaded and there is no public URL or username. The website link is not visible anywhere.\n\nWhat I tried:\n1. On https://genially.com/ I clicked \"Sign up\". It went to auth.genially.com/signup?from=topbar-cta-variant and returned 403. Opening auth.genially.com/signup directly also returned 403.\n2. I opened app.genially.com, which redirected to the login page at auth.genially.com/login. That page loads and shows \"Sign in with Google\", \"Others\" and an email/password form.\n3. I clicked \"Sign in with Google\" and chose r.osha.n.187323@gmail.com. Google asked for the password the first time. I typed it and Google then showed \"You're signing back in to Genially\".\n4. I clicked \"Continue\". Genially's callback redirected to auth.genially.com/signup, which again returned 403.\n5. I went back to app.genially.com. It still showed the login page, so I wasn't signed in. I repeated the Google flow (choose account, Continue) and got the same 403 on /signup.\n\nBecause the 403 happens only on the signup step after the Google callback, the account seems not to exist yet and the new-user flow is blocked. That is two full attempts that failed the same way.\n\nReusable recipe, to try again from a different network or IP:\n1. Open {site.login_url} and click \"Sign in with Google\".\n2. Choose {brand.email}, type {google.password} if asked, then click \"Continue\" on the consent screen.\n3. If a signup or onboarding form appears, set the display name to {brand.name} and pick a username. Choose the Free plan.\n4. Create a presentation, upload {brand.overview_pptx} and title it \"{brand.name}: Company Overview\". Set the description to {brand.bio} plus the {brand.url} link with the anchor text \"{brand.name}\". Make it public.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/genially-20261118-123847",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

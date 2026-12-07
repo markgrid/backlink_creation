@@ -1,0 +1,23 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/lobsters
+Run folder: /root/offpage-runner/out/signup/roshan/lobsters-20261118-130452
+d485066e1d19b48f06958e03461f2ab7f36115d4ac4e35911311dc8745e8b7ed
+Opened https://lobste.rs/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 223
+page-text 162
+page-text 81
+page-text 280
+recipe saved → /root/offpage-runner/out/recipes/lobsters
+blocked_other  user=  url=
+Lobsters is invite-only, so I couldn't create an account. I made no profile and added no link.
+
+What I tried:
+1. Opened https://lobste.rs/signup. It shows only the heading "Create an Account" and has no form. The earlier URL with a trailing period returned a 404.
+2. Opened /invitations/request. It redirected to /login with the message "Public invitation requests are not allowed." The login form only takes an existing email or username and password, and there is no Google sign-in.
+
+An account needs an invitation from an existing member. Once someone provides an invite link, the recipe would be:
+1. Open {invite_url}.
+2. Fill username {brand.username}, email {brand.email} and a password.
+3. Confirm the email through Gmail.
+4. Open /settings and fill in {brand.bio} and the homepage {brand.url}.
+5. Save and check that the link is visible on /~{username}.

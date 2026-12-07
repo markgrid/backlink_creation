@@ -1,0 +1,30 @@
+{
+  "platform": "unreal-engine-marketplace",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:45:16.780Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Blocked by Cloudflare on https://www.unrealengine.com/id/register. Tried: 1) opened the signup URL, 2) waited and re-checked several times, 3) clicked the checkbox area, 4) reloaded the URL. Every time the page showed \"One more step – Please complete a security check\", and the Cloudflare widget stayed on \"Verifying...\" and never completed. The register form never loaded, so no account, profile or link was created. No public URL, username or website link. Needs a different IP or proxy for the Cloudflare check (see LOCAL-HANDOFF.md).",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/unreal-engine-marketplace-20261119-024437",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

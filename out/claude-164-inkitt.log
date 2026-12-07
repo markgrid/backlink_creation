@@ -1,0 +1,24 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/inkitt
+Run folder: /root/offpage-runner/out/signup/roshan/inkitt-20261119-033409
+0e41a3ad9f2402d97ffbf4e705033300964efe473f2a92345be9c08520137f06
+Opened https://www.inkitt.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1394
+page-text 1325
+page-shot 150
+page-text 180
+page-shot 219
+page-shot 229
+page-text 194
+page-text 68
+page-text 173
+page-text 68
+page-text 68
+page-shot 219
+page-text 173
+page-text 68
+page-text 68
+page-text 68
+recipe saved → /root/offpage-runner/out/recipes/inkitt
+blocked_challenge  user=  url=
+Inkitt's Cloudflare "Verify you are human" check never cleared, so no account or profile was made and no website link was added. 1) Opened inkitt.com and clicked SIGN UP. The modal had email, username, password, date of birth, a Cloudflare checkbox and a Google option further down. 2) A misclick landed on the Privacy link and sent me to a Cloudflare "Just a moment" page. 3) Reloading inkitt.com showed the same page. I ticked the checkbox three times, and each time the page stayed on "Performing security verification" or "Verifying you are human". Recipe if the check clears: 1. Open {site}. 2. Click SIGN UP. 3. Sign up with Google or fill {brand.email}, username "roshan", a password and a date of birth, then tick the Cloudflare box. 4. Set the profile bio to {brand.bio}, the logo, and the website link {brand.url}.

@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/clubhouse
+Run folder: /root/offpage-runner/out/signup/roshan/clubhouse-20261118-010836
+e857303272595d4a3bd01600fa709f8756107edfbbb72bbf172d972b4bc4c3a6
+Opened https://www.clubhouse.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 132
+page-text 149
+page-text 234
+recipe saved → /root/offpage-runner/out/recipes/clubhouse
+blocked_phone  user=  url=
+Clubhouse's website has no web signup or login. The only call to action, "get clubhouse", shows a "Scan to download" QR code for the mobile app, and the app signup uses a phone number. Public profile pages at clubhouse.com/@name exist but can't be created or edited from the web. @roshan is already taken by an unrelated person. Steps tried: 1) Opened the homepage. 2) Clicked "get clubhouse", which only showed the QR code. 3) Checked /@roshan. No account, profile or link was created.

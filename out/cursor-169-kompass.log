@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/kompass
+Run folder: /root/offpage-runner/out/signup/roshan/kompass-20261116-232429
+3fc3292d665183ad9668b6a56484885dddc6d68f46414d3ba586503577b79fbc
+agent=agent-fa6b584c-efdb-41d2-9031-8cf737f06795 run=run-e6d5f5cc-7c63-48ad-80ca-27c06065a25f
+(node:2999673) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

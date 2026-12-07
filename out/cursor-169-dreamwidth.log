@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/dreamwidth
+Run folder: /root/offpage-runner/out/signup/roshan/dreamwidth-20261116-231654
+7457bc1fc352b03d17482ae51d518509b6bd34da7809169425ca9d74c0a53c71
+agent=agent-acddd8a7-6c78-48e9-9aeb-eb193d8d30c3 run=run-92bf05f7-72a5-4dd0-990f-29945e90ad22
+(node:2976326) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Dreamwidth loaded for browsing (home, login, FAQ, shop) but every path to free account signup hits https://www.dreamwidth.org/create and returns a bare **403 Forbidden** page (also on dreamwidth.org/create and m.dreamwidth.org/create). No Google sign-in is offered—only username/password login and OpenID-as-provider. Tried login as roshan with the provided Google password (no error shown, stayed on login); journals roshanaf, roshanafghanistan, roshanofficial do not exist; Gmail search found no Dreamwidth mail. The shop’s only “new account” flow is paid tiers (points/card)—not used per instructions. Could not register, complete onboarding, post, or verify a public profile link.

@@ -1,0 +1,48 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yandex-business
+Run folder: /root/offpage-runner/out/signup/roshan/yandex-business-20261118-143755
+b14ee6f6678ceb94a9e7bec431cd90bca8418a2c6d618b8e393774d4ed78484a
+Opened https://business.yandex.com/
+model=claude-sonnet-5-5 effort=medium
+page-shot 99
+page-shot 99
+page-text 194
+page-shot 101
+page-text 1492
+page-text 245
+page-shot 443
+page-text 377
+page-text 140
+page-text 140
+page-text 140
+page-text 291
+page-text 245
+page-text 1583
+page-text 1414
+page-text 1634
+page-text 1396
+page-text 1396
+page-shot 1621
+page-shot 267
+page-text 340
+page-shot 267
+page-text 140
+page-text 238
+page-text 1577
+page-text 1566
+page-shot 268
+page-text 412
+page-text 484
+page-text 492
+page-text 535
+page-text 239
+page-text 239
+page-text 245
+page-shot 267
+page-text 504
+page-text 321
+page-text 512
+page-text 555
+page-text 251
+recipe saved → /root/offpage-runner/out/recipes/yandex-business
+blocked_challenge  user=  url=
+Not completed. No account or listing was created, and there is no public URL or username. The site's own pages are dead. business.yandex.com and yandex.com/business/ return 404. The working entry is yandex.com/sprav/, which redirects to business.yandex.ru/sprav/index. Steps tried: 1) Opened yandex.com/sprav/ and clicked "Добавить", which led to the Yandex ID login page. 2) Clicked the Google icon on that page (the email field only takes a Yandex username, not Gmail). 3) Chose r.osha.n.187323@gmail.com in Google's account chooser, typed the password and clicked Continue. 4) Yandex then showed "register-lite" (creating an account from Google data) with First name and Last name fields. 5) Filled {brand.name} and "Team" and clicked OK. Each time the page showed "An error occurred. Please try again later." and later OK clicks did nothing. I did this twice, once through passport.yandex.com and once through passport.yandex.ru. Going back to yandex.ru/sprav/add still showed the login page, so I was never signed in. Recipe for another brand: 1) Go to https://yandex.com/sprav/ and click Добавить. 2) On the login page click the Google icon. 3) Pick {brand.email}, enter the password, click Continue. 4) Fill first and last name from {brand.name} and click OK. 5) Then fill the company form with {brand.name}, {brand.url}, {brand.bio}. Step 4 is where it failed.

@@ -1,0 +1,64 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/indiegogo
+Run folder: /root/offpage-runner/out/signup/roshan/indiegogo-20261118-172704
+bdc736e51ceb65beb2c7954232376b1e54930c8d93e75591c9a451dd9ab24cf2
+Opened https://www.indiegogo.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 195
+page-shot 228
+page-text 185
+page-text 77
+page-text 194
+page-shot 1297
+page-shot 1360
+page-text 2014
+page-text 1847
+page-text 1826
+page-text 1672
+page-text 1672
+page-shot 1712
+page-shot 138
+page-text 378
+page-shot 1206
+page-shot 271
+page-shot 202
+page-shot 202
+page-shot 1230
+page-shot 202
+page-shot 269
+page-shot 1234
+page-shot 269
+page-shot 1206
+page-shot 1457
+page-shot 1454
+page-text 207
+page-shot 1453
+page-shot 1453
+page-shot 1512
+page-shot 159
+page-shot 1621
+page-shot 221
+page-shot 152
+page-shot 1647
+page-shot 143
+page-shot 1652
+page-shot 143
+page-shot 1621
+page-shot 143
+page-shot 1651
+page-shot 1714
+recipe saved → /root/offpage-runner/out/recipes/indiegogo
+done  user=roshanaf  url=https://www.indiegogo.com/en/profile/roshanaf
+The account was created with Google sign-in and the public profile now shows the Roshan logo and bio. The bio contains "roshan.af (https://www.roshan.af/)". It is visible at https://www.indiegogo.com/en/profile/roshanaf. The link is plain text in the bio, not a clickable anchor; the settings page has no website field. No cover image was uploaded because the site has no slot for one. The only social fields are Instagram, Facebook, Twitter and YouTube, and they were left empty.
+
+Deviations: the nickname "roshan" was taken, so "roshanaf" was used. The starting URL had a trailing period and returned a 404, so I used https://www.indiegogo.com/signup, which Cloudflare passed and sent to /en/users/createaccount. No category or plan step appeared, so the free plan is in effect.
+
+Recipe:
+1. Open https://www.indiegogo.com/signup. A Cloudflare check may show for a few seconds. It then redirects to /en/users/createaccount.
+2. Click "Sign in with Google" and choose {brand.email}. Type the Google password if asked, then click Next and Continue on the consent screen. The popup closes.
+3. On the "Create account" page (/en/users/join), fill "Your full name" with {brand.name}. Fill "Nickname" with the first available handle from {brand.handles}; "Nickname is not available" means try the next one. Tick the Terms of Service box, dismiss the cookie banner with Confirm if it shows, then click CONTINUE.
+4. Open the account menu in the top right and click "User settings" (/en/users/accountsettings).
+5. Click the pencil next to User Avatar and upload {brand.logo_square} (the upload goes to the dialog's file input). Click SAVE.
+6. Click the pencil next to Bio. Type "{brand.short_bio} Website: {brand.domain_text} ({brand.url})", which is under 255 characters. Click the purple check mark to save.
+7. Open https://www.indiegogo.com/en/profile/{username} and confirm the avatar, bio and website text show.
+
+Upload paths must be the local /root/offpage-runner/out/... path, not /app/out/....

@@ -1,0 +1,70 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/apple-business-connect
+Run folder: /root/offpage-runner/out/signup/roshan/apple-business-connect-20261118-135210
+52950f174646f2b5ad84e27b2934d00e121fffb7110dbde7ed9dfdbc290d76ff
+Opened https://business.apple.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <button id="built-in-device-management-toggle" data-close-button="modal-close-button-high-contrast" class="bento-modal-toggle-button tile-button-wrapper" aria-label="Learn more about built-in device management">…</button>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1818
+page-text 105
+page-shot 91
+page-shot 115
+page-text 162
+page-text 160
+page-text 164
+page-text 160
+page-shot 142
+page-text 86
+page-shot 254
+page-text 221
+page-text 86
+page-shot 209
+page-text 86
+page-text 86
+page-text 212
+page-text 191
+page-shot 206
+page-shot 213
+page-text 86
+page-shot 255
+page-text 180
+page-text 86
+page-text 162
+page-shot 151
+page-text 86
+page-text 86
+page-text 86
+page-text 86
+page-text 153
+page-text 86
+page-text 153
+page-shot 142
+page-text 86
+page-text 86
+page-text 86
+page-text 153
+page-text 86
+page-text 86
+page-shot 142
+page-text 86
+page-text 86
+page-shot 143
+page-shot 145
+page-shot 145
+recipe saved → /root/offpage-runner/out/recipes/apple-business-connect
+blocked_other  user=  url=
+No Google or email-only path on this site. businessconnect.apple.com redirects to business.apple.com. "Get started" opens /signup, a company form, and then /signup/create, "Create Managed Apple Account". That page asks for first name, last name, a new Apple account password and confirm password, with the email pre-filled as r.osha.n.187323@gmail.com. Your rule says to stop when the only path is an Apple ID, so I stopped there. No account, profile or website link was created, and there is no public URL, username or visible link. I did not enter a password or submit that page.
+
+What I tried:
+1. Opened https://business.apple.com/ and clicked Get started. The earlier script had mis-clicked a device-management toggle on the landing page.
+2. On /signup I filled Organization Name = {brand.legal_name} and Business Email = {brand.email}. I used the Google address because the Business Email field is the account email.
+3. In the same form I set Website = {brand.url}, Country = Afghanistan (click the select, press A, Enter), Address Line 1, City, Postal Code and Province = {brand.city}, then clicked Next. Next only enables after Province is filled.
+4. After Next, the page showed the Managed Apple Account creation form described above. Apple would probably also ask for further verification; I did not get that far.
+
+Fields in this form need a click on the field first, then typing with selector "input:focus", because labels shift as the page changes.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/prfree
+Run folder: /root/offpage-runner/out/signup/roshan/prfree-20261116-204619
+787a297ac8fe72dfb94647b144df3b97942de71f400a5c1b10825b84e748e21e
+agent=agent-81ee0248-0c32-4b77-aa50-33227d27de49 run=run-e71656fa-7f69-4ff7-bc44-9c084ddd75f4
+(node:2585436) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshan  url=
+Signed in to Google as r.osha.n.187323@gmail.com successfully, but no PRFree account exists yet. Google OAuth always redirects to /auth/register to complete signup (display name Roshan, username roshan, passwords filled). Submitting "Create account" fails with: "Security verification failed. Please complete the CAPTCHA and try again." The page uses Cloudflare Turnstile ("Verify you are human" checkbox in an iframe). Multiple click attempts (text, coordinates, iframe selector, Tab/Space) could not complete or validate the widget; email/password sign-in also fails because the account was never created. Could not reach profile setup or add https://www.roshan.af/ link.

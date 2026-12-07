@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yellow-pages-australia
+Run folder: /root/offpage-runner/out/signup/roshan/yellow-pages-australia-20261118-143604
+331001dad458e6bc90241b13fa3760781e429cee7bf063d33b6f8add6e2c06e4
+Opened https://www.yellowpages.com.au/
+model=claude-sonnet-5-5 effort=medium
+page-text 2009
+page-shot 196
+page-shot 1860
+recipe saved → /root/offpage-runner/out/recipes/yellow-pages-australia
+blocked_other  user=  url=
+Not completed. The free listing form needs an Australian ABN (required field) and an Australian business address. Roshan is an Afghan company with no ABN, and I won't invent one. No account or profile was created, and there is no Google sign-in option. Steps tried: 1) On https://www.yellowpages.com.au/ I clicked "Get a free listing" in the footer. 2) That opened https://view.yellow.com.au/online-signup, which asks for Business name*, ABN*, Business Address*, Phone*, Email*, Website URL, Category*, First and Last name*, and agreement to the Thryv Customer Terms, with reCAPTCHA. The page also mentions "a minimum period of 6 months applies to these products", which may be a paid term. Recipe if a brand has an ABN: 1) Click "Get a free listing" in the footer. 2) Fill {brand.name}, {brand.abn}, {brand.address}, {brand.phone}, {brand.email}, {brand.url}, and the category. 3) Fill the contact first and last name. 4) Tick the terms box and click "Create Listing". 5) Confirm by email if asked.

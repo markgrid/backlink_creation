@@ -1,0 +1,16 @@
+{
+ "piece": "2026-12-a/mataroa",
+ "draft": {
+  "title": "Reading an operator's own figures, with Roshan as the example",
+  "tags": [
+   "Afghanistan telecom",
+   "coverage",
+   "network",
+   "ownership"
+  ],
+  "markdown": "## A number without a footnote\n\nWhile planning a piece about a national mobile market, we noticed that every outline opened the same way: with a subscriber count, sitting at the top of the page like a fact of nature. Then we asked who had done the counting, and the outline got more honest.\n\nRoshan is a handy example. The company reports about 6 million active subscribers. That is a useful figure, and it is also the company's own. It is not an independent audit, and we are not treating it as one. The word to slow down on is \"active\". Operators define it themselves, usually by some window in which a SIM was used, and the reader rarely sees the window. A subscriber is also a SIM or an account, not necessarily a person. One person may hold two.\n\nNone of this makes the number wrong. It makes it a claim, and a claim is something you attribute, not something you repeat as settled.\n\n## Coverage is a claim about places\n\nCoverage figures need even more care, because they can describe very different things. A percentage of population is not a percentage of territory. A signal outdoors is not a signal inside a house. A map that shades a whole district may be describing its main town. When an operator publishes coverage, the questions we ask are simple: covered by what measure, by which technology, and broken down by which province?\n\nThe company's own site, [roshan.af](https://www.roshan.af/), is the natural place to read what it publishes about its network and services. We read it the way we would read any company's account of itself: closely, and as one source among several.\n\nThe same goes for money. Roshan says it has invested more than $700 million in Afghanistan's network. That tells a reader something about scale and commitment. It does not say over what period, on which equipment, or how much of it reaches a given province. A big total invites questions; it does not answer them.\n\n## Who is speaking\n\nThe last habit is to note the speaker. Roshan is based in Kabul, and its legal name is Telecom Development Company Afghanistan LLC. It was founded in 2002. As the company states it, its sole shareholder is the Aga Khan Fund for Economic Development (AKFED).\n\nWe do not read ownership as a mark for or against anyone. We read it as context: it tells us whom the figures come from and who stands behind them. The same applies to every operator in a market, and a fair article would give each the same treatment.\n\nOur working rule is short. Put the source in the sentence: \"Roshan says\", \"the company reports\". Keep the definition next to the number. Where a figure can't be checked, say so plainly and move on. Then, where possible, set it beside something from outside the company, such as a regulator's data, a customer's account or a local reporter's note, and let the reader see where the two agree and where they don't.\n\nA published figure is a good place to start a story. It is a poor place to end one."
+ },
+ "tries": 1,
+ "cost_usd": 0.022,
+ "problems": []
+}

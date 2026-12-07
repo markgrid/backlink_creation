@@ -1,0 +1,19 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/merchantcircle
+Run folder: /root/offpage-runner/out/signup/roshan/merchantcircle-20261118-135710
+31e6aee814b6b9438ba705e01a02c28987f3fcc771c25474c2637c0064b9518d
+Opened https://www.merchantcircle.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 514
+page-text 509
+page-text 1786
+page-text 1792
+page-text 509
+page-text 1792
+page-text 509
+page-shot 136
+page-text 80
+page-text 512
+page-text 509
+recipe saved → /root/offpage-runner/out/recipes/merchantcircle
+blocked_other  user=  url=
+Signup page unreachable. 1. Opened https://www.merchantcircle.com/signup: first got a 404 (the script's URL had a trailing period), then a 403 "You do not have access to this page" at the correct URL. 2. Opened the homepage and /business_homepage and clicked "Learn more", "Get started" and "Claim my business". Each one went to /signup and returned the same 403. 3. The header "Log in" button did nothing (click timed out, then a coordinate click left the page unchanged), and /login returned 404. 4. Retried /signup several times with the same 403. No account or profile was created and no website link was added.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tapatalk
+Run folder: /root/offpage-runner/out/signup/roshan/tapatalk-20261116-210310
+dd03f3264e3bf4c8e60577e0f6c5f9e622dfa7f9bcaa5d4fd88b37db67c5d7a7
+agent=agent-e1eaa018-6db6-43a4-8d46-78dcd9989922 run=run-7e2e59e3-278f-4414-b138-6a11ab828d2b
+(node:2628084) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not complete Roshan profile setup on Tapatalk. Initial load of https://www.tapatalk.com/ and /login stayed on Cloudflare "Performing security verification" (Ray IDs a5b97139cfc240bd, a5b9732089456de3) for over a minute with no pass-through and no interactive checkbox. https://cloud.tapatalk.com/ loaded briefly and showed Sign Up / Log In, but clicking Sign Up opened https://cloud.tapatalk.com/register?register_channel=ttg_tapatalk with Cloudflare "Sorry, you have been blocked / You are unable to access tapatalk.com" (Ray ID a5b974324dc76de3). Subsequent navigation to cloud.tapatalk.com and register paths returned the same block (e.g. a5b9745cca026de3, a5b9747cccaa6de3). Never reached Google sign-in, email signup, or profile fields. Public profile URL and username not obtained; website link not added.

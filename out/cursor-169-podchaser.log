@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/podchaser
+Run folder: /root/offpage-runner/out/signup/roshan/podchaser-20261116-204605
+b0fe9cc3a446eaf95a9ebb1e0a091461061d3522bbc5847a41f706ac396c2ba5
+agent=agent-9798bc43-c668-4955-ad89-3ef1ebd4ff4e run=run-c163744d-a91a-4dda-90a3-b629703ff53f
+(node:2584277) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

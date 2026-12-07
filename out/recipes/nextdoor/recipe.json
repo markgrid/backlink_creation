@@ -1,0 +1,28 @@
+{
+  "platform": "nextdoor",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:11:57.455Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Could not create the Nextdoor business page. The account tied to this Google login is suspended. 1) Opened business.nextdoor.com/en-us/ and clicked \"Create Your Business Page\". 2) That went to nextdoor.com/create-business, which only showed a loading spinner. I reloaded it and it stayed on the spinner. 3) I opened nextdoor.com/login/ and it was already signed in. It redirected to nextdoor.com/account_disabled/, which says \"Account indefinitely suspended ... for breaking community guidelines\", with only a \"Contact us\" button. I did not appeal or contact support, because that would need a human decision. No profile, no username, no website link and no public URL exist.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/nextdoor-20261118-141119",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

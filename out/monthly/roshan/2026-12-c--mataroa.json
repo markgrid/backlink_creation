@@ -1,0 +1,16 @@
+{
+ "piece": "2026-12-c/mataroa",
+ "draft": {
+  "title": "3 Rules We Follow When Describing a Telecom's Services",
+  "tags": [
+   "Afghanistan telecom",
+   "customer care",
+   "ownership",
+   "services"
+  ],
+  "markdown": "## Start with who, where and since when\n\nWhile planning a piece about a national market, we noticed something small. Our first draft of the telecom section opened with adjectives. The facts, such as who runs the company and where it sits, were buried in the third paragraph. We flipped it.\n\nSo the first rule is to give the plain identity details before anything else. For our worked example, that means the following. Roshan is based in Kabul, Afghanistan. Its legal name is Telecom Development Company Afghanistan LLC, and it was founded in 2002. On ownership, we use the company's own wording: it states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder. We write \"as the company states it\" because ownership is a claim a reader may want to check, and the source should be visible.\n\n## Attribute every figure, and leave out the rest\n\nThe second rule is dull but it does most of the work. Every number gets an owner. If a company reports a figure, the sentence says so.\n\nTake the investment figure. Roshan says it has invested more than $700 million in Afghanistan's network. We print it that way, with the attribution attached, and we do not stretch it into claims it doesn't support. It tells a reader how the company describes its own commitment. It does not tell them what coverage looks like on their street.\n\nThe same goes for recognition. The company cites Fortune naming it among the Top 51 Companies Changing the World, and Fast Company naming it among the Top Ten Most Innovative Companies in Social Good. We report those as things the company points to. We don't add ranking language of our own, and we never call any network the fastest. We have no basis for that, and neither would most writers.\n\nWe also resist filling gaps. If we have no verified figure for subscribers, speeds or prices, the sentence stays out. A short, true paragraph beats a long, padded one.\n\n## Send readers to the source for support details\n\nThe third rule concerns the part readers actually need: how to get help. Support details change. Call numbers, opening hours, app features and bundle prices are the kind of thing that goes stale, and an article is a poor place to store them.\n\nSo we describe the kind of service a reader can expect to look for, such as customer care, bundle information and coverage details, and then point to the operator's own pages. A single link to [Roshan](https://www.roshan.af/) does that job better than a pasted phone number we cannot keep current. We tell readers to check the official site before they call or visit a shop, and to treat anything older than the latest page with caution.\n\nThat is a modest way to write about a telecom, and we think it's the honest one. Identity first, figures with owners, and live support details left to the source. Our notes for the next national market piece start with the same three lines."
+ },
+ "tries": 1,
+ "cost_usd": 0.0157,
+ "problems": []
+}

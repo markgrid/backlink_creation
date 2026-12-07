@@ -1,0 +1,30 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/99acres
+Run folder: /root/offpage-runner/out/signup/roshan/99acres-20261119-025441
+a407c37c1fc3b6f16f01a14c3681007996765045486fcbbcb2e8cb063db72d25
+Opened https://www.99acres.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1674
+page-shot 1673
+page-text 1500
+page-text 1490
+page-shot 249
+page-shot 163
+page-text 73
+page-shot 129
+page-text 73
+page-shot 163
+recipe saved → /root/offpage-runner/out/recipes/99acres
+blocked_other  user=  url=
+No account, profile or website link was created on 99acres. The homepage loaded at first, but the site then started returning HTTP ERROR 417 for every page.
+
+What I tried:
+1. Dismissed the cookie banner on https://www.99acres.com/ and clicked the profile icon, which only showed a "My Activity" dropdown. The "LOGIN / REGISTER" text click timed out.
+2. Opened https://www.99acres.com/login, which returned HTTP 417.
+3. Reloaded https://www.99acres.com/ three times, by direct navigation and the Reload button. Each time the page showed "This page isn't working, HTTP ERROR 417".
+
+99acres is a property portal. Even if it had loaded, it only offers property listings (Post Property) and has no company profile with a website field.
+
+Recipe for another brand, untested because the site blocked me:
+1. Open https://www.99acres.com/ and click LOGIN / REGISTER.
+2. Sign in with {brand.email}, or Google.
+3. Check for a profile or agent/builder page with a website field and add {brand.url} with the anchor {brand.name}.

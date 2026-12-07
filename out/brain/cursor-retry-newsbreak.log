@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/newsbreak
+Run folder: /root/offpage-runner/out/signup/roshan/newsbreak-20261117-020039
+d9a585c0c185f4f2d418de3464c3987848cb422c9b2f31002c73863860612381
+agent=agent-6b86a064-e00d-4933-b644-28de5349e538 run=run-d6530095-a4b5-40e3-930a-4918a02ab239
+(node:3345345) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not complete NewsBreak setup or publish. Summary: (1) www.newsbreak.com/login — clicking “Sign In” only assigns an anonymous “Guest” session; Google/Facebook/email auth controls are not exposed to automation (no matching elements; typing into inputs failed). (2) Article publishing requires the Contributor Platform at creators.newsbreak.com — forgot-password for r.osha.n.187323@gmail.com returned “No user was found with that email address,” so no contributor account exists. (3) creators.newsbreak.com/creator-register (Articles → Register an account) is the viable signup path but submission requires completing Google reCAPTCHA (“I’m not a robot”); checkbox could not be activated after many click/coordinate attempts, so “Continue” stays disabled and registration cannot finish. (4) Separate HubSpot flow at creators.newsbreak.com “Register your writing account” shows: “We have temporarily paused accepting new contributor applications.” No profile, article, or roshan.af link could be created.

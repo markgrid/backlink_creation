@@ -1,0 +1,50 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/liveinternet
+Run folder: /root/offpage-runner/out/signup/roshan/liveinternet-20261118-203234
+4fc60615d2b9501cc92b25ca2534561fb4ac268e405383e325aa20dcf5eec391
+Opened https://www.liveinternet.ru/
+model=claude-sonnet-5-5 effort=medium
+page-text 1877
+page-text 466
+page-shot 247
+page-shot 252
+page-shot 253
+page-text 119
+page-text 186
+page-text 119
+page-text 186
+page-text 119
+page-text 186
+page-shot 196
+page-text 364
+page-text 459
+page-text 433
+page-text 382
+page-text 382
+page-text 648
+page-text 687
+page-text 689
+page-text 170
+page-text 170
+page-text 203
+page-text 172
+page-text 170
+page-text 680
+page-text 679
+page-text 681
+page-text 196
+page-text 194
+page-text 176
+page-text 293
+recipe saved → /root/offpage-runner/out/recipes/liveinternet
+blocked_other  user=  url=
+The LiveInternet account was not confirmed, so no diary or article was created and there is no public URL or username. The site emails a confirmation link after registration, and that email never reached the Gmail account.
+
+What I did:
+1. Opened https://www.liveinternet.ru/ and clicked "Завести дневник", which goes to /journal_register.php.
+2. Filled {brand.email}, a chosen password, and the repeat password, then clicked "Отправить". Selector-based typing timed out, so I clicked each field by coordinates and typed.
+3. The site replied: "Дождитесь письма на {brand.email} и пройдите по ссылке в нем. Если вы ошиблись или письмо не приходит, попробуйте использовать ящик на другом почтовом сервисе".
+4. Signed in to Gmail with the provided Google password. Inbox, search "liveinternet" and "in:anywhere" returned "No messages matched your search". Rechecked several times over a few minutes.
+
+Next step for anyone retrying: click the link in the confirmation email, choose the diary name ("roshan" first), then create a post titled "{topic}: how Roshan keeps Afghanistan connected". The post body is the article with one link, "Roshan Afghanistan" → {brand.url}.
+
+The site itself suggests trying a different mailbox, since Gmail may be rejected or delayed.

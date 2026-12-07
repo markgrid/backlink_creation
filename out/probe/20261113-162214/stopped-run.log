@@ -1,0 +1,48 @@
+Re-probing 84 rows with route in ['needs_review', 'unreachable']; keeping 136 earlier results.
+[  3/84] ucoz                             sso_google             sso=google captcha=-
+[  4/84] im-creator                       needs_review           sso=- captcha=-
+[  5/84] wordpress-com                    sso_google             sso=apple,github,google captcha=-
+[  6/84] webstarts                        needs_review           sso=- captcha=-
+[  7/84] webador                          sso_other              sso=facebook,linkedin captcha=-
+[  8/84] bubble                           unreachable            sso=- captcha=- ERR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[  9/84] yola                             blocked_botwall        sso=- captcha=recaptcha,turnstile
+[ 10/84] ukit                             form_clean             sso=- captcha=-
+[ 11/84] gamma                            blocked_botwall        sso=- captcha=turnstile
+[ 12/84] softr                            needs_review           sso=- captcha=-
+[ 13/84] hubspot-free-cms                 needs_review           sso=- captcha=-
+[ 14/84] write-as                         needs_review           sso=- captcha=-
+[ 15/84] livejournal                      unreachable            sso=- captcha=- ERR Error: Page.goto: net::ERR_TIMED_OUT at https://www.livejournal.com/
+[ 16/84] hackernoon                       needs_review           sso=- captcha=-
+[ 17/84] hubpages                         unreachable            sso=- captcha=- ERR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[ 18/84] over-blog                        unreachable            sso=- captcha=- ERR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[ 19/84] minds                            sso_other              sso=github captcha=-
+[ 20/84] peakd                            needs_review           sso=- captcha=-
+[ 21/84] x                                blocked_botwall        sso=- captcha=- ERR Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://x.com/
+[ 22/84] paragraph                        needs_review           sso=- captcha=-
+[ 23/84] tiktok                           unreachable            sso=- captcha=- ERR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[ 24/84] newsbreak                        needs_review           sso=- captcha=-
+[ 25/84] threads                          needs_review           sso=- captcha=-
+[ 26/84] bluesky                          needs_review           sso=- captcha=-
+[ 27/84] vk                               needs_review           sso=- captcha=-
+[ 28/84] telegram                         needs_review           sso=- captcha=-
+[ 29/84] linktree                         needs_review           sso=- captcha=-
+[ 30/84] 500px                            needs_review           sso=- captcha=-
+[ 31/84] glassdoor                        blocked_botwall        sso=- captcha=turnstile
+[ 32/84] dailymotion                      needs_review           sso=- captcha=-
+[ 33/84] youtube                          needs_review           sso=- captcha=-
+[ 34/84] rumble                           blocked_botwall        sso=- captcha=turnstile
+[ 35/84] archive-org                      sso_google             sso=google captcha=recaptcha
+[ 36/84] mixcloud                         needs_review           sso=- captcha=-
+[ 37/84] diaspora                         needs_review           sso=- captcha=-
+[ 38/84] peertube                         needs_review           sso=- captcha=-
+[ 39/84] slideshare                       blocked_botwall        sso=- captcha=-
+[ 40/84] discord                          needs_review           sso=- captcha=-
+[ 41/84] lemmy                            needs_review           sso=- captcha=-
+[ 42/84] yumpu                            sso_other              sso=facebook captcha=-
+[ 43/84] researchgate                     blocked_botwall        sso=- captcha=-
+[ 44/84] calameo                          needs_review           sso=- captcha=-
+[ 45/84] authorstream                     unreachable            sso=- captcha=- ERR Error: Page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.authorstream.com/
+[ 46/84] academia-edu                     blocked_botwall        sso=- captcha=turnstile
+[ 47/84] evernote-public-notes            needs_review           sso=- captcha=hcaptcha
+[ 48/84] bit-ai                           form_invisible_check   sso=- captcha=turnstile
+[ 49/84] slides-com                       unreachable            sso=- captcha=- ERR site timeout

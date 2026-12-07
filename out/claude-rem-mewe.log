@@ -1,0 +1,60 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mewe
+Run folder: /root/offpage-runner/out/signup/roshan/mewe-20261118-005357
+1c5b895081b0960378ed63e53fb54834447d6c1ffb4a2b969f94f0489440f50a
+Opened https://mewe.com/404
+model=claude-sonnet-5-5 effort=medium
+page-shot 117
+page-shot 116
+page-text 288
+page-shot 122
+page-text 252
+page-shot 116
+page-shot 1423
+page-text 91
+page-shot 1423
+page-shot 147
+page-text 91
+page-text 1578
+page-text 1457
+page-text 1457
+page-shot 125
+page-shot 125
+page-shot 125
+page-shot 116
+page-text 1240
+page-text 1224
+page-text 1224
+page-shot 214
+page-text 1240
+page-text 1224
+page-shot 1280
+page-text 1183
+page-shot 214
+page-text 1183
+page-text 1312
+page-text 1253
+page-shot 1381
+page-shot 155
+page-text 1215
+page-text 1232
+page-shot 1296
+page-text 91
+page-text 1215
+page-text 1215
+page-shot 147
+page-text 1215
+page-text 1229
+page-shot 1285
+recipe saved → /root/offpage-runner/out/recipes/mewe
+done  user=unknown (display name: Roshan Media)  url=https://mewe.com/myworld
+The account already existed and I was logged in. The profile has the bio with the website link and the logo as its picture. I did not set the display name or the cover banner. The link is plain text in the bio, not a clickable anchor with the text "Roshan". The profile has no website field. The username and public URL are unconfirmed. The profile is only at the logged-in page https://mewe.com/myworld. The display name is still "Roshan Media". Changing it was not tried. The cover is still the default image (the cover step stalled). Only the bio shows the website link on the page.
+
+Recipe:
+1. Open https://mewe.com/register. It redirected to /myworld because the account was already logged in. The "Select 2 interests" screen appeared (rendered as a blank dark page until it loads).
+2. Click two interests (e.g. Business, Technology) using click_xy, then click "Let's Go". Text clicks time out here.
+3. On the upsell ("30-day free trial") click "Skip it". Do not start the trial.
+4. On the profile card, click the "..." button over the cover, then "Edit Bio". A plain screenshot is only returned when an action fails, so a deliberate failing click on a dummy selector shows the dialog.
+5. Click the pencil next to Bio. Click inside the text box, then type "{brand.short_bio} Website: {brand.url}" (350 character limit). Click "Save". The page shows "Profile updated" and the bio with the URL.
+6. Click the avatar, then "Edit profile picture", then "My Computer". Run upload with {brand.logo_path}, which is a local file path and not a file input selector. Click "Save" in the crop dialog.
+7. The cover can be set the same way: the "..." button, "Edit Cover Picture", "My Computer", upload {brand.cover_path}, then "Save".
+8. Check the bio text on https://mewe.com/myworld.

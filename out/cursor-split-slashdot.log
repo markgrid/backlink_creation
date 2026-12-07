@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/slashdot
+Run folder: /root/offpage-runner/out/signup/roshan/slashdot-20261117-031142
+e7c44c98ebaf36af665fcbf72e5ce4f6fea0fcbfd77357fa182888a23fadc561
+agent=agent-827621f0-c38c-4a0d-9e1c-3d0b1f252c22 run=run-14c2af9e-369b-44f0-aadc-6ea5d1af8244
+(node:3542194) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=  url=
+Could not set up Roshan on Slashdot. Visited https://slashdot.org/my/newuser (and Create Account from login): registration is closed—page states new user registration must be approved by Slashdot administrators and asks users to email feedback@slashdot.org (no signup form, no Google/OAuth sign-in). Login at /my/login only offers Nickname+Password (no Google). Tried logging in as nickname "roshan" with the provided Gmail account password; remained on login with no access. Password-reset flow required a CAPTCHA; after submitting retrieve for r.osha.n.187323@gmail.com, Cloudflare briefly showed "Sorry, you have been blocked" on login.pl, then the homepage loaded again—could not complete onboarding. No account created, no username assigned, no public profile URL, and no website link https://www.roshan.af/ with anchor "Roshan Afghanistan" added. Slashdot appears to be a news/forum site with user accounts for commenting, not a dedicated brand profile/directory with logo and website fields.

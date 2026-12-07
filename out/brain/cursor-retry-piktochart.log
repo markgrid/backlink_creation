@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/piktochart
+Run folder: /root/offpage-runner/out/signup/roshan/piktochart-20261116-235717
+369d1263716eb4b6693f2da9aaf52cbbef456ec1f85bd3e4fab90b7ddb0c281e
+agent=agent-d749f590-d648-44d8-ad2b-a0516af2b0b4 run=run-99cf5998-2a16-4a03-b047-ea294845e087
+(node:3092805) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=Roshan  url=https://create.piktochart.com/teams/37516899/dashboard
+Account for r.osha.n.187323@gmail.com was already active on create.piktochart.com (workspace name Roshan, team 37516899). Onboarding was partially completed (50%). Two draft blank-template infographics existed; one thumbnail already showed the Roshan short bio text, but project cards could not be opened reliably (clicks on thumbnails/titles timed out), direct editor URL /infographic/editor/new redirected with “Visual specified cannot be found.” PDF upload failed because overview_pdf path was not present in the browser environment (ENOENT). Attempted AI infographic flow on public generative-ai editor but could not complete generation/publish. When session dropped on hey.piktochart.info, Google sign-in returned “Invalid hosted domain” (create subdomain session still worked until browser tab crashed). No public share URL was obtained and www.roshan.af link was not confirmed on a public page before Target crashed.

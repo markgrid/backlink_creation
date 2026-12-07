@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bibsonomy
+Run folder: /root/offpage-runner/out/signup/roshan/bibsonomy-20261116-192729
+66541b3b90ed89b180b153d1cdb99ff592fe5a91e0727d937147f6baa6261308
+agent=agent-ef030446-6fcb-4e4c-a28f-7ef7e3bbe5ca run=run-596228b3-271b-42d3-ad7d-67819a3bdfee
+(node:2367444) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+BibSonomy has no Google sign-in (only Local registration and OpenID with Yahoo/other). Login with roshan and r.osha.n.187323@gmail.com failed (username not registered). Registration form was filled (username roshanaf, email r.osha.n.187323@gmail.com, realname Roshan, homepage https://www.roshan.af/) but Cloudflare Turnstile captcha on /register could not be completed: checkbox clicks did not verify and the widget eventually showed "Verification failed. Troubleshoot". Without passing captcha, register cannot proceed, so no profile, board, or bookmark could be created.

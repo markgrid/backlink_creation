@@ -1,0 +1,33 @@
+{
+  "platform": "thumbtack",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:15:43.426Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Thumbtack shows an error page on /pro, the homepage and /pro/signup. The site blocks this browser. No account or link was created.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/thumbtack-20261118-141441",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

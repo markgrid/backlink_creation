@@ -1,0 +1,136 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/g2
+Run folder: /root/offpage-runner/out/signup/roshan/g2-20261118-140032
+2d2b8c018c89ebc97d190207ff9a827a0db705dbded4b8ccd3aa3bb3ae8b69bc
+Opened https://www.g2.com/claim.
+model=claude-sonnet-5-5 effort=medium
+page-text 516
+page-text 514
+page-text 1613
+page-text 302
+page-text 66
+page-shot 187
+page-shot 122
+page-text 66
+page-text 133
+page-text 494
+page-text 344
+page-text 433
+page-text 433
+page-text 382
+page-text 382
+page-shot 573
+page-shot 171
+page-text 2205
+page-text 253
+page-text 144
+page-text 143
+page-shot 1997
+page-text 253
+page-text 144
+page-text 143
+page-text 74
+page-text 74
+page-text 74
+page-text 302
+page-text 154
+page-text 845
+page-text 301
+page-shot 422
+page-shot 427
+page-shot 426
+page-text 930
+page-text 301
+page-text 368
+page-text 301
+page-text 368
+page-text 301
+page-text 368
+page-text 301
+page-text 301
+page-text 301
+page-text 302
+page-text 137
+page-text 519
+page-text 302
+page-text 66
+page-text 133
+page-text 494
+page-text 137
+page-text 578
+page-text 1381
+page-text 158
+page-text 181
+page-text 203
+page-text 551
+page-text 541
+page-text 876
+page-shot 214
+page-text 2407
+page-text 253
+page-text 74
+page-text 74
+page-text 74
+page-text 141
+page-text 74
+page-text 141
+page-text 74
+page-text 74
+page-text 74
+page-text 302
+page-text 66
+page-text 133
+page-text 494
+page-text 137
+page-text 824
+page-text 861
+page-text 551
+page-text 861
+page-text 2460
+page-text 845
+page-text 301
+page-text 368
+page-text 301
+page-text 368
+page-text 301
+page-text 368
+page-text 930
+page-text 368
+page-text 301
+page-shot 357
+page-text 301
+page-shot 357
+page-text 301
+page-text 301
+page-text 301
+page-text 301
+page-shot 357
+page-shot 445
+page-text 137
+page-text 531
+page-text 2702
+page-shot 143
+page-shot 136
+page-shot 126
+page-shot 126
+page-shot 126
+page-shot 132
+recipe saved → /root/offpage-runner/out/recipes/g2
+blocked_other  user=  url=
+Not finished. No profile or website link exists yet. The browser tab crashed ("Target crashed") partway through, and goto, look and click all kept failing afterwards.
+
+What happened:
+1. https://www.g2.com/claim returns 404. The working path is https://sell.g2.com/create-a-profile -> Get Started -> https://my.g2.com/signup. That page offers only an email one-time login link, with no Google button.
+2. I entered r.osha.n.187323@gmail.com and clicked "Email one-time login link". Gmail needed the Google password (nopassword143); I typed it and it signed in.
+3. The G2 email link led to "Create Your Account" (first and last name), but Continue did nothing. After the link expired, it led to the full signup form instead.
+4. On that form I filled email, First Name "Roshan", Last Name "Team" and a password I chose myself (RoshanG2-Profile#2026x), and ticked the Terms checkbox. The password hints only turned green after I pressed a key in the field, so typed values may not register until a real keypress. Enter submitted the form.
+5. G2 then showed "Thank you for signing up! Check your email" with an 8-character code box. The Gmail message "G2 Email Verification" contained the code OVUM AXAI, and also a "Verify your email" button. Clicking the button crashed the tab before I could enter the code.
+
+To resume: open https://my.g2.com/signup?login=true, request a login link or enter the code OVUM AXAI on the verification page, and then continue with onboarding (username, free plan, logo, product listing for Roshan with website https://www.roshan.af/, anchor "Roshan Afghanistan").
+
+Reusable recipe:
+1. Go to https://sell.g2.com/create-a-profile, click Get Started to reach my.g2.com/signup.
+2. Click the Email field by coordinates, type {brand.email}, click "Email one-time login link".
+3. Open https://mail.google.com, sign in with the Google password if asked, and open "G2 Email Verification".
+4. Expand the newest message and click "Log-in to G2" or "Verify your email".
+5. On the signup form, fill email, first name "{brand.name}", last name "Team" and a 12+ character password with upper and lower case and a digit. Press a key in the password field, tick the Terms box, then press Enter.
+6. Type the 8-character code from the Gmail message into the verification page, then continue with onboarding.

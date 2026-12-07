@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/indiamart
+Run folder: /root/offpage-runner/out/signup/roshan/indiamart-20261118-142556
+d4f065b01b74513583496b32496097c6caeb1e7484f484fe892770e00b8b1b2f
+Opened https://seller.indiamart.com/
+model=claude-sonnet-5-5 effort=medium
+page-shot 103
+page-shot 103
+page-shot 100
+page-shot 103
+recipe saved → /root/offpage-runner/out/recipes/indiamart
+blocked_other  user=  url=
+Site returned "403 Forbidden" (blank page, no text) for https://seller.indiamart.com/ and https://www.indiamart.com/. Tried: 1) looked at the stopped page (403), 2) reloaded seller.indiamart.com three times, 3) opened www.indiamart.com (403). No signup form was reachable, so no account, profile or website link was created. Likely IP/bot block on the site's side (a proxy may be needed, see LOCAL-HANDOFF.md).

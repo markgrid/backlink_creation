@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/salesforce-trailblazer-community
+Run folder: /root/offpage-runner/out/signup/roshan/salesforce-trailblazer-community-20261117-030054
+6f5167536972c9290bc8ade2c28779db4d74315799521e0147695bbae5f0e85d
+agent=agent-6eecc4d9-a7a6-4158-84fe-6d22b01e0b9e run=run-7b4d8671-6e00-4bdf-997e-6faa8a62691a
+(node:3515883) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

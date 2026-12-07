@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/substack
+Run folder: /root/offpage-runner/out/signup/roshan/substack-20261116-161746
+add4fda831c6776efbcf3ba7a66512b76ec60c4e69d4e9ea36929d40929f903d
+agent=agent-29d5a5e7-860b-4251-9b68-93424c86798b run=run-1e51eb12-6484-4f75-be2d-3f285671fdf4
+(node:1963349) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not authenticate on Substack for r.osha.n.187323@gmail.com. Magic-link and creator Sign up Continue both return red "Something went wrong." Password sign-in requires Google reCAPTCHA v2; Tab+Space opens image grids (stairs, fire hydrants) but xy clicks mis-select tiles and VERIFY does not complete—the checkbox stays unchecked and the session never logs in (home still shows Sign in). Forgot-password reached "Check your email" but Gmail search from:substack.com shows no messages. Google OAuth was not offered. No publication onboarding, article, or public profile was created.

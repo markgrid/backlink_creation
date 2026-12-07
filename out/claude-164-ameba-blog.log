@@ -1,0 +1,109 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ameba-blog
+Run folder: /root/offpage-runner/out/signup/roshan/ameba-blog-20261118-200507
+d51564d7312e6277a6cc6f2d30b3aac9cc0cb0eb1bd0cd3b9dd01336570b84a9
+Opened https://www.ameba.jp/register.
+model=claude-sonnet-5-5 effort=medium
+page-text 579
+page-shot 526
+page-text 1494
+page-text 1607
+page-text 1543
+page-text 1389
+page-text 1389
+page-shot 1702
+page-text 206
+page-text 228
+page-shot 210
+page-shot 143
+page-text 87
+page-text 154
+page-text 245
+page-shot 210
+page-text 87
+page-text 87
+page-text 87
+page-text 228
+page-text 87
+page-text 87
+page-text 87
+page-text 171
+page-text 86
+page-shot 209
+page-shot 142
+page-text 86
+page-text 214
+page-text 86
+page-shot 209
+page-text 86
+page-shot 142
+page-text 86
+page-text 86
+page-text 86
+page-text 171
+page-text 207
+page-text 184
+page-text 699
+page-text 705
+page-shot 158
+page-text 169
+page-text 102
+page-text 710
+page-text 102
+page-shot 225
+page-text 102
+page-shot 158
+page-text 710
+page-shot 225
+page-shot 225
+page-text 706
+page-text 102
+page-shot 158
+page-text 705
+page-shot 225
+page-text 102
+page-shot 271
+page-text 869
+page-text 108
+page-shot 164
+page-text 108
+page-shot 164
+page-shot 164
+page-text 108
+page-shot 164
+page-text 358
+page-text 369
+page-text 343
+page-text 169
+page-text 169
+page-shot 158
+page-text 102
+page-shot 158
+page-text 102
+page-shot 158
+page-text 102
+page-shot 158
+page-text 425
+page-text 277
+page-text 469
+page-text 1208
+page-text 469
+page-text 352
+page-shot 442
+recipe saved → /root/offpage-runner/out/recipes/ameba-blog
+done  user=roshanaf  url=https://ameblo.jp/roshanaf/entry-12984927456.html
+The account roshanaf was created and one public article was published at https://ameblo.jp/roshanaf/entry-12984927456.html. The title is "Coverage: how Roshan keeps Afghanistan connected". The article has one link, "Roshan Afghanistan" → https://www.roshan.af/. I clicked the link on the public page and it opened roshan.af. The public page's text read-out showed only the title and the final "Official website: Roshan Afghanistan" line, not the other five paragraphs. The editor, reopened on the saved entry, held all six paragraphs, so I assume they are on the live page too, but I did not see them there. Not done: the profile picture, cover image, display name and bio were not set, and the blog's description still shows the default placeholder. The "roshan" username was taken, so I used "roshanaf".
+
+Recipe:
+1. Open https://www.ameba.jp/register and click 新規登録 (the /register URL itself shows a "page not found" notice).
+2. Click "Googleで続ける" and choose {brand.email}. Enter the Google password if asked, then click Continue on the consent screen.
+3. On the email confirmation page, click 次へ.
+4. Enter an Ameba ID in the field. Click into the field first, then type. If the page says "使用されているアメーバIDです。", try the next name ({brand.handle} candidates in order: roshan, roshanaf, ...). Click 次へ.
+5. Set a site password with letters, digits and a symbol, for example Xxxxx-Xxxxx#2026x. A password of letters and digits only is rejected. Click 次へ.
+6. On the birthday and gender page, click あとで設定する. The signup is then complete.
+7. Open https://blog.ameba.jp/ucs/blog/bloginfoinput.do#editorSet. Select タグ編集エディタ and click 保存 at the bottom. The default editor is an iframe and the typing tool could not write into it.
+8. Open https://blog.ameba.jp/ucs/entry/srventryinsertinput.do. If asked about restoring a draft, click 復元しない.
+9. Type the title into input[name=entry_title]. It is a single-line field and cut off a 56-character title around 47 characters, so keep it short, for example "Coverage: how {brand.name} keeps {country} connected".
+10. Type the article HTML into the textarea. Use <p> paragraphs from {brand.article}, ending with <p>Official website: <a href="{brand.url}">{brand.anchor}</a></p>.
+11. Scroll down. Under 公開範囲, untick アメンバー限定 so the post is public. Click 投稿する, then カバーなしで投稿する.
+12. Click 公開した記事を確認する to open the public URL https://ameblo.jp/{username}/entry-{id}.html.
+13. Do not click プランに申し込む. The paid plan is not needed.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bizsugar
+Run folder: /root/offpage-runner/out/signup/roshan/bizsugar-20261116-200229
+ce745b73f1e5f46b349848e2578498019b6378ffb3c674a3e848b67d4902d82b
+agent=agent-bfd5023a-66d4-4ff4-8330-f225ec4eeb19 run=run-e53e51fd-dee5-4304-a854-3d19a114ec50
+(node:2462321) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=  url=
+BizSugar (https://www.bizsugar.com/) offers no public signup or brand-profile onboarding. The homepage has no Join/Sign up/Register controls—only news navigation and a search icon. The only auth entry is WordPress at https://www.bizsugar.com/wp-login.php (also /login/), which shows: Username or Email Address, Password, Remember Me, Log In, Lost your password?, ← Go to BizSugar, and Privacy Policy. There is no Sign in with Google or other OAuth. wp-login.php?action=register returns “Error: User registration is currently not allowed.” Logging in with r.osha.n.187323@gmail.com returned “Unknown email address.” No account exists and new accounts cannot be created, so the Roshan profile, bio, logo, and website link could not be set up.

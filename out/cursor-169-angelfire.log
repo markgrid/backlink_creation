@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/angelfire
+Run folder: /root/offpage-runner/out/signup/roshan/angelfire-20261116-235017
+2e1499d792c6aa7da9efa5c9ee9e7d2a9fe625f89f439e5c7d0fd2cd0839c566
+agent=agent-f7174159-cf89-4021-a6c0-88ad969fa2d8 run=run-c95bff8b-0d1b-49e9-a9d5-3582bb8fad08
+failed  user=  url=
+https://www.angelfire.com/ and http://www.angelfire.com/ both failed to load with Chrome error DNS_PROBE_FINISHED_NXDOMAIN ("This site can't be reached" / "Check if there is a typo in www.angelfire.com"). No signup, login, or site creation was possible because the domain does not resolve in this browser environment.

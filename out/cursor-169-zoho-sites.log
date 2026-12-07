@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/zoho-sites
+Run folder: /root/offpage-runner/out/signup/roshan/zoho-sites-20261116-221708
+b81e227fbda9995c52034eae34e151af5289deda770a4b62f400c9b48c96dbae
+agent=agent-bbb31d6e-1ece-481c-b702-e7be2c454690 run=run-f12d57b0-f9ff-4b1b-b5d1-91271209fbfc
+(node:2820470) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

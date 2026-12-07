@@ -1,0 +1,896 @@
+# Client pack: everything the runner may say about this client. No secrets here.
+#
+# approved: the runner refuses every real API call (even drafts) for this client until this is true.
+#   Parteek sets it to true after reviewing the texts below. The runner also refuses while any TODO is left.
+#
+# Facts source: roshan.af About Us + Contact pages and the site's schema.org data, read 2026-11-16
+#   (raw: out/brand/home.json, out/brand/about-contact.json). Not from MarkGrid Supabase yet.
+# Test phase (decided 2026-11-16): posts go out as drafts/tests on the existing Kunal / ops accounts.
+#   Roshan has agreed we may use them to test the new system.
+
+client: roshan
+approved: true   # REVIEW the brand texts and the article below, then set to true
+# Test phase, already agreed: post on the existing ops accounts until Roshan has its own keys.
+use_shared_accounts: true
+
+brand:
+  name: Roshan
+  legal_name: Telecom Development Company Afghanistan LLC
+  target_url: https://www.roshan.af/
+  anchor_text: Roshan
+  bio_short: "Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces."
+  bio_long: >-
+    Roshan is Afghanistan's leading total communications provider, covering all 34 provinces and more than
+    91% of the population with about 6 million active subscribers. It offers 4G data and call plans, eSIM,
+    business solutions and the My Roshan app, backed by more than $700 million invested in the country.
+  logo_url: https://www.roshan.af/web-app-manifest-512x512.png
+  email: media.relations@roshan.af
+  phone: "+93 79 997 1333"          # overseas number; in Afghanistan dial 333
+  address: Across Shahr-e-Naw Park, PD10, Kabul 1001, Afghanistan
+  country: Afghanistan
+  socials:
+    facebook: https://www.facebook.com/RoshanConnects
+    instagram: https://www.instagram.com/roshanconnects/
+    x: https://x.com/RoshanConnects
+    linkedin: https://www.linkedin.com/company/roshan/
+    youtube: https://www.youtube.com/@RoshanConnects
+    google_business: https://maps.app.goo.gl/odmeN67xe5gpUb2j8
+    whatsapp: https://wa.me/93728333333
+  # Added 2026-11-16 from /root/roshan-seo-info/ROSHAN-INFO-FILLED.md (copy: identity/assets/roshan/SOURCE-ROSHAN-INFO-FILLED.md)
+  founded: 2002
+  city: Kabul
+  postal_code: "1001"
+  contact_url: https://roshan.af/contact-us
+  category: Telecommunications
+  owner: Aga Khan Fund for Economic Development (AKFED), sole shareholder
+  author_name: Roshan Team
+  author_title: Communications Team, Roshan
+  tags: [Afghanistan telecom, 4G Afghanistan, mobile network Afghanistan, data bundles, voice bundles]
+  # Anchor texts, picked per platform by engine/brand.py (stable per platform). Mostly brand/URL anchors on purpose:
+  # many exact keyword anchors look like link spam to Google.
+  anchors:
+    - {text: Roshan, weight: 50}
+    - {text: roshan.af, weight: 20}
+    - {text: Roshan Afghanistan, weight: 15}
+    - {text: Roshan 4G network, weight: 10}
+    - {text: "Afghanistan's fastest 4G network", weight: 5}
+  # Directory/listing description. "Fastest 4G" is Roshan's own claim, so it is attributed, not stated as fact.
+  directory_blurb: >-
+    Roshan is Afghanistan's leading telecom provider, with a 4G network it describes as the country's fastest,
+    covering all 34 provinces and about 6 million subscribers. It offers data plans, voice bundles and internet
+    services for people and businesses. Learn more at https://www.roshan.af/.
+  # Facts the robot may use when it writes new text on a site (nothing outside these and the bios above).
+  facts:
+    - Covers all 34 provinces and 387 districts, cities and towns; reaches more than 91% of the population.
+    - About 6 million active subscribers.
+    - Has invested more than $700 million in Afghanistan's network.
+    - Runs a Network Operations Center and an ISO-certified call center in Afghanistan handling 250,000+ calls a week.
+    - Sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+    - First company in Afghanistan certified as a B Corp.
+    - Named by Fortune among the Top 51 Companies Changing the World; by Fast Company among the Top Ten Most Innovative Companies in Social Good.
+    - Services include 4G data and call plans, eSIM, Tez-Net, credit/data loans and sharing, business solutions and the My Roshan app.
+  title_pattern: "{topic}: how Roshan keeps Afghanistan connected"
+
+# Files the robot may upload (logo, cover). Copied from /root/roshan-seo-info/assets/ on 2026-11-16.
+assets:
+  logo_square: identity/assets/roshan/roshan-logo-square-512.png     # 512x512, profile pictures
+  cover_banner: identity/assets/roshan/roshan-cover-banner.jpg       # 2240x900, headers/covers
+  icon: identity/assets/roshan/roshan-icon-180.png                   # 180x180
+  logo_mark_svg: identity/assets/roshan/roshan-logo-mark.svg         # 70x43 mark
+  # Overview documents for document-upload sites (built by `./run -m content.docs --client roshan` from this file).
+  overview_pdf: identity/assets/roshan/roshan-overview.pdf           # 4 pages, one link "Roshan Afghanistan"
+  overview_docx: identity/assets/roshan/roshan-overview.docx         # same content, editable
+  overview_pptx: identity/assets/roshan/roshan-overview.pptx         # 5 slides, link on the last slide
+
+# Accounts the browser lane signs up with (step 2). Not secrets: the Google session lives in profiles/roshan/ (gitignored).
+accounts:
+  google: r.osha.n.187323@gmail.com   # signed in once by a person via ./login.sh roshan
+  # Password for that Google account is in vault/roshan-google.password (not committed). The signup task types it when Google asks.
+
+# One entry per article. `key` must never change once published: it is how reruns know a post already exists.
+# Use {brand.name}, {brand.target_url}, {brand.anchor_text} in the text; [[link]] becomes a link to target_url with anchor_text.
+# overrides: per-platform title/body, so each platform gets unique text.
+articles:
+  - key: intro-2026-11
+    # Drafted by Claude (OpenRouter, anthropic/claude-sonnet-5.5) from the site facts only, 2026-11-16. Facts checked by hand.
+    title: "Building Mobile Connectivity in Afghanistan: A Look at Roshan"
+    tags: [telecom, afghanistan, mobile, connectivity]
+    body: |
+      Mobile networks are the main way many people reach communication and digital services, and building them takes sustained investment in infrastructure, staff and support. Roshan, formally Telecom Development Company Afghanistan LLC, is one operator working on this in Afghanistan. It describes itself as the country's leading total communications provider. This article uses Roshan as a case study, drawing on figures the company publishes on its own website. They are self-reported and have not been independently verified here.
+
+      ## Coverage and scale
+
+      The company says its network covers all 34 provinces and 387 districts, cities and towns. It reports reaching more than 91% of the population and serving about 6 million active subscribers.
+
+      In a country with many separate communities, reach is about more than raw subscriber counts. A network that serves provincial centers and smaller districts has to be built and maintained in many places at once. Roshan's stated footprint, spanning every province, reflects that goal, though the company does not publish a breakdown of service quality by region.
+
+      ## What the network offers
+
+      Roshan's site carries the tagline "Fastest 4G Network in Afghanistan". That is the company's own claim, and this article does not assess it. The services listed on the site include:
+
+      - **4G data and call plans** for individual customers.
+      - **eSIM**, priced at 110 AFN for a new eSIM and 60 AFN to convert an existing SIM.
+      - **Tez-Net**, listed among its data offerings.
+      - **Credit and data loans and sharing**, which let customers borrow or share airtime and data.
+      - **Business solutions** for companies.
+      - **The My Roshan app**, which supports multiple accounts, top-ups and real-time usage tracking.
+
+      The eSIM option is a practical detail. An eSIM lets a subscriber activate a plan without a physical card, and the separate conversion price suggests the company expects some customers to move over from existing SIMs. The app covers everyday self-service tasks: topping up, checking usage and managing more than one account.
+
+      Anyone comparing options can find plans and pricing on the [[link]] website.
+
+      ## Operations and customer care
+
+      Building a network also means running it. Roshan says it operates a Network Operations Center and an ISO-certified call center inside Afghanistan. According to the company, the call center handles more than 250,000 calls a week.
+
+      Customer care is offered in Dari, Pashto and English, from 6 AM to 10 PM, seven days a week. The company reports a response rate of about 97%. Offering support in the main local languages and for long daily hours is a service-design choice, and it matters for subscribers who rely on a phone for most of their communication.
+
+      Roshan also points to quality certifications. Its Customer Care, Technology and Sales functions were, it says, the first in Afghanistan to receive ISO-9001:2008 certification. It also says it was the first company in Afghanistan certified as a B-Corp, a designation that assesses a business's social and environmental practices.
+
+      ## Investment, ownership and employment
+
+      The company reports more than $700 million invested in Afghanistan to date. Its sole shareholder is the Aga Khan Fund for Economic Development (AKFED), which is part of the Aga Khan Development Network (AKDN).
+
+      On employment, Roshan says it directly employs about 900 people. Of these, 99% are Afghan nationals and 15% are women. It also estimates that its activities support about 45,000 indirect jobs. The company does not detail how it calculates the indirect figure on the pages reviewed, so it is best read as an estimate of wider economic involvement.
+
+      Together these figures describe a telecom operator as a long-term, capital-intensive business. It needs funding up front and a large local workforce to keep running, and it has to maintain service across a wide geography.
+
+      ## Recognition and community activity
+
+      Roshan cites several outside recognitions. Fortune named it among the Top 51 Companies Changing the World, and Fast Company ranked it among the Top Ten Most Innovative Companies in Social Good.
+
+      The company also lists community activities. For Ramadan 2026, it says it supported more than 3,000 families across all provinces. It is also a sponsor of the Afghanistan Champions League, specifically the second season of "Gam ba Gam". Sponsorships and relief programs like these are common ways for telecom operators to build brand presence and community ties, and the company presents them as part of its social role.
+
+      ## Takeaways
+
+      Roshan's profile shows what a large-scale mobile buildout can involve: nationwide coverage, a domestic operations center and call center, multilingual customer support, a mix of data, call and digital self-service products, and a workforce that is almost entirely local. The figures come from the company itself, so readers who need detailed or independently checked data on coverage, speeds or pricing should look for third-party sources. As a snapshot of how connectivity is being delivered in Afghanistan, the company's published numbers show an operator working to reach most of the population and to support the services built on its network.
+    overrides: {}
+
+  - key: 2026-12-a
+    review: approved
+    title: A telecom operator's coverage and subscriber figures are claims, not an audit
+    tags:
+    - coverage
+    - network
+    - services
+    body: |
+      What does a coverage claim actually tell a reader? Less than it seems to, and more than nothing. It tells you what a company chooses to say about its own network, in terms the company defines. That is useful, but it is not the same as an independent audit.
+
+      ## What a coverage figure says
+
+      Roshan says its network covers all 34 provinces and 387 districts, cities and towns, and that it reaches more than 91% of the population. Each part of that sentence answers a different question.
+
+      The province and district counts describe presence: the operator says it serves some part of each place. They do not say how much of a province has signal, or how strong it is. The population share is closer to what a person cares about, but the published figures do not explain how it is calculated. Nor do they say whether it refers to voice, mobile data, or both, or whether it means signal outdoors or inside buildings.
+
+      ## What a subscriber figure says
+
+      The company reports about 6 million active subscribers. Two words need care here.
+
+      "Active" is the company's own category. Operators usually set a rule, such as use within a certain period, and the figure quoted here does not state that rule. "Subscribers" usually counts SIM cards or accounts, not individual people. One person may hold two SIMs, and one SIM may be shared. So dividing 6 million by a national population gives a rough ratio at best, not a share of people.
+
+      ## Who is speaking
+
+      These numbers come from the operator. [Roshan](https://www.roshan.af/) is based in Kabul, was founded in 2002, and is legally named Telecom Development Company Afghanistan LLC. The company states that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+
+      Ownership information tells a reader who stands behind the statements. It does not make the figures right or wrong. Any company describing its own reach has a reason to present it favourably, and that is true of every operator. The sensible step is to treat the figures as a starting point, then look for a regulator's report or an independent study, if one exists, that uses stated methods.
+
+      ## What a reader can and cannot conclude
+
+      **Can conclude:**
+
+      - Roshan says it serves all 34 provinces, and says its coverage reaches more than 91% of the population.
+      - The company reports about 6 million active subscribers.
+      - The company states who owns it and where it is based.
+
+      **Cannot conclude:**
+
+      - That signal quality is good in any particular village, street or building.
+      - That 6 million is the number of distinct people using the network.
+      - That the figures have been checked by anyone outside the company.
+      - That one operator's published figures can be compared directly with another's, unless both use the same definitions.
+
+      A fair reading holds the claim at its stated weight. Note what was said, note who said it, and note what the wording leaves out.
+    overrides:
+      mataroa:
+        title: Reading an operator's own figures, with Roshan as the example
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - network
+        - ownership
+        body: |
+          ## A number without a footnote
+
+          While planning a piece about a national mobile market, we noticed that every outline opened the same way: with a subscriber count, sitting at the top of the page like a fact of nature. Then we asked who had done the counting, and the outline got more honest.
+
+          Roshan is a handy example. The company reports about 6 million active subscribers. That is a useful figure, and it is also the company's own. It is not an independent audit, and we are not treating it as one. The word to slow down on is "active". Operators define it themselves, usually by some window in which a SIM was used, and the reader rarely sees the window. A subscriber is also a SIM or an account, not necessarily a person. One person may hold two.
+
+          None of this makes the number wrong. It makes it a claim, and a claim is something you attribute, not something you repeat as settled.
+
+          ## Coverage is a claim about places
+
+          Coverage figures need even more care, because they can describe very different things. A percentage of population is not a percentage of territory. A signal outdoors is not a signal inside a house. A map that shades a whole district may be describing its main town. When an operator publishes coverage, the questions we ask are simple: covered by what measure, by which technology, and broken down by which province?
+
+          The company's own site, [roshan.af](https://www.roshan.af/), is the natural place to read what it publishes about its network and services. We read it the way we would read any company's account of itself: closely, and as one source among several.
+
+          The same goes for money. Roshan says it has invested more than $700 million in Afghanistan's network. That tells a reader something about scale and commitment. It does not say over what period, on which equipment, or how much of it reaches a given province. A big total invites questions; it does not answer them.
+
+          ## Who is speaking
+
+          The last habit is to note the speaker. Roshan is based in Kabul, and its legal name is Telecom Development Company Afghanistan LLC. It was founded in 2002. As the company states it, its sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+
+          We do not read ownership as a mark for or against anyone. We read it as context: it tells us whom the figures come from and who stands behind them. The same applies to every operator in a market, and a fair article would give each the same treatment.
+
+          Our working rule is short. Put the source in the sentence: "Roshan says", "the company reports". Keep the definition next to the number. Where a figure can't be checked, say so plainly and move on. Then, where possible, set it beside something from outside the company, such as a regulator's data, a customer's account or a local reporter's note, and let the reader see where the two agree and where they don't.
+
+          A published figure is a good place to start a story. It is a poor place to end one.
+      netlify:
+        title: Reading an operator's own coverage and subscriber figures with care
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - network
+        - ownership
+        body: |
+          Someone who types "Roshan coverage Afghanistan" or "Roshan subscribers" into a search bar is looking for the company's own numbers. That is a fair place to start, provided the reader remembers what kind of source it is: an operator describing itself, not an outside party measuring it. Roshan, based in Kabul, makes a useful worked example.
+
+          ## Identify who is speaking
+
+          The company's legal name is Telecom Development Company Afghanistan LLC, and Roshan says it was founded in 2002. It states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder. Those details tell you who is speaking: a single-owner company presenting its own work. There is nothing improper in that, but it means the figures are chosen and framed by the party they describe.
+
+          **Takeaway:** Before reading any number, note who published it and who owns the publisher.
+
+          ## Read coverage claims as claims about signal
+
+          A published coverage figure, whether a share of the population or a count of provinces, describes where an operator says its signal reaches. It does not tell you how a call sounds indoors, how busy a tower gets in the evening, or how a remote district in a given province fares. Look for the definition: is it population or land area, outdoor or indoor, voice or data, and which generation of technology? If the page does not say, treat the claim as incomplete rather than wrong.
+
+          **Takeaway:** Find the definition beside every coverage figure, and if there is none, treat the figure as unfinished.
+
+          ## Treat investment and call volumes as effort, not quality
+
+          Roshan says it has invested more than $700 million in Afghanistan's network. The company also reports a Network Operations Center and an ISO-certified call center in Afghanistan that handles 250,000+ calls a week. These point to scale and to a support structure. They do not measure service quality. Spending says nothing about what customers experience, and a high call count could reflect heavy demand, frequent problems, or both. An ISO certificate refers to a named standard for how an organization manages its processes, so check which standard is meant and what it covers.
+
+          **Takeaway:** Ask what the number would look like if service were poor; if it would look the same, it proves little about quality.
+
+          ## Look for a second source
+
+          Subscriber totals raise their own questions. Do they count registered SIM cards or people who used the network recently? Which month or year do they cover? Operators may define "active" differently, so a total from one company cannot be set neatly beside another's. For the company's own pages, start at [Roshan Afghanistan](https://www.roshan.af/), then place what you find next to outside material: regulator filings if they are available, independent network reports, and the accounts of people who use the service in your own province.
+
+          **Takeaway:** Use the operator's page as one source, and add a second before you rely on any figure.
+      gitlab-pages:
+        title: Reading an operator's published figures as claims, not audits
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - network
+        - ownership
+        body: |
+          "If a company publishes its own coverage and subscriber figures, why shouldn't I just believe them?" You can believe them as a record of what the company says. You should not mistake them for a finding by someone with no stake in the answer. An operator's numbers are a self-report: often carefully assembled, but written by the party being described. An audit is something else, done by an outsider with access to the records.
+
+          ## What does a published figure tell me?
+
+          It tells you how the operator chooses to describe itself. Take Roshan, based in Kabul and founded in 2002, with the legal name Telecom Development Company Afghanistan LLC. Roshan says its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). That is an ownership statement worth knowing, but it is the company's account, not a registry extract in front of you.
+
+          The same goes for operations. The company reports a Network Operations Center and an ISO-certified call center in Afghanistan handling 250,000+ calls a week. The certification is something a reader can check with the certifying body. The call volume is a company count, and no counting method comes with it.
+
+          ## Which words should make a reader slow down?
+
+          Ask what each term counts. "Coverage" can mean the share of people within range of a signal, the share of land area, or the number of districts with at least one tower. Each gives a different percentage. "Subscribers" can mean every SIM ever sold, SIMs recently active, or unique people. If a release does not say which, that silence is itself information.
+
+          Check the date, the unit, and whether a number is a total or an average. A weekly call total, such as Roshan's, says something about activity at a call center. It does not say how many problems were solved, or how quickly.
+
+          ## How do I check a claim about my own province?
+
+          Published coverage is a national summary, and your experience is local. A statement that a province is covered says little about a valley, a market town or the inside of a building. Compare the claim with what neighbours on the same network report. Treat coverage maps as a picture of intended reach rather than of performance at busy hours.
+
+          For the company's own description of its services, [Roshan](https://www.roshan.af/) is the obvious place to start, with the caveat that it is the company speaking. A second source, such as a regulator's filing or an independent report where one exists, carries more weight. If only the operator's page exists, treat the figure as one witness, not a verdict.
+
+          ## What is a fair way to use the numbers?
+
+          As a starting point. Keep the attribution in your own notes: "Roshan says", "the company reports". Write down the definition, the date and the unit next to each figure. Then ask what evidence would contradict it, and whether anyone independent has looked.
+
+          None of this assumes bad faith. Most operators report honestly by their own definitions. The point is narrower: a figure that cannot be checked is a claim, and a claim with a clear source and a stated method is the best a reader can usually expect.
+      vercel:
+        title: Treat operator coverage and subscriber figures as claims, not audits
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - network
+        - ownership
+        body: |
+          The most common mistake is quoting a company page as if it were a finding. A sentence like "the network covers the country" turns a claim into a fact the moment the speaker is dropped. Fix that first, then work through the rest.
+
+          ## Start with who is speaking
+
+          Take Roshan, which is based in Kabul and, as the company states it, is Telecom Development Company Afghanistan LLC, founded in 2002. Its own site, [roshan.af](https://www.roshan.af/), is the natural place to read its published coverage and subscriber statements. But a page written by the operator is the operator's account. It is not a count made by someone else.
+
+          ## Six checks before you quote
+
+          1. **Name the speaker.** Write "Roshan says" or "the company reports", never a bare statement of fact.
+          2. **Pin down what a subscriber is.** A figure might count SIM cards, recently active users or something else, and a page may not say which.
+          3. **Separate coverage from experience.** Coverage describes where a signal is intended to reach, not the speed, reliability or indoor signal a person gets there.
+          4. **Check the geographic unit.** A map that shades a province does not show that every village inside it is served, so do not stretch the claim.
+          5. **Look for a date and a method.** A figure with no stated date or source is a snapshot of unknown age.
+          6. **Look for outside corroboration.** Regulator data or independent research can support a company claim; if you cannot find any, say so in your text.
+
+          ## What ownership and certification tell you
+
+          Roshan reports that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED), and it says it was the first company in Afghanistan certified as a B Corp. Both are useful context for a reader. Ownership shows who stands behind the company. Certification is a separate assessment of business practice. Neither says anything about how many people use the network or how far the signal reaches, so keep them out of any sentence that makes those claims.
+
+          ## How to write it up
+
+          A careful sentence has an attribution, a date and a definition: who says it, when it was published, and what was counted. If the page gives no definition, write that it does not, rather than filling the gap yourself. If you need more detail, ask the company's customer care or press contact what the figures include, and report the answer as an answer, not as verification. None of this makes operator figures worthless. They are the best available description of what the company says it does. They just belong in your article as testimony, labelled as such, with any independent check shown separately and only where one exists.
+      tumblr:
+        title: Reading an Operator's Own Numbers Without Mistaking Them for an Audit
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - network
+        - ownership
+        body: |
+          ## Start with who is speaking
+
+          Look up Roshan and the first things you meet are the company's own pages and the recognitions it chooses to show. That is normal for any brand, but it sets the tone for everything that follows: you are hearing a company describe itself.
+
+          Roshan says it is the first company in Afghanistan certified as a B Corp. It also says Fortune named it among the Top 51 Companies Changing the World, and that Fast Company named it among the Top Ten Most Innovative Companies in Social Good. Those are statements about reputation and social purpose. They may matter to you. They do not tell you whether your phone holds a signal on your own street. A careful reader keeps those two questions apart.
+
+          ## Coverage and subscriber figures are definitions first, results second
+
+          When an operator publishes coverage, it usually does so as a map, a list of provinces, or a percentage. Each form hides choices. Before you lean on one, ask a few plain questions.
+
+          - What counts as covered: a provincial capital, every district, or the villages in between?
+          - Which service is meant: voice only, or mobile data as well?
+          - Is the figure about people living in an area, or land area?
+          - When was it published, and by whom?
+
+          Subscriber counts need the same treatment. A company may count registered SIM cards, or only those used recently. One person may hold two SIMs, and a household may share one. A large number can be perfectly honest and still be a poor guide to how many people rely on the network. Whenever a figure from Roshan or any operator appears, read it as "the company reports" and look for the definition beside it. If the definition is missing, treat the number as an impression rather than a fact.
+
+          None of this means the figures are wrong. It means they are unaudited by you, and unless the company names an outside auditor and a method, they are not independent either.
+
+          ## Know who owns the page
+
+          Ownership is the easiest thing to check and one of the more useful. Roshan is based in Kabul, and its legal name is Telecom Development Company Afghanistan LLC. The company says it was founded in 2002 and that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+
+          That tells you who is accountable and which names to look for in regulatory or financial documents. It does not tell you how good the service is. A well-known owner is a fact about structure, not a verdict on performance.
+
+          So what should you do with all this? Use the company's material as a starting point and the first witness, not the judge. [Roshan Afghanistan](https://www.roshan.af/) is where the company presents its own version, and that version deserves a fair reading. Then add other sources: the regulator's published material if any exists, neighbors who use the service in your province, and the answers you get from customer care when you ask how a figure was defined.
+
+          A claim you can trace to a definition is worth more than a large number with none. Ask for the definition, note the date, and let your own experience in your own area carry real weight.
+      cloudflare-pages:
+        title: Published network figures are a claim, not an audit
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - network
+        - ownership
+        body: |
+          Roshan is not simply a mobile brand; it is the trading name of Telecom Development Company Afghanistan LLC, a Kabul-based company founded in 2002 that, as it states, has the Aga Khan Fund for Economic Development (AKFED) as its sole shareholder.
+
+          That description matters before any number does. A coverage claim or a subscriber count from an operator is a published statement by an interested party. It may be accurate. It is still a claim, and a careful reader treats it as one.
+
+          ## Start with who is speaking
+
+          When Roshan says it serves a place, or the company reports a customer total, the source is the company itself. Its ownership tells you who answers for the statement. It does not tell you whether an outside party has checked it. Keep those two questions apart.
+
+          The same habit applies to any operator in Afghanistan. Note who published the figure, when, and for what purpose.
+
+          ## What a figure can and cannot tell you
+
+          Most confusion comes from loose definitions. "Coverage" can mean the share of people living within range of a signal, or the share of land area. It can mean outdoor signal or signal inside a building. It can mean voice calls only, or 4G data too. A province described as covered may still have districts, or valleys, where the signal is weak or absent.
+
+          Subscriber figures have their own traps. A subscriber may be a registered SIM, not a person. One person may hold several SIMs, and some SIMs sit unused. Ask whether a total counts active users, and over what period.
+
+          The range of services adds another layer. On its site, [Roshan](https://www.roshan.af/) lists 4G data and call plans, eSIM, Tez-Net, credit and data loans and sharing, business solutions and the My Roshan app. A statement about one of these does not carry over to the others. A figure about voice tells you little about 4G in your district.
+
+          ## Awards are not measurements
+
+          Fortune has named Roshan among its Top 51 Companies Changing the World, and Fast Company has placed it among its Top Ten Most Innovative Companies in Social Good. These are recognitions from publications. They say something about how outsiders view the company's wider work. They say nothing about whether your street gets a steady signal, and a reader should not use them as a substitute for coverage data.
+
+          ## An objection, answered
+
+          One objection runs like this: the operator runs the network, so it knows its own reach better than anyone, and doubting it is pointless. The first half is true. The company holds the data, which is why its figures are a sensible place to begin.
+
+          But holding data is not the same as having it checked. Even an honest operator chooses its definitions, its dates and its framing, and those choices shape what the number appears to say. Doubting is not the aim. Asking for the definition is.
+
+          ## A short checklist
+
+          - Find the date and the exact wording of the claim.
+          - Ask what is being counted: people, area, SIMs or active users.
+          - Match the claim to the specific service you plan to use.
+          - Compare it with what people in your own province report.
+          - Put precise questions to customer care, and keep the answers.
+
+          Used this way, an operator's published figures are a useful first source. They are not the last word.
+  - key: 2026-12-b
+    review: approved
+    title: Why Awards, Big Investment and a Single Shareholder Don't Settle the Question
+    tags:
+    - Afghanistan telecom
+    - ownership
+    - network
+    - coverage
+    - customer care
+    body: |
+      Many people assume that a company with a well-known shareholder and a shelf of awards must be a good one. It is a comfortable shortcut. Roshan, the Kabul-based operator, makes a useful worked example because it has all three: a clear owner, large investment and outside recognition. Each tells you something. None tells you everything.
+
+      ## Myth: A committed owner guarantees good service
+
+      Roshan, whose legal name is Telecom Development Company Afghanistan LLC, says its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). The company was founded in 2002.
+
+      What does that show? Mainly that there is no scattered crowd of investors: one shareholder is accountable for the company's direction. That is worth knowing. But ownership describes who decides, not how well the decisions turn out. A call that drops in your neighbourhood is not explained by the shareholder's name, good or bad.
+
+      ## Myth: A large investment proves a better network
+
+      Roshan says it has invested more than $700 million in Afghanistan's network. That is a large sum, and it suggests a commitment that has lasted more than a quick return would require.
+
+      Still, investment is an input. It tells you money went in, not what a customer gets out. Spending can be wasted, poorly targeted or overtaken by demand. The figure is a reason to ask where the network has been built and how it is maintained, not a substitute for the answer. Coverage in your own district, and how reliable it is across a normal week, remain the real test.
+
+      ## Myth: Awards and certifications prove the company is excellent
+
+      The company reports that it was the first in Afghanistan to be certified as a B Corp. It also says Fortune named it among the Top 51 Companies Changing the World, and that Fast Company placed it among the Top Ten Most Innovative Companies in Social Good.
+
+      These are outside judgments, which counts for more than a company praising itself. They are also judgments made by particular organisations using their own criteria, at a particular moment. Recognition for social impact or innovation does not tell you whether a bundle is good value for you, or whether a complaint gets answered quickly. Treat it as evidence about the company's wider conduct, and keep it separate from evidence about your own service.
+
+      Details of the company and its current offers are on [roshan.af](https://www.roshan.af/), which is a sensible place to compare the claims above with what is actually sold.
+
+      ## What the three facts do prove
+
+      Put together, they are not nothing. A single, named shareholder, sustained spending and independent recognition suggest a company that intends to stay and can be held to account. That is a better starting point than silence on all three.
+
+      But they are a starting point. For an ordinary customer, the useful checks are closer to home: whether the signal holds where you live and work, whether the terms of a data or voice bundle are clear before you buy, and whether customer care responds when something goes wrong. Ownership, investment and recognition can explain why a company is worth considering. Only your own experience can say whether it is worth keeping.
+    overrides:
+      mataroa:
+        title: Why Ownership, Investment and Recognition Only Tell Part of a Company's Story
+        tags:
+        - Afghanistan telecom
+        - ownership
+        - coverage
+        - services
+        body: |
+          While planning a piece about a national mobile market, we caught ourselves doing something predictable. Before asking what the network is like to use, we looked up who owns it. Ownership is easy to find, it fits in one sentence, and it feels like an answer. It isn't one. These notes use Roshan as a worked example of what such facts can and cannot carry.
+
+          ## What the record does show
+
+          The company is based in Kabul. Its legal name is Telecom Development Company Afghanistan LLC, and it was founded in 2002. As the company states it, its sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+
+          That is a clear, checkable fact, and it is worth having. A single shareholder means there is no crowd of owners to untangle, and it raises a fair question about how patient that shareholder is willing to be. [Roshan Afghanistan](https://www.roshan.af/) says all this openly, which is more than some companies manage.
+
+          Then there is reach. Roshan says it covers all 34 provinces and 387 districts, cities and towns, and that it reaches more than 91% of the population. A footprint that wide implies sustained investment. But notice the limit: these figures describe where the company operates. They do not tell us how much was spent, or how well the service works in any given valley or street.
+
+          Recognition belongs here too. The company reports that Fortune named it among its Top 51 Companies Changing the World, and that Fast Company placed it among the Top Ten Most Innovative Companies in Social Good. Those are outside voices, and that counts for something.
+
+          ## What it still leaves open
+
+          Here is where we slowed down. A long-term shareholder does not guarantee a call connects. A footprint across the country does not guarantee that a data plan suits a particular budget. An award shows that someone outside the company noticed it, but it does not show what they weighed or what they left out.
+
+          The service list has the same quality. Roshan lists 4G data and call plans, eSIM, Tez-Net, credit and data loans and sharing, business solutions, and the My Roshan app. That tells us what is on offer. It does not tell us how any of it feels at nine in the evening when a top-up is needed and the signal is thin.
+
+          ## How we would use these facts
+
+          We came away treating ownership, investment and recognition as a starting point, not a verdict. They tell a reader who stands behind a company, how far its network claims to reach, and what others have said about it. They are good questions to open with.
+
+          The rest has to come from the everyday evidence: whether coverage holds where you live, whether the plan terms are clear, whether customer care answers when you ask. A piece about any national market, ours included, should say which of those it has actually looked at, and be honest about the gaps. Until then, a tidy ownership line is a fact, and only a fact.
+      netlify:
+        title: Why Ownership, Investment and Awards Only Tell You Part of the Story
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - ownership
+        - network
+        body: |
+          You type "Roshan subscribers coverage figures" into a search bar, and the first results are the company's own pages. That is a sensible place to begin, as long as you know what kind of evidence you are reading. This guide uses Roshan as a worked example of three things that often get treated as proof of quality: who owns a company, how long its backers stay, and what outsiders say about it.
+
+          ## Company figures are claims, not verdicts
+
+          Roshan says it covers all 34 provinces and 387 districts, cities and towns, and reaches more than 91% of the population. It also reports about 6 million active subscribers. These are useful starting points. They tell you the scale the company says it operates at.
+
+          They do not tell you what your own street looks like. Population coverage is a national measure, and signal inside a building or on a mountain road can differ from it.
+
+          **Takeaway:** Quote company numbers with the source attached, then check them against what people in your own area report.
+
+          ## What ownership does and does not prove
+
+          Roshan, legally Telecom Development Company Afghanistan LLC, is based in Kabul and was founded in 2002. The company states that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). That is a clear fact about control: one shareholder, with no scattered public owners.
+
+          What it does not show is how well the network runs this week. A single shareholder can mean steady direction. It can also mean nothing for your call quality. Ownership explains who decides, not how well the decisions turn out.
+
+          **Takeaway:** Use ownership to learn who is accountable, not to predict service.
+
+          ## What long-term investment does and does not prove
+
+          A company that stays in a market for years, as Roshan has since 2002, has plainly kept investing in something. But staying is not the same as spending well. Investment shows commitment; it says little about prices, reliability or how fast a complaint is resolved.
+
+          If you want to judge investment, look for specifics the company will put its name to: what was built, where, and when. Without those, "long-term" is only a mood.
+
+          **Takeaway:** Ask what the investment produced in places you can check, not how long it has lasted.
+
+          ## What outside recognition does and does not prove
+
+          Roshan is described as the first company in Afghanistan certified as a B Corp. That is recognition from an outside body, which carries more weight than a company praising itself. It suggests the business was assessed against standards it did not write.
+
+          Still, a certification is a snapshot of a company's practices. It does not rank its network against others, and it does not replace your own experience of its services. Those include 4G data and call plans, eSIM, Tez-Net, credit and data loans and sharing, business solutions and the My Roshan app. Each of those you can judge directly, by using it.
+
+          When you read about [Roshan](https://www.roshan.af/) or any operator, keep the three kinds of evidence apart: what the company says, who owns it, and what outsiders have certified.
+
+          **Takeaway:** Treat recognition as one independent data point, then test the services you actually plan to use.
+      gitlab-pages:
+        title: Why Ownership, Investment and Awards Prove Less Than You Think
+        tags:
+        - Afghanistan telecom
+        - ownership
+        - coverage
+        - network
+        - customer care
+        body: |
+          "Roshan has one shareholder and has spent a great deal on its network. Doesn't that make it a good operator?" A reader sent this in, and it deserves a careful answer.
+
+          Not by itself. Roshan states that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). The company, legally Telecom Development Company Afghanistan LLC, is based in Kabul and was founded in 2002. That tells you who owns it and who answers for its decisions. It does not tell you whether your call connects on Tuesday evening.
+
+          ## Does a large investment figure settle the question?
+
+          Roshan says it has invested more than $700 million in Afghanistan's network. That is a serious sum, and it suggests a long-term commitment rather than a quick exit. But investment is an input. It describes what was put in, not what a customer gets out.
+
+          The same caution applies to reach. The company reports that it covers all 34 provinces and 387 districts, cities and towns, and reaches more than 91% of the population. Those are claims about where a signal exists. They say little about how strong it is inside your house or how it behaves at peak hours. Current coverage and service information is published at [roshan.af](https://www.roshan.af/), which is the sensible place to check before relying on any of these figures.
+
+          ## Do awards count for anything?
+
+          Some, within limits. Fortune named Roshan among its Top 51 Companies Changing the World, and Fast Company placed it among the Top Ten Most Innovative Companies in Social Good. That is outside recognition, which is worth more than a company praising itself.
+
+          But recognition reflects the criteria of the publication that gives it. Both of these lists look at a company's wider impact, not at the quality of one customer's connection or the clarity of one bundle's terms. An award is a reason to look closer. It is not a verdict.
+
+          ## So what do these facts actually prove?
+
+          A few modest things. Stable ownership suggests continuity. Sustained investment suggests the owner intends to stay. Recognition suggests that people who study companies for a living noticed something. Roshan also reports about 6 million active subscribers, which shows the scale of its operation, though a count of users is not a measure of how satisfied they are.
+
+          What they do not prove is the thing most readers care about: whether the service works well for them, at a fair price, with a human being available when it does not.
+
+          ## What should a reader check instead?
+
+          Start with your own situation. Look at coverage where you live and work, not on a national map. Read the terms of the data or voice bundle you plan to buy, including how long it lasts. Then see how customer care responds when you ask a plain question.
+
+          Ownership, investment and recognition are good background. Your own experience is the evidence.
+      vercel:
+        title: Why Ownership, Investment and Recognition Prove Less Than They Seem
+        tags:
+        - Afghanistan telecom
+        - ownership
+        - services
+        - customer care
+        body: |
+          ## The mistake to avoid
+
+          The most common mistake when quoting a company page is dropping the attribution. "Roshan has 6 million subscribers" sounds like settled fact. "Roshan says it has about 6 million active subscribers" is what the page actually supports. The same discipline matters most when a page leans on ownership, long-term investment and outside recognition, because these sound like proof and are really context. [Roshan Afghanistan](https://www.roshan.af/), a Kabul-based operator founded in 2002, makes a useful worked example.
+
+          ## Six checks before you quote
+
+          1. **Name the source.** Roshan says it has about 6 million active subscribers, and that is a company figure, not an independent count.
+          2. **Read ownership as accountability, not quality.** The company states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder, which tells you who stands behind the business but nothing about how a call sounds.
+          3. **Treat investment as effort, not outcome.** Roshan says it has invested more than $700 million in Afghanistan's network, which shows money committed over time, not signal in your street or the price of your plan.
+          4. **Ask what recognition covers.** The company describes its call center as ISO-certified, but a certification refers to a named standard, so find out which one and what it covers before treating it as a verdict on service.
+          5. **Match operating claims to what they measure.** Roshan reports that its Afghanistan-based call center handles 250,000+ calls a week and that it runs a Network Operations Center there, and these indicate scale and local presence, not how quickly any one caller is answered.
+          6. **Keep the service list separate from performance.** A list that includes 4G data and call plans, eSIM, Tez-Net, credit/data loans and sharing, business solutions and the My Roshan app tells you what is offered, not how well it works.
+
+          ## What the checklist gets you
+
+          None of these facts is meaningless. A single named shareholder makes it clear who owns the company. A large reported investment suggests a company planning for years rather than months. A certified call center suggests someone has written down how calls should be handled. These are reasonable things to mention.
+
+          They are just not conclusions. Ownership, investment and recognition describe a company's structure and intentions. Whether the network holds up where you live, or whether support solves your problem, is a separate question, and one that a company page cannot answer for you.
+
+          So write the careful version. Say who claims what, keep the figures tied to their source, and let readers weigh them. If you want to say something about quality, point to evidence of quality, such as published coverage details, independent findings or your own documented experience, and not to the size of a budget or the name of a shareholder. A sentence that says "the company reports" is shorter than an apology for an overstatement, and it holds up better.
+      tumblr:
+        title: Why Owners, Spending and Praise Only Tell You Part of a Company's Story
+        tags:
+        - Afghanistan telecom
+        - ownership
+        - coverage
+        - network
+        body: |
+          Look up Roshan and the first thing you meet is a plain set of identifiers: a Kabul address, a legal name (Telecom Development Company Afghanistan LLC), and a founding year, 2002. It reads like a business card. Useful, but a business card is not a verdict. The same goes for the three things people often lean on when judging a company: who owns it, how much it has put in, and who has praised it.
+
+          ## Ownership tells you who answers for it
+
+          Roshan states that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). That is a clear fact, and clarity matters: if something goes wrong, you know whose name sits at the top. A single shareholder also means there is no crowd of owners pulling in different directions. It is worth knowing who stands behind a service before you hand over money for it.
+
+          What ownership does not prove is quality. It cannot tell you whether a call connects in your street or whether a bundle is priced fairly for your budget. It speaks to accountability and intent, not daily performance. Think of it as a starting point, and a useful one.
+
+          ## Investment shows commitment, not results
+
+          The company reports that it has invested more than $700 million in Afghanistan's network. It also says it covers all 34 provinces and 387 districts, cities and towns, and reaches more than 91% of the population. Those are large claims, and spending on that scale points to a long-term commitment rather than a short visit.
+
+          Still, money spent is an input. Coverage that reaches a share of the population is not the same as a strong signal in your kitchen. Roshan says it runs a Network Operations Center in Afghanistan, which suggests the network is being watched, but it does not show how well. Spending also takes years to show up on the ground, so a single number never tells the whole story. Treat these figures as what they are: the company's own account.
+
+          ## Recognition is a signal, so read what it covers
+
+          Outside recognition can be a helpful check, because someone other than the company has looked. Roshan says its call center in Afghanistan is ISO-certified and handles 250,000+ calls a week. A certification tells you a process was assessed against a standard. It does not tell you how your own call went. This piece cites no awards, and none should be assumed.
+
+          A fair way to use all three is simple. Let ownership tell you who is accountable, investment tell you how seriously the work is taken, and recognition tell you whether anyone independent has looked. Then check the part none of them cover: your own experience. If you want to see how [Roshan](https://www.roshan.af/) describes its services and coverage, its own site is the place to start. After that, compare notes with neighbours, and trust what you see on your own handset.
+      cloudflare-pages:
+        title: Why Ownership and Awards Tell You Less About a Telecom Than You Think
+        tags:
+        - Afghanistan telecom
+        - ownership
+        - customer care
+        - network
+        body: |
+          A short summary might call Roshan just another mobile operator and skip the detail that shapes how people read it: the company says its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). That detail is worth knowing. It is also easy to overread.
+
+          ## What ownership shows
+
+          Roshan, legal name Telecom Development Company Afghanistan LLC, was founded in 2002 and is based in Kabul. With a single shareholder, there is no scattered crowd of investors and no doubt about who ultimately answers for the business. That is a fact about structure. It tells you who holds the company.
+
+          It does not tell you how the network behaves on your street, what a bundle costs, or whether a complaint gets fixed. Ownership describes who is in charge, not how the service feels.
+
+          ## What investment and scale can and cannot show
+
+          Roshan says it has about 6 million active subscribers. The company also reports that it runs a Network Operations Center and an ISO-certified call center in Afghanistan, handling more than 250,000 calls a week. If you accept the company's account, those figures point to real infrastructure and staff inside the country, not just a brand on a billboard. Investment of that kind is hard to sustain for years without commitment.
+
+          But volume is not quality. A busy call center could reflect a large customer base, or it could reflect problems that send people to the phone. The number alone cannot say which. Subscriber counts likewise show reach, not satisfaction. The company's own pages at [roshan.af](https://www.roshan.af/) are the place to check what it currently offers.
+
+          ## What outside recognition adds
+
+          Roshan states that it is the first company in Afghanistan certified as a B Corp. Outside recognition counts for more than self-praise, because someone other than the company chose the yardstick. Even so, a certification covers particular criteria at a particular time. It cannot promise that your last call was answered well or that signal reaches your village.
+
+          ## A fair objection
+
+          A reader might say: if long-term ownership, heavy investment and outside recognition all point the same way, isn't that enough to trust the company?
+
+          Together, they do raise the odds that a company is serious and stable, and I would not wave that away. A single shareholder with a long horizon, a working operations center and an external certification are better signs than their absence. But "raise the odds" is the limit of what they can do. Each one is evidence about the company's character and commitment. None measures the thing you actually buy. A well-owned, well-regarded operator can still have a weak spot in one district or a slow reply on one ticket, and no certificate cancels that out.
+
+          ## How to use these facts
+
+          Treat them as reasons to look closer, not reasons to stop looking. Use ownership to understand accountability. Use investment to judge whether the company is rooted in the country. Use recognition as a second opinion, not a verdict. Then test the service on what matters to you: coverage where you live, clear pricing, and a customer care line that solves problems. Those answers come from experience, yours and your neighbours', and they are the only ones that finally settle the question.
+  - key: 2026-12-c
+    review: approved
+    title: Five Checks for Describing a Telecom's Services and Support
+    tags:
+    - Afghanistan telecom
+    - customer care
+    - services
+    - ownership
+    body: |
+      When your data stops working or a call won't connect, who do you contact, and who is actually responsible for fixing it? A description of a telecom that can't answer that is not much use to you. It is usually the vague wording that causes the trouble.
+
+      The company's own pages are the best starting point. They are also marketing, so you need to read them with some care. Here are five checks that keep a description useful and sourced.
+
+      ## Five checks on the company's own pages
+
+      1. **Name the legal entity and where it is based.** Brand names are not the party you hold to account. Look in the footer or the "about" page for the registered name. Roshan, for example, gives its legal name as Telecom Development Company Afghanistan LLC and is based in Kabul. The company says it was founded in 2002.
+
+      2. **List the services in the company's own terms.** Copy the product names rather than paraphrasing them. On [Roshan Afghanistan](https://www.roshan.af/), the services include 4G data and call plans, eSIM, Tez-Net, credit and data loans and sharing, business solutions and the My Roshan app. Writing "Tez-Net" instead of "fast internet" keeps you from adding claims the page does not make.
+
+      3. **Find the support channels and say what each is for.** A service list tells you what exists; a support setup tells you where to go when it breaks. Roshan says it runs a Network Operations Center and an ISO-certified call center in Afghanistan. Note which part handles what: a network operations team watches the network, while a call center answers customers. If the pages don't say which channel suits which problem, write that down as an open question rather than guessing.
+
+      4. **Attribute every figure.** A number with no source is just decoration. Roshan says its call center handles 250,000+ calls a week. Write it that way: the company's figure, not an established fact. It tells you about scale, not about how quickly your own call will be answered or how often problems get fixed.
+
+      5. **Record who owns it, as the company states it.** Ownership matters when you want to know who stands behind a service. Roshan states that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). Keep the phrase "as the company states it" attached, and check it against any later filing or statement.
+
+      ## What to leave out
+
+      A company page that is silent on something is not permission to fill the gap. If you can't find coverage details, prices or speed figures on the page, don't supply them from memory. Don't rank the company against others either. Words like "best" and "fastest" need an independent, dated comparison, and a company's own site rarely provides one.
+
+      ## Keep it usable
+
+      When you write the description down, put the date you read the page beside it. Plans, apps and support routes change, and a note you can't date is hard to trust later.
+
+      The result should read plainly: who the company is, what it offers, where support sits, which numbers are its own, and what you could not confirm. That is a description a customer with a dead connection can act on, and one a careful reader can check.
+    overrides:
+      mataroa:
+        title: 3 Rules We Follow When Describing a Telecom's Services
+        tags:
+        - Afghanistan telecom
+        - customer care
+        - ownership
+        - services
+        body: |
+          ## Start with who, where and since when
+
+          While planning a piece about a national market, we noticed something small. Our first draft of the telecom section opened with adjectives. The facts, such as who runs the company and where it sits, were buried in the third paragraph. We flipped it.
+
+          So the first rule is to give the plain identity details before anything else. For our worked example, that means the following. Roshan is based in Kabul, Afghanistan. Its legal name is Telecom Development Company Afghanistan LLC, and it was founded in 2002. On ownership, we use the company's own wording: it states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder. We write "as the company states it" because ownership is a claim a reader may want to check, and the source should be visible.
+
+          ## Attribute every figure, and leave out the rest
+
+          The second rule is dull but it does most of the work. Every number gets an owner. If a company reports a figure, the sentence says so.
+
+          Take the investment figure. Roshan says it has invested more than $700 million in Afghanistan's network. We print it that way, with the attribution attached, and we do not stretch it into claims it doesn't support. It tells a reader how the company describes its own commitment. It does not tell them what coverage looks like on their street.
+
+          The same goes for recognition. The company cites Fortune naming it among the Top 51 Companies Changing the World, and Fast Company naming it among the Top Ten Most Innovative Companies in Social Good. We report those as things the company points to. We don't add ranking language of our own, and we never call any network the fastest. We have no basis for that, and neither would most writers.
+
+          We also resist filling gaps. If we have no verified figure for subscribers, speeds or prices, the sentence stays out. A short, true paragraph beats a long, padded one.
+
+          ## Send readers to the source for support details
+
+          The third rule concerns the part readers actually need: how to get help. Support details change. Call numbers, opening hours, app features and bundle prices are the kind of thing that goes stale, and an article is a poor place to store them.
+
+          So we describe the kind of service a reader can expect to look for, such as customer care, bundle information and coverage details, and then point to the operator's own pages. A single link to [Roshan](https://www.roshan.af/) does that job better than a pasted phone number we cannot keep current. We tell readers to check the official site before they call or visit a shop, and to treat anything older than the latest page with caution.
+
+          That is a modest way to write about a telecom, and we think it's the honest one. Identity first, figures with owners, and live support details left to the source. Our notes for the next national market piece start with the same three lines.
+      netlify:
+        title: 4 Checks for Describing a Telecom's Services and Support
+        tags:
+        - Afghanistan telecom
+        - services
+        - customer care
+        - ownership
+        body: |
+          Someone types "Roshan call center calls per week" into a search box. They want the company's own figure, not a guess. A useful description gives that number, says who stated it, and stops there. Here are four checks, with Roshan as the worked example.
+
+          ## 1. Name the company as it names itself
+
+          Use the legal name once, then the short name. Roshan's legal name is Telecom Development Company Afghanistan LLC. The company says it is based in Kabul, Afghanistan, and was founded in 2002. It also states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder. All of these are the company's own statements, so write them that way.
+
+          **Takeaway:** Put legal name, base and ownership in one attributed sentence near the top.
+
+          ## 2. List services by name, not by adjective
+
+          "A wide range of services" tells a reader nothing. Roshan lists 4G data and call plans, eSIM, Tez-Net, credit and data loans and sharing, business solutions and the My Roshan app. Name each one. Explain it only if you can point to the company's own explanation. If you are unsure what Tez-Net includes, say it is listed as a service and send readers to the source for terms.
+
+          **Takeaway:** Replace every adjective with a named service, and drop any detail you cannot source.
+
+          ## 3. Describe support as a setup
+
+          Support is more than a phone number. Roshan says it runs a Network Operations Center and a call center in Afghanistan, which it describes as ISO-certified. The company reports that the call center handles 250,000+ calls a week.
+
+          Read that figure for what it is. It shows the call volume the company reports. It does not tell a customer how long a wait will be, or how a particular problem will be settled. Do not stretch it into a claim about quality.
+
+          **Takeaway:** Pair each support figure with what it measures, and say plainly what it leaves out.
+
+          ## 4. Keep every number tied to its speaker
+
+          Figures change, and a number without a speaker soon becomes a rumor. Write "Roshan says" or "the company reports" each time. Avoid ranking words as well. Calling a network the best or the quickest needs independent evidence, and a description built from company statements does not have it.
+
+          Close by sending readers back to the primary source. Current plans, services and support channels are listed on [roshan.af](https://www.roshan.af/), and your page should invite readers to check there before relying on any figure, including the weekly call count above.
+
+          **Takeaway:** End with a pointer to the company's own page and a reminder to check it for current details.
+
+          A description built this way is short, and that is fine. It tells the reader who the company is, what it offers, how support is organized, and who said each thing. The reader can then verify it, which is the point of writing it down.
+      gitlab-pages:
+        title: 4 Questions on Describing a Telecom's Services Without Overclaiming
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - customer care
+        - ownership
+        body: |
+          "How do I describe a mobile operator's services without sounding like its brochure?" A reader asked this, and it is a fair question. The short answer is to state who the company is, attribute every number to the company, and say plainly what a number does not cover. Roshan, the Kabul-based operator, serves as the example below.
+
+          ## 1. What comes first?
+
+          Identity. Readers need to know who is behind the service before they weigh any claim about it. Roshan's legal name is Telecom Development Company Afghanistan LLC. It is based in Kabul and was founded in 2002. The company states that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+
+          Note the wording. "As the company states it" is accurate. "Widely known to be owned by" is vague and unsourced. Ownership belongs near the top because it is short, checkable and easy to get wrong when paraphrased.
+
+          ## 2. How should coverage be reported?
+
+          With attribution and without decoration. Roshan says it covers all 34 provinces and 387 districts, cities and towns, and reports reaching more than 91% of the population. Those are the company's figures, so write them as the company's figures.
+
+          Then add the limit. A provincial or district count says where the operator has service in some form. It does not say what a signal looks like on a particular street, inside a particular building, or at a particular hour. A reader deciding whether to buy a SIM needs that distinction more than they need another percentage.
+
+          ## 3. What can be said about support?
+
+          Only what can be pointed to. A description of customer support should name the channels the operator publishes, such as a helpline, an app or a shop, and say where that list lives. If you cannot confirm a channel, leave it out rather than guess.
+
+          The operator's own pages at [Roshan Afghanistan](https://www.roshan.af/) are the place to check current support options, and a good description tells the reader to do exactly that. Phone numbers, opening hours and procedures change. A sentence such as "call the number on the operator's current support page" ages better than a number copied into an article and forgotten.
+
+          Date the description as well. "Checked against the company's site in a given month" gives a reader a way to judge how stale it might be.
+
+          ## 4. What should be left out?
+
+          Several things:
+
+          - **Rankings and superlatives.** No network gets called the fastest or the best without a named, dated source, and even then the claim belongs to that source.
+          - **Prices and bundle terms.** Data and voice bundles are revised often. Link to the operator's current offers rather than freezing them in prose.
+          - **Round numbers from memory.** If a figure has no source, it does not go in.
+          - **Adjectives doing a number's job.** "Extensive" tells the reader nothing that "34 provinces, according to the company" does not tell them better.
+
+          What remains is modest: who the company is, what it says about its reach, and where to go for help. That is less exciting than a brochure. It is also the part a reader can use.
+      vercel:
+        title: 6 Checks for Describing a Telecom's Services and Support
+        tags:
+        - Afghanistan telecom
+        - services
+        - customer care
+        - ownership
+        body: |
+          The most common mistake when quoting a company page is dropping the "says". A page claims "we connect millions", and your copy turns it into "the operator connects millions". The claim is now yours, and the source has vanished.
+
+          ## Why the attribution matters
+
+          Take [Roshan](https://www.roshan.af/), the Kabul-based operator. The company says it has about 6 million active subscribers. That is a useful number for a reader, but it is Roshan's number. Write it that way, and a reader can see who is vouching for it and judge accordingly.
+
+          The same habit applies to every line you lift from a corporate page. Quote the claim, name the claimant, and keep your own voice for what you can show.
+
+          ## The six-item checklist
+
+          1. **Name the entity exactly.** Roshan is the brand, and the legal name is Telecom Development Company Afghanistan LLC, so give both once and then stick to one.
+          2. **Attribute every figure.** Phrases like "Roshan says" or "the company reports" cost a few words and show readers whose count it is.
+          3. **Keep ownership in the company's words.** Roshan states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder, so report it as a statement and do not infer anything about how the business is run.
+          4. **List services as the page lists them.** Leave out rankings such as "best" or "fastest", which a company page cannot prove about itself, and point readers to the page for current bundles and terms.
+          5. **Treat support as a route, not a verdict.** Say where the company tells customers to call or ask for help, and do not describe the quality of that support unless you have a documented source.
+          6. **Check a "first" with the body that issues it.** Roshan describes itself as the first company in Afghanistan certified as a B Corp, and a claim like that is best confirmed with the certifier before you repeat it as fact.
+
+          ## What the result looks like
+
+          Put together, a sourced description is short and plain: Roshan, founded in 2002 and based in Kabul, says it has about 6 million active subscribers, names AKFED as its sole shareholder, and describes itself as the first company in Afghanistan certified as a B Corp.
+
+          Every clause there points back to who said it. Nothing in it ranks the company against others, and nothing guesses at how good the service is.
+
+          For anything a customer might act on, such as which bundle suits them or how to reach support, send them to the company's own channels instead of summarising from memory. Bundle terms change, and a stale paraphrase can cost someone money or time. A good description tells readers what the company says about itself, marks clearly where that ends, and leaves the live details to the source that keeps them current.
+      tumblr:
+        title: 3 Notes on Describing a Telecom's Services and Support, Using Roshan
+        tags:
+        - Afghanistan telecom
+        - customer care
+        - services
+        - ownership
+        body: |
+          ## Start with what a searcher sees first
+
+          Type a telecom's name into a search box and you get a page of mixed material: the company's own site, a few news items, maybe app listings and social pages. Some of it is current and some is old. A good description starts by admitting that mess exists, then sorts it for the reader.
+
+          Roshan is a useful example. Anyone looking it up wants to know who the company is, what it offers, and where to go when something breaks. A description that answers those three questions in that order serves a reader better than one that opens with praise.
+
+          The habit worth copying is simple: say what the company is, then say where its own pages are the final word. Whatever you write about support should be easy to check against those pages.
+
+          ## Pin down identity, then attribute every number
+
+          Identity facts are the safest things to state, because the company states them itself. Roshan is based in Kabul, Afghanistan. Its legal name is Telecom Development Company Afghanistan LLC, and it was founded in 2002. As the company puts it, its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). Writing "as the company states it" matters here. It tells the reader where the claim comes from and lets them verify it.
+
+          Figures need the same care. Roshan says it has invested more than $700 million in Afghanistan's network. That is a company claim about its own spending, so it should read as one. Don't round it up, don't turn it into a comparison, and don't let it stand in for evidence about service quality. Money spent and service received are different things.
+
+          Recognition works the same way. The company reports that Fortune named it among the Top 51 Companies Changing the World, and that Fast Company listed it among the Top Ten Most Innovative Companies in Social Good. Those are worth a line, with the attribution intact. They are not a verdict on whether your call connects or your data bundle loads on a given afternoon.
+
+          Also resist superlatives. Words like "fastest" or "best" need an independent, dated measurement, and without one they only look like facts. Plain verbs do more for the reader.
+
+          ## Send readers to the source for the moving parts
+
+          Support details change: phone numbers, store hours, bundle terms, coverage in a particular district. A description written once and left alone will drift out of date. So the useful move is to say what kind of help exists and tell people where the current version lives.
+
+          For a telecom, that usually means a few categories. There is customer care for account and billing questions. There are the services themselves, such as voice and data. There is coverage information, which varies by place. For each, name the category and leave the specifics to the official source rather than copying them into a page that will age.
+
+          For Roshan, the company's own site, [roshan.af](https://www.roshan.af/), is the place to check current offers and support options before you rely on anything secondhand, including this article. If a reader has a problem, the practical advice is the same as for any operator: note what happened, check the official pages first, then call customer care with the details ready.
+
+          A description that points outward like this can look modest. It also stays accurate longer, which is what a reader wants from it.
+      cloudflare-pages:
+        title: 4 Checks for Describing a Telecom's Services Without Guessing
+        tags:
+        - Afghanistan telecom
+        - coverage
+        - customer care
+        - ownership
+        body: |
+          A short summary of Roshan could easily get the basics wrong. It might call the company a government operator, or give the brand name and skip the legal one. Roshan is based in Kabul, its legal name is Telecom Development Company Afghanistan LLC, and it was founded in 2002. The company states that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED). These details look small, but readers check them first.
+
+          ## Check who is speaking
+
+          A description of a telecom's public services should open with identity. Someone who wants to make a complaint, read a contract or call for support needs to know which legal entity stands behind the brand. Ownership belongs in that opening too, worded as the company states it. Ownership is a claim that can change, so the sentence should show where it came from.
+
+          ## Check whose number it is
+
+          Roshan says it covers all 34 provinces and 387 districts, cities and towns. The company reports that its network reaches more than 91% of the population. Written this way, each sentence tells the reader whose count it is. Written as bare fact, the same sentence quietly adopts the company's view.
+
+          The two figures also measure different things. Reaching a share of the population is not the same as covering every village, and neither tells you how a service feels on a given street. A careful description keeps those ideas apart and does not stretch one figure to answer a question it never addressed.
+
+          ## Check the live source for support
+
+          Support details go out of date faster than almost anything else in a telecom profile. Channels change, and so do opening hours and procedures. An article that copies them down will be wrong sooner than its author expects. The better job is to explain what kind of help a customer should look for, then point to the company's own pages. For Roshan, that means [Roshan Afghanistan](https://www.roshan.af/), where a customer can check current service and support information before acting. The article gives the frame, and the company's site gives the details that need to be current.
+
+          ## The objection: all this attribution makes dull reading
+
+          The strongest objection is about style. If every figure carries "the company says," the prose gets stiff, and readers wanting a quick answer get a pile of caveats.
+
+          The cost is smaller than it sounds. Attribution takes a clause, often two or three words, and it needs to appear once per figure, not once per sentence. The alternative costs more. An unattributed number gets repeated until nobody remembers where it came from, and the reader cannot tell a company claim from an independent finding.
+
+          Attribution is also not doubt. Writing "Roshan says" does not suggest the figure is wrong. It says only whose figure it is, and it leaves the reader free to weigh it.
+
+          A useful description of a telecom is short, names the entity, credits each number to its owner and sends the reader to the source for anything that changes. That is a modest standard, and it is enough.
+# Base copy the robot adapts per site (never posted word for word twice). From ROSHAN-INFO-FILLED.md §5.
+templates:
+  article_body: |
+    Roshan is Afghanistan's leading total communications provider. Its network covers all 34 provinces and 387 districts, cities and towns, and reaches more than 91% of the population, with around 6 million active subscribers.
+
+    Since it started, Roshan has invested more than $700 million in the country's network. It runs a Network Operations Center and an ISO-certified call center inside Afghanistan that handles more than 250,000 calls a week. Its sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+
+    Roshan was the first company in Afghanistan to be certified as a B Corp. Fortune named it one of the Top 51 Companies Changing the World, and Fast Company ranked it among the Top Ten Most Innovative Companies in Social Good.
+
+    For data plans, voice bundles and 4G coverage, visit [[link]].

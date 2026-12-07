@@ -1,0 +1,100 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/unity-asset-store
+Run folder: /root/offpage-runner/out/signup/roshan/unity-asset-store-20261119-024133
+efd40a580d72ed68cd712238a45a20d0a56d992fbd26609f85c70e3444953323
+Opened https://login.unity.com/en/sign-in
+Clicked Google sign-in.
+Chose the Roshan Google account.
+model=claude-sonnet-5-5 effort=medium
+page-text 1645
+page-text 1483
+page-text 1404
+page-text 1646
+page-shot 132
+page-shot 132
+page-shot 398
+page-text 338
+page-text 384
+page-shot 1642
+page-shot 1403
+page-text 1646
+page-shot 131
+page-text 110
+page-text 878
+page-text 1145
+page-text 159
+page-text 1334
+page-text 878
+page-text 1145
+page-text 159
+page-shot 141
+page-text 85
+page-text 85
+page-text 85
+page-text 837
+page-shot 974
+page-text 872
+page-text 1139
+page-text 102
+page-text 169
+page-text 102
+page-text 102
+page-shot 116
+page-text 85
+page-text 85
+page-text 152
+page-text 85
+page-text 85
+page-text 623
+page-text 1122
+page-text 85
+page-text 152
+page-text 85
+page-text 85
+page-shot 141
+page-text 85
+page-shot 1162
+page-shot 208
+page-text 85
+page-text 85
+page-text 1122
+page-text 85
+page-shot 1100
+page-text 1145
+page-text 100
+page-shot 223
+page-shot 156
+page-text 100
+page-text 167
+page-text 100
+page-shot 1114
+page-text 1291
+page-text 100
+page-text 1292
+page-text 100
+page-text 1294
+page-text 100
+page-text 1101
+page-shot 241
+page-shot 164
+page-text 100
+page-text 1237
+page-text 1260
+page-text 100
+page-shot 156
+page-text 1244
+page-shot 156
+page-text 100
+page-shot 162
+page-text 390
+recipe saved → /root/offpage-runner/out/recipes/unity-asset-store
+done  user=roshanaf  url=https://assetstore.unity.com/publishers/167156
+Publisher profile "roshanaf" is created on the Unity Asset Store (free). The website link https://www.roshan.af/ is saved in the Website field. I did not confirm it on the public page. The preview page's text came back as only navigation and footer, so the link is confirmed only from the publisher portal profile. The public page is probably not live until publishing requirements are met. The "Roshan" publisher name was already taken, so "roshanaf" was used. The profile picture upload saved, but the circular crop captured only a fragment of the logo. The cover banner was not uploaded.
+
+Recipe:
+1. Open https://login.unity.com/en/sign-in and click Continue with Google. Pick {brand.email}, enter the Google password if asked, then click Continue on the consent screen. Do not reload the sso-tos page, because that gives "Something went wrong".
+2. Open https://publisher.unity.com/ and click Create profile.
+3. Type the publisher name ({brand.name}, then fallbacks such as {brand.handle}), tick the Provider Agreement checkbox, and click Create profile. If the page shows "Publisher name already exists", change the name and retry. Click the checkbox only once, because it toggles. Click the input by coordinates before typing.
+4. On /account/profile, click the pencil next to Website, type {brand.url}, and click Save.
+5. Click the pencil next to Introduction. Type the headline (60 characters max, e.g. {brand.name}: {brand.tagline}) and the paragraph (300 characters max, {brand.bio} short). Click Save.
+6. Click the pencil next to Profile picture, upload the logo file with the file input, click Save in the crop dialog, then click Save on the row.
+7. Click "View on Asset Store" to reach https://assetstore.unity.com/publishers/167156 (add ?preview=1 until the profile is live).

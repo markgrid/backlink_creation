@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yola
+Run folder: /root/offpage-runner/out/signup/roshan/yola-20261116-133106
+6a0a67f5b9eda2b3e0f5d253285c7356a7f024e9287703bbe7ad443a96a6ce3e
+blocked_other  user=  url=
+Yola's Google sign-in service is down. The login page at login.yola.com loads, but "Continue with Google" always goes to public-api.yola.com/oauth-service/pb/initiate-auth/ and that returns "503 Service Unavailable – No server is available to handle this request." I tried about six times, including reloading the login page, going through the homepage "Get started" button, and opening the endpoint directly. No account, profile, or page was created, so there is no public URL, no username, and no website link. I did not try email/password signup because the task calls for Google sign-in. Retry later once the oauth-service is back up.

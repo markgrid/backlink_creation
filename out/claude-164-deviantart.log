@@ -1,0 +1,164 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/deviantart
+Run folder: /root/offpage-runner/out/signup/roshan/deviantart-20261118-210142
+501ef7d7e100514d0d0d98bf0686900b2a80cc293c1309ff73419dc32b08e39a
+Opened https://www.deviantart.com/join.
+model=claude-sonnet-5-5 effort=medium
+page-text 189
+page-text 408
+page-text 151
+page-text 415
+page-text 417
+page-text 152
+page-text 77
+page-shot 557
+page-text 417
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-shot 133
+page-text 77
+page-text 77
+page-text 2143
+page-text 2113
+page-text 1961
+page-text 1719
+page-text 1642
+page-shot 501
+page-text 234
+page-text 416
+page-shot 133
+page-text 2132
+page-text 1023
+page-text 416
+page-text 401
+page-text 416
+page-text 151
+page-text 423
+page-text 425
+page-text 152
+page-text 77
+page-text 77
+page-text 77
+page-shot 133
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 657
+page-text 410
+page-text 151
+page-text 417
+page-text 419
+page-text 152
+page-text 77
+page-text 421
+page-text 77
+page-text 77
+page-text 422
+page-text 77
+page-text 77
+page-text 419
+page-text 77
+page-text 77
+page-text 419
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 419
+page-shot 133
+page-text 77
+page-text 77
+page-text 419
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 419
+page-shot 133
+page-text 77
+page-shot 133
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 77
+page-text 270
+page-shot 213
+page-text 157
+page-text 406
+page-text 164
+page-text 400
+page-text 464
+page-text 475
+page-text 463
+page-text 1685
+page-text 184
+page-text 153
+page-text 141
+page-text 170
+page-text 209
+page-text 178
+page-text 155
+page-text 716
+page-text 690
+page-text 115
+page-text 690
+page-text 751
+page-shot 809
+page-text 722
+page-shot 171
+page-text 1248
+page-text 170
+page-text 1807
+page-text 624
+page-shot 256
+page-text 674
+page-text 495
+page-text 125
+page-shot 390
+page-text 334
+page-shot 181
+page-text 125
+page-text 813
+page-shot 869
+page-text 813
+page-text 813
+page-text 813
+page-text 125
+page-text 813
+page-text 125
+page-text 125
+page-text 1251
+page-shot 181
+page-text 125
+page-shot 544
+page-text 449
+page-shot 164
+page-text 418
+page-text 123
+page-text 238
+page-text 449
+page-text 108
+page-text 1413
+recipe saved → /root/offpage-runner/out/recipes/deviantart
+done  user=roshanaf  url=https://www.deviantart.com/roshanaf/art/Roshan-at-a-glance%3A-services-people-actually-use-1411626436
+Account roshanaf created on DeviantArt (free plan) and email confirmed. The cover banner was published as one public deviation. Its description has the short bio and the link https://www.roshan.af/ (shown as the plain URL, which the page renders as a link; I did not check that it is clickable). The link text is not the exact anchor "roshan.af". The deviation page's description text shows the URL. I did not upload the logo as an avatar or add a profile bio or cover image; the profile still has the default avatar.
+Public URL: https://www.deviantart.com/roshanaf/art/Roshan-at-a-glance%3A-services-people-actually-use-1411626436 (profile: https://www.deviantart.com/roshanaf)
+Username: roshanaf ("roshan" was taken). Password set on the site: RoshanAf#2026x.
+Recipe:
+1. Open https://www.deviantart.com/join. The Google button opens a popup that ended with no login, so use the email form. Fill email {brand.email} and a password, then click Continue with Email.
+2. Fill the username field with "roshan", then "roshanaf" if taken.
+3. Set the date of birth with custom dropdowns. Click a dropdown, then use the arrow keys, or type digits for the year (e.g. 1990). Click Join.
+4. Solve the image captcha ("Choose all the curtains"): click the matching tiles, then Confirm.
+5. Onboarding: pick "Join the Community" and Continue. Pick Safe Mode and Continue. Pick 3 art styles and Continue.
+6. In Gmail (the Primary tab), open the "Please Confirm Your Email Address" mail from DeviantArt and click Confirm My Email.
+7. Go to https://www.deviantart.com/submit/deviation. Upload {files.cover_banner} with the upload tool (the path must be under /root/offpage-runner/out/...). Close the modal and click Edit on the draft.
+8. Set the title to {brand.title}. Add tags {brand.tags} with Enter after each. Type the description: {brand.bio} plus "Official website: {brand.url}". Click Submit.
+9. Open the gallery at /{username}/gallery/all and click the item to confirm the link is shown.

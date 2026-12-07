@@ -1,0 +1,26 @@
+{
+  "platform": "urban-company",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:53:32.340Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Urban Company is a home-services marketplace with no public brand/company listing or profile pages. Steps tried: 1) opened urbancompany.com/mumbai; 2) clicked the account icon, then \"Log in or sign up\", which goes to /auth and only asks for a phone number (+91) with an SMS code, with no Google or email option; 3) the \"Register as a professional\" link did not respond to a click. No profile can be made without a phone number, so no public URL, username, or website link exists.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/urban-company-20261119-025233",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

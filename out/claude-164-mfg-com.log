@@ -1,0 +1,144 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mfg-com
+Run folder: /root/offpage-runner/out/signup/roshan/mfg-com-20261119-030135
+78978222ad46a37c5d6c74e6385bb8f97163beb360982c6f3fdfdfb15b020006
+Opened https://www.mfg.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1825
+page-text 938
+page-text 967
+page-text 1622
+page-shot 237
+page-text 186
+page-text 185
+page-text 188
+page-text 188
+page-text 116
+page-text 183
+page-text 116
+page-shot 172
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-shot 172
+page-text 116
+page-shot 286
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-shot 172
+page-text 183
+page-text 1628
+page-text 116
+page-text 1825
+page-text 355
+page-text 380
+page-text 433
+page-text 382
+page-text 382
+page-text 177
+page-text 146
+page-text 158
+page-text 85
+page-text 85
+page-shot 141
+page-text 85
+page-text 152
+page-text 85
+page-text 152
+page-text 181
+page-text 1622
+page-text 116
+page-text 183
+page-text 186
+page-text 185
+page-text 188
+page-text 188
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-text 116
+page-text 183
+page-shot 172
+page-text 116
+page-text 116
+page-text 116
+page-shot 172
+page-text 116
+page-text 116
+page-text 116
+page-shot 172
+page-text 1680
+page-shot 138
+page-shot 104
+page-shot 152
+page-shot 104
+page-shot 152
+page-shot 152
+page-text 281
+page-shot 202
+page-shot 205
+page-text 81
+page-text 81
+page-shot 137
+page-text 81
+page-text 148
+page-text 81
+page-text 148
+page-text 281
+page-text 81
+page-shot 951
+page-text 1292
+page-shot 223
+page-shot 148
+page-text 92
+page-text 1237
+page-text 159
+page-text 92
+page-text 159
+page-text 92
+page-text 159
+page-text 92
+page-shot 262
+page-text 92
+page-text 1665
+page-shot 148
+page-text 92
+page-text 92
+page-shot 148
+page-text 713
+page-shot 962
+page-text 92
+page-shot 148
+page-text 92
+page-text 92
+page-text 316
+page-shot 372
+page-text 991
+page-text 80
+page-shot 136
+page-text 325
+page-shot 136
+page-text 325
+page-shot 136
+page-text 325
+page-text 325
+page-text 469
+page-text 553
+recipe saved → /root/offpage-runner/out/recipes/mfg-com
+done  user=r.osha.n.187323@gmail.com  url=https://app.mfg.com/#/supplier/profile
+Account created and company profile filled, but the public directory page is not live yet. MFG says "Your profile has been sent for review", so the public URL is pending. The website link is visible only on the logged-in profile at https://app.mfg.com/#/supplier/profile. It is plain text inside the Company Description ("Official website: https://www.roshan.af/"), not a clickable anchor. MFG has no separate website field. Username: no username field exists; the login is r.osha.n.187323@gmail.com. The profile name is "Roshan". The site password I set is Roshan#Mfg2026x. No email confirmation was needed. I picked "Engineering & Design Services" as the closest capability because the site has no telecom category, and I left the employee-count dropdown at an arbitrary value, so both may need correcting. I did not upload the cover banner because there was no slot for it.
+
+Recipe:
+1. Open https://www.mfg.com/get-leads/ (reached via Get Started > Find Jobs > Register as a Manufacturer).
+2. Fill Email={brand.email}, First Name={brand.name}, Last Name=Team, Phone={brand.phone}, Company Name={brand.name}. Set Country={brand.country} and Number of Employees. The selects only take keyboard input: click the select, press ArrowDown, then Enter. Set a strong password and click Register Now. It shows "Creating your account..." and then "That email address already exist" on a second try, which means the account was created.
+3. Sign in at https://app.mfg.com/#/auth/login/simple. Click the fields by coordinates, type, and press Enter. The wp-login.php page gave "Invalid login details" for the same credentials.
+4. On the dashboard, click "Get Started" under "Create your Company Profile". Upload the logo (browse your files / file input), fill Address={brand.address}, City={brand.city}, Postal Code={brand.postal}, State (pick the matching option from the dropdown, e.g. Kabul), and Company Description={unique bio text including {brand.url}}. Click Save.
+5. Click Profile in the left menu, open the Capabilities tab, click Add Capabilities, pick the closest category, and click Save.
+6. Click Publish Public Profile, then Submit for Publishing. The profile goes to review. Once approved it should appear in the Manufacturer Directory.

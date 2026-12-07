@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/saasworthy
+Run folder: /root/offpage-runner/out/signup/roshan/saasworthy-20261119-022249
+1df5ddc0dd07a0adc482405bc1dee764c047f16dc87d77547f943114e4be4bfe
+Opened https://www.saasworthy.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1612
+page-shot 158
+page-shot 372
+page-shot 355
+recipe saved → /root/offpage-runner/out/recipes/saasworthy
+blocked_challenge  user=  url=
+Cloudflare IP block on saasworthy.com. Steps tried: 1) Home page loaded; clicking "Get Listed" timed out. 2) Opened /list-your-product and then the home page again; both showed the Cloudflare "Sorry, you have been blocked – You are unable to access saasworthy.com" page. No account, profile or link was created. Needs a different IP or proxy (see LOCAL-HANDOFF.md). Recipe once access works: 1. Open {site}, click Get Listed / Vendor Portal. 2. Sign in with Google ({brand.email}). 3. Fill product name {brand.name}, website {brand.url}, description {brand.bio}, category Telecommunications. 4. Upload logo. 5. Save on the free plan and check the public listing shows the link.

@@ -1,0 +1,16 @@
+{
+ "piece": "2026-12-c/netlify",
+ "draft": {
+  "title": "4 Checks for Describing a Telecom's Services and Support",
+  "tags": [
+   "Afghanistan telecom",
+   "services",
+   "customer care",
+   "ownership"
+  ],
+  "markdown": "Someone types \"Roshan call center calls per week\" into a search box. They want the company's own figure, not a guess. A useful description gives that number, says who stated it, and stops there. Here are four checks, with Roshan as the worked example.\n\n## 1. Name the company as it names itself\n\nUse the legal name once, then the short name. Roshan's legal name is Telecom Development Company Afghanistan LLC. The company says it is based in Kabul, Afghanistan, and was founded in 2002. It also states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder. All of these are the company's own statements, so write them that way.\n\n**Takeaway:** Put legal name, base and ownership in one attributed sentence near the top.\n\n## 2. List services by name, not by adjective\n\n\"A wide range of services\" tells a reader nothing. Roshan lists 4G data and call plans, eSIM, Tez-Net, credit and data loans and sharing, business solutions and the My Roshan app. Name each one. Explain it only if you can point to the company's own explanation. If you are unsure what Tez-Net includes, say it is listed as a service and send readers to the source for terms.\n\n**Takeaway:** Replace every adjective with a named service, and drop any detail you cannot source.\n\n## 3. Describe support as a setup\n\nSupport is more than a phone number. Roshan says it runs a Network Operations Center and a call center in Afghanistan, which it describes as ISO-certified. The company reports that the call center handles 250,000+ calls a week.\n\nRead that figure for what it is. It shows the call volume the company reports. It does not tell a customer how long a wait will be, or how a particular problem will be settled. Do not stretch it into a claim about quality.\n\n**Takeaway:** Pair each support figure with what it measures, and say plainly what it leaves out.\n\n## 4. Keep every number tied to its speaker\n\nFigures change, and a number without a speaker soon becomes a rumor. Write \"Roshan says\" or \"the company reports\" each time. Avoid ranking words as well. Calling a network the best or the quickest needs independent evidence, and a description built from company statements does not have it.\n\nClose by sending readers back to the primary source. Current plans, services and support channels are listed on [roshan.af](https://www.roshan.af/), and your page should invite readers to check there before relying on any figure, including the weekly call count above.\n\n**Takeaway:** End with a pointer to the company's own page and a reminder to check it for current details.\n\nA description built this way is short, and that is fine. It tells the reader who the company is, what it offers, how support is organized, and who said each thing. The reader can then verify it, which is the point of writing it down."
+ },
+ "tries": 2,
+ "cost_usd": 0.0403,
+ "problems": []
+}

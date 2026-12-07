@@ -1,0 +1,67 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/coda
+Run folder: /root/offpage-runner/out/signup/roshan/coda-20261118-124223
+959e2db4d174065b9d85a2951843e44e54cda32155fb165189a545b5369058c1
+Opened https://coda.io/
+model=claude-sonnet-5-5 effort=medium
+page-text 1391
+page-shot 122
+page-text 192
+page-shot 159
+page-shot 159
+page-shot 159
+page-shot 150
+page-shot 138
+page-text 285
+page-shot 218
+page-text 152
+page-text 219
+page-text 499
+page-text 469
+page-text 499
+page-text 469
+page-text 499
+page-text 469
+page-text 499
+page-text 566
+page-text 596
+page-text 282
+page-text 708
+page-text 199
+page-text 323
+page-text 637
+page-text 282
+page-shot 338
+page-text 282
+page-text 645
+page-text 570
+page-text 540
+page-shot 338
+page-text 282
+page-text 282
+page-text 548
+page-text 604
+page-text 282
+page-text 679
+page-text 613
+page-text 613
+page-shot 600
+page-text 790
+page-text 282
+page-text 830
+page-text 831
+recipe saved → /root/offpage-runner/out/recipes/coda
+done  user=roshan  url=https://coda.io/d/_dqLqkcQX7cu
+Created a public Coda doc about Roshan. The link is visible in the logged-in view, but I did not open the page logged out. The logo and cover banner were not uploaded: a Coda doc page has no profile or cover slot, and I did not insert the images. I did not use a published subdomain either. The doc is public through "Anyone on the internet with the link: Can view", and the page confirmed "Anyone can open the link."
+
+Account: the Chrome session was already signed in to Coda as workspace user "roshan" (r.osha.n.187323@gmail.com). No signup or onboarding was needed, and I made no username choices or plan changes (free plan).
+
+Public URL: https://coda.io/d/_dqLqkcQX7cu, which redirects to https://docs.superhuman.com/d/Roshan-Afghanistans-leading-total-communications-provider_dqLqkcQX7cu/Roshan-Afghanistans-leading-total-communications-provider_suum0aam. Username: roshan. Website link visible: yes. The anchor "Roshan 4G network" points to https://www.roshan.af/ and is the only link to the site.
+
+Recipe:
+1. Open https://coda.io/ and click "Get started for free". It goes to docs.superhuman.com/docs, already signed in via Google.
+2. Click "New doc" and wait for the spinner. If the page stays blank, click inside the page area to wake it.
+3. Click "Add page title" and type "{brand.name}: {brand.short_bio_title}", then press Enter.
+4. Click the body once. The type tool clears the focused field each time, so paste all paragraphs in one type call separated by blank lines, ending with "For data plans... visit {anchor text}". Pasting markdown does not convert it to a link, and a blank line leaves an empty paragraph between each one.
+5. Click at the end of the last line and press End. Then press Ctrl+Shift+ArrowLeft three times to select the anchor words, and press Ctrl+K. Type {brand.url} in the link box and press Enter. The page shows "Link applied".
+6. Click "Share", then the "No access" dropdown on the "Anyone on the internet with the link" row, and choose "Can view".
+7. The public URL is https://coda.io/d/_{docid}. Confirm the link is visible on the page.

@@ -1,0 +1,78 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/raindrop-io
+Run folder: /root/offpage-runner/out/signup/roshan/raindrop-io-20261118-125509
+af4a11c9c7b1abcd45372a1be17aa7ba19f7bda2701afd66ff195eb509c9099c
+Opened https://app.raindrop.io/account/signup.
+model=claude-sonnet-5-5 effort=medium
+page-shot 129
+page-text 255
+page-text 273
+page-text 70
+page-text 264
+page-shot 126
+page-text 273
+page-text 137
+page-shot 126
+page-text 70
+page-text 271
+page-text 271
+page-shot 126
+page-text 137
+page-shot 126
+page-text 267
+page-text 1162
+page-text 267
+page-shot 323
+page-text 1208
+page-text 353
+page-shot 126
+page-text 1208
+page-text 267
+page-text 232
+page-text 228
+page-text 228
+page-shot 122
+page-text 249
+page-shot 143
+page-text 87
+page-text 154
+page-text 625
+page-shot 143
+page-text 242
+page-text 225
+page-text 517
+page-shot 126
+page-text 561
+page-shot 175
+page-text 388
+page-text 561
+page-text 70
+page-text 503
+page-shot 175
+page-text 138
+page-text 503
+page-shot 141
+page-text 85
+page-text 488
+page-text 85
+page-shot 166
+page-text 503
+page-shot 175
+page-text 388
+page-text 561
+page-shot 126
+page-text 426
+recipe saved → /root/offpage-runner/out/recipes/raindrop-io
+done  user=r-osha-n-187323  url=https://r-osha-n-187323.raindrop.page/roshan-77389224
+The public Roshan collection is live and shows the website bookmark "Afghanistan's fastest 4G network" (https://www.roshan.af/) with the short bio as its description. I checked the public URL logged out and the link text is visible.
+
+The username is the auto-generated r-osha-n-187323. I tried to change it to "roshan" in Settings > Account, but it did not change, so I left it. The profile picture and cover image were not uploaded because I only completed the collection and bookmark; I did not look for an avatar slot beyond Settings > Account > Avatar > Upload.
+
+Along the way I accidentally trashed a duplicate bookmark I had added. It sits in Trash and is not public. The bookmark that is public is the one the script had saved earlier, moved into the Roshan collection.
+
+Recipe:
+1. Open https://app.raindrop.io/ and sign in with Google as {brand.email}. The script's signup URL had a trailing "." that gave a 404, so use the URL without it; the account was already signed in.
+2. In the sidebar, click "+" next to the account name, type {brand.name} and press Enter to create the collection.
+3. Add the bookmark: in Unsorted, hover the row and click "Edit", or use Add and paste {brand.url} then Submit. Be careful, because the far-right icon on a row is Delete.
+4. In the edit panel, set the title to the anchor text, which is "Afghanistan's fastest 4G network". Put {brand.bio} in the Note field. Open the Collection dropdown and pick {brand.name}.
+5. Open the collection and click Share, then tick "Share". Copy the public URL shown there.
+6. Open the public URL in a new load and confirm the link text is visible.

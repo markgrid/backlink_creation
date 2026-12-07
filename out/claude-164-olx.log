@@ -1,0 +1,15 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/olx
+Run folder: /root/offpage-runner/out/signup/roshan/olx-20261119-025422
+deb32639c247ec1aaaa35e29c9f096a23b417812f212ea823685aa414f3ad8c4
+page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.olx.in/
+Call log:
+  - navigating to "https://www.olx.in/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-shot 300
+page-shot 143
+page-shot 119
+page-shot 147
+recipe saved → /root/offpage-runner/out/recipes/olx
+blocked_challenge  user=  url=
+OLX did not load, so no account, profile or link was created. Steps tried: 1) goto https://www.olx.in/ three times, each failed with net::ERR_HTTP2_PROTOCOL_ERROR ("This site can't be reached"). 2) goto https://olx.in/ gave the same error. 3) goto http://www.olx.in/ gave ERR_BLOCKED_BY_CLIENT. No signup page was reachable, so there is no public URL, username or visible link. Recipe if the site loads: 1) open {signup url}; 2) choose Google sign-in with {brand.email}; 3) set the display name to {brand.name}; 4) pick the free plan; 5) upload the logo; 6) create the listing with the {brand.bio} text and the link "{anchor}" → {brand.url}; 7) check the public page shows the link.

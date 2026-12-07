@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/buzzsprout
+Run folder: /root/offpage-runner/out/signup/roshan/buzzsprout-20261116-145724
+6bd5ff706de35be2c17d4eb216d27615900bc5868f5f98e152e7ac3ec0e34c25
+blocked_paid  user=roshan (podcast ID 2666470)  url=https://www.buzzsprout.com/admin/2666470/dashboard
+The account and podcast listing were created on the free plan, but the website link is not publicly visible. Buzzsprout's public podcast page (the Website tab) says "Activate your Buzzsprout podcast website with a paid plan". https://www.buzzsprout.com/2666470 returns a 404 and no public URL exists on the free plan. I did not choose a plan.
+
+What was done: I signed up at buzzsprout.com with the name "Roshan" and r.osha.n.187323@gmail.com (no Google sign-in was offered). I declined the $1 Starter Kit and added the details myself. The podcast is titled "Roshan" with creator "Roshan Team", category Technology, and the square logo as artwork. The description reads: "Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces. Learn more: https://www.roshan.af/". This is plain text with the URL, because the description editor has no anchor-text option, so the "Roshan" anchor text is not applied. The link shows only in the editor's preview. The dashboard is at https://www.buzzsprout.com/admin/2666470/dashboard.
+
+Not done: the cover banner (there is no slot for it), the "try roshan, roshanaf…" username (Buzzsprout has no usernames, and the podcast ID is 2666470), and the email-verification link, which is still pending in Gmail.
+
+Buzzsprout also made me set a password for the account, so I used one separate from the Google password: RoshanBz#2026-Pod91. Please store it.

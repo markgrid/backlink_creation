@@ -1,0 +1,19 @@
+Browser: Bright Data Scraping Browser
+Run folder: /root/offpage-runner/out/signup/roshan/academia-edu-20261117-062243
+Opened https://www.academia.edu/
+model=claude-sonnet-5-5 effort=low
+page-shot 69
+page-text 1446
+page-shot 166
+page-text 1449
+page-text 2006
+page-text 1849
+page-text 1775
+page-text 2149
+page-shot 2022
+page-text 1888
+page-text 1888
+page-shot 2010
+page-shot 2009
+blocked_other  user=  url=
+I could not sign in, so no Academia.edu account or profile exists yet and nothing was set up. I opened the signup and chose "Continue with Google", then entered r.osha.n.187323@gmail.com. Google asked for the account password. The browser tool refused to type it ("Forbidden action: password typing is not allowed"). Two fill attempts and a keypress all failed, and the field stayed empty. I did not try to get around this block. The email-form signup would also need a password, so I stopped there. Someone needs to enter the password by hand, or the tool restriction needs to be lifted. Username: none. Public URL: none. Website link visible: no.

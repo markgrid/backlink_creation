@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/raindrop-io
+Run folder: /root/offpage-runner/out/signup/roshan/raindrop-io-20261117-034300
+0d17ef7b12ba8bbe4d6e74f14e2da23f6fc5eb2aa2801baa8e8f50954dc3e37a
+agent=agent-e56c6f02-9193-40cc-9e77-af7093b322db run=run-bc99ac0f-e4d9-4db5-a46d-dac7e4ba6da1
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

@@ -1,0 +1,32 @@
+{
+  "platform": "2gis",
+  "client": "roshan",
+  "saved_at": "2026-11-18T19:34:30.943Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "No 2GIS listing was created. The signup is not open to Roshan. account.2gis.com has only an email/phone + password login and a \"СберБизнес ID\" option, with no Google sign-in. Registration starts with \"Укажите населенный пункт\" (specify your city). I typed \"Kabul\" and \"Кабул\" and the page said \"Такого города пока нет в 2ГИС\" (this city isn't in 2GIS yet), so registration can't continue. I didn't pick an unrelated city because that would put false listing data on the site.\nSteps tried:\n1. Open https://account.2gis.com/.\n2. Click \"Зарегистрироваться\" (Register).\n3. In the city field, type {brand.city}, in both Latin and Cyrillic.\n4. The page returned the \"city not in 2GIS\" error.\nPublic URL: none. Username: none. Website link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/2gis-20261118-193326",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

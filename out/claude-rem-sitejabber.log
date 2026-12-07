@@ -1,0 +1,90 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sitejabber
+Run folder: /root/offpage-runner/out/signup/roshan/sitejabber-20261118-140817
+46ed91dfa9139cd10949b04a599357cfa7239ca309e2b1ee883dc64bc468a06d
+Opened https://www.smartcustomer.com/
+Filled the website.
+model=claude-sonnet-5-5 effort=medium
+page-text 1510
+page-text 607
+page-text 494
+page-text 1122
+page-text 342
+page-text 182
+page-shot 174
+page-text 377
+page-text 351
+page-shot 174
+page-text 342
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 566
+page-text 190
+page-text 193
+page-text 183
+page-text 186
+page-text 188
+page-shot 640
+page-text 118
+page-text 584
+page-shot 174
+page-text 118
+page-text 118
+page-shot 174
+page-text 575
+page-text 118
+page-text 118
+page-text 118
+page-text 566
+page-shot 174
+page-text 614
+page-text 313
+page-text 1492
+page-text 1405
+page-text 1541
+page-text 1387
+page-text 1387
+page-shot 369
+page-text 86
+page-text 1067
+page-text 268
+page-text 342
+page-text 182
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 566
+page-text 190
+page-text 193
+page-text 183
+page-text 186
+page-text 188
+page-text 584
+page-text 566
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-shot 174
+page-text 614
+page-text 364
+page-text 418
+page-text 1122
+page-text 374
+recipe saved → /root/offpage-runner/out/recipes/sitejabber
+blocked_other  user=roshan  url=
+No business listing or website link was created. The site (sitejabber.com, now SmartCustomer) won't create a business account for r.osha.n.187323@gmail.com.
+
+What the site showed: the Gmail address already has a consumer account ("Roshan G.", username roshan), and that account is logged in on www.smartcustomer.com. The business signup at biz.smartcustomer.com/register returns "That email address has already been registered." The "+biz" alias of the same Gmail gave the same error, so the site normalises aliases. "Log in with Google" on biz.smartcustomer.com returns "We were unable to find the business account. Please contact biz@smartcustomer.com". The consumer Account settings page has personal-info fields and no website, so no public page carries the Roshan link. I did not try the password-reset route, so no password reset was done.
+
+Steps tried:
+1. Opened /business and clicked "Claim your free profile", which goes to biz.smartcustomer.com/register.
+2. Step 1: Name needs first and last name ("Roshan Team"). The Role dropdown only worked by clicking it, then ArrowDown and Enter. Then Next.
+3. Step 2: filled {brand.name}, {brand.url}, {brand.email}, a new password and {brand.phone}. Picked "How did you hear about us?" with the same keyboard method and ticked the Terms checkbox. Then clicked "Register for free".
+4. Got the "already registered" error. Retried with the +biz alias and got the same error.
+5. Tried Google login on the biz login page (entered the Google password when asked) and got "unable to find the business account".
+
+Next step for a person: email biz@smartcustomer.com to link or create the business account, or run the signup with a different email address.

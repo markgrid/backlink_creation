@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/patreon
+Run folder: /root/offpage-runner/out/signup/roshan/patreon-20261117-024111
+f9b394621d04c8664e0825664e7a53e931bca9024df824bfd0d0a0576eff9422
+agent=agent-4141af11-20f5-4ea7-bdb4-01a26aa3b564 run=run-41e2dc40-e416-4c8e-b8e4-d83d2f555a7a
+(node:3465372) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshanaf  url=https://www.patreon.com/c/roshanaf/about
+Created Patreon creator account for r.osha.n.187323@gmail.com (email/password signup after Google OAuth did not open in-tab; Google account was signed in separately). Vanity URL roshan was taken; secured patreon.com/roshanaf. Onboarding: category Other, skipped social OAuth connects per rules, no paid membership or shop setup (free). Page name Roshan; About bio with HTML link <a href="https://www.roshan.af/">Roshan Afghanistan</a> saved and visible on /c/roshanaf/about. Profile and cover image uploads failed (ENOENT on all provided asset paths). Patreon still shows email verification banner; verification email was sent but confirm link was not opened in Gmail before finish. Logged-in About view shows the Roshan Afghanistan website link.

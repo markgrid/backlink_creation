@@ -1,0 +1,33 @@
+{
+  "platform": "peakd",
+  "client": "roshan",
+  "saved_at": "2026-11-17T21:54:14.136Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Could not create a Hive account, so nothing was posted on peakd. Steps tried: 1) Opened https://signup.hive.io/. It offers only Ecency (free, email), Hivedex ($ paid), HiveDapps (free, delayed, needs a community member to create the account) and Actifit ($2). There is no Google button. 2) Clicked Sign up under Ecency, the free email route. It went to https://ecency.com/signup?referral=ecency&, which stayed on a Cloudflare \"Just a moment... Performing security verification\" page with no checkbox. 3) Reloaded ecency.com/signup directly and re-entered from signup.hive.io, three attempts in all. Each time it stayed on the same Cloudflare check. No account, username, profile or article was created, and the website link is not visible anywhere.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/peakd-20261117-215340",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

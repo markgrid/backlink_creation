@@ -1,0 +1,15 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/naver-blog
+Run folder: /root/offpage-runner/out/signup/roshan/naver-blog-20261118-200844
+5bbfd49f0321294dc8d3ec15723f6e4b3813ea883a301f6d1504b7f8f6b6e160
+Opened https://nid.naver.com/user2/V2Join.
+model=claude-sonnet-5-5 effort=medium
+page-text 212
+page-text 1650
+page-text 101
+page-text 101
+page-shot 256
+page-text 203
+page-text 183
+recipe saved → /root/offpage-runner/out/recipes/naver-blog
+blocked_phone  user=  url=
+Naver signup cannot be finished with email and a company name. The page needs a real personal name, a birthdate and then a mobile-phone verification. There is no Google sign-in and no email-only route. I did not make up a birthdate or a phone number, so no account, profile, article or link was created. Steps tried: 1. The URL the script left, https://nid.naver.com/user2/V2Join. (with a trailing period), gave a 404. 2. I opened https://nid.naver.com/user2/V2Join, which redirected to /account/signup/term. 3. I clicked 'agree to all' (전체 동의하기) and then Next. 4. The name step took '{brand.name}'. 5. The next step asked for an 8-digit birthdate (생년월일), and phone verification follows after that, so I stopped there. No public URL, no username. The website link is not visible.

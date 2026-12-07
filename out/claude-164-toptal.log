@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/toptal
+Run folder: /root/offpage-runner/out/signup/roshan/toptal-20261119-032106
+7ba5744967a924fb0e12aaa459e5d2bdeae15ee5a384a5bcde47f12207b777fe
+Opened https://www.toptal.com/developers/apply.
+model=claude-sonnet-5-5 effort=medium
+page-text 754
+page-text 448
+recipe saved → /root/offpage-runner/out/recipes/toptal
+blocked_other  user=  url=
+1. Opened https://www.toptal.com/developers/apply (the earlier URL with a trailing period gave a 404). 2. It redirected to https://www.toptal.com/talent/apply. This is a freelancer application form with LinkedIn sign-up, or full name, email and password. It has no Google sign-in. 3. I did not submit it. Applicants go into a vetting process, and the site has no public brand profile page, no username, no logo slot and no website-link field. Applying a company as an individual freelancer would be a misrepresentation, and I found no public URL to put the link on. No account was created and no link was added.

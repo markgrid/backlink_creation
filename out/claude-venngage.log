@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/venngage
+Run folder: /root/offpage-runner/out/signup/roshan/venngage-20261116-132137
+1b1191a55eddc54bd5b0b5a746a7f4ca21d420579a36532d64497f6316e64a4e
+blocked_challenge  user=  url=
+I could not get logged in to Venngage, so no profile, document or website link exists. I tried "Sign up with Google" and "Log in with Google" about five times. Each time I chose r.osha.n.187323@gmail.com and clicked Continue on Google's consent screen. Every time Venngage sent me back to https://infograph.venngage.com/signin showing a logged-out "Log in to Venngage" form. The homepage still showed "Log in / Sign up for free". The dashboard URLs I tried (/my-designs and /home) returned 404. No captcha, phone request or paid-plan prompt appeared. The failure looks like the Google OAuth callback not creating a session. I did not try the email-and-password sign-up, because that would mean setting a password for the client's account. No username was set, the link is not visible, and there is no public URL.

@@ -1,0 +1,45 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/envato-market
+Run folder: /root/offpage-runner/out/signup/roshan/envato-market-20261119-032501
+ec2ff83a983f2df480c105fca6c8ff61b162e89a95f5bc1a0f269cbf50cd77db
+Opened https://account.envato.com/sign_up.
+model=claude-sonnet-5-5 effort=medium
+page-text 578
+page-text 583
+page-text 1584
+page-text 1783
+page-text 1635
+page-text 1397
+page-shot 1696
+page-shot 135
+page-text 131
+page-text 694
+page-shot 220
+page-text 175
+page-text 69
+page-shot 231
+page-text 186
+page-text 80
+page-text 386
+page-text 755
+page-shot 231
+page-text 186
+page-text 80
+recipe saved → /root/offpage-runner/out/recipes/envato-market
+blocked_challenge  user=roshan  url=
+The Envato account exists, but the profile and website link are not done. Cloudflare blocks themeforest.net, where the Marketplace shop profile lives. Link visible: no. No public profile URL. Username: roshan, taken from the Google account, not chosen by me.
+
+What happened:
+1. The script's URL had a trailing period and returned 404. I opened https://account.envato.com/sign_up without the period.
+2. I clicked "Continue with Google" and chose r.osha.n.187323@gmail.com. I typed the Google password when asked, then clicked Continue on the consent screen.
+3. Envato showed "Confirmation sent". Gmail had no confirmation mail, only "Your Envato and Google accounts are now connected".
+4. https://account.envato.com/ then showed the dashboard with "Free account" and username roshan. The Edit profile page (/account/edit) only has first name, last name, email and username. It has no bio, logo or website fields.
+5. I opened https://themeforest.net/ and https://themeforest.net/user/roshan several times. Each time the page stayed on "Just a moment... Performing security verification" with no checkbox to click. The Ray IDs were a5cc1ccf0eb34707, a5cc1cee3f034707 and a5cc1d301a564707.
+
+Recipe for another brand:
+1. Open https://account.envato.com/sign_up.
+2. Click "Continue with Google".
+3. Pick {brand.email} and type the Google password if asked.
+4. Click Continue on the consent screen.
+5. Check that https://account.envato.com/ shows "Free account".
+6. Open https://themeforest.net/user/{username}. The profile edit screen (bio, avatar, website link) is on themeforest.net, and the Cloudflare check must clear first. This needs a proxy or a local-PC browser, as in LOCAL-HANDOFF.md.
+7. Set the display name to {brand.name}, the bio to {brand.bio}, the logo, and the link {brand.url} with anchor text "{brand.name} Afghanistan".

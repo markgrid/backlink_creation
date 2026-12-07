@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/appy-pie
+Run folder: /root/offpage-runner/out/signup/roshan/appy-pie-20261116-205244
+7c7a4bb77ba8cb4780ceccc28ab25138502a6b0aa6f3080b986a9c16612af288
+agent=agent-c2d4c4f3-dda3-4652-9d7a-0ac33b58a308 run=run-7d2c682d-e951-41d6-9e20-f2b30aa0df73
+(node:2602717) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_paid  user=r.osha.n.187323  url=https://snappy.appypie.com/user/app/business-dashboard/ZGE3ZmFiYzQwMTMy
+Signed in successfully as r.osha.n.187323@gmail.com (Google). Account already existed. Three free-tier business website drafts exist (Roshan, Roshan-36, Roshan-fh; main project BID da7fabc40132). Could not set public handle to roshan—only account id r.osha.n.187323 on My Profile. To edit/publish the AI-generated website, Get Website opens paywall: STARTER $36/month (Try it/Buy it) with no free-only path; onboarding also blocks with 'Start My 7-days Trial' requiring credit card. Appy Pie Agent builder similarly requires Subscribe to Basic at ₹1,600/month before generating apps. Declined trials/upgrades per instructions; no card entered. No public subdomain resolved (e.g. roshan-fh.appypie.com NXDOMAIN). Could not upload logo files (paths not on browser host). Therefore could not add paragraphs, logo, or https://www.roshan.af/ link anchor 'Roshan' on a live public page.

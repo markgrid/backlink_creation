@@ -1,0 +1,24 @@
+{
+  "platform": "healthgrades",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:49:33.762Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Healthgrades is geo-blocked. 1. Opened https://www.healthgrades.com/. 2. The page showed \"Oops. This page is not available in your area.\" 3. Reloaded once and got the same page. No signup form was reachable, so I made no account, profile or website link. Public URL: none. Username: none. Link visible: no. A proxy in an allowed region might get past this, but I did not try one.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/healthgrades-20261119-024916",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,23 @@
+{
+  "platform": "crates-io",
+  "client": "roshan",
+  "saved_at": "2026-11-18T21:01:13.301Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "crates.io only offers \"Log in with GitHub\". There is no Google or email signup, and no profile or website-link field that doesn't depend on a GitHub account. The rules say not to connect other apps or social accounts, so I stopped. Steps tried: 1. Opened https://crates.io/. 2. Read the page; the only login option is \"Log in with GitHub\". No account, profile or link was created. Public URL: none. Username: none. Link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/crates-io-20261118-210056",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

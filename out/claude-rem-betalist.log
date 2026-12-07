@@ -1,0 +1,88 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/betalist
+Run folder: /root/offpage-runner/out/signup/roshan/betalist-20261118-130633
+d173f523e35f92938677ac3c26ffd3e87db98ddfb77ae60c82ddc9c1ae4564d6
+Opened https://betalist.com/users/sign_up.
+model=claude-sonnet-5-5 effort=medium
+page-text 275
+page-text 112
+page-text 1793
+page-text 1736
+page-text 1585
+page-text 1412
+page-text 1634
+page-text 1394
+page-shot 1702
+page-text 719
+page-text 359
+page-text 128
+page-shot 255
+page-text 326
+page-shot 184
+page-text 196
+page-text 199
+page-text 353
+page-text 150
+page-text 150
+page-text 284
+page-text 353
+page-text 150
+page-text 578
+page-text 643
+page-text 217
+page-text 210
+page-text 216
+page-shot 277
+page-shot 201
+page-text 145
+page-shot 201
+page-text 891
+page-shot 698
+page-text 145
+page-text 891
+page-text 659
+page-text 145
+page-text 658
+page-text 145
+page-text 145
+page-text 561
+page-text 635
+page-shot 201
+page-text 145
+page-text 877
+page-text 635
+page-shot 201
+page-text 877
+page-text 635
+page-text 145
+page-text 635
+page-text 632
+page-text 145
+page-text 561
+page-text 635
+page-shot 201
+page-shot 201
+page-text 877
+page-shot 201
+page-text 635
+page-text 145
+page-shot 201
+page-text 524
+page-shot 380
+page-text 412
+recipe saved → /root/offpage-runner/out/recipes/betalist
+blocked_paid  user=roshan  url=https://betalist.com/submissions/203289
+The account and a draft listing exist, but I could not publish it. BetaList only offers paid submission tiers: Premium $299, Standard $99, and "Lite", which opens a live Stripe checkout for about ₹3,788.85. I stopped there and entered no card. The listing is a private draft at https://betalist.com/submissions/203289, so there is no public page and the website link is not visible publicly. The draft's website field holds https://www.roshan.af/ and the description ends with the same URL.
+
+Username: "roshan". BetaList filled it in automatically during Google sign-in. I did not need the fallback handles.
+
+Two things to know about the draft. I did not upload the cover banner as a separate image, and my upload put it into the gallery, which now shows 5 of 5 images. Also, the starting URL the script gave (https://betalist.com/users/sign_up.) returned 404.
+
+Reusable recipe:
+1. Open https://betalist.com/ and click "Log in", then "Continue with Google". The sign_up URL was a 404.
+2. Choose {brand.email} on the Google chooser, type the Google password, click Next, then Continue on the consent screen.
+3. Click "Submit Startup". In the "Join BetaList" modal, leave the name as "roshan" and choose the email digest "No, thanks". Click "Save profile", then "Submit your startup".
+4. On https://betalist.com/submit, type {brand.url} into WEBSITE URL and click Continue. Wait for the auto-draft, then open https://betalist.com/submissions/{id} and click Continue.
+5. On the wizard review page, type {brand.name} into Product name, a short pitch into Pitch, and {brand.directory_description} into DESCRIPTION.
+6. Upload {logo_square} with the upload tool. It must be the path that exists on the local filesystem, not /app/.... Click "Add topic" (a point click works) and pick "Mobile". If an upload lands in the wrong slot, re-upload the logo.
+7. The "Looks good" button does not respond to a text click. Click it with the selector button:has-text("Looks good").
+8. The next page offers Premium $299, Standard $99 and "Choose Lite" (Stripe checkout). All of these are paid, so the free path ends here.

@@ -1,0 +1,9 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/crates-io
+Run folder: /root/offpage-runner/out/signup/roshan/crates-io-20261118-210056
+e36aa04e4d7a13faae7bf4cebb5e921815d0353246d324cdb2faade6faf922ba
+Opened https://crates.io/
+model=claude-sonnet-5-5 effort=medium
+page-text 1212
+recipe saved → /root/offpage-runner/out/recipes/crates-io
+blocked_other  user=  url=
+crates.io only offers "Log in with GitHub". There is no Google or email signup, and no profile or website-link field that doesn't depend on a GitHub account. The rules say not to connect other apps or social accounts, so I stopped. Steps tried: 1. Opened https://crates.io/. 2. Read the page; the only login option is "Log in with GitHub". No account, profile or link was created. Public URL: none. Username: none. Link visible: no.

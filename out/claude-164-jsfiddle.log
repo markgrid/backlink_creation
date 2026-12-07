@@ -1,0 +1,55 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/jsfiddle
+Run folder: /root/offpage-runner/out/signup/roshan/jsfiddle-20261118-205133
+49d447c27563e654e81aa7c7428ec37e797feec94cb789a2623fa3cce3373d9c
+Opened https://jsfiddle.net/user/login/
+Typed the Google password and continued.
+model=claude-sonnet-5-5 effort=medium
+page-text 189
+page-text 289
+page-text 197
+page-text 203
+page-text 197
+page-text 285
+page-text 129
+page-text 306
+page-text 197
+page-text 285
+page-text 413
+page-shot 129
+page-shot 129
+page-shot 124
+page-text 413
+page-text 1772
+page-shot 128
+page-text 413
+page-text 381
+page-text 544
+page-shot 255
+page-shot 253
+page-shot 257
+page-shot 252
+page-text 129
+page-text 129
+page-text 196
+page-text 129
+page-text 196
+page-text 129
+page-text 196
+page-text 129
+page-text 196
+page-text 129
+page-text 129
+page-text 450
+page-text 129
+page-text 424
+recipe saved → /root/offpage-runner/out/recipes/jsfiddle
+done  user=roshanaf  url=https://jsfiddle.net/u/roshanaf/fiddles/
+Profile is live at https://jsfiddle.net/u/roshanaf/fiddles/. Username is roshanaf, because "roshan" was already taken. The website link is visible on the public profile, shown as "www.roshan.af/" and pointing to https://www.roshan.af/. The profile shows name Roshan, location Kabul, Afghanistan, and the company name. I did not set a bio, logo or cover image: the settings page has no bio, avatar or cover field. I did not scroll through the whole settings page or look for an upload control. The profile page shows only initials "RO".
+
+Recipe:
+1. Open https://jsfiddle.net/user/signup/. There is no Google sign-in, only a form.
+2. Fill Username {brand.username}, E-mail {brand.email} and a site-specific password. Click "Create an account". If the username is taken ("is already taken"), retype the next fallback and submit again.
+3. The page signs you in and goes to the home page. Click your username in the menu, then "Settings", or go to https://jsfiddle.net/user/settings/profile/.
+4. Typing by field label timed out on this page. Click each input by coordinates, then type: First name {brand.name}, Location {brand.city}, Company name {brand.name}, Website {brand.url}.
+5. Press End and click "Save". In my run the page showed no confirmation, so I checked by clicking the user icon in the header. That opens the public profile at https://jsfiddle.net/u/{username}/fiddles/ and shows the name, location and website link.
+No email confirmation was needed.

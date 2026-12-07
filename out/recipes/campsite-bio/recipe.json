@@ -1,0 +1,30 @@
+{
+  "platform": "campsite-bio",
+  "client": "roshan",
+  "saved_at": "2026-11-17T22:59:53.179Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Blocked by network page. Steps: 1. Opened campsite.bio, clicked Sign Up Free, reached app.campsite.bio/create-account. 2. Page said Campsite.bio can't be opened from this network (VPN/proxy). 3. Retried create-account twice and login once with the same result. No account, profile, URL or username was created; the website link was not added.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/campsite-bio-20261117-225921",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

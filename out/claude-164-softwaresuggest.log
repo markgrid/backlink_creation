@@ -1,0 +1,44 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/softwaresuggest
+Run folder: /root/offpage-runner/out/signup/roshan/softwaresuggest-20261119-022356
+f43f4d7469c357ced46d0dbc9e5efb870ee85ff5db5e5ea11d87d5c0baef69b0
+Opened https://www.softwaresuggest.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1927
+page-text 1525
+page-text 1545
+page-text 1525
+page-text 382
+page-text 1525
+page-text 1545
+page-text 200
+page-text 1545
+page-shot 189
+page-text 200
+page-text 200
+page-text 200
+page-text 200
+page-text 1545
+page-shot 189
+page-shot 189
+page-text 1545
+page-shot 189
+page-text 200
+page-shot 189
+page-text 1545
+page-shot 189
+page-text 1545
+page-text 1545
+page-shot 189
+recipe saved → /root/offpage-runner/out/recipes/softwaresuggest
+blocked_other  user=  url=
+No account was created. SoftwareSuggest's vendor signup form rejects the Gmail address. It shows "Domain with this name is not allowed for signup" under the email field, so it only accepts a business-domain email. I only have access to r.osha.n.187323@gmail.com. I did not use media.relations@roshan.af, because I can't open its inbox to confirm it. I also didn't want to use an address I can't verify. The site has no Google sign-in option on this form. No profile, public URL or username exists, and the website link is not visible anywhere.
+
+Steps tried:
+1. Opened https://www.softwaresuggest.com/ and clicked "Add a Product", which goes to /vendors.
+2. Clicked "Create a Free Listing", which goes to /vendors#vendor_portal_login and shows the "List Your Product - It's Free" form.
+3. Filled Name=Roshan, Email=r.osha.n.187323@gmail.com, Organization=Roshan and Website=https://www.roshan.af/.
+4. Set the phone country flag to Afghanistan (+93) and entered 799971333, the brand's public number. The phone field is required.
+5. Chose "Kabul" in the Company Head Office dropdown.
+6. Clicked Next. The email field then showed the domain error above, so the form can't go further.
+
+Recipe for another brand: 1. Open /vendors and click "Create a Free Listing". 2. Fill Name={brand.name}, Email={brand.email}, Organization={brand.name}, Website={brand.url}, and Phone with the country flag set to {brand.country}. 3. Pick {brand.city} as Company Head Office, then click Next. This only works with a work-domain email, such as {brand.email} on the brand's own domain, whose inbox the agent can open.

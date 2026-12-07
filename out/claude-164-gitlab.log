@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/gitlab
+Run folder: /root/offpage-runner/out/signup/roshan/gitlab-20261118-204059
+4beda7936b433459cb215cb30fe2b6bdc511e8cf704248b4f3bf908d0e132c8b
+Opened https://gitlab.com/users/sign_in
+blocked_challenge  url=
+The signup page is a human-check or a block. The script stopped before calling Sonnet.

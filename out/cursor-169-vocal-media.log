@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/vocal-media
+Run folder: /root/offpage-runner/out/signup/roshan/vocal-media-20261116-233509
+c0bf644bda31163ea9153f6883740591cb2f547913f8448c649274e84a05767c
+agent=agent-6c990d98-2a9a-4087-b7b6-98b7b59aeea8 run=run-832c9c21-6355-49ca-8b96-3bca8f017e91
+blocked_other  user=  url=
+vocal.media loads but shows a geo-restriction on every URL tried (https://vocal.media/, /sign-in, /auth): title 'Service Not Available in Your Location', heading 'Vocal is not available in your country', with text that the decision safeguards platform security and reliability. No Sign in, Sign up, Google auth, or article submission UI is offered—only the blocking message and copyright footer. Cannot create account, profile, or publish article; website link could not be added.

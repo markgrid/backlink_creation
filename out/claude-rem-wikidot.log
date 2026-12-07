@@ -1,0 +1,74 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wikidot
+Run folder: /root/offpage-runner/out/signup/roshan/wikidot-20261117-201836
+0735df4e3ad321bfceff407febc139049042c521d9e1869a3540853300c8a219
+Opened https://www.wikidot.com/
+Typed the Google password and continued.
+model=claude-sonnet-5-5 effort=medium
+page-text 1383
+page-shot 144
+page-text 155
+page-text 155
+page-text 155
+page-text 1445
+page-text 155
+page-text 1464
+page-text 346
+page-text 131
+page-text 468
+page-text 616
+page-text 506
+page-text 455
+page-text 455
+page-shot 792
+page-text 154
+page-text 274
+page-shot 330
+page-text 127
+page-text 127
+page-text 116
+page-text 813
+page-text 162
+page-text 285
+page-text 762
+page-text 136
+page-text 171
+page-text 905
+page-text 931
+page-text 288
+page-text 483
+page-text 137
+page-text 766
+page-text 1383
+page-text 155
+page-text 155
+page-text 155
+page-text 1402
+page-text 88
+page-text 146
+page-text 150
+page-text 127
+page-text 170
+page-text 265
+recipe saved → /root/offpage-runner/out/recipes/wikidot
+blocked_other  user=  url=
+No account or page was created. The Wikidot confirmation email never reached Gmail, so I could not finish signup.
+
+What the page showed: signup form on https://www.wikidot.com/ (username, email, password). After I submitted it, Wikidot showed "Please check your email box. We have just sent a confirmation email to you."
+
+What I tried:
+1. Filled the form with username "roshan" and email r.osha.n.187323@gmail.com. Wikidot said the name was already taken.
+2. Changed the username to "roshanaf" and submitted. Wikidot accepted it and showed the "check your email" page. The password field had been prefilled by the script with what looks like the Google password. I replaced it with a separate password (RoshanWiki#2026xq).
+3. Opened Gmail. Google asked for the account password, I entered it, and Gmail loaded.
+4. Searched Gmail for "wikidot" and "from:wikidot.com", and looked in All Mail, Spam and the Inbox. Nothing from Wikidot turned up.
+5. Waited and rechecked, then submitted the signup a second time with "roshanaf" and checked Gmail again. Still nothing.
+
+I did not try the Wikidot sign-in page with the new credentials, so I can't say whether the account exists unconfirmed. Without the confirmation link I could not create the wiki or the page, upload the logo, or add the website link.
+
+Recipe for another brand:
+1. Open https://www.wikidot.com/.
+2. Fill the username field with {brand.handle}, trying fallbacks if it says taken.
+3. Fill the email field with {brand.email}.
+4. Fill the password field with a new password.
+5. Click "Sign up".
+6. Open the confirmation link from the email at {brand.email}.
+7. Create a wiki on the free plan, then add a page with {brand.bio} and a link to {brand.url} with the anchor {brand.name}.

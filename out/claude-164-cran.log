@@ -1,0 +1,9 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/cran
+Run folder: /root/offpage-runner/out/signup/roshan/cran-20261119-040140
+a9081ac66b1aa33ca4ffb0ec2fa4cf0c88f9c34d0d94cc20626a6c2dd16d9a0f
+Opened https://cran.r-project.org/
+model=claude-sonnet-5-5 effort=medium
+page-shot 102
+recipe saved → /root/offpage-runner/out/recipes/cran
+blocked_other  user=  url=
+CRAN (cran.r-project.org) has no signup, login, profile or company listing feature. The page shows only R downloads, source code, documentation and package lists. The only way to add content is to submit an R software package, which doesn't fit a telecom brand profile, and there is nowhere to put a website link. Steps tried: 1) Opened https://cran.r-project.org/. 2) Checked the left menu and main content: Mirrors, Search, Packages, Task Views, Manuals, FAQs, Donate. None offer an account or profile. No account, profile or link was created.

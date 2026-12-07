@@ -1,0 +1,47 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/microlaunch
+Run folder: /root/offpage-runner/out/signup/roshan/microlaunch-20261118-134459
+a056ae761937069b4e879ab63709f99608db95cf202ae4e89825359e74c25550
+Opened https://microlaunch.net/
+model=claude-sonnet-5-5 effort=medium
+page-text 1451
+page-text 1329
+page-text 93
+page-shot 149
+page-text 1231
+page-text 101
+page-text 99
+page-text 99
+page-text 99
+page-text 99
+page-shot 155
+page-text 1435
+page-text 1451
+page-text 1183
+page-text 308
+page-text 1064
+page-text 95
+page-text 1079
+page-shot 160
+page-text 104
+page-text 104
+page-text 1180
+page-text 1071
+page-text 1328
+page-text 1144
+recipe saved → /root/offpage-runner/out/recipes/microlaunch
+blocked_paid  user=roshan  url=
+No public Roshan page or website link was created. Every route that can hold the link needs a paid Pro launch credit. The account already existed and was signed in as username "roshan" (r.osha.n.187323@gmail.com, display name roshan), but it has no public page: microlaunch.net/roshan and /@roshan both return 404.
+
+What I tried:
+1. Clicked New Launch. A "Pick your Launch" modal showed only Pro Launch ("Go Pro Now!") and no free option.
+2. Opened HQ > Products. It showed "Buy a premium credit first. Unlock scheduling and Quick launch." Submit product did nothing, and /submit redirects to /premium#pricing.
+3. Opened HQ > Profile (/hq/profile). It has only Name and Email fields, with no website, logo or social fields.
+4. Opened HQ > Your Blog Posts. It said "Premium launch required. You need at least one product with a Pro, Plus, or Ultimate launch to create a blog post."
+5. Directories under HQ is also a premium-gated area. I did not open it, so I haven't confirmed that.
+
+I did not buy credits. Link visible: no.
+
+Reusable recipe, which stops at the same paywall for any brand:
+1. Sign in via Google as {brand.email}.
+2. Go to /hq/products.
+3. Click Submit product. A new product needs a paid Pro credit, so the free path ends here.

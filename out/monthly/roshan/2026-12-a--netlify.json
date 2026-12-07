@@ -1,0 +1,16 @@
+{
+ "piece": "2026-12-a/netlify",
+ "draft": {
+  "title": "Reading an operator's own coverage and subscriber figures with care",
+  "tags": [
+   "Afghanistan telecom",
+   "coverage",
+   "network",
+   "ownership"
+  ],
+  "markdown": "Someone who types \"Roshan coverage Afghanistan\" or \"Roshan subscribers\" into a search bar is looking for the company's own numbers. That is a fair place to start, provided the reader remembers what kind of source it is: an operator describing itself, not an outside party measuring it. Roshan, based in Kabul, makes a useful worked example.\n\n## Identify who is speaking\n\nThe company's legal name is Telecom Development Company Afghanistan LLC, and Roshan says it was founded in 2002. It states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder. Those details tell you who is speaking: a single-owner company presenting its own work. There is nothing improper in that, but it means the figures are chosen and framed by the party they describe.\n\n**Takeaway:** Before reading any number, note who published it and who owns the publisher.\n\n## Read coverage claims as claims about signal\n\nA published coverage figure, whether a share of the population or a count of provinces, describes where an operator says its signal reaches. It does not tell you how a call sounds indoors, how busy a tower gets in the evening, or how a remote district in a given province fares. Look for the definition: is it population or land area, outdoor or indoor, voice or data, and which generation of technology? If the page does not say, treat the claim as incomplete rather than wrong.\n\n**Takeaway:** Find the definition beside every coverage figure, and if there is none, treat the figure as unfinished.\n\n## Treat investment and call volumes as effort, not quality\n\nRoshan says it has invested more than $700 million in Afghanistan's network. The company also reports a Network Operations Center and an ISO-certified call center in Afghanistan that handles 250,000+ calls a week. These point to scale and to a support structure. They do not measure service quality. Spending says nothing about what customers experience, and a high call count could reflect heavy demand, frequent problems, or both. An ISO certificate refers to a named standard for how an organization manages its processes, so check which standard is meant and what it covers.\n\n**Takeaway:** Ask what the number would look like if service were poor; if it would look the same, it proves little about quality.\n\n## Look for a second source\n\nSubscriber totals raise their own questions. Do they count registered SIM cards or people who used the network recently? Which month or year do they cover? Operators may define \"active\" differently, so a total from one company cannot be set neatly beside another's. For the company's own pages, start at [Roshan Afghanistan](https://www.roshan.af/), then place what you find next to outside material: regulator filings if they are available, independent network reports, and the accounts of people who use the service in your own province.\n\n**Takeaway:** Use the operator's page as one source, and add a second before you rely on any figure."
+ },
+ "tries": 1,
+ "cost_usd": 0.0256,
+ "problems": []
+}

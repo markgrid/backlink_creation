@@ -1,0 +1,156 @@
+# Client pack: everything the runner may say about this client. No secrets here.
+#
+# approved: the runner refuses every real API call (even drafts) for this client until this is true.
+#   Parteek sets it to true after reviewing the texts below. The runner also refuses while any TODO is left.
+#
+# Facts source: roshan.af About Us + Contact pages and the site's schema.org data, read 2026-11-16
+#   (raw: out/brand/home.json, out/brand/about-contact.json). Not from MarkGrid Supabase yet.
+# Test phase (decided 2026-11-16): posts go out as drafts/tests on the existing Kunal / ops accounts.
+#   Roshan has agreed we may use them to test the new system.
+
+client: roshan
+approved: true   # REVIEW the brand texts and the article below, then set to true
+
+brand:
+  name: Roshan
+  legal_name: Telecom Development Company Afghanistan LLC
+  target_url: https://www.roshan.af/
+  anchor_text: Roshan
+  bio_short: "Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces."
+  bio_long: >-
+    Roshan is Afghanistan's leading total communications provider, covering all 34 provinces and more than
+    91% of the population with about 6 million active subscribers. It offers 4G data and call plans, eSIM,
+    business solutions and the My Roshan app, backed by more than $700 million invested in the country.
+  logo_url: https://www.roshan.af/web-app-manifest-512x512.png
+  email: media.relations@roshan.af
+  phone: "+93 79 997 1333"          # overseas number; in Afghanistan dial 333
+  address: Across Shahr-e-Naw Park, PD10, Kabul 1001, Afghanistan
+  country: Afghanistan
+  socials:
+    facebook: https://www.facebook.com/RoshanConnects
+    instagram: https://www.instagram.com/roshanconnects/
+    x: https://x.com/RoshanConnects
+    linkedin: https://www.linkedin.com/company/roshan/
+    youtube: https://www.youtube.com/@RoshanConnects
+    google_business: https://maps.app.goo.gl/odmeN67xe5gpUb2j8
+    whatsapp: https://wa.me/93728333333
+  # Added 2026-11-16 from /root/roshan-seo-info/ROSHAN-INFO-FILLED.md (copy: identity/assets/roshan/SOURCE-ROSHAN-INFO-FILLED.md)
+  founded: 2002
+  city: Kabul
+  postal_code: "1001"
+  contact_url: https://roshan.af/contact-us
+  category: Telecommunications
+  owner: Aga Khan Fund for Economic Development (AKFED), sole shareholder
+  author_name: Roshan Team
+  author_title: Communications Team, Roshan
+  tags: [Afghanistan telecom, 4G Afghanistan, mobile network Afghanistan, data bundles, voice bundles]
+  # Anchor texts, picked per platform by engine/brand.py (stable per platform). Mostly brand/URL anchors on purpose:
+  # many exact keyword anchors look like link spam to Google.
+  anchors:
+    - {text: Roshan, weight: 50}
+    - {text: roshan.af, weight: 20}
+    - {text: Roshan Afghanistan, weight: 15}
+    - {text: Roshan 4G network, weight: 10}
+    - {text: "Afghanistan's fastest 4G network", weight: 5}
+  # Directory/listing description. "Fastest 4G" is Roshan's own claim, so it is attributed, not stated as fact.
+  directory_blurb: >-
+    Roshan is Afghanistan's leading telecom provider, with a 4G network it describes as the country's fastest,
+    covering all 34 provinces and about 6 million subscribers. It offers data plans, voice bundles and internet
+    services for people and businesses. Learn more at https://www.roshan.af/.
+  # Facts the robot may use when it writes new text on a site (nothing outside these and the bios above).
+  facts:
+    - Covers all 34 provinces and 387 districts, cities and towns; reaches more than 91% of the population.
+    - About 6 million active subscribers.
+    - Has invested more than $700 million in Afghanistan's network.
+    - Runs a Network Operations Center and an ISO-certified call center in Afghanistan handling 250,000+ calls a week.
+    - Sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+    - First company in Afghanistan certified as a B Corp.
+    - Named by Fortune among the Top 51 Companies Changing the World; by Fast Company among the Top Ten Most Innovative Companies in Social Good.
+    - Services include 4G data and call plans, eSIM, Tez-Net, credit/data loans and sharing, business solutions and the My Roshan app.
+  title_pattern: "{topic}: how Roshan keeps Afghanistan connected"
+
+# Files the robot may upload (logo, cover). Copied from /root/roshan-seo-info/assets/ on 2026-11-16.
+assets:
+  logo_square: identity/assets/roshan/roshan-logo-square-512.png     # 512x512, profile pictures
+  cover_banner: identity/assets/roshan/roshan-cover-banner.jpg       # 2240x900, headers/covers
+  icon: identity/assets/roshan/roshan-icon-180.png                   # 180x180
+  logo_mark_svg: identity/assets/roshan/roshan-logo-mark.svg         # 70x43 mark
+  # Overview documents for document-upload sites (built by `./run -m content.docs --client roshan` from this file).
+  overview_pdf: identity/assets/roshan/roshan-overview.pdf           # 4 pages, one link "Roshan Afghanistan"
+  overview_docx: identity/assets/roshan/roshan-overview.docx         # same content, editable
+  overview_pptx: identity/assets/roshan/roshan-overview.pptx         # 5 slides, link on the last slide
+
+# Accounts the browser lane signs up with (step 2). Not secrets: the Google session lives in profiles/roshan/ (gitignored).
+accounts:
+  google: r.osha.n.187323@gmail.com   # signed in once by a person via ./login.sh roshan
+  # Password for that Google account is in vault/roshan-google.password (not committed). The signup task types it when Google asks.
+
+# One entry per article. `key` must never change once published: it is how reruns know a post already exists.
+# Use {brand.name}, {brand.target_url}, {brand.anchor_text} in the text; [[link]] becomes a link to target_url with anchor_text.
+# overrides: per-platform title/body, so each platform gets unique text.
+articles:
+  - key: intro-2026-11
+    # Drafted by Claude (OpenRouter, anthropic/claude-sonnet-5.5) from the site facts only, 2026-11-16. Facts checked by hand.
+    title: "Building Mobile Connectivity in Afghanistan: A Look at Roshan"
+    tags: [telecom, afghanistan, mobile, connectivity]
+    body: |
+      Mobile networks are the main way many people reach communication and digital services, and building them takes sustained investment in infrastructure, staff and support. Roshan, formally Telecom Development Company Afghanistan LLC, is one operator working on this in Afghanistan. It describes itself as the country's leading total communications provider. This article uses Roshan as a case study, drawing on figures the company publishes on its own website. They are self-reported and have not been independently verified here.
+
+      ## Coverage and scale
+
+      The company says its network covers all 34 provinces and 387 districts, cities and towns. It reports reaching more than 91% of the population and serving about 6 million active subscribers.
+
+      In a country with many separate communities, reach is about more than raw subscriber counts. A network that serves provincial centers and smaller districts has to be built and maintained in many places at once. Roshan's stated footprint, spanning every province, reflects that goal, though the company does not publish a breakdown of service quality by region.
+
+      ## What the network offers
+
+      Roshan's site carries the tagline "Fastest 4G Network in Afghanistan". That is the company's own claim, and this article does not assess it. The services listed on the site include:
+
+      - **4G data and call plans** for individual customers.
+      - **eSIM**, priced at 110 AFN for a new eSIM and 60 AFN to convert an existing SIM.
+      - **Tez-Net**, listed among its data offerings.
+      - **Credit and data loans and sharing**, which let customers borrow or share airtime and data.
+      - **Business solutions** for companies.
+      - **The My Roshan app**, which supports multiple accounts, top-ups and real-time usage tracking.
+
+      The eSIM option is a practical detail. An eSIM lets a subscriber activate a plan without a physical card, and the separate conversion price suggests the company expects some customers to move over from existing SIMs. The app covers everyday self-service tasks: topping up, checking usage and managing more than one account.
+
+      Anyone comparing options can find plans and pricing on the [[link]] website.
+
+      ## Operations and customer care
+
+      Building a network also means running it. Roshan says it operates a Network Operations Center and an ISO-certified call center inside Afghanistan. According to the company, the call center handles more than 250,000 calls a week.
+
+      Customer care is offered in Dari, Pashto and English, from 6 AM to 10 PM, seven days a week. The company reports a response rate of about 97%. Offering support in the main local languages and for long daily hours is a service-design choice, and it matters for subscribers who rely on a phone for most of their communication.
+
+      Roshan also points to quality certifications. Its Customer Care, Technology and Sales functions were, it says, the first in Afghanistan to receive ISO-9001:2008 certification. It also says it was the first company in Afghanistan certified as a B-Corp, a designation that assesses a business's social and environmental practices.
+
+      ## Investment, ownership and employment
+
+      The company reports more than $700 million invested in Afghanistan to date. Its sole shareholder is the Aga Khan Fund for Economic Development (AKFED), which is part of the Aga Khan Development Network (AKDN).
+
+      On employment, Roshan says it directly employs about 900 people. Of these, 99% are Afghan nationals and 15% are women. It also estimates that its activities support about 45,000 indirect jobs. The company does not detail how it calculates the indirect figure on the pages reviewed, so it is best read as an estimate of wider economic involvement.
+
+      Together these figures describe a telecom operator as a long-term, capital-intensive business. It needs funding up front and a large local workforce to keep running, and it has to maintain service across a wide geography.
+
+      ## Recognition and community activity
+
+      Roshan cites several outside recognitions. Fortune named it among the Top 51 Companies Changing the World, and Fast Company ranked it among the Top Ten Most Innovative Companies in Social Good.
+
+      The company also lists community activities. For Ramadan 2026, it says it supported more than 3,000 families across all provinces. It is also a sponsor of the Afghanistan Champions League, specifically the second season of "Gam ba Gam". Sponsorships and relief programs like these are common ways for telecom operators to build brand presence and community ties, and the company presents them as part of its social role.
+
+      ## Takeaways
+
+      Roshan's profile shows what a large-scale mobile buildout can involve: nationwide coverage, a domestic operations center and call center, multilingual customer support, a mix of data, call and digital self-service products, and a workforce that is almost entirely local. The figures come from the company itself, so readers who need detailed or independently checked data on coverage, speeds or pricing should look for third-party sources. As a snapshot of how connectivity is being delivered in Afghanistan, the company's published numbers show an operator working to reach most of the population and to support the services built on its network.
+    overrides: {}
+
+# Base copy the robot adapts per site (never posted word for word twice). From ROSHAN-INFO-FILLED.md §5.
+templates:
+  article_body: |
+    Roshan is Afghanistan's leading total communications provider. Its network covers all 34 provinces and 387 districts, cities and towns, and reaches more than 91% of the population, with around 6 million active subscribers.
+
+    Since it started, Roshan has invested more than $700 million in the country's network. It runs a Network Operations Center and an ISO-certified call center inside Afghanistan that handles more than 250,000 calls a week. Its sole shareholder is the Aga Khan Fund for Economic Development (AKFED).
+
+    Roshan was the first company in Afghanistan to be certified as a B Corp. Fortune named it one of the Top 51 Companies Changing the World, and Fast Company ranked it among the Top Ten Most Innovative Companies in Social Good.
+
+    For data plans, voice bundles and 4G coverage, visit [[link]].

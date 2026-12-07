@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/comparably
+Run folder: /root/offpage-runner/out/signup/roshan/comparably-20261116-231457
+6caf6e6afb32829aa4291ab1dbeab921a1b445a17f2b9939c3667f743cc84a63
+agent=agent-f767a1d0-c78b-4acb-ace4-cc59be890a21 run=run-161046e0-72b0-44aa-b71b-c0422cc039a3
+(node:2970515) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Reached comparably.com initially and opened the Sign Up modal with “Continue with Google,” but clicks on Continue with Google and Login timed out (cookie banner + modal). After navigating to /signup, the site began showing Akamai “Access to this page has been denied – Press & Hold to confirm you are a human (and not a bot)” on all pages (home, signup, companies). Repeated clicks on the press-and-hold control did not pass verification; browser tools cannot perform a hold gesture. Could not complete Google sign-in, company profile, or add https://www.roshan.af/ with anchor “Roshan Afghanistan.”

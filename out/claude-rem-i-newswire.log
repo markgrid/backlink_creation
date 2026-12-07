@@ -1,0 +1,15 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/i-newswire
+Run folder: /root/offpage-runner/out/signup/roshan/i-newswire-20261118-152102
+4bb21c704c670f557f502e49438532335bae2d752428a339b38f577516e9cf65
+Opened https://www.newswire.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1597
+page-text 1588
+page-text 1348
+page-text 119
+page-shot 175
+page-shot 128
+page-text 228
+recipe saved → /root/offpage-runner/out/recipes/i-newswire
+blocked_paid  user=  url=
+No profile or link was created. https://www.i-newswire.com/ and its /register path both redirect to https://www.newswire.com/ (an ACCESS Newswire brand). That is a paid press-release distribution service, with packages from $399 per release. I found no free signup and no public brand-profile feature. Steps tried: 1) Opened i-newswire.com, which redirected to newswire.com. 2) Opened /register, which redirected to /our_prices, a pricing page. 3) Clicked "Get Started", which stayed on the pricing page. 4) Clicked "Log In", which went to app.accessnewswire.com/login/newswire. That page has only an email field and Continue, with no Google button and no signup option. I stopped there because the only route to a public page is a paid release, and the rules say to stay on the free plan.

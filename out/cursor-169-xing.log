@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/xing
+Run folder: /root/offpage-runner/out/signup/roshan/xing-20261116-221145
+b1e8f2428884d99701009030e60665c52afefe5f207ec7d6b44cac2b45ef5f10
+agent=agent-3d69741a-f4f2-45ed-9e65-7dd1283da85b run=run-a026351d-ba46-4826-a4de-142dd524c3d3
+(node:2806446) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not create a XING account for r.osha.n.187323@gmail.com, so the Roshan brand profile was never set up. Google sign-in worked once (account chooser + password), but XING returned to /start/signup without finishing registration. On login, email/password failed (no account). On signup, "Continue with Google" does not launch OAuth (page unchanged), while "Continue with Apple" does. Email registration repeatedly hits FriendlyCaptcha: "Click to start verification" shows "Verifying you are human..." then resets to the form after ~30–60s without success after several tries. Gmail inbox has no XING confirmation. Blocked at account creation before onboarding, profile, or website link.

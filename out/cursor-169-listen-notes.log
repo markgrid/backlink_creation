@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/listen-notes
+Run folder: /root/offpage-runner/out/signup/roshan/listen-notes-20261116-203010
+cef98a9df8c5c6ae34abe964b392162e13431d30624c191a937d51147c4ad1a3
+agent=agent-3c766e87-b587-4fa0-ac70-ef392d0a7f35 run=run-2158ad35-29c3-4565-8505-fec506e7fcad
+(node:2542670) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshan28  url=https://www.listennotes.com/@roshan28/
+Signed in with Google (r.osha.n.187323@gmail.com). Account already existed as @roshan28; display name set to Roshan Team. Profile updated (URL 1: https://www.roshan.af/, X @RoshanConnects, Instagram @roshanconnects). Public Listen Later playlist: https://www.listennotes.com/playlists/roshans-podcast-playlist-24NCEpiGRj1/episodes/ (Public, by Roshan Team). Logo/cover uploads failed: brand asset paths returned ENOENT in the browser environment. Could not change username to roshan (handle remains roshan28). Playlist SETTINGS tab was hard to open (onboarding tooltip); playlist title/description not fully rebranded. Website link appears on profile via link icon (URL 1), not as visible anchor text "Roshan" in extracted page text. No paid plan or card required; billing page shows no active subscription setup.

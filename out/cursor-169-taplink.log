@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/taplink
+Run folder: /root/offpage-runner/out/signup/roshan/taplink-20261116-210551
+df94524c7c37c041472a905db1228e453c8e58dd93dabff152df0e4b93e8dfe2
+agent=agent-87fc5bb0-8846-4547-8d4e-19c27bae6433 run=run-142c3afd-5fd7-4cc6-b84f-c548957d7a93
+(node:2634420) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

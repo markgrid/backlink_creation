@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="en" data-lang="en" data-country="US" dir="ltr" data-environment="production" data-version="v-2611170638-e5b06-production" data-region="us" data-variant="desktop"><head><script src="https://padlet.net/v3/modern/rdd-v3.min.js" data-loader="RS_JS_SDK" data-rsa-write-key="22crxVC2QvBTRHCDzJOaFA68siE" async=""></script>
+    <meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="YPkxeMIH1J0UDSIyWy4eb2XRAKWti_li7kmwM5K8KKoJF5PQVU6pR8KMQ-O7S_YmC-VVRB0pkVfcQBqdCf7yvQ">
+
+    <meta name="webmcp-catalog" content="v-2611170638-e5b06-production.a">
+    <script type="application/json" id="webmcp-anonymous-tools">[{"name":"get_public_padlet_content","title":"Get Public Padlet Content","description":"Get the content of a padlet from its URL, including its posts, comments, sections, and settings.\n\n- Purpose: read the padlet the visitor is currently looking at, or one they have pasted a link to.\n- What this tool returns: { success: true, wall_url: \"...\", wall_public_key: \"...\", padlet: {...} }\n  with the padlet's title, description, format, sections, and posts.\n\nInput:\n- `wall_url`: the URL of the padlet, e.g. https://padlet.com/foo/bar-a1b2c3. Required.\n  On a padlet page this is the address of the page itself.\n\nGuidance for use:\n- There is no id-based lookup and no listing. If you do not have a padlet's URL, you cannot read it.\n- Only padlets readable without signing in are returned. When the padlet exists, a refusal\n  includes why: trashed, archived, password, or private. Sign in for access to your own padlets.\n  A missing padlet comes back as { success: false, message: \"Unauthorized\" }.\n","inputSchema":{"$schema":"https://json-schema.org/draft/2020-12/schema","type":"object","properties":{"wall_url":{"type":"string","maxLength":2048,"description":"The padlet's link (e.g. https://padlet.com/foo/bar-a1b2c3): the link you were given, the `wall_url` a previous call returned, or a link the user pasted. Not a breakout-room or submission link, and not a padlet id: no tool takes a wall_id."}},"required":["wall_url"],"additionalProperties":false},"annotations":{"destructiveHint":false,"idempotentHint":false,"openWorldHint":false,"readOnlyHint":true}}]</script>
+
+    <meta name="realtime-uri" content="wss://padlet.com/_/realtime">
+    
+    
+    
+    
+    
+    <meta name="mozart-host" content="padlet.com">
+    <meta name="whiteboard-server-host" content="whiteboard-server.padlet.com">
+
+    <title>Sign up for Padlet</title>
+    <meta name="description" content="Sign up for Padlet to make and share beautiful content with your friends and colleagues.">
+
+    
+
+
+    <script nonce="">
+//<![CDATA[
+
+      (function() {
+        if (!window.ww) { window.ww = {} }
+        window.ww.vueStartingState = {"minimumPasswordLength":8,"maximumPasswordLength":128,"email":null,"loginMethods":[{"name":"password"},{"name":"apple","url":"https://padlet.com/auth/apple?platform=web\u0026tenant_id=1"},{"name":"classlink","url":"https://padlet.com/auth/classlink?tenant_id=1"},{"name":"microsoft","url":"https://padlet.com/auth/ms_graph?tenant_id=1"},{"name":"google","url":"https://padlet.com/auth/google_oauth2?tenant_id=1"},{"name":"clever","url":"https://padlet.com/auth/clever?tenant_id=1"}],"userLoginMethods":[{"name":"password"},{"name":"apple","url":"https://padlet.com/auth/apple?platform=web\u0026tenant_id=1"},{"name":"classlink","url":"https://padlet.com/auth/classlink?tenant_id=1"},{"name":"microsoft","url":"https://padlet.com/auth/ms_graph?tenant_id=1"},{"name":"google","url":"https://padlet.com/auth/google_oauth2?tenant_id=1"},{"name":"clever","url":"https://padlet.com/auth/clever?tenant_id=1"}],"tenantName":"Padlet","tenantLogo":null,"turnstileSiteKey":"0x4AAAAAACrD7NGvAeOZ3H83","flip":{"pkceDeeplinkFallbackPage":false}}
+      })()
+
+//]]>
+</script>  <script src="https://padlet.net/ui/assets/auth_signup_app-BS7c0KY5.js" crossorigin="anonymous" type="module" fetchpriority="high" nonce=""></script><link rel="modulepreload" href="https://padlet.net/ui/assets/global-Do3alCF-.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/browser-DPpmPwJW.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/flip-B4HaUvi8.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/fetch-Y3L9FxtZ.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/error_tracker-DNceKejz.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/cookie-CXHvB9Or.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/rolldown-runtime-BjziPiDS.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/device-B0vYSfis.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/preload-helper-r6sTMZHE.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/safe_storage-CQcbK-2j.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/csrf_token-B91vTy1k.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/location-Cak205Ll.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/current_locale--RKG7wZ9.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/url-Dk3mHZ-U.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/desktop_analytics-Cw36eiqw.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/analytics-CL62TeBO.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/runtime-core.esm-bundler-BgYbnZAm.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/runtime-dom.esm-bundler-BpzfyhSW.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/dom-B-nlSOrc.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/dynamic_import-B3Hbwd1F.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/window-BPf5hzWA.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/intl-c58nuuHD.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/es-toolkit-HH6hOWwy.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/src-CCJQcpdx.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/pinia-4GZ2bZya.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/vue-DNH3HBT5.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/enums-k91oO22K.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzBaseButton-D0-G0ITX.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzContainedButton-BwIIc0c-.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzIcon-GhTBLAqv.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/_plugin-vue_export-helper-C6f3Jft2.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzInput-CHCKeuFs.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzPadletLogo-D8e2rW1N.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzPlainButton-MW733fQD.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/json_stringify-Fa_nmEa4.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/user_model-55wuP_ty.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/api_fetch-S19KUJTm.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/api_url_interpolate-C3vEiAvc.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/fetchable_object-B0Sk0yOB.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/shared-DVlx6X-U.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/core-CtcrNa5H.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/accessibility_settings_store-8W7m6fBk.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/window_size-CX8tGV09.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/current_dir-b2mLGKQm.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/GlobalSnackbar--Z5iDQJf.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/emoji-CwpkaHqM.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/email-Cf1fe3py.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/padlet_api-Bi_MyhLv.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/types-Bwu2oq2O.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzIconButton-Bstr0oCj.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzBackButton-DXIqekhV.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzLabelInput-iTlFJT6E.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzLoadingText-CWHigxWa.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzDropdownButton-2cXwDTbT.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/locale-D6yfq-tu.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/resize_observer-C2oJg4LY.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzBox.types-CupBwe69.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzBox-Cvvl4eNa.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/post_message-DFU8EhrG.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzFocusTrap-CEUcPnGZ.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzOverlay-DuOI65z9.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzPopoverModal-DN55KcNr.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzPopoverModal.anchor-oR-VnezU.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/LocaleSelector-BeO0BCoD.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/AuthBottomNav-DYtgU8to.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/posthog_analytics-QqGAzViq.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzTextLink-DPUyKpzE.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/SkipToContentLink-CUxODTOM.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzConfirmationDialogBox.types-Cl_RzPeu.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/global_confirmation_dialog-Con_5m0h.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/global_alert_dialog-ChqkFU4p.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzCheckBox-3abHpZaF.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzBaseDialogBox-CdZPWyQT.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzConfirmationDialogBox-Bq_CCR9C.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/dark_mode-Cl7vmEiK.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzListRow.types-3qXjZ97G.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/GlobalConfirmationDialog-DxK17oQi.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzAlertDialogBox-DEPciELC.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/GlobalAlertDialog-DlrH5M61.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzDivider-lPm2iI3g.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzMenuRows.types-B4wO5qez.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/service_resolver-D2OGc5oo.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/vivaldi_client-WGqXydB6.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/processed_image-B1xlDkY3.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzMenuRows-BisbhZzu.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzDrawerDraggable-BYl0tZm0.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzDrawerStatic-RzcqI1Ia.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzScreenSizeAwarePopoverModal-0A8oJSex.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/LocaleMenu-81Nqzmw5.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/AuthActionMenu-BrIhTOlD.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/auth_helper-C1cBZh1s.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/electron_bridge-BTDc6XdV.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/OzBadge-CHKdkrxj.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/AuthLoginThirdPartyButton-C8NQP9ZW.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/AuthLoginThirdPartyGroupButtons-oVrv0zx7.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/AuthOpenAppFallback-CV5iORn0.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/load-0C-IJawR.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/cloudflare_turnstile-CEnpgqhh.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce="">
+<link rel="modulepreload" href="https://padlet.net/ui/assets/signup_conversion-CIMkE06X.js" as="script" crossorigin="anonymous" fetchpriority="high" nonce=""><link rel="stylesheet" href="https://padlet.net/ui/assets/auth_org_login_app-RZw0rIfo.css" media="screen" fetchpriority="high" nonce="">
+<link rel="stylesheet" href="https://padlet.net/ui/assets/tailwind-BfbmFOd2.css" media="screen" fetchpriority="high" nonce="">
+<link rel="stylesheet" href="https://padlet.net/ui/assets/OzInput-EEFM5Lj7.css" media="screen" fetchpriority="high" nonce="">
+<link rel="stylesheet" href="https://padlet.net/ui/assets/OzPadletLogo-BFkwnn9z.css" media="screen" fetchpriority="high" nonce="">
+<link rel="stylesheet" href="https://padlet.net/ui/assets/GlobalSnackbar-D4u-C68u.css" media="screen" fetchpriority="high" nonce="">
+<link rel="stylesheet" href="https://padlet.net/ui/assets/OzLoadingText-BBat23B9.css" media="screen" fetchpriority="high" nonce="">
+<link rel="stylesheet" href="https://padlet.net/ui/assets/OzOverlay-D5_bUp5e.css" media="screen" fetchpriority="high" nonce="">
+<link rel="stylesheet" href="https://padlet.net/ui/assets/OzDrawerDraggable-DfnQrfYv.css" media="screen" fetchpriority="high" nonce="">
+<link rel="stylesheet" href="https://padlet.net/ui/assets/OzDrawerStatic-DYW3fgTh.css" media="screen" fetchpriority="high" nonce="">
+  
+  
+  
+  
+
+
+    
+
+    <link rel="preload" href="https://padlet.net/fonts/inter/subset/inter-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+    <link rel="manifest" href="/manifest.json">
+    <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="rgb(17,17,17)" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="rgb(255,255,255)" media="(prefers-color-scheme: light)">
+
+    <meta property="og:title" content="Sign up for Padlet">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://padlet.com/auth/signup">
+<meta property="og:image" content="https://padlet.net/meta/opengraph.jpg">
+<meta property="og:description" content="Sign up for Padlet to make and share beautiful content with your friends and colleagues.">
+<meta property="og:site_name" content="Padlet">
+<meta property="fb:app_id" content="166448900169195">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@padlet">
+<meta name="twitter:title" content="Sign up for Padlet">
+<meta name="twitter:description" content="Sign up for Padlet to make and share beautiful content with your friends and colleagues.">
+<meta name="twitter:image" content="https://padlet.net/meta/opengraph.jpg">
+
+    <link rel="icon" href="https://padlet.net/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="https://padlet.net/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://padlet.net/apple-touch-icon.png">
+
+    <link rel="chrome-webstore-item" href="https://chrome.google.com/webstore/detail/kcljbbiddpoeaknnjaminoceoojdbikp">
+<link rel="chrome-webstore-item" href="https://chrome.google.com/webstore/detail/ppckapbnfhikdajgehibjapcohbaomhd">
+<meta name="application-name" content="Padlet">
+<meta name="msapplication-TileImage" content="https://padlet.net/assets/ie10-tile-42822db34f1934a4c2b3e61cc9907a61393a70dae4d4335103b2815a8e285493.png">
+<meta name="msapplication-TileColor" content="#fe2e9a">
+<meta name="msapplication-task" content="name=Home;action-uri=https://padlet.com/;icon-uri=https://padlet.net/assets/home-32-c671a7751d3b44498697f84b2d4180f7c36462d5c12da2c9aecfe4c1409a36c9.ico">
+<meta name="msapplication-task" content="name=My padlets;action-uri=https://padlet.com/account/walls;icon-uri=https://padlet.net/assets/grid-32-7326a51b5665f92ccb0963eb3bec19423710544dae29597f780d65a1c4cac182.ico">
+<meta name="msapplication-task" conent="name=Create;action-uri=https://padlet.com/create;icon-uri=https://padlet.net/assets/plus-32-c3c006e2fbbb7ef4a6ed1c78403e4de3d20482499888f10e2e14daf5b1f03492.ico">
+<meta content="yes" name="apple-mobile-web-app-capable">
+<meta content="Padlet" name="apple-mobile-web-app-title">
+<link href="https://padlet.net/assets/ios_startup-ac284ff63cbc0e1761e36fc82698c42739d55d62c4af13dfc10b589d4df1cf2c.png" rel="apple-touch-startup-image">
+<meta content="yes" name="mobile-web-app-capable">
+<link href="/android-chrome-192x192.png" rel="icon" sizes="192x192">
+
+    
+
+    <script nonce="">window.$pepinTraits = {"userRegistration":"Anonymous","userId":"","tenantId":"1","userAge":0,"userPlanName":"vanilla","userCreatedAt":null}</script>
+<link rel="preconnect" href="https://pepin.padlet.com/" crossorigin="">
+<script src="https://padlet.net/ui/assets/utm-Ba6DEFm-.js" crossorigin="anonymous" type="module" nonce=""></script><link rel="modulepreload" href="https://padlet.net/ui/assets/global-Do3alCF-.js" as="script" crossorigin="anonymous" nonce="">
+<script nonce="">
+//<![CDATA[
+
+window.addEventListener('load', function() {
+  (function(){"use strict";window.RudderSnippetVersion="3.0.60";var e="rudderanalytics";window[e]||(window[e]=[]);var t=window[e];if(Array.isArray(t)){if(!0===t.snippetExecuted&&window.console&&console.error)console.error("RudderStack JavaScript SDK snippet included more than once.");else{t.snippetExecuted=!0,window.rudderAnalyticsBuildType="modern";var n="async",i=["setDefaultInstanceKey","load","ready","page","track","identify","alias","group","reset","setAnonymousId","startSession","endSession","consent"];for(var o in i){var r=i[o];t[r]=function(t){return function(){if(Array.isArray(window[e]))window[e].push([t].concat(Array.prototype.slice.call(arguments)));else{var n;(n=window[e][t])&&n.apply(window[e],arguments)}}}(r)}var a=document.head||document.getElementsByTagName("head")[0],d=document.body||document.getElementsByTagName("body")[0];window.rudderAnalyticsAddScript=function(e,t,i){var o=document.createElement("script");o.src=e,o.setAttribute("data-loader","RS_JS_SDK"),t&&i&&o.setAttribute(t,i),"async"===n?o.async=!0:"defer"===n&&(o.defer=!0),a?a.insertBefore(o,a.firstChild):d.insertBefore(o,d.firstChild)},window.rudderAnalyticsMount=function(){!function(){"undefined"==typeof globalThis&&function(){var e="undefined"!=typeof self?self:"undefined"!=typeof window?window:null;e&&Object.defineProperty(e,"globalThis",{value:e,configurable:!0})}()}(),window.rudderAnalyticsAddScript("https://padlet.net/v3/modern/rdd-v3.min.js","data-rsa-write-key","22crxVC2QvBTRHCDzJOaFA68siE")},window.rudderAnalyticsMount()}}})();
+
+  const sourceConfig = {
+    polyfillIfRequired: false,
+    storage: {
+      encryption: {
+        version: "legacy"
+      },
+      type: "none",
+      // @see https://www.rudderstack.com/docs/sources/event-streams/sdks/rudderstack-javascript-sdk/data-storage-cookies/#cookies
+      entries: {
+        anonymousId: {
+          type: "localStorage"
+        },
+        initialReferrer: {
+          type: "localStorage"
+        }
+      }
+    },
+    getSourceConfig: () => ({
+      updatedAt: new Date().toISOString(),
+      source: {
+        name: "Webapp Prod",
+        id: "22crxRwu6nFSukFa0fVbUzedrLD",
+        workspaceId: "20j5he3cdMxos8Iw9YC1rXtCyXc",
+        writeKey: "22crxVC2QvBTRHCDzJOaFA68siE",
+        updatedAt: new Date().toISOString(),
+        config: {
+          statsCollection: {
+            errors: { enabled: false },
+            metrics: { enabled: false }
+          }
+        },
+        enabled: true,
+        destinations: []
+      }
+    })
+  };
+  rudderanalytics.load("22crxVC2QvBTRHCDzJOaFA68siE", "https://pepin.padlet.com/", sourceConfig);
+
+  const pageOptions = { traits: window.$pepinTraits };
+  if (window.$utmParams != null) {
+    pageOptions.context = { campaign: window.$utmParams };
+  }
+  if (window.padlet?.analyticsContext) {
+    pageOptions.context = { ...pageOptions.context, desktop: window.padlet.analyticsContext };
+  }
+  rudderanalytics.page('Signup', 'Signup', undefined, pageOptions)
+});
+
+//]]>
+</script>
+    
+    
+
+  </head>
+  <body ww-capabilities="" ww-device-supported="">
+    
+<div id="auth_signup_app">
+
+    <script nonce="">
+//<![CDATA[
+
+if (navigator.serviceWorker) {
+  const previousServiceWorkerPath = '/sw.js?version=202410010000'
+  const currentServiceWorkerPath = '/sw.js?version=202505230000'
+
+  if (
+    navigator.serviceWorker.controller != null &&
+    navigator.serviceWorker.controller.scriptURL.includes(previousServiceWorkerPath)
+  ) {
+    navigator.serviceWorker.getRegistrations().then(function (registrations) {
+      for (const i in registrations) {
+        const registration = registrations[i]
+        if (
+          registration.active != null &&
+          registration.active.scriptURL.includes(previousServiceWorkerPath)
+        ) {
+          registration.unregister()
+        }
+      }
+    })
+  }
+
+  navigator.serviceWorker
+    .register(currentServiceWorkerPath)
+    .then(function (reg) {
+      // console.log('[Companion]', 'Service worker registered!');
+    })
+    .catch(function (error) {
+      // console.warn('[Companion]', 'Service worker failed to register with the following error:', error);
+    })
+}
+
+//]]>
+</script>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5bcc30c7a15e07f',t:'MTc5NDg5NzgxNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5bcc30c7a15e07f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;fba185386db54545bd04a9be5991c3c8&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+
+</div><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe></body></html>

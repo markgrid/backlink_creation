@@ -1,0 +1,28 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ambitionbox
+Run folder: /root/offpage-runner/out/signup/roshan/ambitionbox-20261118-193706
+4af5f364ad3d37069df3184c21f6948aa453d9df9ddb7141d25431c18e71fdd3
+Opened https://www.ambitionbox.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1081
+page-text 1728
+page-text 178
+page-text 785
+page-shot 273
+page-text 808
+page-text 128
+page-text 785
+page-text 823
+page-shot 366
+page-shot 366
+page-text 723
+recipe saved → /root/offpage-runner/out/recipes/ambitionbox
+blocked_other  user=  url=
+No Roshan listing or account was created. AmbitionBox has no public company-listing signup. Companies are listed by the site, and employers get a "Showcase page" through employer.ambitionbox.com, which requires a work email.
+
+What I tried:
+1. On ambitionbox.com I clicked "For Employers", then "Get started for FREE". That opened employer.ambitionbox.com/login.
+2. I typed r.osha.n.187323@gmail.com into "Enter your work email address" and clicked Submit. The page showed "Only official email addresses allowed", so the Gmail address is rejected.
+3. I clicked "Google Workspace". It opened a firebaseapp.com auth handler page that stayed blank, with no Google account chooser. I reloaded the login page afterwards.
+4. The other options are "Naukri Recruiter Account" and "Office 365". Both need a recruiter or Microsoft work account, which this task doesn't have, so I did not try them.
+
+Because there is no account, there is no username, no public URL and no website link.

@@ -1,0 +1,39 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sketchfab
+Run folder: /root/offpage-runner/out/signup/roshan/sketchfab-20261118-211458
+45f48552a3d1bf3cf8ba8237711b94467cf7d69d67328c6eabb71b481cf82ca2
+Opened https://sketchfab.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 156
+page-text 288
+page-shot 150
+page-text 1544
+page-text 1745
+page-text 1594
+page-text 1353
+page-text 1353
+page-shot 1704
+page-shot 142
+page-shot 356
+page-shot 346
+page-text 658
+page-shot 1044
+page-shot 946
+page-shot 946
+page-shot 417
+page-shot 213
+page-shot 213
+recipe saved → /root/offpage-runner/out/recipes/sketchfab
+blocked_challenge  user=  url=
+No Sketchfab account or profile was created, so there is no public URL, no username and no website link. Sketchfab only allows new accounts through Epic Games, and Epic's Cloudflare check never completed.
+
+What I tried:
+1. The script left the browser on "https://sketchfab.com/signup." (with a trailing dot), which gave a 404. I reopened https://sketchfab.com/signup, which loads normally.
+2. I clicked Google. Google asked for the password, I entered it, and I approved the consent screen. Sketchfab then redirected to /login?error_code=1 with the message "Account creation is only available through Epic Games."
+3. I clicked Epic Games, which opened epicgames.com/id/login. On that page I clicked its "Google" option. Cloudflare then showed "One more step – Please complete a security check" and sat on "Verifying..." with no checkbox.
+4. I clicked the verifying widget and re-checked the page several times. I also opened epicgames.com/id/register/epic directly, which showed the same check and the same endless "Verifying...".
+
+Recipe for another brand (it needs the Epic step to clear):
+1. Open https://sketchfab.com/signup and click Epic Games. Sketchfab will not create an account through Google, Facebook or the other options.
+2. On Epic, sign in with {brand.email} through "Google" or "Create an account", and pass the Cloudflare check.
+3. Return to Sketchfab, choose the username {brand.username}, and set the display name to {brand.name}.
+4. Open the profile settings and add {brand.bio}, the logo upload, and the website link {brand.url} with the anchor text {brand.name}.

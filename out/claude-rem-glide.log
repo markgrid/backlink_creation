@@ -1,0 +1,30 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/glide
+Run folder: /root/offpage-runner/out/signup/roshan/glide-20261117-203605
+1d726592a7ccf88011e079841a7c2ee1ab62fb92dff386d51e9d0a0ddfb4c497
+Opened https://www.glideapps.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1711
+page-text 739
+page-shot 612
+page-text 177
+page-text 1931
+page-shot 2017
+page-text 2004
+page-shot 2017
+page-text 1798
+page-text 228
+page-text 228
+page-text 1803
+page-text 1794
+page-shot 284
+recipe saved → /root/offpage-runner/out/recipes/glide
+blocked_other  user=roshan  url=
+The page exists but cannot be made public, so there is no public URL and the link is not publicly visible. Glide is now an AI "GlideOS" workspace, not a page host. The account (r.osha.n.187323@gmail.com, org "Roshan", username shown as "roshan") already existed and was signed in. An earlier chat had built roshan.html with the title "Roshan", three paragraphs and one link "Roshan" → https://www.roshan.af/. I confirmed the link shows in the logged-in preview. The logo image shows as broken in the preview. I did not retry or fix the logo, because the page cannot be published anyway.
+
+Steps tried:
+1. Clicked "Get started" on glideapps.com. It went to id.glideapps.dev and landed straight in the dashboard (os.glideapps.dev), already logged in.
+2. Opened the chat "Roshan communications website", then the roshan.html artifact tab.
+3. Clicked Share, then the "Access settings" dropdown. It offers "Only members of Roshan" (selected) and "Anyone can open – Public file link", which is greyed out and marked "Coming soon". The only other option is the upgrade plan, which I declined.
+4. The artifact's link-copy icon only copies a private in-workspace link.
+
+Reusable recipe: (1) Open {site}, click Get started and sign in with Google as {brand.email}. (2) Chat prompt: "Build a single-page public website about {brand.name} with logo, 3 paragraphs from {brand.bio}, one link {brand.url} with text {brand.name}". (3) Open the roshan.html artifact, click Share, open Access settings and look for a public option. It is currently unavailable.

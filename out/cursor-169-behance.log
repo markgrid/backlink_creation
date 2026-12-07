@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/behance
+Run folder: /root/offpage-runner/out/signup/roshan/behance-20261116-200203
+23718fa445b3bd1795ed9e7e7d8f5d665dc7e0281de7ece9e6005cf94b8f8dac
+agent=agent-55bdb751-0318-4ea4-8787-a928e246d330 run=run-da735536-dce5-4efe-856d-26706fb30cf6
+(node:2460626) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Behance requires an Adobe ID (no Google sign-in offered). Email signup at auth.services.adobe.com reached Step 1/2 with r.osha.n.187323@gmail.com, but Adobe showed a human-verification modal: "Please solve a few puzzles, so we can be sure you're not a robot" with a "Start puzzle" button. Clicks on the puzzle did not proceed, and earlier attempts to submit Step 2 never created an account (login still says "We don't have an account with this email address"). Gmail inbox did not load in the browser session. No Behance profile, username, or website link could be added.

@@ -1,0 +1,24 @@
+{
+  "platform": "toptal",
+  "client": "roshan",
+  "saved_at": "2026-11-19T03:21:30.330Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "1. Opened https://www.toptal.com/developers/apply (the earlier URL with a trailing period gave a 404). 2. It redirected to https://www.toptal.com/talent/apply. This is a freelancer application form with LinkedIn sign-up, or full name, email and password. It has no Google sign-in. 3. I did not submit it. Applicants go into a vetting process, and the site has no public brand profile page, no username, no logo slot and no website-link field. Applying a company as an individual freelancer would be a misrepresentation, and I found no public URL to put the link on. No account was created and no link was added.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/toptal-20261119-032106",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

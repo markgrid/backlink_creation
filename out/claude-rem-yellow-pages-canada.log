@@ -1,0 +1,17 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yellow-pages-canada
+Run folder: /root/offpage-runner/out/signup/roshan/yellow-pages-canada-20261118-143529
+fd76acbf7d9eddfa0a9a16414568ffce1f411992e1e38f74925d60135b605185
+Opened https://www.yellowpages.ca/
+model=claude-sonnet-5-5 effort=medium
+page-text 1866
+page-text 837
+page-text 1033
+recipe saved → /root/offpage-runner/out/recipes/yellow-pages-canada
+blocked_other  user=  url=
+I did not create a listing or account. The only path on YellowPages.ca is a lead-request form, and it has no field for a website link.
+
+1. I opened https://www.yellowpages.ca/ and clicked "Add a free listing". That went to https://solutions.yp.ca/free-online-listing.
+2. I clicked "REQUEST YOUR FREE ONLINE LISTING" to open the form. Its fields are Business Name, Telephone, Email, City/Town and Province.
+3. The Province dropdown offers only Canadian provinces and territories. Roshan is an Afghan business in Kabul, so I would have had to enter a false Canadian location to submit it.
+4. The form sends a request to Yellow Pages sales. It does not create a profile or a public page, so no public URL or username exists and the website link is not visible anywhere.
+5. The site's "Log in" and "Join" links on yellowpages.ca did not offer a way to add a business listing with a website link. I did not try them.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bear-blog
+Run folder: /root/offpage-runner/out/signup/roshan/bear-blog-20261116-231055
+85de67977ecf22bc7884a9b1a60629faff637507a279d9dca981721fd1087dfc
+agent=agent-1d81e265-28ec-4bc5-a71b-98f5db25bfb3 run=run-61e0dbbd-4b2f-4cf1-9e77-148adfd32f98
+(node:2957796) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not complete Bear Blog signup or login for Roshan. The marketing homepage at https://bearblog.dev/ loads normally, but every auth-related path redirects to a Cloudflare "Performing security verification" interstitial (signup, login, discover). The page shows bearblog.dev branding, text that the site uses a security service against bots, Ray ID (e.g. a5ba2de52cdd8a21), and "Performance and Security by Cloudflare". No Google sign-in, email form, or interactive Turnstile/checkbox appeared after many reloads, navigation from homepage via "Sign up", Tab/Space, and center clicks—the title stayed "Just a moment..." and visible text never advanced. Without passing this human/bot check, account creation, onboarding, article publish, and profile link could not be done.

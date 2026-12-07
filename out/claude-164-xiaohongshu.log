@@ -1,0 +1,14 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/xiaohongshu
+Run folder: /root/offpage-runner/out/signup/roshan/xiaohongshu-20261118-203733
+e069de6c991a654e843d08996c3a3f81cb8df003f9527960c17c6e4ed3cdd52f
+Opened https://www.rednote.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 394
+page-text 637
+recipe saved → /root/offpage-runner/out/recipes/xiaohongshu
+blocked_phone  user=  url=
+The rednote/xiaohongshu login modal only offers a QR-code scan with the mobile app or a phone number with an SMS code. It has no Google or email sign-in and no skip option. I could not create an account, profile, or post, so there is no public URL, username, or website link.
+Steps tried:
+1. Opened https://www.rednote.com/.
+2. Clicked "Log in". The modal showed "Scan QR code with rednote to log in" and "Log in with phone number (+91) / Get code".
+3. Stopped because a phone number is required.

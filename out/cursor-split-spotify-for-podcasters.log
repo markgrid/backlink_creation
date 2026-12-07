@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/spotify-for-podcasters
+Run folder: /root/offpage-runner/out/signup/roshan/spotify-for-podcasters-20261117-032621
+d897b532f35aa590f36ecebb7c5081a96da4100188876a6f1383347216737146
+agent=agent-eab09c07-de61-4c16-a410-bac638c18da0 run=run-6a8b0b4c-4885-46a7-92be-b8b328d477fd
+(node:3574383) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

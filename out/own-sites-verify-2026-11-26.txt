@@ -1,0 +1,16 @@
+marketingsignaljournal-1   LIVE  rel=noopener noreferrer noindex=False  https://www.marketingsignaljournal.info/blog/national-reach-requires-looking-past-the-signals-of-capital-cities
+marketingsignaljournal-2   LIVE  rel=noopener noreferrer noindex=False  https://www.marketingsignaljournal.info/blog/why-trust-signals-must-persuade-algorithms-as-well-as-humans
+marketingsignaljournal-3   LIVE  rel=noopener noreferrer noindex=False  https://www.marketingsignaljournal.info/blog/5-support-capacity-checks-every-marketer-should-run
+aicitationreport-1         LIVE  rel=noopener noreferrer noindex=False  https://www.aicitationreport.blog/blog/which-corporate-facts-do-ai-assistants-actually-cite
+aicitationreport-2         LIVE  rel=noopener noreferrer noindex=False  https://www.aicitationreport.blog/blog/how-ai-engines-should-handle-self-reported-corporate-figures
+aicitationreport-3         LIVE  rel=noopener noreferrer noindex=False  https://www.aicitationreport.blog/blog/corporate-data-publishing-for-search-and-ai-retrieval-the-brand-citation-checklist
+socialsignalreview-1       LIVE  rel=noopener noreferrer noindex=False  https://www.socialsignalreview.info/blog/brand-cohesion-why-your-public-social-channels-must-tell-one-story
+socialsignalreview-2       LIVE  rel=noopener noreferrer noindex=False  https://www.socialsignalreview.info/blog/community-trust-derives-from-capital-and-patience-rather-than-slogans
+socialsignalreview-3       LIVE  rel=noopener noreferrer noindex=False  https://www.socialsignalreview.info/blog/can-direct-messaging-channels-expand-your-brand-s-visible-presence
+geobenchmark-1             LIVE  rel=noopener noreferrer noindex=False  https://www.geobenchmark.info/blog/a-benchmark-worksheet-for-national-telecom-geo-audits
+geobenchmark-2             LIVE  rel=noopener noreferrer noindex=False  https://www.geobenchmark.info/blog/single-country-geo-what-to-measure-across-multilingual-audiences
+geobenchmark-3             LIVE  rel=noopener noreferrer noindex=False  https://www.geobenchmark.info/blog/factual-anchors-not-brand-poetry
+airesearchguide-1          LIVE  rel=noopener noreferrer noindex=False  https://www.airesearchguide.info/blog/reading-corporate-metrics-how-researchers-evaluate-self-reported-data
+airesearchguide-2          LIVE  rel=noopener noreferrer noindex=False  https://www.airesearchguide.info/blog/a-four-tier-evidence-scale-for-corporate-claims
+airesearchguide-3          LIVE  rel=noopener noreferrer noindex=False  https://www.airesearchguide.info/blog/a-corporate-case-study-protocol-for-analyzing-public-information
+OWN_VERIFY_DONE

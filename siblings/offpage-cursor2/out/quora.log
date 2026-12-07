@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/quora
+Run folder: /root/offpage-runner/out/signup/roshan/quora-20261116-155442
+b4debe9c4cd1c8a723727a701f91ea76b7880c1b0d7fae677f8a27527925c1d5
+agent=agent-02243276-5ca2-4ff5-9129-1fcb3f93b9bf run=run-cb1d9676-f94b-4cc6-b8e5-a7097bb7e361
+(node:1913414) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Quora (www.quora.com and /signup) never loaded past Cloudflare. Every navigation showed “Performing security verification” with a Turnstile widget (“Verify you are human”) and footer Ray IDs (e.g. a5b7b5192f143afb). Tried reloading, /signup, Tab+Space, text/selector clicks (checkbox, iframe, .cf-turnstile, role=checkbox), and many browser_click_xy attempts on the widget; the challenge stayed on screen with title “Just a moment...”. Could not reach signup, login, or profile setup.

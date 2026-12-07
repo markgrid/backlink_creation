@@ -1,0 +1,77 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/softr
+Run folder: /root/offpage-runner/out/signup/roshan/softr-20261117-203510
+1b5e3283bce021c5b0fc140a614e16d2a286def827a4922fef2bec6ab3a120a0
+Opened https://studio.softr.io/sign-up.
+model=claude-sonnet-5-5 effort=medium
+page-text 153
+page-shot 101
+page-text 76
+page-shot 94
+page-shot 94
+page-shot 94
+page-shot 99
+page-shot 99
+page-shot 94
+page-text 368
+page-text 385
+page-text 451
+page-text 74
+page-text 495
+page-text 695
+page-text 74
+page-text 74
+page-text 74
+page-text 74
+page-shot 130
+page-text 316
+page-shot 433
+page-text 177
+page-text 359
+page-text 369
+page-shot 1326
+page-text 1357
+page-shot 1378
+page-text 1300
+page-text 177
+page-text 177
+page-text 177
+page-text 244
+page-shot 1349
+page-text 1298
+page-shot 233
+page-text 1299
+page-shot 1349
+page-shot 94
+page-shot 186
+page-shot 186
+page-shot 358
+page-text 177
+page-shot 233
+page-text 382
+page-text 177
+page-shot 233
+page-text 382
+page-text 382
+page-shot 233
+page-text 382
+page-text 382
+page-shot 87
+recipe saved → /root/offpage-runner/out/recipes/softr
+done  user=roshan  url=https://roshan.softr.app/
+The public page is live at https://roshan.softr.app/ with the "Roshan" link to https://www.roshan.af/ visible. I did not upload the logo or cover image, and the page still shows Softr's sample blocks and sidebar ("Projects", "Form") below the Roshan text.
+
+The studio was already signed in as r.osha.n.187323@gmail.com. The account's workspace name is "roshan". It is on a 6-day Business trial; I did not start or pay for anything. The softr.app subdomain is free.
+
+Username/handle: roshan (workspace name; the subdomain is roshan.softr.app).
+
+Recipe:
+1. Open https://studio.softr.io/ (log in if needed). The Dashboard shows.
+2. Click "Application", then "Create classic app", then "Start blank".
+3. Pick "Softr Databases" and click Continue. The builder opens with a template Home page.
+4. In the right panel's block search, type the page prompt: title "{topic}: how {brand.name} keeps {country} connected", 2-4 short paragraphs from {brand.bio} and the facts, and exactly one link with text "{brand.name}" to {brand.url}.
+5. The panel shows "No pre-built blocks match". Click "Build your own". The AI generates a text block with the title, paragraphs and link.
+6. Click Publish. Click the pencil beside the Softr domain, type {brand.slug}, click the tick, then click Publish again.
+7. Click the gear next to the page name "Home" in the top bar to open Page settings. Under Visibility, set "Who can see this Page" to Everyone (the default is Logged-in users, which sends visitors to a login page). Click Publish and Publish again.
+8. Open https://{brand.slug}.softr.app/ logged out and confirm the link shows.
+
+The browser tool often returned "page unchanged" after clicks. Calling click on a nonexistent selector forced a screenshot, which let me use click_xy.

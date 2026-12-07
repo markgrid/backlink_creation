@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/hive-blog
+Run folder: /root/offpage-runner/out/signup/roshan/hive-blog-20261116-202220
+b407c79e2fedbee7390f3f463b905abe17d887d0e8f637856187a81d49496b87
+agent=agent-59863c41-1858-43dc-aead-35a3d24b4de6 run=run-06052c5d-3d0b-46e2-ba4e-e27692664b30
+(node:2519574) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

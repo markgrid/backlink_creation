@@ -1,0 +1,25 @@
+{
+  "platform": "ratemds",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:50:06.788Z",
+  "status": "failed",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "RateMDs did not load. I tried https://www.ratemds.com/, https://ratemds.com/ and https://www.ratemds.com/doctor-ratings/. Each one returned \"This page isn't working, HTTP ERROR 406\" (Chrome error page). The server is rejecting the requests, so I could not reach signup. No account, profile or link was created. Steps tried: 1. Open {brand.signup_url}. 2. Retry on the bare domain. 3. Retry on a sub-path. All returned 406.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/ratemds-20261119-024945",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

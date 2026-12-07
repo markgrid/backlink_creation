@@ -1,0 +1,123 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bark
+Run folder: /root/offpage-runner/out/signup/roshan/bark-20261118-144400
+f0719b27a00404697047b8840434735552d61fc334c1fc7bdc7d8366bdfb2a3d
+Opened https://www.bark.com/sellers/
+model=claude-sonnet-5-5 effort=medium
+page-text 520
+page-text 442
+page-text 1198
+page-text 1668
+page-shot 241
+page-text 102
+page-text 1673
+page-text 1668
+page-shot 158
+page-shot 223
+page-text 404
+page-text 161
+page-text 690
+page-shot 286
+page-shot 289
+page-shot 290
+page-shot 289
+page-text 161
+page-text 228
+page-text 161
+page-text 228
+page-text 161
+page-text 228
+page-text 161
+page-text 161
+page-text 161
+page-text 161
+page-shot 217
+page-text 161
+page-text 161
+page-shot 217
+page-text 161
+page-text 228
+page-text 161
+page-text 161
+page-text 228
+page-shot 217
+page-text 161
+page-text 161
+page-text 701
+page-text 724
+page-text 161
+page-text 690
+page-shot 223
+page-text 202
+page-text 202
+page-shot 223
+page-text 361
+page-text 390
+page-text 142
+page-shot 1535
+page-text 1466
+page-text 621
+page-text 563
+page-text 145
+page-text 1170
+page-text 1471
+page-text 1458
+page-text 1471
+page-text 564
+page-text 145
+page-text 1170
+page-text 1471
+page-text 1458
+page-shot 140
+page-text 1444
+page-text 78
+page-text 78
+page-text 337
+page-text 330
+page-shot 166
+page-text 1290
+page-shot 1527
+page-shot 190
+page-text 134
+page-text 1424
+page-shot 190
+page-text 134
+page-shot 190
+page-text 134
+page-text 201
+page-text 201
+page-shot 190
+page-text 345
+page-text 927
+page-shot 960
+page-text 326
+page-text 602
+page-text 528
+page-shot 193
+page-text 137
+page-text 204
+page-text 553
+page-text 204
+page-text 137
+page-text 204
+page-shot 193
+page-text 137
+page-shot 193
+page-text 137
+page-text 137
+page-shot 193
+page-text 336
+page-text 971
+recipe saved → /root/offpage-runner/out/recipes/bark
+done  user=roshan  url=https://www.bark.com/en/gb/company/roshan/X2L291/
+Free Bark seller account and public profile created. The website link (www.roshan.af/) is visible under "Links" on the public profile. The visible text is the bare URL, not the anchor "Roshan"; Bark's Links field takes only URLs. Username/handle: Bark has no handle field, so the profile slug is "roshan" (display name "Roshan"). Account email r.osha.n.187323@gmail.com, no confirmation email needed.
+Caveats: The profile shows 30 imported Facebook reviews and an avatar that Bark attached on its own. I did not write them. My logo upload was made but I did not confirm which image took effect. The cover banner was not uploaded (Photos section not done). The phone number was left blank because Bark rejected +93 79 997 1333 as invalid on the UK site. I also added Facebook and X handles in the social fields. I did not fill the address and left Years in business blank.
+Recipe:
+1. Open {signup_url} (https://www.bark.com/sellers/) and click "Join as a Professional", then "Get started".
+2. Click the service field, type a service, and pick the matching entry from "Popular services". Typing alone does not select it (e.g. Social Media Marketing).
+3. Choose "I serve customers nationwide" and click Next.
+4. Fill Your name ({brand.author}), Company name ({brand.name}) and Email ({brand.email}). Leave the phone blank because non-UK numbers are rejected. Choose website Yes and enter {brand.url}. Pick company size, then Yes/No for the sales-team and social-media questions, and click Next. The account is created automatically.
+5. On "Maximise your leads", click "See leads". This opens the dashboard.
+6. Open the ⋮ menu, then Settings, then My Profile. Open the About section. Upload {brand.logo} with "Upload new picture". Check that the Website field holds {brand.url}. Put {brand.bio} in "Describe your company" (30+ characters) and click Save.
+7. Open "Social media & links". Enter the Facebook URL, the X handle and {brand.url} in Links, then click Save.
+8. Open the public profile at https://www.bark.com/en/gb/company/{slug}/{id}/ and confirm the Links section shows the website.
+Public URL: https://www.bark.com/en/gb/company/roshan/X2L291/

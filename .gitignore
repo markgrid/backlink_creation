@@ -1,0 +1,26 @@
+# Secrets. Share these with a teammate in a private zip, not in git.
+.env
+vault/
+profiles/
+google-oauth-desktop-client.json
+.tumblr_oauth_state.json
+*.json.secret
+*.password
+**/.credentials.json
+**/.claude-config/
+**/.claude.json
+
+# Machine-local installs
+.venv/
+**/node_modules/
+__pycache__/
+*.pyc
+store/*.db
+.DS_Store
+
+# Per-run browser dumps. About 2.7 GB, and the Claude session files
+# inside them hold tokens. Recipes, lists, and logs outside this folder stay.
+out/signup/
+
+# Local checkout of the vendored browser-use clone. The files themselves are committed.
+.browser-use.git.bak/

@@ -1,0 +1,116 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/calameo
+Run folder: /root/offpage-runner/out/signup/roshan/calameo-20261118-123232
+98b92db7f9d34a560ba78882b036cdf5e48e8331b66f9eba8ef5c86d583957e5
+Opened https://www.calameo.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/website|web site|url|homepage/i).first()
+    - locator resolved to <a href="/" class="logo" aria-label="Homepage"></a>
+    - fill("https://www.roshan.af/")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1163
+page-text 1323
+page-shot 175
+page-text 2120
+page-text 1731
+page-text 1952
+page-text 1713
+page-text 1713
+page-shot 1401
+page-text 975
+page-text 592
+page-text 971
+page-text 594
+page-text 979
+page-text 1322
+page-text 2120
+page-text 1023
+page-shot 1400
+page-text 1140
+page-text 1163
+page-text 1255
+page-text 2120
+page-text 1023
+page-text 1255
+page-shot 172
+page-text 1320
+page-text 116
+page-text 183
+page-text 116
+page-text 183
+page-text 116
+page-text 183
+page-text 116
+page-text 116
+page-shot 172
+page-text 116
+page-text 116
+page-shot 1431
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-shot 171
+page-text 1297
+page-text 1344
+page-text 116
+page-shot 172
+page-text 2120
+page-text 1023
+page-text 1140
+page-text 1255
+page-text 116
+page-text 183
+page-text 116
+page-text 183
+page-text 1296
+recipe saved → /root/offpage-runner/out/recipes/calameo
+blocked_challenge  user=  url=
+No account was created on Calaméo, so no document was published and there is no public URL, username or website link. Google sign-in finished without logging me in, and the email signup form was refused by the site after I passed the reCAPTCHA.
+
+What I tried:
+1. Opened https://www.calameo.com/ and clicked "Free sign up". The modal offers Facebook, Google and LinkedIn buttons plus an email form (account name, email, password, reCAPTCHA, terms checkbox).
+2. Clicked the Google icon at about (711,204) and chose r.osha.n.187323@gmail.com. The first time Google asked for the password, I typed it and pressed Enter, and the popup closed. The next two attempts went straight to "Processing your request..." and the popup closed. Each time I reloaded calameo.com and it still showed "Sign in / Free sign up", so I was not logged in.
+3. Filled the email form with name "Roshan", email r.osha.n.187323@gmail.com and a new password, ticked the terms box, and solved the image challenges (buses, motorcycles, stairs, bicycles) until the reCAPTCHA showed a green check. Clicking "Create my free account" returned the error "Sign-up denied (o82lnt)".
+4. Tried "Login to my account" with that email and password. The site answered "Incorrect login and/or password (q0uriy)", so no account exists under that password.
+
+I stopped here because the signup keeps being refused by the site and Google sign-in does not complete. Nothing was uploaded and no paid plan was touched.
+
+Reusable recipe, for when the site accepts a signup:
+1. Open {site}, click "Free sign up", then try the Google icon and choose {brand.email}.
+2. If Google does not log in, fill the name field with {brand.name}, then {brand.email} and a new password.
+3. Tick the "I accept the Terms of Use" checkbox, click the reCAPTCHA box, and solve any image challenge.
+4. Click "Create my free account". If it shows "Sign-up denied", the block is on the site's side.

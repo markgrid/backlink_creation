@@ -1,0 +1,29 @@
+{
+  "platform": "comparably",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:36:15.571Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Comparably now shows \"Access to this page has been denied\" with a \"Press & Hold to confirm you are a human\" check on both the home page and /signup. My tools can only click and cannot hold, so single clicks on the button (3 tries, plus reloads) did not pass it. No account, profile or website link was created. Public URL: none. Username: none. Link visible: no. Steps tried: 1) Opened https://www.comparably.com/ and clicked Sign Up; nothing changed. 2) Went to /signup and hit the Press & Hold check. 3) Clicked the button at its centre and reloaded; the check stayed. Reusable recipe if the check can be passed: 1) Open {brand.url_signup}. 2) Choose Sign Up, then Google sign-in with {brand.email}. 3) Set the display name {brand.name} and a username. 4) Choose the free plan. 5) Add the company/brand listing with {brand.bio} and the link {brand.url} as \"Roshan Afghanistan\". 6) Check the public page.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/comparably-20261118-143459",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

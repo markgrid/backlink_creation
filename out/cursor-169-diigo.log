@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/diigo
+Run folder: /root/offpage-runner/out/signup/roshan/diigo-20261116-231640
+4ece7884e1cdeb871f88d0eda0dc7960e55c45343ccd60f11436b96fb412efe2
+agent=agent-f7bf2b37-6569-4040-80a9-1183dd22ffd4 run=run-06388bec-acd3-45e5-b6c9-231da127f3ea
+(node:2975349) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Diigo (www.diigo.com) is behind Cloudflare. Every navigation to https://www.diigo.com/, /sign-up, and /sign-in shows "Performing security verification" with a Turnstile "Verify you are human" checkbox in an iframe. Automated clicks on the label, iframe selector, and many coordinate positions did not complete verification; the page stayed on "Just a moment..." with Ray ID (e.g. a5ba3b0628b70058). Never reached signup, Google sign-in, or account creation, so no profile URL, username, or website link could be added.

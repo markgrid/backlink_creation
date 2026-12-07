@@ -1,0 +1,25 @@
+{
+  "platform": "thomson-local",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:23:40.036Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Thomson Local blocked access. I tried three times: the home page at https://www.thomsonlocal.com/ twice, then /register. Each time the page title was \"You are blocked.\" and the body said \"Blocked By TLC\" with a ref ID. There was no captcha and no form, so I could not create an account, listing or website link. No username was created and no public URL exists.\n\nSteps tried:\n1. Opened https://www.thomsonlocal.com/ and read the page. It showed the block message.\n2. Reloaded the same URL. Same block message.\n3. Opened /register. Same block message.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/thomson-local-20261118-142317",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

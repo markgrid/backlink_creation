@@ -1,0 +1,26 @@
+{
+  "platform": "craft-co",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:34:49.830Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "No self-serve signup on craft.co. It now redirects to global.craft.co, an enterprise supplier-intelligence marketing site. The only account options are \"Request a Demo\" and \"Login\". Login (auth.craft.co/login/...) has Email/Password fields and \"Log in with single sign-on (SSO)\". There is no Google button, no \"Sign up\" link and no public company-listing creation. Steps tried: 1) opened https://craft.co/ (redirected to global.craft.co); 2) clicked Login; 3) re-opened craft.co with the same result. No account was created, no profile exists, and no website link was added.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/craft-co-20261118-143416",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

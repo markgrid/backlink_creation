@@ -1,0 +1,245 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/startup-stash
+Run folder: /root/offpage-runner/out/signup/roshan/startup-stash-20261118-133319
+ba9c38f5ab90911f0419c0904f88e6eb00fb0a6a7c6fb31481020fd53b7d48a9
+Opened https://startupstash.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1593
+page-text 615
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+page-text 95
+page-shot 218
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-shot 151
+page-shot 218
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+page-shot 232
+page-shot 151
+page-shot 159
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+page-text 95
+page-shot 151
+recipe saved → /root/offpage-runner/out/recipes/startup-stash
+blocked_other  user=  url=
+The listing application was submitted, but nothing is public yet and no account or username exists. Startup Stash has no accounts or profiles. "List A Product" opens a Typeform application that the site team reviews, so there is no public URL and I could not confirm the website link is visible. Username: none. Link visible: no (pending review).
+
+What I did, as a recipe:
+1. Open https://startupstash.com/add-listing/ and click "Let's Get It Started!". The form is inside an iframe. browser_type and browser_upload do not reach it. Only browser_press worked (one key per call, plus click_xy for buttons).
+2. First name: {brand.name}. Press Enter.
+3. Last name: "Team". Press Enter.
+4. Email: the site rejects Gmail ("we only accept work/business emails"). Click Continue and enter the brand's own business email, {brand.email}. Press Enter.
+5. Product name: {brand.name}. Press Enter.
+6. Short description (max 160 characters): a one-line summary from {brand.bio}. Press Enter.
+7. Long description (max 500 characters, optional): I skipped it with Enter.
+8. Website/Product URL: {brand.url}. Press Enter.
+9. Category list: I chose "Collaboration & Communication", the closest to telecom.
+10. Logo upload (optional): the file input could not be reached, so I clicked OK to skip it.
+11. Video link (optional): skipped with Enter.
+12. "Interested in advertising?": click No, then Submit.
+13. The page then showed "Thank you for applying to get listed on StartupStash! We will get back to you as early as possible."
+
+Two deviations from the brief. I used media.relations@roshan.af instead of the Google address because of the work-email rule. Product name and short description were typed by hand. The short description was "Telecom provider in Afghanistan with 4G in all 34 provinces."

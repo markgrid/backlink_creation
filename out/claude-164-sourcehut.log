@@ -1,0 +1,91 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sourcehut
+Run folder: /root/offpage-runner/out/signup/roshan/sourcehut-20261119-041512
+f8977e4249295657e90812ee59e569262907cd79c57c7a1b9e582db02763f142
+Opened https://meta.sr.ht/register.
+model=claude-sonnet-5-5 effort=medium
+page-text 144
+page-text 294
+page-text 197
+page-text 152
+page-text 157
+page-text 152
+page-text 197
+page-text 84
+page-text 290
+page-text 212
+page-text 197
+page-text 152
+page-text 157
+page-text 152
+page-text 197
+page-text 84
+page-text 84
+page-text 345
+page-text 381
+page-text 434
+page-text 383
+page-text 383
+page-shot 317
+page-text 152
+page-text 164
+page-text 140
+page-text 140
+page-text 195
+page-text 197
+page-text 152
+page-text 157
+page-text 152
+page-text 197
+page-text 84
+page-text 137
+page-text 644
+page-text 197
+page-shot 140
+page-text 152
+page-text 157
+page-text 152
+page-text 197
+page-shot 140
+page-text 152
+page-text 152
+page-text 230
+page-text 152
+page-text 84
+page-shot 140
+page-text 152
+page-text 235
+page-text 136
+page-shot 192
+page-text 136
+page-text 136
+page-text 136
+page-text 188
+page-text 653
+page-text 660
+page-text 155
+page-text 166
+page-text 188
+page-text 180
+page-text 241
+page-shot 792
+page-text 1251
+page-text 172
+page-text 172
+page-text 121
+recipe saved → /root/offpage-runner/out/recipes/sourcehut
+blocked_other  user=roshanaf  url=
+Account suspended by sourcehut as spam, so no profile or link could be added. The account was ~roshanaf on r.osha.n.187323@gmail.com. "roshan" was already taken. Public URL: none. Website link visible: no.
+
+What I tried:
+1. Opened https://meta.sr.ht/register and clicked "Sign up for free" (contributor), which goes to /register/step2.
+2. Filled Username, Email address ({brand.email}) and Password, then clicked Register. The first attempts used the Google password, which the form rejects as too weak. The page text gave no error, only a screenshot showed it.
+3. Tried usernames in order. "roshan" and "roshanaf" showed "already in use", and "roshanafghanistan" showed "email already in use". So the account must have been created earlier under roshanaf.
+4. Used /forgot with {brand.email}. Gmail "All Mail" had a "Reset your sourcehut password" mail addressed to ~roshanaf, so the account is tied to this email.
+5. Opened the reset link and set a new password. After submit, https://meta.sr.ht/profile only showed: "Your account has been suspended for the following reason: Spam. Contact support."
+
+I did not contact support. Another run would need sourcehut support to lift the suspension.
+
+Tips for reuse:
+- Passwords must be long. Use a passphrase.
+- Validation errors only show in a screenshot (e.g. a forced failing click).
+- Gmail's inbox view can lag, so check #all for new mail.

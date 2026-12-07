@@ -1,0 +1,27 @@
+{
+  "platform": "dreamwidth",
+  "client": "roshan",
+  "saved_at": "2026-11-17T21:45:16.750Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "The Dreamwidth signup page returned a plain \"403 Forbidden\" every time, so no account, profile or article was made and there is no public URL or username. The homepage https://www.dreamwidth.org/ loads normally. Steps tried: 1) Reloaded https://www.dreamwidth.org/create and got 403. 2) Opened the homepage and clicked \"Create Free Account\", which went to /create and got 403. 3) Tried /create?code= and got 403. The block looks like it is applied to the /create path (possibly by IP or bot filtering). It is not a phone or paid-plan requirement. The website link is not visible anywhere because nothing was published.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/dreamwidth-20261117-214450",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

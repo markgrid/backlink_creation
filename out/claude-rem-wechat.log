@@ -1,0 +1,9 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wechat
+Run folder: /root/offpage-runner/out/signup/roshan/wechat-20261118-011506
+02fbf9fcf1af8feb4222f9610c7d75309e3f736318a6aa52de158ff96695056d
+Opened https://www.wechat.com/en
+model=claude-sonnet-5-5 effort=medium
+page-text 379
+recipe saved → /root/offpage-runner/out/recipes/wechat
+blocked_other  user=  url=
+No profile or link was created. https://www.wechat.com/en is only a marketing and download page. It shows links for iOS, Android, macOS and Windows, plus Newsroom, Safety Center, Help Center, Contact Us and legal links. It has no web signup, login or profile editor, no Google sign-in, and no field for a website link. WeChat accounts are created inside the mobile app and normally need a phone number, which I can't supply. Steps tried: 1. Opened {site.url}. 2. Read the page text and found no signup or login element. Username: none. Public URL: none. Website link visible: no.

@@ -1,0 +1,20 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/thingiverse
+Run folder: /root/offpage-runner/out/signup/roshan/thingiverse-20261119-040845
+d87d01adb96a7bf809ee4156ba6068ea797ab38b9c12647d8632187ef85f922b
+page.goto: net::ERR_NAME_NOT_RESOLVED at https://accounts.thingiverse.com/register.
+Call log:
+  - navigating to "https://accounts.thingiverse.com/register.", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-shot 281
+page-shot 131
+page-shot 131
+page-shot 229
+page-text 188
+page-text 78
+page-shot 229
+page-text 188
+page-text 78
+recipe saved → /root/offpage-runner/out/recipes/thingiverse
+blocked_challenge  user=  url=
+Not completed. 1) The script's signup URL https://accounts.thingiverse.com/register does not exist (DNS_PROBE_FINISHED_NXDOMAIN, retried with no trailing period). 2) https://www.thingiverse.com/ rendered a blank page. 3) https://www.thingiverse.com/login (tried 2 times, plus several looks) stayed on Cloudflare "Just a moment... Performing security verification" with no checkbox or button to click and no progress. No account, profile or link was created.

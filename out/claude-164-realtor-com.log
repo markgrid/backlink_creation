@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/realtor-com
+Run folder: /root/offpage-runner/out/signup/roshan/realtor-com-20261119-025009
+909e3d8ea63e5eede8ad8411f15d7785d0e4810977ca2641e14198263d425e92
+Opened https://www.realtor.com/
+model=claude-sonnet-5-5 effort=medium
+page-shot 93
+page-shot 93
+page-text 599
+page-shot 110
+recipe saved → /root/offpage-runner/out/recipes/realtor-com
+blocked_challenge  user=  url=
+Realtor.com did not finish loading. The homepage (https://www.realtor.com/) and /realestateagents/ both returned a blank white page with no text, even after repeated loads. /myaccount/login returned a "couldn't find the page" 404. I could not reach any sign-in or signup form, so no account, profile or website link was created. Realtor.com profiles are also normally for licensed real-estate agents, so a telecom company probably doesn't fit it even if the page loaded. Steps tried: 1) looked at the current page (blank); 2) reloaded https://www.realtor.com/ (blank); 3) opened /myaccount/login (404); 4) opened /realestateagents/ (blank). Public URL: none. Username: none. Website link visible: no.

@@ -1,0 +1,23 @@
+{
+  "platform": "wechat",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:15:22.884Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "No profile or link was created. https://www.wechat.com/en is only a marketing and download page. It shows links for iOS, Android, macOS and Windows, plus Newsroom, Safety Center, Help Center, Contact Us and legal links. It has no web signup, login or profile editor, no Google sign-in, and no field for a website link. WeChat accounts are created inside the mobile app and normally need a phone number, which I can't supply. Steps tried: 1. Opened {site.url}. 2. Read the page text and found no signup or login element. Username: none. Public URL: none. Website link visible: no.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/wechat-20261118-011506",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

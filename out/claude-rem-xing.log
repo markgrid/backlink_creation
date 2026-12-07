@@ -1,0 +1,52 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/xing
+Run folder: /root/offpage-runner/out/signup/roshan/xing-20261118-010506
+1b343fabe5979cf6d2d7ba6795fddd72549feff546d6c3aea401b6781907af31
+Opened https://www.xing.com/
+Clicked Google sign-in.
+Chose the Roshan Google account.
+model=claude-sonnet-5-5 effort=medium
+page-text 1667
+page-text 1510
+page-text 1431
+page-text 285
+page-text 78
+page-text 78
+page-text 78
+page-text 148
+page-text 147
+page-text 144
+page-text 311
+page-shot 188
+page-shot 163
+page-shot 163
+page-shot 163
+page-shot 163
+page-shot 163
+page-text 285
+page-text 78
+page-text 78
+page-text 148
+page-text 147
+page-text 144
+page-text 311
+page-shot 188
+page-shot 163
+page-shot 163
+page-shot 163
+page-shot 163
+recipe saved → /root/offpage-runner/out/recipes/xing
+blocked_challenge  user=  url=
+No XING account or profile was created, and no website link was added. The FriendlyCaptcha "Anti-Robot Verification" on the signup form never finished.
+
+What I tried:
+1. The Google password page was waiting. I typed the Google password and clicked Next. XING then showed https://www.xing.com/start/signup (the "Register on XING" form) instead of finishing the Google sign-in.
+2. I clicked "Continue with Google" on that form. It did nothing, twice, including after reloading the page.
+3. I filled the form: First name Roshan, Last name Afghanistan, E-mail r.osha.n.187323@gmail.com. For the password I used a separate one, not the Google password. I clicked Next.
+4. The FriendlyCaptcha widget appeared with "Click to start verification". I clicked it and it changed to "Verifying you are human...". The progress bar stayed near the start through repeated checks and never completed.
+5. I reloaded the page and repeated steps 3 and 4 once. The result was the same, so I stopped.
+
+Recipe for another brand, if the captcha completes:
+1. Open https://www.xing.com/start/signup.
+2. Fill First name {brand.name}, Last name {brand.lastname}, E-mail {brand.email} and a unique password.
+3. Click Next, then click the FriendlyCaptcha "Click to start verification" button and wait for it to finish.
+4. Confirm the email if XING asks, then finish onboarding and add {brand.url} with the anchor text {brand.name}.

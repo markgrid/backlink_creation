@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/rumble
+Run folder: /root/offpage-runner/out/signup/roshan/rumble-20261116-160815
+cc649a72cd643d54248fc168da40113fa200cd004189c30a87630eab72b875c5
+agent=agent-60fd9558-e3c9-446e-925b-d03414538a0a run=run-3b18c567-c000-45ec-b0d4-a412646ba61c
+(node:1942854) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Rumble and auth.rumble.com show Cloudflare Turnstile ("Verify you are human"). Tab+Space starts "Verifying you are human. This may take a few seconds" but verification never completes; the page resets to the checkbox (Ray IDs changed on each retry). Main rumble.com loaded once briefly, but clicking Sign Up or opening https://rumble.com/register/ sends the browser to auth.rumble.com with the same failing Turnstile loop. Never reached registration, Google sign-in, or login forms—no account or public profile created.

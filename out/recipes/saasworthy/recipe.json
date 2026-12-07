@@ -1,0 +1,26 @@
+{
+  "platform": "saasworthy",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:23:45.937Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Cloudflare IP block on saasworthy.com. Steps tried: 1) Home page loaded; clicking \"Get Listed\" timed out. 2) Opened /list-your-product and then the home page again; both showed the Cloudflare \"Sorry, you have been blocked – You are unable to access saasworthy.com\" page. No account, profile or link was created. Needs a different IP or proxy (see LOCAL-HANDOFF.md). Recipe once access works: 1. Open {site}, click Get Listed / Vendor Portal. 2. Sign in with Google ({brand.email}). 3. Fill product name {brand.name}, website {brand.url}, description {brand.bio}, category Telecommunications. 4. Upload logo. 5. Save on the free plan and check the public listing shows the link.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/saasworthy-20261119-022249",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

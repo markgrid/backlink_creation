@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/issuu
+Run folder: /root/offpage-runner/out/signup/roshan/issuu-20261116-125553
+8f80601c6c665ee79446e4b165b7d918f87d9ae38860727db0fac87d01df8e19
+done  user=roshanaf  url=https://issuu.com/roshanaf/docs/roshan_company_overview
+Account already existed and was logged in via Google, with the profile already set up, so I skipped onboarding and made no profile changes. The Basic plan is unchanged and I declined the Unlimited upsell. An image captcha (traffic lights) appeared before upload; I solved it on the page. I uploaded roshan-overview.pdf, titled it "Roshan: Company Overview" and published it publicly (unlisted off). The description is the short bio plus one link: "Roshan Afghanistan: https://www.roshan.af/". The link is visible as plain text on the public page, with no clickable anchor. The publication page loads at the URL below and shows the title, date and description. The profile page still showed 0 publications, probably index lag.

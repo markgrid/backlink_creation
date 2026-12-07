@@ -1,0 +1,46 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/gumroad
+Run folder: /root/offpage-runner/out/signup/roshan/gumroad-20261117-235421
+ef0ce06c574f2800aebedbad2277842c187324e918658a5f21eb4549905a05ab
+Opened https://gumroad.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 141
+page-shot 103
+page-text 1566
+page-text 1765
+page-text 1616
+page-text 1377
+page-text 1377
+page-shot 1699
+page-shot 94
+page-shot 101
+page-shot 654
+page-shot 654
+page-shot 774
+page-shot 203
+page-shot 136
+page-shot 782
+page-shot 783
+page-text 1677
+page-shot 101
+page-shot 665
+page-shot 113
+page-text 1677
+page-shot 101
+page-shot 774
+page-shot 94
+page-text 1450
+page-text 1475
+page-text 1702
+page-text 1701
+page-shot 93
+page-shot 858
+recipe saved → /root/offpage-runner/out/recipes/gumroad
+done  user=roshanaf  url=https://roshanaf.gumroad.com/
+Profile is live at https://roshanaf.gumroad.com/. The name is Roshan and the bio contains the website link, shown as the "roshan.af" anchor. The logo (avatar) was NOT set. Uploads to the avatar input timed out twice, and the first path I tried, /app/out/..., did not exist. The cover banner was not set because there is no cover slot on the About tab. The username "roshan" was already taken, so I got "roshanaf", which is the second choice on the list.
+Recipe:
+1. Open https://gumroad.com/signup and click the Google button.
+2. Pick {brand.email}. Type the Google password if asked, then click Next and Continue. This goes straight to the dashboard on the free plan, with no onboarding questions.
+3. Open https://gumroad.com/profile (About tab). Type {brand.name} in Name. Type "{brand.bio} Website: {brand.url}" in Bio. Gumroad turns the URL into a link that shows as the bare domain (roshan.af). Click Update profile.
+4. Open https://gumroad.com/settings. Type the first free handle from {username candidates} in Username, then click Update settings. If it says "Username has already been taken", try the next candidate.
+5. Open https://{username}.gumroad.com/ and confirm the link is visible.
+Avatar: the upload on the profile About tab failed with the file input, so try a different file path or method.

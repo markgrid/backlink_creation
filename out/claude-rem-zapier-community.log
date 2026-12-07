@@ -1,0 +1,63 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/zapier-community
+Run folder: /root/offpage-runner/out/signup/roshan/zapier-community-20261118-172043
+458e3f5676849b87c21c9c87df5cd3f503737f5130f22b73e1f6d54c9d498e75
+Opened https://community.zapier.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/website|web site|url|homepage/i).first()
+    - locator resolved to <a href="/" target="_self" track="[object Object]" aria-label="Go to homepage" class="header-navigation_logo-anchor">…</a>
+    - fill("https://www.roshan.af/")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1375
+page-text 593
+page-text 1417
+page-text 1248
+page-text 1468
+page-text 1230
+page-text 1230
+page-shot 1601
+page-shot 328
+page-shot 346
+page-shot 346
+page-text 1375
+page-text 1275
+page-shot 289
+page-shot 221
+page-text 165
+page-text 232
+page-text 1440
+page-text 300
+page-text 367
+page-text 1370
+page-shot 178
+page-text 1234
+page-text 1168
+page-shot 1443
+page-text 157
+page-text 157
+page-shot 1372
+page-shot 278
+page-shot 282
+page-text 1315
+page-text 225
+page-text 222
+page-text 1202
+page-text 435
+page-text 107
+page-text 1370
+page-text 1252
+page-text 1525
+recipe saved → /root/offpage-runner/out/recipes/zapier-community
+done  user=roshanaf  url=https://community.zapier.com/members/roshanaf-72744
+Profile created and the website URL shows on the public profile as plain text. The site has no separate website field and doesn't make text into a link or let me set the "Roshan" anchor text. Display name is the username "roshanaf" and can't be set separately, so it isn't "Roshan". The avatar upload was applied but I didn't confirm it displays on the public page. No cover image slot exists. Signature disallows URLs, so I left it empty. "roshan" was already taken.
+Recipe:
+1. Open {brand.url_community}, click Log in, then "Continue with Google". Pick {brand.email}. Enter the Google password if asked, then click Continue on the consent screen.
+2. The Zapier onboarding page only showed a spinner. I skipped it and went back to the community site, then clicked Log in again.
+3. On the Set username form, type the first handle ("roshan"), click Save. If "This username already exists" appears, retype the next handle ("roshanaf") and Save.
+4. Open the avatar menu, then Settings (/settings/profile). Upload the logo to input[type=file] using a path that exists on the local machine. Click Apply in the crop dialog. Do this before typing in other fields, because the dialog blocks them.
+5. Fill Location with "{brand.city}, {brand.country}" and About with "{brand.short_bio} Website: {brand.url}". Click Save changes.
+6. Open avatar menu, then My profile, to check the public page.
+Public URL: https://community.zapier.com/members/roshanaf-72744. Username: roshanaf.

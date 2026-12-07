@@ -1,0 +1,785 @@
+aipulse.fyi
+Link: https://www.aipulse.fyi/submit
+What happened: no form. the check is gone, and this page has no submission form.
+
+aitoolnet.com
+Link: https://www.aitoolnet.com/submit
+What happened: form sent. submit pressed; page title now: Submit - Aitoolnet. The piece included one link, https://www.roshan.af/.
+
+beyondaitools.com
+Link: https://www.beyondaitools.com/product/submit
+What happened: skipped. The page says “Submit Product”. It is selling a listing. The prices on the page are $9.9, $29.9. Roshan is a telecom company. Do not enter a card and do not pay for this listing. Press Skip.
+Suggestion: The page says “Submit Product”. It is selling a listing. The prices on the page are $9.9, $29.9. Roshan is a telecom company. Do not enter a card and do not pay for this listing. Press Skip.
+
+devtool.io
+Link: https://devtool.io/submit-tool
+What happened: skipped. The page says “Submit a Developer Tool - DevTool.io”. This page is an AI tool directory. It wants a software product, not a telecom article. A Roshan listing here would be the wrong kind of page. Press Skip.
+Suggestion: The page says “Submit a Developer Tool - DevTool.io”. This page is an AI tool directory. It wants a software product, not a telecom article. A Roshan listing here would be the wrong kind of page. Press Skip.
+
+easywithai.com
+Link: https://easywithai.com/submit-tool/
+What happened: skipped. Issue: The page is selling a listing. Prices on the page: $125. Why: The page says “Submit a Tool - Easy With AI”. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+Issue: The page is selling a listing. Prices on the page: $125.
+Why: The page says “Submit a Tool - Easy With AI”. The charge is on the page itself, so the block is payment, not a missing form.
+Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+
+foundr.ai
+Link: https://foundr.ai/auth/login?next=/submit
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Sign In – Foundr”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Sign In – Foundr”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+land-book.com
+Link: https://land-book.com/submit-template
+What happened: skipped. Issue: The page is selling a listing. Prices on the page: $72, $50, $29, $79. Why: The page says “Get guaranteed traffic to your template.”. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+Issue: The page is selling a listing. Prices on the page: $72, $50, $29, $79.
+Why: The page says “Get guaranteed traffic to your template.”. The charge is on the page itself, so the block is payment, not a missing form.
+Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+
+openfuture.ai
+Link: https://openfuture.ai/submit-tool.html
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “OpenFuture AI”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “OpenFuture AI”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+poweredbyai.app
+Link: https://poweredbyai.app/submit-tool
+What happened: form sent. Issue: The page has a submission form and no payment wall. Why: The page says “Submit Your AI Tool”. The form can take one Roshan link, https://www.roshan.af/. Backlink: The run will send the form. That is a submission, not a live backlink. The link exists only if this site later publishes the page. The piece included one link, https://www.roshan.af/.
+Issue: The page has a submission form and no payment wall.
+Why: The page says “Submit Your AI Tool”. The form can take one Roshan link, https://www.roshan.af/.
+Backlink: The run will send the form. That is a submission, not a live backlink. The link exists only if this site later publishes the page.
+
+serchen.com
+Link: https://www.serchen.com/get-listed
+What happened: still waiting. Issue: The site is showing a Cloudflare check instead of the real page. Why: Cloudflare stopped the browser before the form could load. The check has to be passed by a person. Backlink: No backlink can be created until the real page is visible. Finish the check on the screen, and this note will be rewritten from that page.
+Issue: The site is showing a Cloudflare check instead of the real page.
+Why: Cloudflare stopped the browser before the form could load. The check has to be passed by a person.
+Backlink: No backlink can be created until the real page is visible. Finish the check on the screen, and this note will be rewritten from that page.
+
+submithunt.com
+Link: https://www.submithunt.com/submit
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Submit Your Startup | SubmitHunt - Best Product Hunt Alternative”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Submit Your Startup | SubmitHunt - Best Product Hunt Alternative”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+theaisurf.com
+Link: https://theaisurf.com/pricing-plan/
+What happened: skipped. Issue: The page is selling a listing. Prices on the page: $99, $49. Why: The page says “SELECT YOUR PLAN”. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+Issue: The page is selling a listing. Prices on the page: $99, $49.
+Why: The page says “SELECT YOUR PLAN”. The charge is on the page itself, so the block is payment, not a missing form.
+Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+
+toolkitly.com
+Link: https://www.toolkitly.com/login
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Choose an account”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Choose an account”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+toolpilot.ai
+Link: https://www.toolpilot.ai/pages/submit-your-ai-tool
+What happened: no form. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Submit Your AI Tool”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Submit Your AI Tool”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+ufind.best
+Link: https://ufind.best/register
+What happened: needs you. Issue: The page asks for a login before it will take a submission. Why: The page says “Create your account”. The form is behind an account wall. Backlink: Without an account there is nowhere to place the link. Sign in on the screen if you already have one. If you do not, press Skip and no backlink is created.
+Issue: The page asks for a login before it will take a submission.
+Why: The page says “Create your account”. The form is behind an account wall.
+Backlink: Without an account there is nowhere to place the link. Sign in on the screen if you already have one. If you do not, press Skip and no backlink is created.
+
+analyticsvidhya.com
+Link: https://www.analyticsvidhya.com/become-an-author/?utm_source=newhomepage
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Become an Author”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Become an Author”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+anythingpawsable.com
+Link: https://anythingpawsable.com/submission-guidelines/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Submission Guidelines”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Submission Guidelines”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+api2cart.com
+Link: https://api2cart.com/guest-post-policy/
+What happened: filled. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Guest Post Policy”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Guest Post Policy”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+appedus.com
+Link: https://appedus.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+artsprofessional.co.uk
+Link: https://www.artsprofessional.co.uk/write
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for Arts Professional - Arts Professional”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for Arts Professional - Arts Professional”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+asiatimes.com
+Link: https://asiatimes.com/write-for-us/
+What happened: needs you. Issue: The page is selling a listing. Prices on the page: $23. Why: The page says “Write for us”. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+Issue: The page is selling a listing. Prices on the page: $23.
+Why: The page says “Write for us”. The charge is on the page itself, so the block is payment, not a missing form.
+Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+
+avacaremedical.com
+Link: https://www.avacaremedical.com/write-for-us
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “GUEST POSTING FOR AVACARE MEDICAL”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “GUEST POSTING FOR AVACARE MEDICAL”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+belize-travel-blog.chaacreek.com
+Link: https://belize-travel-blog.chaacreek.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+bellydanceatanysize.com
+Link: https://bellydanceatanysize.com/contribute/
+What happened: filled. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Contribute - Belly Dance at Any Size”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Contribute - Belly Dance at Any Size”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+bizzvenue.com
+Link: https://bizzvenue.com/write-for-us/
+What happened: form sent. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write for us”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed. The piece included one link, https://www.roshan.af/.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write for us”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+blog.playerauctions.com
+Link: https://blog.playerauctions.com/write-for-us/
+What happened: form sent. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write for Us – PlayerAuctions Blog”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed. The piece included one link, https://www.roshan.af/.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write for Us – PlayerAuctions Blog”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+blogrankseo.com
+Link: https://blogrankseo.com/write-for-us-guest-post/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+brandignity.com
+Link: https://www.brandignity.com/contribute-content/
+What happened: form sent. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Contribute Content”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed. The piece included one link, https://www.roshan.af/.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Contribute Content”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+careeraddict.com
+Link: https://www.careeraddict.com/publish
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “WRITE FOR US”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “WRITE FOR US”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+carmiddleeast.com
+Link: https://carmiddleeast.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “WRITE FOR US – JOINING THE CAR MIDDLE EAST WRITING TEAM”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “WRITE FOR US – JOINING THE CAR MIDDLE EAST WRITING TEAM”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+cbr.com
+Link: https://www.cbr.com/contributor/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “CBR Contribution Program”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “CBR Contribution Program”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+ceo-watch.com
+Link: https://www.ceo-watch.com/contribute-an-article-to-ceo-watch.html
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Contribute an Article to CEO-watch”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Contribute an Article to CEO-watch”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+clickdo.co.uk
+Link: https://www.clickdo.co.uk/write-for-us/
+What happened: form sent. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write For Us - UK Guest Posting Opportunities | ClickDo™”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed. The piece included one link, https://www.roshan.af/.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write For Us - UK Guest Posting Opportunities | ClickDo™”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+collegebasics.com
+Link: https://www.collegebasics.com/write-for-us/
+What happened: did not open. TimeoutError.
+
+computertechreviews.com
+Link: https://www.computertechreviews.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+contentremarketing.com
+Link: https://www.contentremarketing.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+convert.com
+Link: https://www.convert.com/write-for-us/
+What happened: needs you. Issue: The page is selling a listing. Prices on the page: $800, $1500. Why: The page says “Be Seen by 40,000+ CRO & Experimentation Enthusiasts Every Month.”. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+Issue: The page is selling a listing. Prices on the page: $800, $1500.
+Why: The page says “Be Seen by 40,000+ CRO & Experimentation Enthusiasts Every Month.”. The charge is on the page itself, so the block is payment, not a missing form.
+Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+
+custompcguide.net
+Link: https://www.custompcguide.net/write-for-us/
+What happened: form sent. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed. The piece included one link, https://www.roshan.af/.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+cxl.com
+Link: https://cxl.com/about/guest-post-guidelines/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Guest Post Here”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Guest Post Here”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+dailyartmagazine.com
+Link: https://www.dailyartmagazine.com/send-an-article/
+What happened: filled. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Contribute”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Contribute”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+databox.com
+Link: https://databox.com/become-a-contributor
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Increase your credibility and visibility: Get quoted in our content”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Increase your credibility and visibility: Get quoted in our content”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+emergencydentalservice.com
+Link: https://www.emergencydentalservice.com/content-contributor
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Content Contributor”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Content Contributor”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+ericadiamond.com
+Link: https://ericadiamond.com/contribute
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “CONTRIBUTE - Erica Diamond”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “CONTRIBUTE - Erica Diamond”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+expertphotography.com
+Link: https://expertphotography.com/write-for-us
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+financesonline.com
+Link: https://financesonline.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write A Guest Post For FinancesOnline”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write A Guest Post For FinancesOnline”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+frippo.com
+Link: https://frippo.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for us - Home Improvement Blog | Frippo Home”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for us - Home Improvement Blog | Frippo Home”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+funkycolour.co.uk
+Link: https://funkycolour.co.uk/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for Us – Guest Post Contribute”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for Us – Guest Post Contribute”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+geopoliticalmonitor.com
+Link: https://www.geopoliticalmonitor.com/write-for-us/
+What happened: retry. Issue: The page has a submission form and no payment wall. Why: The page says “Write For Us”. The form can take one Roshan link, https://www.roshan.af/. Backlink: The run will send the form. That is a submission, not a live backlink. The link exists only if this site later publishes the page.
+Issue: The page has a submission form and no payment wall.
+Why: The page says “Write For Us”. The form can take one Roshan link, https://www.roshan.af/.
+Backlink: The run will send the form. That is a submission, not a live backlink. The link exists only if this site later publishes the page.
+
+globalbrandsmagazine.com
+Link: https://www.globalbrandsmagazine.com/contributors/
+What happened: needs you. Issue: The page is selling a listing. Prices on the page: $357. Why: The page says “Contributors”. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+Issue: The page is selling a listing. Prices on the page: $357.
+Why: The page says “Contributors”. The charge is on the page itself, so the block is payment, not a missing form.
+Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+
+healthcareguys.com
+Link: https://healthcareguys.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+healthiack.com
+Link: https://healthiack.com/write-for-us
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for us!”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for us!”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+healthtransformation.net
+Link: https://www.healthtransformation.net/write-for-us/
+What happened: form sent. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed. The piece included one link, https://www.roshan.af/.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+healthydebate.ca
+Link: https://healthydebate.ca/submission-guidelines/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Submission Guidelines”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Submission Guidelines”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+hormonesmatter.com
+Link: https://hormonesmatter.com/write-for-hormones-matter/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+humidgarden.com
+Link: https://humidgarden.com/write-for-us
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+icezen.com
+Link: https://icezen.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for Us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for Us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+iconshots.com
+Link: https://iconshots.com/call-for-guest-post-contributions/
+What happened: filled. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Call for Guest Post Contributions”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Call for Guest Post Contributions”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+indieisnotagenre.com
+Link: https://www.indieisnotagenre.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Become a writer for Indie Is Not A Genre”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Become a writer for Indie Is Not A Genre”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+inetsolutions.org
+Link: https://www.inetsolutions.org/write-for-us/
+What happened: retry. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+introvertdear.com
+Link: https://introvertdear.com/write-for-us/
+What happened: needs you. Issue: The page is selling a listing. Prices on the page: $75, $1, $5. Why: The page says “Write For Introvert, Dear”. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+Issue: The page is selling a listing. Prices on the page: $75, $1, $5.
+Why: The page says “Write For Introvert, Dear”. The charge is on the page itself, so the block is payment, not a missing form.
+Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+
+islamicity.org
+Link: https://www.islamicity.org/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for Us!”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for Us!”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+jungleworks.com
+Link: https://jungleworks.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+justfreeslide.com
+Link: https://justfreeslide.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+killerstartups.com
+Link: https://killerstartups.com/contribute-for-the-best-causes/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Charityengine.com – Contribute for the best causes”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Charityengine.com – Contribute for the best causes”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+livinglutheran.org
+Link: https://www.livinglutheran.org/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “WRITE FOR US”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “WRITE FOR US”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+livingrichwithcoupons.com
+Link: https://www.livingrichwithcoupons.com/guest-post-submission
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Guest Post Submission”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Guest Post Submission”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+lotusbloomingherbs.com
+Link: https://lotusbloomingherbs.com/pages/write-for-us-1
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+managewp.com
+Link: https://managewp.com/guest-posting-guidelines/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Guest posting guidelines for the ManageWP Blog”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Guest posting guidelines for the ManageWP Blog”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+marketing.com.au
+Link: https://marketing.com.au/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+marketing2business.com
+Link: https://www.marketing2business.com/marketing-write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Marketing Write for Us, Guest Post, Submit Post, Contribute”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Marketing Write for Us, Guest Post, Submit Post, Contribute”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+marketingprofs.com
+Link: https://www.marketingprofs.com/write-for-us
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for MarketingProfs”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for MarketingProfs”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+megaincomestream.com
+Link: https://megaincomestream.com/write-for-us/
+What happened: filled. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “WRITE FOR US”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “WRITE FOR US”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+merriammusic.com
+Link: https://www.merriammusic.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Want To Write For Merriam Music?”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Want To Write For Merriam Music?”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+millennialstar.org
+Link: https://www.millennialstar.org/submit-a-guest-post/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “The Millennial Star”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “The Millennial Star”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+mirasee.com
+Link: https://mirasee.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for Us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for Us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+mountaineers.org
+Link: https://www.mountaineers.org/blog/contribute
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “CONTRIBUTE”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “CONTRIBUTE”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+mrwebcapitalist.com
+Link: https://mrwebcapitalist.com/guest-posting/
+What happened: needs you. Issue: The page is selling a listing. Prices on the page: $50. Why: The page says “Finance and marketing niche guest post – Write for mrwebcapitalist.com”. The charge is on the page itself, so the block is payment, not a missing form. Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+Issue: The page is selling a listing. Prices on the page: $50.
+Why: The page says “Finance and marketing niche guest post – Write for mrwebcapitalist.com”. The charge is on the page itself, so the block is payment, not a missing form.
+Backlink: We do not pay for a listing. No money was sent, so this site cannot be used for a Roshan backlink. Press Skip.
+
+namasteui.com
+Link: https://www.namasteui.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write For Us – Submit a Guest Post”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write For Us – Submit a Guest Post”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+ncte.org
+Link: https://ncte.org/resources/journals/college-english/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “College English”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “College English”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+nebraskalife.com
+Link: https://www.nebraskalife.com/contribute
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “CONTRIBUTE”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “CONTRIBUTE”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+niussp.org
+Link: https://www.niussp.org/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+onlineincometeacher.com
+Link: https://onlineincometeacher.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “We'll be back shortly.”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “We'll be back shortly.”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+patheos.com
+Link: https://www.patheos.com/write-for-us
+What happened: retry. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+publiclibrariesonline.org
+Link: https://publiclibrariesonline.org/write-for-us/
+What happened: form sent. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write for Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed. The piece included one link, https://www.roshan.af/.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write for Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+rdworldonline.com
+Link: https://www.rdworldonline.com/content-submission-guidelines-for-rd-world/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Content submission guidelines for R&D World”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Content submission guidelines for R&D World”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+recentlyheard.com
+Link: https://recentlyheard.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+religiondispatches.org
+Link: https://religiondispatches.org/about-rd/submission-guidelines
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Submission Guidelines”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Submission Guidelines”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+seowebfirm.com
+Link: https://seowebfirm.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+southamericabackpacker.com
+Link: https://southamericabackpacker.com/about-us/write-for-us/
+What happened: retry. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write for Us | We’re Looking for Travel Writers”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write for Us | We’re Looking for Travel Writers”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+spyrestudios.com
+Link: http://www.spyrestudios.com/contribute/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Contribute To SpyreStudios”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Contribute To SpyreStudios”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+stateofdigitalpublishing.com
+Link: https://www.stateofdigitalpublishing.com/become-a-contributor/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Become A Contributor”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Become A Contributor”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+stevenaitchison.co.uk
+Link: https://www.stevenaitchison.co.uk/contribute/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Contribute”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Contribute”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+taggbox.com
+Link: https://taggbox.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write For Us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+techwyse.com
+Link: https://www.techwyse.com/write-for-us
+What happened: filled. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “SUBMIT A GUEST POST TO THE “RISE TO THE TOP” BLOG”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “SUBMIT A GUEST POST TO THE “RISE TO THE TOP” BLOG”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+thediplomat.com
+Link: https://thediplomat.com/write-for-us/
+What happened: retry. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write for us”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write for us”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+thegardengranny.com
+Link: https://thegardengranny.com/write-for-us/
+What happened: filled. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write For Us | Gardening & Home Improvements”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write For Us | Gardening & Home Improvements”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+thehumanist.com
+Link: https://thehumanist.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “TheHumanist.com”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “TheHumanist.com”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+theitbase.com
+Link: https://www.theitbase.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Us (Guest Post) - Tech | Web Design | Telecom”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Us (Guest Post) - Tech | Web Design | Telecom”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+thenextweb.com
+Link: https://thenextweb.com/contributors
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Contributors | TNW”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Contributors | TNW”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+theruntime.com
+Link: https://theruntime.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+thesportster.com
+Link: https://www.thesportster.com/contributor/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “TheSportster Contribution Program”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “TheSportster Contribution Program”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+topmusic.co
+Link: https://topmusic.co/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write for us”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write for us”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+trainingzone.co.uk
+Link: https://trainingzone.co.uk/contribute-to-peter-honeys-hrd-olympia-session/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Contribute to Peter Honey’s HRD Olympia session”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Contribute to Peter Honey’s HRD Olympia session”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+traveltipsor.com
+Link: https://www.traveltipsor.com/write-for-us/
+What happened: form sent. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed. The piece included one link, https://www.roshan.af/.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Write For Us”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+treatwiser.com
+Link: https://www.treatwiser.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Us / Guest Posts”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Us / Guest Posts”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+vagabondfamily.org
+Link: https://vagabondfamily.org/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+viraldigimedia.com
+Link: https://viraldigimedia.com/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Us Tech, Apps, Business, Games & Digital Marketing”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Us Tech, Apps, Business, Games & Digital Marketing”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+vivalatina-shop.com
+Link: https://vivalatina-shop.com/pages/write-for-us
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write for Us and Partner with Us”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write for Us and Partner with Us”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+wecanmag.com
+Link: https://wecanmag.com/about/how-to-contribute/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “How To Contribute”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “How To Contribute”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+wikihow.com
+Link: https://www.wikihow.com/Special:Contribute
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Contribute”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Contribute”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+word-power.co.uk
+Link: https://word-power.co.uk/write-for-us/
+What happened: no form. Issue: The page has no form and no email address to send a piece to. Why: The page says “Write For Word Power Business Blog”. There is no field where a link can be placed. Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+Issue: The page has no form and no email address to send a piece to.
+Why: The page says “Write For Word Power Business Blog”. There is no field where a link can be placed.
+Backlink: This site cannot be used for a backlink from this page, because there is nowhere to put the link.
+
+worldexecutivesdigest.com
+Link: https://worldexecutivesdigest.com/contribute-an-article/
+What happened: filled. Issue: The fields are on the screen, including any form embedded in the page. Why: The page says “Contribute an Article”. The run will type the Roshan name and https://www.roshan.af/ into those fields. Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+Issue: The fields are on the screen, including any form embedded in the page.
+Why: The page says “Contribute an Article”. The run will type the Roshan name and https://www.roshan.af/ into those fields.
+Backlink: If the page has a free listing, that is the one that gets sent. A paid button is not pressed.
+
+wpfreeware.com
+Link: https://www.wpfreeware.com/write-for-us/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Write For Us - WP Freeware”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Write For Us - WP Freeware”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+
+writershelpingwriters.net
+Link: https://writershelpingwriters.net/guest-post-policy/
+What happened: needs you. Issue: A captcha is blocking a form that could take the Roshan link. Why: The page says “Guest Post Guidelines”. The site uses the captcha to stop an automated submit. A person has to solve it. Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+Issue: A captcha is blocking a form that could take the Roshan link.
+Why: The page says “Guest Post Guidelines”. The site uses the captcha to stop an automated submit. A person has to solve it.
+Backlink: No backlink is created while the captcha is unsolved. Solve it on the screen and the run will send the form. The link is not live until the site publishes it.
+

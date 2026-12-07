@@ -1,0 +1,114 @@
+2026-11-16T20:11:37Z poller started cursor retry growthhackers cap=400 | started cursor retry mailchimp-landing-pages cap=400
+2026-11-16T20:11:38Z poller started cursor retry newswiretoday cap=400 | started cursor retry pearltrees cap=400
+2026-11-16T20:11:56Z brain armed. left the live queues running. poller every 3m. decision wake every 5m. first action: growthhackers and mailchimp-landing-pages retry at 400 because they died at the 250 cap and the profiles were free. did not add more; load was 5.8.
+2026-11-16T20:18:09Z tick: cursor queue alive, 8 chromes, load 5.2. did not add retries. claude batch already finished and session is healthy, left it idle because 8 cursor chromes are open. infinityfree agent had been silent 35 min past its timeout; stopped that agent only. openclaw moved on to byethost.
+2026-11-16T20:22:27Z tick: cursor alive, 7 chromes, load 6.1. cap retries for plurk, appy-pie, bravenet stay queued because two 400-cap retries are still open. claude left idle; the finished cursor misses are signup walls or human-checks, not turn limits. byethost log is still moving. no change.
+2026-11-16T20:26:40Z poller started cursor retry growthhackers cap=600 | started cursor retry plurk cap=400
+2026-11-16T20:27:16Z tick: poller already raised growthhackers to 600 and started plurk at 400. main cursor queue still alive. byethost still inside its timeout. claude stays idle. no extra launch.
+2026-11-16T20:27:42Z tick follow-up: byethost agent had already stopped and the process was idle, so that process was released. openclaw moved to replit. cursor retries growthhackers cap 600 and plurk cap 400 are open. main queue left running.
+2026-11-16T20:32:31Z tick: cursor queue alive, 31 of 155 started, 8 chromes. growthhackers at 600, plurk at 400, and pearltrees still working. replit agent had stopped on a phone wall and the process was idle, so it was released. next openclaw site started.
+2026-11-16T20:37:34Z tick: cursor queue alive, 8 chromes, load was high so no new cap retry. pearltrees hit 400 and stopped. awardspace agent had already stopped and the process was idle, so it was released. openclaw moved to the next site.
+2026-11-16T20:41:42Z poller started cursor retry pearltrees cap=600 | started cursor retry plurk cap=600
+2026-11-16T20:42:23Z tick: cursor alive, listen-notes page recorded. poller started pearltrees and plurk at 600. deno-deploy agent had stopped and was idle, so it was released. that was the last openclaw site.
+2026-11-16T20:47:16Z tick: cursor queue alive, 38 of 155 started, 8 chromes, logs still moving. growthhackers is near its 600 cap. no new launch. openclaw list is already finished. claude stays idle while this many cursor windows are open.
+2026-11-16T20:52:51Z tick: pearltrees page is up. plurk's 600 retry ended on a human-check, so it stops. load and memory had room, so appy-pie and bravenet started at 400. main cursor queue left running.
+2026-11-16T20:57:12Z tick: cursor queue alive, 42 of 155 started, 7 chromes, all logs moving. owler page recorded. appy-pie and bravenet still working at 400. no new launch.
+2026-11-16T21:02:12Z tick: cursor queue alive, 44 of 155 started, 7 chromes, all logs moving. appy-pie and bravenet still at 400. no new launch.
+2026-11-16T21:07:31Z tick: cursor alive, 46 of 155 started, load 2.3. appy-pie 400 retry ended blocked_paid. bravenet still working. started dorik at 400 because memory was free.
+2026-11-16T21:12:09Z tick: cursor alive, 52 of 155 started, 7 chromes, logs moving. site123 page recorded. bravenet and dorik retries still working. no new launch.
+2026-11-16T21:14:46Z poller started cursor retry foursquare cap=400
+2026-11-16T21:17:20Z tick: cursor alive. poller started foursquare at 400 and that log is moving. bravenet 400 retry ended on a human-check after making a forum. dorik errored before the cap. main windows still clicking. no extra launch.
+2026-11-16T21:22:27Z tick: cursor alive, 54 begun. foursquare retry still clicking. ucraft hit the 250 cap. load fell to 4.4, so gravatar started at 400.
+2026-11-16T21:27:23Z tick: cursor alive, 57 begun. gravatar page recorded. load 2.2 and the previous retries had finished, so hackernoon and jimdo started at 400.
+2026-11-16T21:32:32Z tick: cursor alive. hackernoon 400 retry errored early, not a cap. jimdo still working. load 4.9, so minds started at 400.
+2026-11-16T21:37:10Z tick: cursor alive, 61 of 155 started, 7 chromes, logs moving. minds and jimdo retries still working. no new launch.
+2026-11-16T21:42:13Z tick: cursor alive, 66 of 155 started, 6 chromes, logs moving. jimdo page recorded. minds retry still working. load 7.5, so no new launch. claude session limit not hit.
+2026-11-16T21:47:29Z tick: cursor alive, 67 begun. ambitionbox hit the 250 cap. minds still working. load 4.1, so onedrive-shared-files started at 400. claude session limit not hit.
+2026-11-16T21:52:19Z tick: cursor alive, 71 begun, load 7.8, no new launch. minds still working near 400. onedrive 400 retry ended blocked_challenge. google business profile marked done but the saved link is the logged-in manager view. claude session limit not hit.
+2026-11-16T21:53:51Z poller started cursor retry minds cap=600
+2026-11-16T21:57:31Z tick: cursor alive, 76 begun, load 3.5. new pages miro and mix. minds still working. started podchaser at 400. claude session limit not hit.
+2026-11-16T22:02:25Z tick: cursor alive, 77 of 155 started, 7 chromes, logs moving. minds and podchaser retries still working. openstreetmap ended blocked_challenge. no new launch.
+2026-11-16T22:07:28Z tick: cursor alive, 79 begun. podchaser 400 retry done with a profile URL. sitejabber hit 250. load 6.6, so scoop-it started at 400. minds still working.
+2026-11-16T22:12:28Z tick: cursor alive, 85 of 155 started. minds page recorded. scoop-it retry still working. load 5.9, so simplesite started at 400.
+2026-11-16T22:17:19Z tick: cursor alive, 85 begun, 7 chromes, logs moving. vimeo profile exists with the website link; video upload failed. scoop-it and simplesite retries still working. no new launch.
+2026-11-16T22:22:23Z tick: cursor alive, 86 begun, 7 chromes, logs moving. wistia saved the website in a shared folder; video did not upload. scoop-it and simplesite still working. no new launch.
+2026-11-16T22:27:23Z tick: cursor alive, 89 begun, load 2.7. scoop-it retry ended on a human-check after a topic URL. simplesite still working. started soundcloud at 400.
+2026-11-16T22:32:12Z tick: cursor alive, 90 of 155 started, 7 chromes, logs moving. castbox just hit the 250 cap. soundcloud and simplesite retries still working. no new launch.
+2026-11-16T22:37:22Z tick: cursor alive, 94 begun, logs moving. simplesite retry made an unpublished preview and did not add the website link. soundcloud still working. seven chromes, no new launch.
+2026-11-16T22:38:58Z poller started cursor retry taplink cap=400
+2026-11-16T22:42:37Z tick: cursor alive, 97 begun, load 3.6. diaspora page recorded. soundcloud 400 retry ended on a human-check. taplink retry still working. started ucraft at 400.
+2026-11-16T22:47:13Z tick: cursor alive, 98 of 155 started, 7 chromes, logs moving. here-wego hit the 250 cap. hubspot ended on a human-check. ucraft and taplink retries still working. no new launch.
+2026-11-16T22:52:22Z tick: cursor alive, 101 of 155 started, 7 chromes, all logs moving. ucraft and taplink retries still working. no new launch.
+2026-11-16T22:57:14Z tick: cursor alive, 106 of 155 started, load was 8.6 so no new launch. taplink retry finished with a public page and the website link. ucraft still working.
+2026-11-16T23:00:06Z poller started cursor retry webador cap=400 | started cursor retry webwave cap=400
+2026-11-16T23:02:15Z tick: cursor alive, 107 begun. poller started webador and webwave at 400 and both logs are moving. ucraft 400 retry errored before the cap. no extra launch.
+2026-11-16T23:07:23Z tick: cursor alive, 109 begun. webador 400 retry errored early. webwave still working. symbaloo hit 250. load 4.6, so yumpu started at 400.
+2026-11-16T23:12:30Z tick: cursor alive. webwave retry made an unpublished page and the link was not added. webstarts, codeberg, and gitlab hit 250. yumpu still working. started ambitionbox at 400.
+2026-11-16T23:17:25Z tick: cursor alive, 116 begun. yumpu 400 retry errored. ambitionbox still working. load 5.6, so bing-places started at 400.
+2026-11-16T23:22:23Z tick: cursor alive, 121 begun. bing-places 400 retry ended on a human-check with no link. ambitionbox still working. started infogram at 400.
+2026-11-16T23:27:13Z tick: cursor alive, 124 of 155 started, load 7.3 so no new launch. europages hit 250. chamber and github-pages ended on human-checks. infogram and ambitionbox retries still working.
+2026-11-16T23:32:14Z tick: cursor alive, 131 of 155 started, load was 9 so no new launch. ambitionbox 400 retry ended on a human-check with no link. infogram still working. kompass errored.
+2026-11-16T23:37:15Z tick: cursor alive, 136 of 155 started. infogram hit the 400 cap. load 7.4, so the 600 retry waits. main windows still clicking.
+2026-11-16T23:39:13Z poller started cursor retry infogram cap=600 | started cursor retry looker-studio-public-reports cap=400
+2026-11-16T23:42:23Z tick: cursor alive, 138 of 155 started, load 3.6. poller already started infogram at 600 and looker-studio at 400; both logs are moving. pixelfed and start.me ended on human-checks. no extra launch.
+2026-11-16T23:47:28Z tick: cursor alive, ~142 of 155 started, 7 chromes, load 3. infogram still on 600 and looker-studio on 400. wellfound stopped: existing company page already lists the website, claim needs an @roshan.af inbox. hubpages just started. no extra launch.
+2026-11-16T23:52:20Z tick: cursor alive, 146 of 155 started, 7 chromes, load 3. infogram 600 and looker-studio 400 still moving. bubble finished with a version-test URL. pr-com hit the 250 cap. authorstream and tiktok failed with no link. two extras already open, no new launch.
+2026-11-16T23:57:16Z poller started cursor retry piktochart cap=400 | started cursor retry sitejabber cap=400
+2026-11-16T23:58:07Z tick: cursor alive, near the end of 155. looker-studio finished with no link added. infogram still on 600. poller started piktochart and sitejabber at 400 while infogram was still open, so three extras are up. slot count now keeps a running retry's slot. no extra launch.
+2026-11-17T00:02:18Z tick: cursor queue still alive, all 155 started, 3 left (livejournal, write-as, apple-business-connect). infogram 600 ended on a human-check. telegram hit a phone wall. piktochart and sitejabber still on 400, logs moving. two extras full, no launch.
+2026-11-17T00:07:14Z tick: cursor queue alive, 152 of 155 ended. livejournal, write-as, and apple-business-connect still clicking at 250. piktochart and sitejabber still on 400. logs all fresh. two extras full, no launch.
+2026-11-17T00:12:19Z poller started cursor retry sitejabber cap=600 | started cursor retry slideshare cap=400
+2026-11-17T00:12:33Z tick: main queue down to write-as, still clicking. livejournal hit the 250 cap. piktochart 400 failed with no link. apple-business-connect ended blocked_other. poller already started sitejabber at 600 and slideshare at 400. no extra launch.
+2026-11-17T00:12:47Z correction: write-as hit the 250 cap as the check finished. sitejabber 600 and slideshare 400 are up and clicking. no third launch.
+2026-11-17T00:17:23Z tick: cursor 155 batch done. sitejabber still on 600 and slideshare on 400, both logs moving. two extras full, so write-as and livejournal stay queued. poller and loop alive. no launch.
+2026-11-17T00:22:49Z poller started cursor retry x cap=400
+2026-11-17T00:22:55Z tick: queue done. slideshare 400 ended blocked_other, no link. sitejabber still on 600. freed slot now starts x at 400. pending-slot window cut to 2 minutes so a finished retry does not hold the slot.
+2026-11-17T00:27:11Z tick: queue done. sitejabber still on 600 (log fresh, 14 min) and x on 400 (log fresh, 4 min). two extras full. no launch.
+2026-11-17T00:30:22Z poller started cursor retry yola cap=400
+2026-11-17T00:32:27Z poller started cursor retry x cap=600
+2026-11-17T00:32:37Z tick: sitejabber 600 ended on a human-check. the review page already listed roshan.af and the gmail was already registered. x hit 400, so the free slot started x at 600. yola still on 400.
+2026-11-17T00:37:11Z tick: x still on 600 and yola on 400, both logs fresh. two extras full. no launch.
+2026-11-17T00:42:10Z tick: x still on 600 and yola on 400, both logs fresh. two extras full. no launch.
+2026-11-17T00:47:09Z tick: x still on 600 and yola on 400, both logs fresh. two extras full. no launch.
+2026-11-17T00:52:17Z poller started cursor retry zoho-sites cap=400
+2026-11-17T00:52:24Z tick: x 600 stopped. signup was refused and the existing @RoshanConnects page already lists roshan.af. yola still on 400. free slot started zoho-sites at 400.
+2026-11-17T00:57:10Z tick: yola still on 400 and zoho-sites on 400, both logs fresh. two extras full. no launch.
+2026-11-17T01:00:27Z poller started cursor retry castbox cap=400 | started cursor retry clickpress cap=400
+2026-11-17T01:03:32Z tick: yola failed because publish wants a paid domain. zoho-sites errored before the cap. castbox and clickpress died on a Cursor 502 with no browser, so both were started again at 400. chromes are up.
+2026-11-17T01:07:12Z tick: castbox and clickpress still on 400, both logs fresh. two extras full. no launch.
+2026-11-17T01:09:29Z poller started cursor retry dailymotion cap=400
+2026-11-17T01:12:13Z tick: clickpress 400 ended on a human-check, no link. castbox still on 400. poller started dailymotion at 400. two extras full, no extra launch.
+2026-11-17T01:17:23Z poller started cursor retry castbox cap=600
+2026-11-17T01:17:33Z tick: castbox hit 400, so the free slot started it at 600. dailymotion still on 400, log fresh.
+2026-11-17T01:22:11Z tick: castbox still on 600 and dailymotion on 400, both logs fresh. two extras full. no launch.
+2026-11-17T01:24:31Z poller started cursor retry here-wego cap=400
+2026-11-17T01:27:15Z tick: dailymotion 400 ended blocked_other with a user URL. castbox still on 600. poller started here-wego at 400. two extras full.
+2026-11-17T01:32:11Z tick: castbox still on 600 and here-wego on 400, both logs fresh. two extras full. no launch.
+2026-11-17T01:36:33Z poller started cursor retry hotfrog cap=400
+2026-11-17T01:37:16Z tick: castbox used its last 600 and was cancelled. here-wego still on 400. poller started hotfrog at 400. two extras full.
+2026-11-17T01:39:34Z poller started cursor retry im-creator cap=400
+2026-11-17T01:42:16Z tick: here-wego 400 failed with no link. hotfrog still on 400. poller started im-creator at 400. two extras full.
+2026-11-17T01:47:11Z tick: hotfrog and im-creator still on 400, both logs fresh. two extras full. no launch.
+2026-11-17T01:52:12Z tick: hotfrog and im-creator still on 400, both logs fresh. two extras full. no launch.
+2026-11-17T01:54:36Z poller started cursor retry hotfrog cap=600
+2026-11-17T01:57:10Z poller started cursor retry mapquest cap=400
+2026-11-17T01:57:21Z tick: im-creator 400 errored before the cap. hotfrog still on 600. free slot started mapquest at 400.
+2026-11-17T02:00:37Z poller started cursor retry newsbreak cap=400
+2026-11-17T02:02:21Z tick: mapquest 400 failed, site returned HTTP 429 and never loaded. hotfrog still on 600. poller started newsbreak at 400; log is moving. two extras full.
+2026-11-17T02:07:08Z tick: hotfrog still on 600 and newsbreak on 400, both logs fresh. two extras full. no launch.
+2026-11-17T02:09:39Z poller started cursor retry peertube cap=400
+2026-11-17T02:12:10Z poller started cursor retry symbaloo cap=400
+2026-11-17T02:12:23Z tick: hotfrog 600 ended on a human-check after submitting the business form. newsbreak 400 ended still stuck as Guest. peertube still on 400. free slot started symbaloo at 400.
+2026-11-17T02:17:49Z tick: peertube and symbaloo still on 400, logs fresh. a separate split batch started at 02:13: cursor 90 sites five-wide and claude 91 sites six-wide. load 15, so no extra retry. poller will not add browsers while that split is alive.
+2026-11-17T02:22:31Z tick: peertube and symbaloo still on 400, logs fresh. cursor split 9 of 90 started, 5 open. claude split 90 of 91 ended, hackmd still open. load 16. no extra launch.
+2026-11-17T02:27:14Z tick: peertube and symbaloo still on 400. claude split batch done, 91 of 91. cursor split 15 of 90 started, 5 open. load 12. no extra launch.
+2026-11-17T02:32:11Z tick: peertube 400 finished with a public channel on phijkchu.com. symbaloo hit 400. cursor split still alive, 16 of 90, 5 open. load 6.3. no 600 launch while the split is running.
+2026-11-17T02:37:10Z tick: cursor split alive, 19 of 90 started, 5 open and logs fresh: musixmatch netlify niconico opentable overleaf. load 3.6. symbaloo 600 still waits. no extra launch.
+2026-11-17T02:42:09Z tick: cursor split alive, 22 of 90 started, 5 open and logs fresh. load 4.5. symbaloo 600 still waits. no extra launch.
+2026-11-17T02:49:10Z tick: cursor split alive, 26 of 90 started, 5 open and logs fresh. load 3.4. symbaloo 600 still waits. no extra launch.
+2026-11-17T03:36:58Z poller started cursor retry symbaloo cap=600 | started cursor retry webstarts cap=400
+2026-11-17T03:39:58Z poller started cursor retry codeberg-pages cap=400 | started cursor retry gitlab-pages cap=400
+2026-11-17T03:42:59Z poller started cursor retry raindrop-io cap=400 | started cursor retry europages cap=400
+2026-11-17T03:46:00Z poller started cursor retry glassdoor cap=400 | started cursor retry pr-com cap=400
+2026-11-17T03:49:01Z poller started cursor retry coda cap=400 | started cursor retry livejournal cap=400
+2026-11-17T03:52:02Z poller started cursor retry write-as cap=400

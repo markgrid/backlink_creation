@@ -1,0 +1,42 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/smashwords
+Run folder: /root/offpage-runner/out/signup/roshan/smashwords-20261119-032647
+b8d224b9b6aeb85e5ffe7d44e84f6ec7ead08b4765448aee028536939d1b25e5
+Opened https://www.smashwords.com/register.
+model=claude-sonnet-5-5 effort=medium
+page-text 125
+page-text 124
+page-text 280
+page-text 756
+page-text 158
+page-shot 896
+page-shot 214
+page-shot 146
+page-shot 213
+page-shot 146
+page-shot 213
+page-shot 146
+page-shot 146
+page-shot 146
+page-shot 146
+page-text 756
+page-text 91
+page-shot 896
+page-shot 213
+page-shot 214
+page-shot 213
+page-shot 213
+page-shot 146
+page-shot 213
+page-shot 146
+page-shot 146
+page-shot 146
+page-shot 146
+recipe saved → /root/offpage-runner/out/recipes/smashwords
+blocked_challenge  user=  url=
+Signup blocked by Cloudflare Turnstile on smashwords.com/signup/. The URL the script gave (/register) returns 404; the real form is /signup/ (reached via the "Sign Up" nav link). I filled the form and ticked both terms checkboxes. The "Verify you are human" widget then went to "Verification failed" with error code 600010 (Troubleshoot dialog). It happened on two separate page loads, and the page text kept saying "Just a moment: we're still checking your browser." I did not submit and no account was created. No profile exists and no link was added.
+Recipe tried:
+1. Open https://www.smashwords.com/ and click "Sign Up" (/signup/).
+2. Fill email {brand.email}, password, confirm password, username {brand.username} (roshan).
+3. Tick both Terms of Service and Privacy Policy checkboxes.
+4. Scroll down and click the Cloudflare "Verify you are human" checkbox, then click "Sign me up!". This is where it failed.
+Notes: fill fields one at a time; parallel typing mixed up the password fields. After signup, the profile would be edited from the account settings, which I did not reach.

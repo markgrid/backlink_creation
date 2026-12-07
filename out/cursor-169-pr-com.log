@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pr-com
+Run folder: /root/offpage-runner/out/signup/roshan/pr-com-20261116-233831
+aefe32f54f5840aed09ecfe06a036b5a4215cc4d926d60b9d884fd18ee187b4c
+agent=agent-644dcaf4-dd65-412d-84e3-1667d9ba0a40 run=run-7fe516e2-8b13-4f41-a142-d67fcbb1385b
+(node:3040239) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

@@ -1,0 +1,56 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pikabu
+Run folder: /root/offpage-runner/out/signup/roshan/pikabu-20261118-202832
+c7fd585b96439490df08243b22565f5dd73c1cd4272b5cf516ebf4f069426292
+Opened https://pikabu.ru/register.
+model=claude-sonnet-5-5 effort=medium
+page-text 106
+page-text 105
+page-text 1198
+page-text 1317
+page-shot 1373
+page-text 1229
+page-text 1363
+page-text 102
+page-shot 1419
+page-text 102
+page-text 169
+page-text 102
+page-text 169
+page-text 102
+page-text 169
+page-text 1391
+page-text 102
+page-shot 225
+page-text 102
+page-text 1384
+page-text 169
+page-text 102
+page-text 1398
+page-text 1490
+page-text 102
+page-text 102
+page-shot 158
+page-text 1434
+page-shot 158
+page-text 102
+page-shot 158
+recipe saved → /root/offpage-runner/out/recipes/pikabu
+blocked_challenge  user=roshanaf  url=
+I did not create the account or post the article. The Pikabu signup is stopped at a Yandex SmartCaptcha motion-direction puzzle.
+
+What the page showed:
+- The script's /register URL returns a 404 on Pikabu. Signup is a modal opened from the home page.
+- The modal offers only Yandex ID, VK ID, or a Pikabu email/nickname/password form. There is no Google sign-in.
+- The username "roshan" is taken. "roshanaf" was accepted as free.
+- After I submitted, the site showed "Подтвердите, что вы не робот!" with "Я не робот".
+- The captcha asks which direction particles or figures are moving. First it asked about purple particles, then, after I chose the alternative variant, about horse figures.
+- I only get still screenshots, so I cannot read the direction of the animated motion. I clicked one direction as a guess (right arrow). The puzzle stayed on screen and I could not confirm it was accepted.
+
+Steps tried (reusable recipe):
+1. Open https://pikabu.ru/ (not /register) and click "Войти".
+2. Click "Войти через Пикабу", then "Создать аккаунт".
+3. Fill email {brand.email}, nickname (try "roshan", then "roshanaf"), and a password with a letter and a digit.
+4. Click "Создать аккаунт", then "Я не робот".
+5. Solve the direction captcha. This is where I stopped.
+
+Still to do after the captcha: confirm the email via Gmail, then publish the post.

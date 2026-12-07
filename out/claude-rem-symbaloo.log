@@ -1,0 +1,53 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/symbaloo
+Run folder: /root/offpage-runner/out/signup/roshan/symbaloo-20261118-132016
+af0c4378d740b9f4f36f33ca526bdaba313f46463300f4d5a3389494f27cd396
+Opened https://www.symbaloo.com/home/mix/13ePC8S0Rj
+model=claude-sonnet-5-5 effort=medium
+page-text 641
+page-text 1154
+page-text 1097
+page-text 1215
+page-text 1456
+page-shot 192
+page-text 1097
+page-text 136
+page-text 1215
+page-text 1219
+page-text 175
+page-shot 1194
+page-text 348
+page-text 1104
+page-text 1291
+page-text 659
+page-text 665
+page-text 1142
+page-shot 1351
+page-text 136
+page-text 1065
+page-text 1238
+page-text 1236
+page-text 750
+page-shot 704
+page-text 1435
+page-shot 192
+page-text 1021
+page-text 1241
+page-shot 1505
+page-text 1183
+page-text 1177
+page-text 212
+page-text 684
+page-text 166
+page-text 934
+recipe saved → /root/offpage-runner/out/recipes/symbaloo
+done  user=Roshan  url=https://www.symbaloo.com/shared/AAAABe7RzlQAA41_0ykNZw==
+Webmix "Roshan" is shared by link (not in the Library, which is a Premium feature). It has a tile named "Roshan" that links to https://www.roshan.af/ with the short bio as its description. The tile shows on the shared page. I did not open the tile to confirm the saved URL or the description text. The username was not changed; the account display name is Roshan. The page lists the tile as "Roshan" with the logo; the link is a tile, not a visible text URL.
+
+Recipe:
+1. Log in with Google ({brand.email}) at symbaloo.com and open your webmix.
+2. Click Share/Publish > Share Webmix > the Private Webmix dropdown > "Share with Link". Do NOT pick "Share Webmix Publicly" (Premium upsell, close the modal).
+3. Copy the shared URL (/shared/...).
+4. Click Edit Webmix > Add Tiles. If the grid is full, remove one default tile with Remove Tile.
+5. Click an empty cell, type {brand.url} in the "Enter a URL or search query" box and press Enter. The tile is added.
+6. Click Edit Tile, set Tile name to {brand.name} and Tile description to {brand.bio}.
+7. Click Finish editing Webmix, then open the shared URL to verify.

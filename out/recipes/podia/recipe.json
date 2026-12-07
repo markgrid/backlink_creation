@@ -1,0 +1,43 @@
+{
+  "platform": "podia",
+  "client": "roshan",
+  "saved_at": "2026-11-19T03:40:01.257Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Blocked at Podia's signup verification. No account or profile was created, so there is no public URL, no username, and no website link.\n\nWhat I tried:\n1. Opened https://www.podia.com/ and clicked Confirm on the cookie banner.\n2. Clicked \"Start free trial\". This went to https://app.podia.com/signup, which has Name, Email and Password fields and no Google sign-in.\n3. Filled Name=Roshan, Email=r.osha.n.187323@gmail.com and a password, then clicked \"Create account\". The page returned \"Verification failed. Please refresh the page and try again.\"\n4. Reloaded the signup page and repeated step 3, then clicked \"Create account\" a third time. It failed the same way each time.\n5. Tried https://app.podia.com/login with the same email and clicked Continue. It showed the same \"Verification failed\" message.\n\nPodia also has no free plan. The signup page offers a 14-day free trial with no credit card required, then paid plans. A permanent free profile might not be possible even if the verification passed.\n\nRecipe, for another brand if verification passes:\n1. Open https://app.podia.com/signup.\n2. Fill Name={brand.name}, Email={brand.email} and a password.\n3. Click \"Create account\".\n4. Complete onboarding on the trial with no card.\n5. Set the profile name, bio, logo and website link {brand.url} with the text \"roshan.af\".",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/podia-20261119-033752",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

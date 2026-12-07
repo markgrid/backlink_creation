@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/miro-public-boards
+Run folder: /root/offpage-runner/out/signup/roshan/miro-public-boards-20261116-215036
+836e866b063df4828c7f7fe947287d45fbb14cfdbd15d62d60878fcd80405a51
+agent=agent-7b855509-8064-4cca-91ef-a46f4089bbc1 run=run-c15d80c1-a531-4717-8b89-a8698efa6d1c
+(node:2750616) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshan  url=https://miro.com/app/board/uXjVEN-exbM=/
+Logged in via Google (r.osha.n.187323@gmail.com). Account was already onboarded on the Free plan under team/workspace Roshan (handle roshan). Opened existing public board "Roshan" at uXjVEN-exbM=; confirmed content: yellow sticky with short bio and a second sticky with hyperlinked anchor text "Roshan Afghanistan" pointing to https://www.roshan.af/. Board sharing is set to "Anyone with the link" (Viewer). Public board URL: https://miro.com/app/board/uXjVEN-exbM=/. Website link visible on the board.

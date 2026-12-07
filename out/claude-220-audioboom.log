@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/audioboom
+Run folder: /root/offpage-runner/out/signup/roshan/audioboom-20261116-145513
+d1bd9b2e44fbf72a40100c613574a43fbea6f22a61265d5abe9e619e0b56aecf
+blocked_challenge  user=  url=
+Audioboom's signup (https://audioboom.com/signup) is email-only, with no Google sign-in. I entered r.osha.n.187323@gmail.com and pressed Continue, and a Cloudflare "Verify you are human" checkbox appeared. I ticked it on three separate page loads. Each time it showed "Verification failed" and "Your request was rejected", and Continue never sent the confirmation email. A Gmail search for "audioboom" found nothing. The sign-in page has only email/password and passkey options. No account, profile or item was created, so there is no public URL and no username. The website link is not visible, because nothing was published.

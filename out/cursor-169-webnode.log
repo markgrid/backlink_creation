@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/webnode
+Run folder: /root/offpage-runner/out/signup/roshan/webnode-20261116-211916
+446662a077ed0c1df8885dd591db26ae1a285610ad5e5915232062a9159fe847
+agent=agent-174f6424-41e0-4585-85ce-37de776205b9 run=run-81335f2a-f4c0-42ae-bdf8-16c88661e488
+(node:2668063) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not complete Webnode signup or login for r.osha.n.187323@gmail.com. Google OAuth (Continue with Google on login and Google on the registration modal) either returns to login with social-error and message "Incorrect email or password" after successful Google consent, or redirects to prompt-input/?source=registration_page_redirect without establishing a logged-in session. Email/password registration on "Register to finish your website" accepts the email and password but the green "Create my website" button does not advance past the modal after multiple click attempts (consistent with invisible reCAPTCHA blocking automated signup). Direct email login with the same credentials fails with the same error. Gmail has a Google notice that account data was shared with Webnode but no Webnode welcome, verification, or password-reset messages; forgot-password for this email produced no Webnode mail. Without passing account creation, could not build or publish a Roshan site or add https://www.roshan.af/ link.

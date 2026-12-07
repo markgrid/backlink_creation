@@ -1,0 +1,184 @@
+start 2026-11-17T02:13:03Z count=91 parallel=6 max_turns=250
+BEGIN 2gis 02:13:03
+BEGIN adobe-community 02:13:03
+BEGIN airtable-community 02:13:03
+BEGIN airtable-universe 02:13:03
+BEGIN alignable 02:13:03
+BEGIN alibaba 02:13:03
+END 2gis exit=1 02:13:07
+END alignable exit=1 02:13:07
+BEGIN alternativeto 02:13:07
+BEGIN angi 02:13:07
+END alibaba exit=1 02:13:07
+BEGIN apple-podcasts 02:13:07
+END adobe-community exit=1 02:13:07
+BEGIN apple-support-communities 02:13:07
+END airtable-community exit=1 02:13:07
+END airtable-universe exit=1 02:13:07
+BEGIN atlassian-community 02:13:07
+BEGIN audiomack 02:13:07
+END angi exit=1 02:13:10
+END atlassian-community exit=1 02:13:10
+BEGIN audius 02:13:10
+BEGIN authory 02:13:10
+END alternativeto exit=1 02:13:10
+END apple-podcasts exit=1 02:13:10
+BEGIN awardspace 02:13:10
+END audiomack exit=1 02:13:10
+BEGIN baidu-maps 02:13:10
+END apple-support-communities exit=1 02:13:10
+BEGIN bandcamp 02:13:10
+BEGIN bark 02:13:10
+END authory exit=1 02:13:13
+BEGIN bbb 02:13:13
+END audius exit=1 02:13:13
+BEGIN betalist 02:13:14
+END baidu-maps exit=1 02:13:14
+END awardspace exit=1 02:13:14
+BEGIN biggerpockets 02:13:14
+BEGIN bitchute 02:13:14
+END bark exit=1 02:13:15
+BEGIN buttondown 02:13:15
+END bandcamp exit=1 02:13:15
+BEGIN byethost 02:13:15
+END betalist exit=1 02:13:18
+BEGIN capterra 02:13:18
+END bbb exit=1 02:13:18
+BEGIN care2 02:13:18
+END biggerpockets exit=1 02:13:19
+BEGIN clippings-me 02:13:19
+END bitchute exit=1 02:13:19
+BEGIN cloudflare-pages 02:13:19
+END byethost exit=1 02:13:19
+BEGIN clubhouse 02:13:19
+END capterra exit=1 02:13:21
+BEGIN clutch 02:13:21
+END clippings-me exit=1 02:13:22
+BEGIN contra 02:13:22
+END care2 exit=1 02:13:22
+BEGIN credly 02:13:22
+END clubhouse exit=1 02:13:22
+BEGIN crozdesk 02:13:22
+END clutch exit=1 02:13:24
+BEGIN css-design-awards 02:13:24
+END contra exit=1 02:13:24
+BEGIN dang-ai 02:13:24
+END credly exit=1 02:13:24
+BEGIN das-oertliche 02:13:24
+END crozdesk exit=1 02:13:25
+BEGIN deno-deploy 02:13:25
+END css-design-awards exit=1 02:13:28
+BEGIN designer-news 02:13:28
+END dang-ai exit=1 02:13:28
+BEGIN designrush 02:13:28
+END deno-deploy exit=1 02:13:29
+BEGIN dev-to 02:13:29
+END das-oertliche exit=1 02:13:29
+BEGIN diaryland 02:13:29
+END designer-news exit=1 02:13:31
+BEGIN digital-point 02:13:31
+END designrush exit=1 02:13:32
+BEGIN ello 02:13:32
+END diaryland exit=1 02:13:32
+BEGIN elocal 02:13:32
+END digital-point exit=1 02:13:34
+BEGIN exportersindia 02:13:34
+END ello exit=1 02:13:35
+BEGIN ezlocal 02:13:35
+END elocal exit=1 02:13:35
+BEGIN f6s 02:13:35
+END exportersindia exit=1 02:13:37
+BEGIN fazier 02:13:37
+END ezlocal exit=1 02:13:39
+BEGIN figma-community 02:13:39
+END f6s exit=1 02:13:39
+BEGIN figma-forum 02:13:39
+END fazier exit=1 02:13:40
+BEGIN firebase-hosting 02:13:40
+END figma-community exit=1 02:13:42
+BEGIN freehostia 02:13:42
+END figma-forum exit=1 02:13:43
+BEGIN freeindex 02:13:43
+END firebase-hosting exit=1 02:13:43
+BEGIN futurepedia 02:13:44
+END freehostia exit=1 02:13:45
+BEGIN g2 02:13:45
+END freeindex exit=1 02:13:46
+BEGIN gab 02:13:46
+END futurepedia exit=1 02:13:46
+BEGIN gelbe-seiten 02:13:46
+END g2 exit=1 02:13:48
+BEGIN genius 02:13:48
+END gab exit=1 02:13:48
+BEGIN giphy 02:13:48
+END gelbe-seiten exit=1 02:13:49
+BEGIN gitbook 02:13:49
+END genius exit=1 02:13:51
+BEGIN godly 02:13:51
+END godly exit=1 02:13:53
+BEGIN gofundme 02:13:53
+END gofundme exit=1 02:13:55
+BEGIN goodfirms 02:13:55
+END goodfirms exit=1 02:14:00
+BEGIN goodreads 02:14:00
+END goodreads exit=1 02:14:05
+BEGIN google-search-central-community 02:14:05
+END google-search-central-community exit=1 02:14:08
+BEGIN gumroad 02:14:08
+END gumroad exit=1 02:14:12
+BEGIN hacker-news 02:14:12
+END hacker-news exit=1 02:14:14
+BEGIN hackmd 02:14:14
+END giphy exit=0 02:14:34
+BEGIN houzz 02:14:34
+END houzz exit=1 02:14:36
+BEGIN hubspot-community 02:14:36
+END hubspot-community exit=1 02:14:38
+BEGIN iheartradio 02:14:38
+END iheartradio exit=1 02:14:40
+BEGIN indiamart 02:14:40
+END indiamart exit=1 02:14:42
+BEGIN indie-hackers 02:14:42
+END indie-hackers exit=1 02:14:44
+BEGIN indiegogo 02:14:44
+END indiegogo exit=1 02:14:47
+BEGIN infinityfree 02:14:47
+END infinityfree exit=1 02:14:49
+BEGIN insider-pages 02:14:49
+END insider-pages exit=1 02:14:52
+BEGIN journoportfolio 02:14:52
+END journoportfolio exit=1 02:14:55
+BEGIN justdial 02:14:55
+END justdial exit=1 02:14:58
+BEGIN kick 02:14:58
+END kick exit=1 02:15:04
+BEGIN kickstarter 02:15:04
+END kickstarter exit=1 02:15:09
+BEGIN ko-fi 02:15:09
+END ko-fi exit=1 02:15:11
+BEGIN koyeb 02:15:11
+END koyeb exit=1 02:15:13
+BEGIN land-book 02:15:14
+END land-book exit=1 02:15:16
+BEGIN landingfolio 02:15:16
+END landingfolio exit=1 02:15:18
+BEGIN lapa-ninja 02:15:18
+END lapa-ninja exit=1 02:15:20
+BEGIN last-fm 02:15:20
+END last-fm exit=1 02:15:21
+BEGIN launching-next 02:15:21
+END launching-next exit=1 02:15:23
+BEGIN lemon8 02:15:23
+END lemon8 exit=1 02:15:24
+BEGIN letterboxd 02:15:24
+END letterboxd exit=1 02:15:26
+BEGIN line 02:15:26
+END line exit=1 02:15:28
+BEGIN linktree 02:15:28
+END dev-to exit=0 02:16:08
+END cloudflare-pages exit=0 02:16:23
+END linktree exit=0 02:16:32
+END gitbook exit=0 02:16:53
+END buttondown exit=0 02:20:27
+END hackmd exit=0 02:26:23
+batch done 2026-11-17T02:26:23Z

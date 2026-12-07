@@ -1,0 +1,30 @@
+{
+  "platform": "financesonline",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:24:11.147Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No account or public profile can be created on financesonline.com, so no listing or website link exists. I did not submit the form.\n\nThe site has no signup or login. \"GET LISTED\" leads to https://financesonline.com/add-product/. That page is a \"Suggest your product\" lead form with these fields: category, monthly advertising budget, Skype ID, time zone, a reCAPTCHA \"I'm not a robot\" box, and a consent checkbox. Submitting it sends a request to the site's sales team for review. It creates no account and no public page. Listings are editorial and tied to advertising, so I did not submit it.\n\nWhat I tried:\n1. Opened https://financesonline.com/ and clicked GET LISTED.\n2. On /add-product/, clicked \"I AGREE\" on the cookie banner.\n3. Typed {brand.name} into the first text field.\n\nPublic URL: none. Username: none. Website link visible: no.\n\nRecipe for another brand: open the homepage, click GET LISTED, then fill the lead form with {brand.name}, {brand.email} and {brand.url}. It needs manual sales follow-up, so it can't be used for a self-serve listing.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/financesonline-20261119-022258",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

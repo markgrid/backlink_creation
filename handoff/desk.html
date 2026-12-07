@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roshan run</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101214;
+      --rail: #171a1e;
+      --line: #2c3138;
+      --text: #f2efe8;
+      --muted: #a39c90;
+      --wait: #e2a322;
+      --run: #8fbf78;
+      --idle: #8eacc4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); }
+    body {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      font: 15px/1.45 "Segoe UI", system-ui, sans-serif;
+    }
+    iframe { width: 100%; height: 100vh; border: 0; background: #000; }
+    aside {
+      height: 100vh;
+      overflow: auto;
+      background: var(--rail);
+      border-left: 1px solid var(--line);
+      padding: 18px 16px 28px;
+    }
+    .kicker { color: var(--muted); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; }
+    h1 { font-size: 22px; font-weight: 650; margin: 4px 0 10px; }
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 650;
+      background: #24303a;
+      color: var(--idle);
+    }
+    .pill.running { background: #1d3324; color: var(--run); }
+    .pill.waiting { background: #3a2e12; color: var(--wait); }
+    .pill.paused, .pill.done { background: #2a2e33; color: var(--muted); }
+    .site { margin: 14px 0 2px; font-size: 18px; font-weight: 650; }
+    .meta, .note, li, .log div { color: var(--muted); }
+    a { color: #d7c4a1; }
+    .card {
+      margin-top: 14px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #12151a;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 15px; }
+    ol { margin: 0; padding-left: 18px; }
+    li + li { margin-top: 6px; }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+    button {
+      appearance: none;
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 8px;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.4; cursor: default; }
+    #run { background: var(--run); color: #14210f; }
+    #pause { background: #3a3324; color: #f0e2c4; }
+    #continue { background: var(--wait); color: #241b08; grid-column: 1 / -1; }
+    #skip { background: #2a2e33; color: var(--text); grid-column: 1 / -1; }
+    .log { margin-top: 16px; }
+    .log div { padding: 6px 0; border-top: 1px solid var(--line); }
+    .pass { margin-top: 16px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <iframe title="Live screen" src="/5b65gsb4y/vnc.html?autoconnect=1&amp;resize=scale&amp;path=5b65gsb4y/websockify"></iframe>
+  <aside>
+    <div class="kicker">Roshan backlink run</div>
+    <h1>Where the run is</h1>
+    <span id="pill" class="pill">Idle</span>
+    <div id="count" class="meta"></div>
+    <div id="site" class="site"></div>
+    <div id="kind" class="meta"></div>
+    <div id="url" class="meta"></div>
+    <div class="card">
+      <h2>How a site goes through</h2>
+      <ol>
+        <li>Run opens the next site in the browser on the left.</li>
+        <li>If the page is clear, the run fills the one Roshan link and moves on.</li>
+        <li>If a Cloudflare check, a captcha, or a login appears, the run stops on that page and the steps below tell you what to do.</li>
+        <li>When you finish the check, the run continues by itself. Continue checks again immediately. Pause holds the queue. Skip leaves this site.</li>
+      </ol>
+    </div>
+    <div id="guide" class="card" hidden>
+      <h2>Suggestion for this site</h2>
+      <p id="heading" class="site"></p>
+      <ol id="steps"></ol>
+    </div>
+    <p id="note" class="note"></p>
+    <div class="actions">
+      <button id="run" type="button">Run</button>
+      <button id="pause" type="button">Pause</button>
+      <button id="continue" type="button">Continue</button>
+      <button id="skip" type="button">Skip this site</button>
+    </div>
+    <div class="log">
+      <div class="kicker">What already happened</div>
+      <div id="log"></div>
+    </div>
+    <p class="pass">If the screen asks for a password, it is <b>Markgrid@55555</b>.</p>
+  </aside>
+  <script>
+    const pill = document.querySelector("#pill");
+    const labels = { idle: "Idle", running: "Running", waiting: "Needs you", paused: "Paused", done: "Finished" };
+    function paint(s) {
+      pill.textContent = labels[s.status] || s.status;
+      pill.className = "pill " + s.status;
+      const n = Math.min(s.index + 1, s.total);
+      document.querySelector("#count").textContent = s.total
+        ? "Site " + n + " of " + s.total + " that previously stopped on a check"
+        : "Nothing queued";
+      document.querySelector("#site").textContent = s.site || (s.status === "done" ? "Queue finished" : "Not started");
+      document.querySelector("#kind").textContent = s.kind ? (s.kind === "directory" ? "Directory page" : "Guest-post page") : "";
+      const url = document.querySelector("#url");
+      url.textContent = "";
+      if (s.url) {
+        const a = document.createElement("a");
+        a.href = s.url;
+        a.target = "_blank";
+        a.rel = "noreferrer";
+        a.textContent = s.url;
+        url.appendChild(a);
+      }
+      const guide = document.querySelector("#guide");
+      guide.hidden = !s.steps || !s.steps.length;
+      document.querySelector("#heading").textContent = s.heading || "";
+      const steps = document.querySelector("#steps");
+      steps.textContent = "";
+      (s.steps || []).forEach(function (line) {
+        const li = document.createElement("li");
+        li.textContent = line;
+        steps.appendChild(li);
+      });
+      document.querySelector("#note").textContent = s.note || "";
+      const log = document.querySelector("#log");
+      log.textContent = "";
+      (s.log || []).slice().reverse().forEach(function (line) {
+        const div = document.createElement("div");
+        div.textContent = line;
+        log.appendChild(div);
+      });
+      document.querySelector("#run").disabled = s.status === "running" || s.status === "waiting" || s.status === "done";
+      document.querySelector("#pause").disabled = s.status !== "running" && s.status !== "waiting";
+      document.querySelector("#continue").disabled = s.status !== "waiting";
+      document.querySelector("#skip").disabled = s.status === "idle" || s.status === "done";
+    }
+    async function tick() {
+      try {
+        const res = await fetch("/5b65gsb4y/desk/api/state", { cache: "no-store" });
+        paint(await res.json());
+      } catch (err) {
+        document.querySelector("#note").textContent = "The guide lost its connection. Refresh this page.";
+      }
+    }
+    async function send(name) {
+      const res = await fetch("/5b65gsb4y/desk/api/" + name, { method: "POST" });
+      paint(await res.json());
+    }
+    document.querySelector("#run").onclick = function () { send("run"); };
+    document.querySelector("#pause").onclick = function () { send("pause"); };
+    document.querySelector("#continue").onclick = function () { send("continue"); };
+    document.querySelector("#skip").onclick = function () { send("skip"); };
+    tick();
+    setInterval(tick, 1000);
+  </script>
+</body>
+</html>

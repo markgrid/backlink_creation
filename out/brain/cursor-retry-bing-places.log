@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bing-places
+Run folder: /root/offpage-runner/out/signup/roshan/bing-places-20261116-231720
+317d3332c34fb8f89c81667a65450241fca165fedcfdcc4d1cf1e49965b4ebf6
+agent=agent-ce6ca52e-20db-493c-9e79-d8d50bed7140 run=run-2442cc25-94cf-4af4-956b-a91b7a27a1b5
+(node:2978147) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Bing Places (bingplaces.com → bing.com/forbusiness) requires sign-in via Microsoft account or Facebook only; there is no “Continue with Google.” No Microsoft account exists for r.osha.n.187323@gmail.com. Creating one at signup.live.com fails on every path with: “You've requested too many codes today. Please try again tomorrow.” Gmail search found no usable Microsoft verification email. Cannot proceed to create the Roshan business listing or add https://www.roshan.af/ without a Microsoft login.

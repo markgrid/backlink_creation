@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/taplink
+Run folder: /root/offpage-runner/out/signup/roshan/taplink-20261116-223859
+cf8698c52a0009b0f59c0f41151e213d48010fb36d338a9f4d91253437bfd548
+agent=agent-aaf704a7-6557-4811-a94f-fdee27cf319e run=run-48ed7ba4-820c-484e-adea-825d0aff438b
+(node:2874620) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshanafghanistan  url=https://taplink.cc/roshanafghanistan
+Logged into existing Taplink account (profile 18591984) via email r.osha.n.187323@gmail.com on the free basic plan. Short bio is on the page. Connected public handle roshanafghanistan (roshan was not available) and published at https://taplink.cc/roshanafghanistan. Public page shows bio plus website link button(s) labeled ROSHAN (template renders uppercase; URL set to https://www.roshan.af/ on added link block). Logo upload failed because /app/out/signup/roshan/taplink-20261116-223859/roshan-logo-square-512.png was not available to the browser (ENOENT). There are two ROSHAN link blocks in the preview (one pre-existing, one added).

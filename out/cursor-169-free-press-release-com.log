@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/free-press-release-com
+Run folder: /root/offpage-runner/out/signup/roshan/free-press-release-com-20261116-235324
+fe2f881b06b2f401aa23849659ad0db314e06cde04723869f4d3c24ac644dc69
+agent=agent-fda474d5-294b-439c-aec8-ca3dd237b2b4 run=run-1a39c0b6-4eda-46d1-a8ff-cc16be53523e
+(node:3080910) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=  url=
+Could not load https://www.free-press-release.com/. Browser showed Chrome error ERR_CONNECTION_TIMED_OUT ('This site can't be reached - www.free-press-release.com took too long to respond'). Retried via Reload, https without www, and http (ERR_BLOCKED_BY_CLIENT). No signup, login, or profile setup was possible.

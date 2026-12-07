@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/vimeo
+Run folder: /root/offpage-runner/out/signup/roshan/vimeo-20261116-220634
+e01089987481605340aab0c782100a2eae0fc8a015d42725c8a000c88aeee034
+agent=agent-6f53bf01-1623-46ea-9dea-09325f631dbd run=run-fd7b144e-ce87-435c-b061-fce12150f9de
+(node:2791981) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=roshan  url=https://vimeo.com/roshanaf
+Account already logged in (r.osha.n.187323@gmail.com). Free plan; custom profile URL https://vimeo.com/roshanaf (display handle roshan). Profile has Roshan logo, short/long bio in settings, and website link labeled "Roshan Afghanistan" visible on https://vimeo.com/roshanaf. Created public showcase https://vimeo.com/showcase/12500405 with title "Roshan: how Roshan keeps Afghanistan connected" and description including https://www.roshan.af/. Could NOT upload logo/cover into Library: browser_upload returned ENOENT for all provided paths (/app/out/signup/roshan/vimeo-20261116-220634/*); video editor blocked (WebGL required). Library remains empty; showcase has no videos.

@@ -1,0 +1,32 @@
+{
+  "platform": "dorik",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:42:56.125Z",
+  "status": "blocked_paid",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Dorik has no free plan. Account for r.osha.n.187323@gmail.com was already signed in (auto-created, with an auto-generated site \"Relevant Jaymee\", relevant-jaymee-de5v6m00.dcms.site, published). Steps tried: 1) Clicked Sign Up on dorik.com and landed in the dashboard. 2) The dashboard showed a \"Start your 7-day free trial to continue using Dorik\" modal. I closed it. 3) With the modal closed, \"Edit Site\", \"Create New Site\" and \"Create New Site With AI\" were all disabled. 4) The Pricing page offers only Personal ($20.75/mo), Business ($41.50/mo) and Agency ($79/mo), each with a \"Start 7-day free trial\" button and no free tier. I did not start a trial because the task says to decline trials and stay on the free plan. No Roshan page was made and no website link was added. Public URL: none; username: none.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/dorik-20261117-204116",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

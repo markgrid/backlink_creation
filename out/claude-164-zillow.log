@@ -1,0 +1,20 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/zillow
+Run folder: /root/offpage-runner/out/signup/roshan/zillow-20261119-025048
+8b481a2d1f3cfe6d92a0a5e91aaaf5084ffa66bdd846d358e053a566603d37f4
+Opened https://www.zillow.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/website|web site|url|homepage/i).first()
+    - locator resolved to <a href="/" width="80" height="18" version="DEFAULT" data-za-category="!inherit" aria-label="Zillow.com homepage" data-za-action="Zillow logo click" class="Anchor-c11n-8-112-0__sc-hn4bge-0 pfs__j60ma-0 ivHafp jkEgaY znav-topnav-logo">…</a>
+    - fill("https://www.roshan.af/")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1672
+page-shot 164
+page-text 108
+page-shot 164
+recipe saved → /root/offpage-runner/out/recipes/zillow
+blocked_challenge  user=  url=
+Zillow home page shows a "Before we continue... Press & Hold to confirm you are a human" overlay that blocks the Sign in button. I tried a plain click on the Press & Hold button and then retried clicking Sign in. Both attempts left the page unchanged, because my tools can't hold a mouse button down. No account or profile was created, so there is no public URL, username or link. Zillow also has no public agent/company profile that takes a free website link without a verified real-estate agent account.

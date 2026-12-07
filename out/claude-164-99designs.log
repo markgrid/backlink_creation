@@ -1,0 +1,46 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/99designs
+Run folder: /root/offpage-runner/out/signup/roshan/99designs-20261119-031645
+ab65965c447eaf9f8b6ab23d56f3c3ffddc82c30467549d40686c07311a7e089
+Opened https://99designs.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 373
+page-shot 705
+page-text 2092
+page-text 1627
+page-text 1864
+page-text 1627
+page-text 1627
+page-shot 1696
+page-shot 112
+page-text 250
+page-text 83
+page-shot 125
+page-text 1316
+page-text 691
+page-text 456
+page-text 94
+page-text 94
+page-text 479
+page-text 166
+page-text 163
+page-text 530
+page-text 679
+page-text 530
+page-text 532
+page-text 698
+page-text 94
+page-shot 804
+page-text 712
+page-text 700
+page-text 977
+recipe saved → /root/offpage-runner/out/recipes/99designs
+done  user=roshanaf  url=https://99designs.com/profiles/roshanaf
+The profile is live at https://99designs.com/profiles/roshanaf with display name "Roshan AF". The bio on the public page contains the text "roshan.af (https://www.roshan.af/)", but it is plain text, not a clickable link. The site has no website field. The plain "roshan" display name and URL were already taken, so I used the "roshanaf" fallback. The avatar upload was saved. I did not confirm it on the public page, which showed no avatar in its text.
+Recipe:
+1. Open https://99designs.com/signup (the trailing "." in the script's URL gave a 404). It redirects to account.vista.com.
+2. Click "Sign up with Google", pick {brand.email}, type the Google password if asked, then click Continue on the consent screen.
+3. On the role selection page choose "I need something designed" and click Continue.
+4. Open the avatar menu, then Profile, then Edit profile (https://99designs.com/account/profile).
+5. Click the "Edit" button next to About. Fill Display name ({brand.name}, or a variant if it is taken), Biography ({brand.bio} plus "{brand.anchor} ({brand.url})") and Custom URL ({brand.handle}, then fallbacks). Click Save.
+6. Click "Edit avatar", upload {brand.logo_square} (use the real local path under /root/offpage-runner/out/...) and click Save.
+7. Check the public page at https://99designs.com/profiles/{handle}.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/render
+Run folder: /root/offpage-runner/out/signup/roshan/render-20261117-025336
+80e41aaa696e0f1ab548ef3c1407a34f898a32b965fffee5f25eb0571be36dca
+agent=agent-15398bd8-886c-4c93-8c74-b26bbe802f35 run=run-558d092d-070b-457c-8b56-dd0c2cced350
+(node:3498078) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=roshan  url=
+Render dashboard browser tab crashed after GitLab repo roshan2090747/roshan-pages was populated with index.html at roshan-pages/index.html (4 paragraphs, title Roshan, link anchor "Roshan" to https://www.roshan.af/). GitLab connected to Render. Static site deploy form was not submitted: Publish Directory should be roshan-pages, branch main, free static site. Logo file not yet uploaded (broken image until roshan-logo-square-512.png added). GitHub signup blocked by bot detection. Account already logged in as roshan's workspace on Render.

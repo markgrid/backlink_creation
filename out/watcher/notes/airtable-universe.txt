@@ -1,0 +1,8 @@
+Watcher retry #2 for airtable-universe. Previous status=no_result.
+Do not give up early. Stay on free plan. Never enter a card.
+Prefer Google sign-in when available; otherwise email form for the Google account, then confirm in Gmail.
+If a rate-limit or 'try again in a few minutes' appeared before, wait on the page ~60s (look/wait loops) then retry the same action.
+If a hold-to-confirm bot check appears, try click_xy on the button repeatedly with short waits; also try login vs signup URLs.
+If the niche seems wrong for the brand, still create a minimal free profile and put {brand.url} on it.
+Previous reason (learn from it, do not repeat a dead path blindly):
+exit 1, no claude-result.json

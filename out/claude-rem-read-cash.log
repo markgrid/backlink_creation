@@ -1,0 +1,30 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/read-cash
+Run folder: /root/offpage-runner/out/signup/roshan/read-cash-20261117-215423
+172df7fcd44463f459ecb4279b43315b17e426a9c63adcd4aa1c8b53fbd67679
+Opened https://read.cash/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 331
+page-text 99
+page-text 373
+page-text 231
+page-text 71
+page-text 71
+page-text 125
+page-text 202
+page-text 237
+page-text 224
+page-text 128
+page-text 321
+page-text 125
+page-text 202
+page-text 71
+page-text 71
+recipe saved → /root/offpage-runner/out/recipes/read-cash
+blocked_other  user=  url=
+No account was created and nothing was published. The free signup on read.cash never showed a form.
+1. The script's URL had a trailing dot (https://read.cash/signup.) and returned a 404. I opened https://read.cash/signup instead, which offers "Free account" and "As a supporter ($6/mo)".
+2. I clicked "Join for free" and landed on /signup/free. The page says "Pick a name and confirm your email to join" but shows no input fields. The title flips to "Free accounts need an invite".
+3. Clicking the button again gave "too many requests; try again later", then no change after more tries.
+4. The login page at /login only offers a passkey, "Email me a code" or a seed phrase. I tried r.osha.n.187323@gmail.com there and got "No account uses this address."
+5. There is no Google sign-in. The only other path is the paid $6/month supporter plan, which I did not use.
+Recipe: 1. Open {signup url}. 2. Click "Join for free". 3. Enter {brand.email} and the display name if a form appears. 4. Confirm with the emailed code from Gmail.

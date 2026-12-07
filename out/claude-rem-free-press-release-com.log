@@ -1,0 +1,20 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/free-press-release-com
+Run folder: /root/offpage-runner/out/signup/roshan/free-press-release-com-20261118-152219
+ce5d022fed585e3d2badfbeebc552a60b32cd067e66b6de2e51259b1e24ebee2
+page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://www.free-press-release.com/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+Bright Data / CDP connect failed (try 1/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/aef0bc59-549d-4663-ac97-fc40963462d7
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/aef0bc59-549d-4663-ac97-fc40963462d7
+
+page-shot 96
+page-shot 349
+page-shot 96
+recipe saved → /root/offpage-runner/out/recipes/free-press-release-com
+blocked_other  user=  url=
+The site never loaded, so no account or profile was created and there is no public URL, username or website link. 1) The script's goto to https://www.free-press-release.com/ timed out after 90s. 2) I retried the same URL and got ERR_CONNECTION_TIMED_OUT ("This site can't be reached... took too long to respond"). 3) I tried https://free-press-release.com/ without www and it timed out after 90s too. The failure looks like a network or site-side block, not a page I could work through. Recipe for a retry once the site is reachable: 1. goto {signup_url}. 2. Sign in with Google as {brand.email}, or register with {brand.email} and the display name {brand.name}. 3. Confirm by email if asked. 4. Pick a username from the list. 5. Choose the free plan. 6. Upload the logo and the cover. 7. Fill {brand.bio} and {brand.url} with the anchor {brand.name}. 8. Save and check the public profile.

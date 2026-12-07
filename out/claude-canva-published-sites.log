@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/canva-published-sites
+Run folder: /root/offpage-runner/out/signup/roshan/canva-published-sites-20261116-123407
+8dd3146ae745026b7f25ab754092bfc81ae7f78454d7cac2650ccd167cfa01b5
+blocked_challenge  user=  url=
+Canva's Cloudflare check ("Just a moment..." with a "Verifying..." widget) never cleared. The signup page loaded once, but clicking "Continue with Google" went to the Cloudflare page. Four reloads of /signup ended at the same check. I waited and re-looked several times and clicked the checkbox twice. The widget either stayed on "Verifying..." or disappeared, and the page never moved on. No account, profile, page or website link was created, so there is no public URL or username.

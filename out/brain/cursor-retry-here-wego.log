@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/here-wego
+Run folder: /root/offpage-runner/out/signup/roshan/here-wego-20261117-012432
+f31b2624ba0655f0f966db79b449c1b888165ab259fa53f3283147dddeae8810
+agent=agent-9fac5e9a-8773-494f-98a9-aba4234a1033 run=run-d9273dc5-c912-464f-8207-34c7e838876e
+(node:3271440) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=  url=
+https://wego.here.com/ opens with document title "HERE WeGo" but renders a blank white page in the browser: no visible text, no clickable sign-up/login or Google option, and no form or file inputs (automated typing into input/select timed out). Tried /login, /signup, /app/, /m/, and /directions with the same result. No Gmail message from HERE confirming an account. account.here.com offers email registration (no Google) with CAPTCHA; partial filling did not complete signup. mapcreator.here.com is a separate map-editing product that still requires HERE account login. Could not create a Roshan company listing or add the https://www.roshan.af/ link on wego.here.com.

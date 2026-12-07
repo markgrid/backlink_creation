@@ -1,0 +1,25 @@
+{
+  "platform": "growth-org",
+  "client": "roshan",
+  "saved_at": "2026-11-18T15:06:49.301Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "growth.org does not serve a forum or signup page. Every attempt to open it redirected to https://www.hubspot.com/, the HubSpot marketing homepage. That covers https://growth.org/ (twice) and https://www.growth.org/. The page has no forum, no Google signup button and no email signup form for this brand. I created no account, profile or link. Steps tried: 1. Opened {signup_url}. 2. Retried {signup_url} and the www variant. All three landed on hubspot.com.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/growth-org-20261118-150610",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

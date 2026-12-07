@@ -1,0 +1,24 @@
+{
+  "platform": "whitepages",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:32:13.617Z",
+  "status": "blocked_paid",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Whitepages is a people-search site with no free business listing or public profile feature. 1) I opened https://www.whitepages.com/. The script had already stopped because the only \"bio/about\" match was the FAQ section. 2) I clicked \"Sign Up\". It went to /checkout/pricing, which shows only paid plans: Premium Contact Info at $5.99/mo and Premium Business at $10.99/mo. 3) I did not create an account, profile or website link. There is no free signup path, so no public URL or username exists and the link is not visible.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/whitepages-20261118-143142",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

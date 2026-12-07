@@ -1,0 +1,29 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/newsbreak
+Run folder: /root/offpage-runner/out/signup/roshan/newsbreak-20261117-215804
+f731678721b6cc4da05111ae1f3f1898082f867799f5c589c90f4c6be2bc4e2e
+Opened https://www.newsbreak.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a target="_blank" class="w-full pb-[56.3%] relative block my-2" href="/thedailybeast-513346/5012869730393-exhausted-trump-80-makes-jaw-dropping-confession-about-his-presidency" aria-label="/thedailybeast-513346/5012869730393-exhausted-trump-80-makes-jaw-dropping-confession-about-his-presidency">…</a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1388
+page-text 531
+page-shot 156
+page-text 1077
+page-shot 142
+page-text 441
+page-text 347
+recipe saved → /root/offpage-runner/out/recipes/newsbreak
+blocked_other  user=  url=
+No article was published. NewsBreak has no way to publish without a contributor account, and new contributor sign-ups are closed. The script's bio-field failure came from the regular newsbreak.com home page, which has no profile or article form.
+Steps tried:
+1. Opened https://www.newsbreak.com/. The only account was an auto-created "Guest" profile (/u/guest-0S4ghacV) with a Sign out link and no way to post. The Sign out click timed out.
+2. Opened https://creators.newsbreak.com/. This is the Contributor program page, with "Log In" and "Apply Now".
+3. Clicked Log In (/creator-login). It showed an email/password login and a "No account? Register your writing account" link. There was no Google sign-in. I did not log in because no Roshan contributor account exists.
+4. Clicked "Register your writing account". It opened a HubSpot form (share.hsforms.com) that said: "Thank you for your interest. We have temporarily paused accepting new contributor applications".
+Result: no account, profile, article or website link was created, and there is no public URL or username. Recipe for another brand: 1. Go to creators.newsbreak.com. 2. Click Log In, then "Register your writing account". 3. If the form is open, fill {brand.email} and {brand.name}. 4. Create the article with {brand.url} as the single link. Step 3 is untested because registration is closed.

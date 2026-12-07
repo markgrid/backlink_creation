@@ -1,0 +1,80 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wordpress-org-plugin-directory
+Run folder: /root/offpage-runner/out/signup/roshan/wordpress-org-plugin-directory-20261118-210115
+c8c18509b4210733a798f00556c274b31ac02e520bad6630939b6bee79d14f01
+Opened https://login.wordpress.org/wp-login.php?action=register.
+Typed the Google password and continued.
+model=claude-sonnet-5-5 effort=medium
+page-text 529
+page-text 698
+page-text 176
+page-text 173
+page-text 765
+page-text 176
+page-text 108
+page-text 698
+page-text 572
+page-text 365
+page-text 459
+page-text 433
+page-text 382
+page-text 382
+page-shot 804
+page-shot 775
+page-text 975
+page-text 453
+page-shot 497
+page-text 183
+page-text 185
+page-text 184
+page-text 115
+page-text 182
+page-text 115
+page-text 115
+page-text 115
+page-shot 171
+page-text 115
+page-text 115
+page-text 115
+page-text 115
+page-shot 171
+page-text 115
+page-text 115
+page-text 115
+page-shot 171
+page-text 115
+page-text 115
+page-shot 171
+page-text 115
+page-text 115
+page-text 115
+page-text 115
+page-text 115
+page-shot 171
+page-text 115
+page-text 115
+page-text 451
+page-text 439
+page-text 115
+page-shot 171
+page-text 115
+page-text 115
+page-text 115
+page-text 644
+page-text 899
+page-text 1409
+page-text 215
+page-text 219
+page-text 227
+page-text 222
+page-text 219
+page-text 1428
+recipe saved → /root/offpage-runner/out/recipes/wordpress-org-plugin-directory
+done  user=roshanaf  url=https://profiles.wordpress.org/roshanaf/
+Account roshanaf created. Profile at https://profiles.wordpress.org/roshanaf/ is saved with display name Roshan, a short bio, location and website https://www.roshan.af/. The profile header shows the link as "roshan.af", not the anchor "Roshan", because WordPress.org profiles don't allow custom anchor text. I did not check the public page while logged out. The plugin directory needs a plugin submission, which doesn't fit a telecom brand, so I only did the profile. The username "roshan" was taken, so the account is roshanaf.
+
+Recipe:
+1. Open https://login.wordpress.org/register. Fill Username {brand.username} (try the fallbacks if it says "already in use"), Email {brand.email}, tick the Privacy Policy box, and submit.
+2. Open Gmail, then the "[WordPress.org] Your new account" mail, and follow its create-password link.
+3. On the set-password page, fill Website {brand.url}, Location {brand.city}, Occupation, Interests. Solve the reCAPTCHA image grid (it took several rounds), then click Create Account.
+4. Open https://profiles.wordpress.org/{username}/profile/edit/group/1/. Fill NAME {brand.name}, ABOUT ME {brand.bio} (no URL), CURRENT LOCATION {brand.city}, WEBSITE URL {brand.url}. Click Save changes.
+5. Confirm the website link appears on https://profiles.wordpress.org/{username}/.

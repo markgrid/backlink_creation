@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/quora
+Run folder: /root/offpage-runner/out/signup/roshan/quora-20261116-191835
+7c7771540a1679d56fa2bb919fcce9c1155bec586c2aa49725de5303a3a9c2a2
+agent=agent-e759ce6c-7979-413a-98cc-7c4e83f9747a run=run-ac3f9b3d-28c4-4e52-a656-3251c616cf5b
+(node:2344961) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Quora never loaded past Cloudflare bot verification. Both https://www.quora.com/ and https://www.quora.com/login stalled on 'Performing security verification' (title: Just a moment...) with Ray IDs a5b8d8300f8c418c, a5b8da165c924924, a5b8db1bfebf445a. Waited 2+ minutes, reload, Tab, and click_xy on the challenge area did not advance to signup or login. Google sign-in and profile setup could not start.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bravenet
+Run folder: /root/offpage-runner/out/signup/roshan/bravenet-20261116-205244
+7ebff9f7a31919bb17a6c8890e8e65ee63cb945b8b3187369714d7e4bae8ca9b
+agent=agent-2d47a0a3-2971-4432-bfc1-0b82e6efbf90 run=run-1512da5e-ff60-4400-8551-17ed04aa8091
+(node:2602780) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshanaf2026  url=https://pub10.bravenet.com/forum/831181137/
+Already logged in at pub10.bravenet.com as Michael Johnson (roshanaf2026). Bravenet Site Builder (SiteBlocks) could not advance past Step 1: hover overlays for "Use this site" and preview "CREATE SITE" timed out on text/selector clicks and click_xy did not advance; PHP web hosting shows "Hosting Upgrade Required." Registered free Message Forum instead: public URL https://pub10.bravenet.com/forum/831181137/ with Roshan category, homepage https://www.roshan.af/ saved in forum settings, and "Return to Website" link visible in the hosted view (anchor text is "Return to Website", not "Roshan"). Free plan limits: 0MB uploads (logo not added). Custom topic with HTML anchor <a href="https://www.roshan.af/">Roshan</a> could not be published—post form fields did not stick reliably and ALTCHA "I'm not a robot" on Submit could not be completed. Contact Forms free tier was also available on the account.

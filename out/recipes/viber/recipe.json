@@ -1,0 +1,23 @@
+{
+  "platform": "viber",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:14:24.364Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "viber.com/en/ is only a marketing and download page. It has no web signup, login, Google sign-in or public profile editor. It only offers \"Download Viber\". An account needs the mobile or desktop app and phone-number verification. Business and Communities pages also need the app or a partner application. Steps tried: 1. Opened https://www.viber.com/en/. 2. Read the page and checked the nav (Download, Features, Communities, Security, Viber Out, Blog, Business). I found no account form. No profile or website link could be created.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/viber-20261118-011409",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

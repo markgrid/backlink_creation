@@ -1,0 +1,38 @@
+{
+  "platform": "read-cash",
+  "client": "roshan",
+  "saved_at": "2026-11-17T21:55:08.417Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No account was created and nothing was published. The free signup on read.cash never showed a form.\n1. The script's URL had a trailing dot (https://read.cash/signup.) and returned a 404. I opened https://read.cash/signup instead, which offers \"Free account\" and \"As a supporter ($6/mo)\".\n2. I clicked \"Join for free\" and landed on /signup/free. The page says \"Pick a name and confirm your email to join\" but shows no input fields. The title flips to \"Free accounts need an invite\".\n3. Clicking the button again gave \"too many requests; try again later\", then no change after more tries.\n4. The login page at /login only offers a passkey, \"Email me a code\" or a seed phrase. I tried r.osha.n.187323@gmail.com there and got \"No account uses this address.\"\n5. There is no Google sign-in. The only other path is the paid $6/month supporter plan, which I did not use.\nRecipe: 1. Open {signup url}. 2. Click \"Join for free\". 3. Enter {brand.email} and the display name if a form appears. 4. Confirm with the emailed code from Gmail.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/read-cash-20261117-215423",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

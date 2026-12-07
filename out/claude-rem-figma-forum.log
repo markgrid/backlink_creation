@@ -1,0 +1,51 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/figma-forum
+Run folder: /root/offpage-runner/out/signup/roshan/figma-forum-20261118-171403
+ac73d0e3205bae788fd6f0ecd7e800b06138f44ee042856b9623f7c56271a8bd
+Opened https://forum.figma.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/website|web site|url|homepage/i).first()
+    - locator resolved to <a href="/" target="_self" track="[object Object]" aria-label="Go to homepage" class="header-navigation_logo-anchor">…</a>
+    - fill("https://www.roshan.af/")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1332
+page-text 1316
+page-shot 98
+page-text 213
+page-text 1565
+page-text 1630
+page-text 1617
+page-text 1380
+page-text 1380
+page-shot 291
+page-text 1316
+page-text 213
+page-text 1552
+page-shot 410
+page-shot 178
+page-shot 124
+page-shot 123
+page-shot 123
+page-text 1316
+page-text 200
+page-text 1556
+page-shot 416
+page-shot 116
+page-text 1319
+page-shot 410
+page-text 264
+recipe saved → /root/offpage-runner/out/recipes/figma-forum
+blocked_challenge  user=  url=
+Could not sign in to Figma Forum, so no profile or website link was created. The forum has no separate signup. Its Login button goes to figma.com/login, where the only options are Google or email and password. I tried Google sign-in four times. The first time, Google asked for the password, I typed it, and the popup closed. On the later tries the account chooser went straight to figma.com/finish_google_sso. That page showed a "Captcha is loading..." and then a "Verifying browser..." spinner that never finished. Each time the page then closed and returned to /login showing "Unable to get profile information from Google". forum.figma.com still showed "Login" afterwards, so no session was created. I also accepted the cookie banner to try to get the captcha to load, with no change.
+
+Steps tried:
+1. Open {signup_url} (https://forum.figma.com/) and accept cookies.
+2. Click Login, which goes to figma.com/login.
+3. Click "Continue with Google" and choose {brand.email}.
+4. Type the Google password if asked, then press Next.
+5. The finish_google_sso page stalls on the captcha check and returns to /login with the error.
+
+Not done: username, display name, logo, bio and website link.

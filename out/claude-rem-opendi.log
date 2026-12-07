@@ -1,0 +1,16 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/opendi
+Run folder: /root/offpage-runner/out/signup/roshan/opendi-20261118-143215
+bcedf473509b1726cc9da615e3ec035581bf9d77b4e7706188a756f333bb8d12
+Opened https://www.opendi.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1647
+page-shot 233
+page-text 193
+page-text 82
+page-shot 111
+page-text 193
+page-shot 233
+page-text 193
+recipe saved → /root/offpage-runner/out/recipes/opendi
+blocked_challenge  user=  url=
+No listing was created, so there is no public URL, username or website link. The opendi.com home page (https://www.opendi.com/) has no signup or login. Its FAQ says businesses are added through the listing flow on a country service domain, for example https://service.opendi.co.uk/listings. I opened that URL three times. Each time it showed a Cloudflare "Just a moment... Performing security verification" page with no checkbox to click. Waiting and re-checking did not clear it. Steps tried: 1. Opened https://www.opendi.com/ and read the FAQ. 2. Opened https://service.opendi.co.uk/listings and waited. 3. Reloaded it twice more with the same result. Reusable recipe: 1. Open {brand.url_of_directory}. 2. Find the FAQ's "How can I register a business?" link to the country service /listings page. 3. Fill in the name {brand.name}, website {brand.url}, email {brand.email}, and description {brand.bio}. This needs a browser that gets past the Cloudflare check; this one did not.

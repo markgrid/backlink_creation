@@ -1,0 +1,11 @@
+Browser: Bright Data Scraping Browser
+Run folder: /root/offpage-runner/out/signup/roshan/cylex-20261117-062538
+Opened https://www.cylex.us.com/
+model=claude-sonnet-5-5 effort=low
+page-shot 69
+page-shot 221
+page-text 147
+page-text 59
+page-shot 221
+page-text 147
+page-text 59

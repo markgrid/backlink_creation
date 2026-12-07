@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/issuu
+Run folder: /root/offpage-runner/out/signup/roshan/issuu-20261116-121031
+37d348cffaf83093defc9e3e3d4576120eb508a4dd9e68b86365700abba392ab
+blocked_challenge  user=roshanaf  url=https://issuu.com/roshanaf
+I was already logged in to the existing account (Basic plan) and uploaded roshan-overview.pdf on the Issuu publisher page. The page then showed "Please confirm that you are human to upload" with a reCAPTCHA "I'm not a robot" checkbox. I did not try to solve it, so nothing is published. No profile changes were made. The website link is not visible because no document exists yet.
+exit=0

@@ -1,0 +1,37 @@
+{
+  "platform": "tradeindia",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:29:05.546Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "TradeIndia needs an Indian mobile number and pin code, so I could not create the account. The listing and website link were not created.\n\nWhat I tried:\n1. The start URL https://www.tradeindia.com/free-listing/ returned a 404 page.\n2. I clicked \"Join Free\", which opened https://www.tradeindia.com/join_now/verification.html. That form asks for Full Name, Email, a +91 mobile number, Company Name and Pin Code. There is no Google sign-in option.\n3. I filled Full Name \"Roshan\", Email r.osha.n.187323@gmail.com, Company \"Roshan\" and Pin \"1001\", then clicked \"Continue to Sign Up\".\n4. The form rejected it with \"Please enter a valid 10 digit mobile number\" and \"Pin code not valid\". The mobile field is mandatory and takes a +91 number, and the pin code has to be an Indian one. I have no Indian mobile number to receive the verification, and I did not use throwaway numbers.\n\nRecipe for another brand:\n1. Open https://www.tradeindia.com and click Join Free.\n2. Fill Full Name {brand.name}, Email {brand.email}, Mobile {indian 10-digit phone}, Company {brand.name}, Pin Code {valid Indian pin}.\n3. Click Continue to Sign Up and finish the mobile OTP.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/tradeindia-20261118-142621",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,83 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pressbox
+Run folder: /root/offpage-runner/out/signup/roshan/pressbox-20261118-151610
+9759c77094947a8163a164b321ef152cd7a45cf72d1864fb3e2d55dbf9e358d7
+Opened https://pressbox.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1399
+page-text 1858
+page-text 178
+page-text 177
+page-text 182
+page-text 190
+page-shot 166
+page-shot 233
+page-text 175
+page-text 110
+page-text 177
+page-text 178
+page-text 183
+page-text 188
+page-text 110
+page-text 110
+page-shot 280
+page-text 110
+page-text 190
+page-text 110
+page-text 110
+page-text 110
+page-shot 166
+page-text 110
+page-shot 166
+page-text 110
+page-shot 280
+page-text 110
+page-text 110
+page-text 110
+page-shot 166
+page-text 110
+page-text 1838
+page-text 178
+page-text 182
+page-text 110
+page-text 110
+page-text 131
+page-text 468
+page-text 453
+page-text 506
+page-text 455
+page-text 455
+page-text 182
+page-text 151
+page-text 118
+page-text 170
+page-text 149
+page-text 201
+page-text 1858
+page-text 178
+page-text 177
+page-text 182
+page-text 177
+page-text 178
+page-text 183
+page-text 188
+page-text 190
+page-text 110
+page-text 110
+page-text 110
+page-text 110
+page-text 110
+page-text 1838
+recipe saved → /root/offpage-runner/out/recipes/pressbox
+blocked_other  user=  url=
+No Roshan page was published on Pressbox, so there is no public URL, no username and no visible website link. Pressbox has no profile or account signup. The only free path is to submit a press release at https://pressbox.com/press-releases/submit and verify the email. Its automated quality check blocks the release: score 37/100 on the first try and 43/100 on the second, with 70 required. The reason shown was "The body describes a business or its services without a concrete new announcement." The brief gives only standing company facts, and inventing a news event would break the no-invented-facts rule, so I stopped. I do not expect more retries of the same content to pass. I did not receive a verification email, since the submission never passed the check.
+
+Steps tried:
+1. Opened pressbox.com and clicked "Publish free", which goes to /press-releases/submit.
+2. Filled Headline "4G coverage in all 34 provinces: how Roshan keeps Afghanistan connected", Summary (short bio) and Release text (rewritten template, with https://www.roshan.af/ in the body).
+3. Chose category Telecoms by focusing the select and pressing End, ArrowUp, Enter. Clicking the option text did not work.
+4. Filled Company {brand.name}, Location, Media contact {brand.author}, Verification email {brand.email} and Source URL {brand.url}.
+5. Left the £29/£129 marketing opt-in unchecked and ticked the authorisation checkbox.
+6. Clicked "Continue to email verification". The result was the quality-check "REVISE" panel.
+7. Gmail asked me to sign in again, and I entered the supplied password. The inbox held only "Upgrade for premium features", with nothing from Pressbox.
+
+Recipe for another brand: fill the submit form with {brand.headline}, {brand.short_bio}, {brand.article} including {brand.url}, category, {brand.name}, {brand.city}, {brand.author}, {brand.email} and {brand.url}. The release needs a genuinely new, dated announcement to pass the 70/100 check.

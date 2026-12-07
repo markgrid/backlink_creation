@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ratemds
+Run folder: /root/offpage-runner/out/signup/roshan/ratemds-20261119-024945
+0dc500aa820557555df6cbff613904c101e0ab3c68af347cc68c5bc790364a0b
+Opened chrome-error://chromewebdata/
+model=claude-sonnet-5-5 effort=medium
+page-shot 244
+page-shot 159
+page-shot 178
+recipe saved → /root/offpage-runner/out/recipes/ratemds
+failed  user=  url=
+RateMDs did not load. I tried https://www.ratemds.com/, https://ratemds.com/ and https://www.ratemds.com/doctor-ratings/. Each one returned "This page isn't working, HTTP ERROR 406" (Chrome error page). The server is rejecting the requests, so I could not reach signup. No account, profile or link was created. Steps tried: 1. Open {brand.signup_url}. 2. Retry on the bare domain. 3. Retry on a sub-path. All returned 406.

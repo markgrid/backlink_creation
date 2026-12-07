@@ -1,0 +1,32 @@
+{
+  "platform": "99acres",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:56:16.525Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No account, profile or website link was created on 99acres. The homepage loaded at first, but the site then started returning HTTP ERROR 417 for every page.\n\nWhat I tried:\n1. Dismissed the cookie banner on https://www.99acres.com/ and clicked the profile icon, which only showed a \"My Activity\" dropdown. The \"LOGIN / REGISTER\" text click timed out.\n2. Opened https://www.99acres.com/login, which returned HTTP 417.\n3. Reloaded https://www.99acres.com/ three times, by direct navigation and the Reload button. Each time the page showed \"This page isn't working, HTTP ERROR 417\".\n\n99acres is a property portal. Even if it had loaded, it only offers property listings (Post Property) and has no company profile with a website field.\n\nRecipe for another brand, untested because the site blocked me:\n1. Open https://www.99acres.com/ and click LOGIN / REGISTER.\n2. Sign in with {brand.email}, or Google.\n3. Check for a profile or agent/builder page with a website field and add {brand.url} with the anchor {brand.name}.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/99acres-20261119-025441",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

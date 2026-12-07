@@ -1,0 +1,78 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/awardspace
+Run folder: /root/offpage-runner/out/signup/roshan/awardspace-20261117-200943
+8553dbc83e21f2e98b00a68877dd338d271cf205f2a9e6ba74e571961d65ece3
+Opened https://www.awardspace.com/signup/
+model=claude-sonnet-5-5 effort=medium
+page-text 181
+page-text 86
+page-shot 142
+page-shot 142
+page-text 86
+page-text 86
+page-shot 142
+page-text 86
+page-text 86
+page-text 86
+page-text 86
+page-shot 142
+page-text 243
+page-text 1531
+page-text 558
+page-text 132
+page-text 132
+page-text 132
+page-shot 188
+page-text 519
+page-text 316
+page-text 630
+page-text 511
+page-text 377
+page-text 558
+page-text 124
+page-text 558
+page-text 132
+page-shot 188
+page-text 199
+page-text 199
+page-text 199
+page-text 132
+page-shot 188
+page-text 132
+page-shot 188
+page-text 511
+page-text 127
+page-text 1531
+page-text 411
+page-shot 150
+page-text 94
+page-shot 150
+page-shot 217
+page-shot 217
+page-text 94
+page-text 94
+page-text 149
+page-text 153
+page-text 442
+page-text 94
+page-shot 217
+page-text 94
+page-shot 217
+page-text 94
+recipe saved → /root/offpage-runner/out/recipes/awardspace
+blocked_challenge  user=roshan  url=
+No account or page was created, and nothing is published. The AwardSpace form accepts my input but never submits, so I stopped after several tries.
+
+What I found and tried:
+1. The script's /signup/ URL is the paid hosting-order form. It only offers Basic and Max Pack Plus plans, and Basic is 2.99 USD. I did not buy anything. The free signup is at /free-web-hosting-registration/, reached from the home page via "Get Started".
+2. On that page I clicked "Google". It opened a Google sign-in that asked for the email and password, so I entered r.osha.n.187323@gmail.com and the supplied password. It returned to the AwardSpace registration page with no session, and a later Google click did nothing visible.
+3. I filled the email form with name {brand.name}, email {brand.email} and a password, then clicked "Register Now!". The page stayed on the same URL with the typed values still in the fields. There was no error, no redirect and no confirmation text.
+4. Gmail (search "awardspace") showed no confirmation or welcome mail.
+5. On /user-login/ the page text shows the form but nothing responds. The Google button does nothing. Typing into the ClientID/Email and Password fields timed out, and screenshots showed the fields still empty. I could not log in.
+6. The /dashboard/ and /login/ paths returned 403.
+
+The page looks stuck or script-blocked, possibly by an invisible bot check. No challenge was visible.
+
+Reusable recipe (for the next attempt):
+1. Open https://www.awardspace.com/ and click "Get Started" to reach /free-web-hosting-registration/. Do not use /signup/, which is the paid order form.
+2. Use Google sign-in if it works. Otherwise fill name {brand.name}, email {brand.email} and a password, then click "Register Now!".
+3. Confirm by email or log in at /user-login/. Then create the free hosting with a free subdomain, and upload an index page containing the title, short paragraphs from {brand.bio}, the logo, and one link to {brand.url} with the text "{brand.name}".

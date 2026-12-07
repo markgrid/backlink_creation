@@ -1,0 +1,49 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/zazzle
+Run folder: /root/offpage-runner/out/signup/roshan/zazzle-20261119-032224
+59799fafbd81ab19e082c7728fef9be11fe8ca5c862db23190da18495d273e11
+Opened https://www.zazzle.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <ul aria-labelledby=":R5uh:-about" class="FooterRefresh_linkList">…</ul>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1148
+page-text 1349
+page-text 2000
+page-text 2011
+page-text 1863
+page-text 1625
+page-text 1599
+page-shot 1433
+page-shot 456
+page-text 1100
+page-text 1355
+page-text 1083
+page-text 868
+page-text 876
+page-text 877
+page-text 879
+page-text 171
+page-shot 227
+page-shot 943
+page-text 916
+page-text 1265
+page-text 1303
+page-text 100
+page-text 561
+page-text 901
+page-shot 965
+recipe saved → /root/offpage-runner/out/recipes/zazzle
+done  user=roshan  url=https://www.zazzle.com/mbr/238641453597146726
+Profile is live at https://www.zazzle.com/mbr/238641453597146726 (username shown "roshan"; account handle r.osha.n.187323). The website link https://www.roshan.af/ is visible as a globe icon under "Connect". It is NOT shown with the custom anchor text "Afghanistan's fastest 4G network", because Zazzle only has a Website URL field. Name, tagline and About text were saved. The logo and banner were not uploaded: the media dialog opened, but the upload showed "0 results" and the profile still shows the default avatar and banner. The /app/... file paths did not exist, so I used the /root/offpage-runner/out/... copies.
+
+Recipe:
+1. Open https://www.zazzle.com/, click Sign in, then Continue with Google, pick {brand.email}, type the Google password and click Next, then Continue.
+2. Click the account icon, then My Account, then My Profile (/mbr/<id>), then Settings.
+3. Fill First Name={brand.name}, Tagline={short tagline}, About={unique bio}, Website URL={brand.url}. Click Submit; "Your settings have been updated" appears.
+4. For the banner or avatar, click "Add image" and upload the file ({brand.logo} / {brand.cover}). This did not complete for me.
+5. Click View public profile and confirm the globe link under Connect.

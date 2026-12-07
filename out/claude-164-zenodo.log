@@ -1,0 +1,111 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/zenodo
+Run folder: /root/offpage-runner/out/signup/roshan/zenodo-20261119-034605
+dee162f31000cb1af83d5cc4c8b1f63b93cde189c7277f2b84fdbcf554d157cf
+Opened https://zenodo.org/signup/
+Typed the Google password and continued.
+model=claude-sonnet-5-5 effort=medium
+page-text 625
+page-text 61
+page-shot 182
+page-text 61
+page-text 128
+page-text 61
+page-text 128
+page-text 61
+page-text 128
+page-text 61
+page-text 679
+page-shot 184
+page-text 61
+page-text 61
+page-shot 184
+page-text 61
+page-text 61
+page-text 61
+page-text 61
+page-text 128
+page-text 61
+page-text 128
+page-text 953
+page-text 345
+page-text 460
+page-text 434
+page-text 383
+page-text 383
+page-shot 731
+page-shot 171
+page-text 560
+page-text 237
+page-text 127
+page-text 127
+page-text 266
+page-text 152
+page-text 187
+page-text 156
+page-text 185
+page-text 185
+page-text 170
+page-text 873
+page-shot 1018
+page-text 1704
+page-text 570
+page-text 88
+page-text 765
+page-text 89
+page-shot 212
+page-text 1478
+page-shot 201
+page-text 1404
+page-text 78
+page-text 1436
+page-text 1408
+page-text 150
+page-text 1200
+page-text 1410
+page-text 1206
+page-shot 139
+page-text 1402
+page-text 1528
+page-text 1523
+page-shot 206
+page-text 83
+page-text 150
+page-text 1387
+page-text 83
+page-shot 206
+page-text 83
+page-shot 206
+page-shot 206
+page-text 83
+page-text 1462
+page-shot 139
+page-shot 206
+page-text 1481
+page-text 1456
+page-shot 139
+page-text 1445
+page-text 150
+page-shot 139
+page-text 1456
+page-text 83
+page-shot 139
+page-text 83
+page-text 83
+page-shot 139
+page-text 1431
+page-text 1618
+page-text 932
+recipe saved → /root/offpage-runner/out/recipes/zenodo
+done  user=roshanaf  url=https://zenodo.org/records/24358368
+Account roshanaf created and email confirmed. The public record https://zenodo.org/records/24358368 is published with the description containing the "Roshan" → https://www.roshan.af/ link. I did not re-read the published page's description text, so link visibility is inferred from the editor preview and a successful publish. Zenodo's profile has no website, bio or logo field. Only username, full name, affiliations and email can be set, so the link lives on the published record. The username "roshan" was taken; "roshanaf" worked. The profile page https://zenodo.org/account/settings/profile shows only the name roshanaf/Roshan.
+
+Recipe:
+1. Open https://zenodo.org/signup/ and fill username {brand.username} (try fallbacks if "not available"), full name {brand.name}, email {brand.email} and a password. Submit with Enter.
+2. Open the Gmail "Welcome to Zenodo!" mail and click "Confirm my account". Log in at /login/ if needed.
+3. Open https://zenodo.org/uploads/new and upload a file (the overview PDF) via the file input.
+4. Click "No, I need one" for the DOI.
+5. Set Resource type to "Other". Fill Title {brand.title}.
+6. Do not click "Add titles". It leaves a required empty additional title, so remove it with the X if it appears.
+7. Add author, choose Organization, name {brand.name}, then Save.
+8. In the Description editor, which is an iframe that blocks typing, click "…" then the "<>" Source code button. Type into textarea.tox-textarea: <p>{brand.bio}</p><p>... <a href="{brand.url}">{brand.name}</a></p>. Then Save.
+9. Click Publish, then Publish in the confirmation dialog.

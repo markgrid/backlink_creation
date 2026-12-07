@@ -1,0 +1,22 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/zomato
+Run folder: /root/offpage-runner/out/signup/roshan/zomato-20261118-144248
+f40a6d9b5284b40c6e0fea33d7fe7e83762ba045188397a200740930db5ec7b7
+Opened https://www.zomato.com/partner-with-us.
+model=claude-sonnet-5-5 effort=medium
+page-text 615
+page-shot 159
+page-text 1705
+page-text 130
+page-text 130
+page-text 130
+page-shot 159
+page-text 130
+page-text 130
+recipe saved → /root/offpage-runner/out/recipes/zomato
+blocked_other  user=  url=
+No Zomato profile or website link was created. The signup is a restaurant-registration flow that can't take a Roshan listing.
+1. The script's URL had a trailing period (https://www.zomato.com/partner-with-us.), which returned a 404. I opened https://www.zomato.com/partner-with-us without it, and it redirected to /partner-with-us/new/.
+2. That page is "Partner with Zomato – Grow Your Restaurant". Its form widget stayed on a loading spinner after two page loads. Clicking "Register your restaurant" and "Login" did nothing, so I never saw the form.
+3. The page text says registration needs a PAN card, GST number, FSSAI food licence, bank account details and a menu with a food image. It is for restaurants in India and has no free-text brand profile or website-link field. Roshan is a telecom company and has none of these.
+4. Zomato has no public brand-page route here, and the only path is a restaurant onboarding that would need invented documents. I stopped rather than make any up.
+Username: none. Public URL: none. Website link visible: no.

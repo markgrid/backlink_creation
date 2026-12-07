@@ -1,0 +1,31 @@
+{
+  "platform": "line",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:15:03.052Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "No profile was created. The LINE business login page never rendered a form. 1) www.line.me/en/ is only a marketing page with no signup. 2) Opened https://entry.line.biz/start/en/, which redirected to account.line.biz/login. The page showed only the language links, the LINE Business ID heading and the footer, with no login or signup form. 3) Reloaded with ?layout=default, which showed the same page plus a \"Failed to read the file. Please reload your browser\" message. 4) Reached the same page again through the linebiz.com \"Create a LINE Official Account for free\" link, with the same result. The OAuth redirect has scope=phone, so LINE Official Accounts probably need a phone-verified LINE account, which would also be a block. I did not confirm that, because no form appeared. No username was set, and no website link was added.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/line-20261118-011426",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

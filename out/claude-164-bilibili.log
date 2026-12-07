@@ -1,0 +1,49 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bilibili
+Run folder: /root/offpage-runner/out/signup/roshan/bilibili-20261118-203800
+2d216b65167f3955e672184a39ce2625fe788479fe628be24fe1e7165f1c9d4a
+Opened https://passport.bilibili.com/register.
+model=claude-sonnet-5-5 effort=medium
+page-text 211
+page-text 86
+page-text 652
+page-text 617
+page-text 69
+page-shot 125
+page-text 1616
+page-text 1437
+page-text 1663
+page-text 1419
+page-text 1654
+page-shot 454
+page-text 692
+page-shot 143
+page-shot 127
+page-text 153
+page-text 155
+page-shot 147
+page-shot 127
+page-shot 131
+page-text 176
+page-shot 134
+page-text 349
+page-shot 138
+page-text 198
+page-text 320
+recipe saved → /root/offpage-runner/out/recipes/bilibili
+blocked_phone  user=  url=
+The account was created and signed in, but the article could not be published because Bilibili requires a phone number. No public URL or username exists and no website link is on any page. Roshan's website link was not added.
+
+What happened:
+1. https://passport.bilibili.com/register showed an error page ("出错啦"). I opened https://www.bilibili.com/ and clicked 登录.
+2. In the login modal I clicked the Google icon, chose {brand.email} and typed the Google password. I clicked Continue on the consent screen. Bilibili created and signed in the account (the creator center shows "第1天").
+3. I opened the article editor at https://member.bilibili.com/read/editor/#/web, clicked 前往 on the old-editor dialog, and landed on https://member.bilibili.com/york/read-editor. It said "转正答题后才能发布专栏", meaning the user must pass the member quiz before publishing articles.
+4. I opened https://www.bilibili.com/v/newbie/entry (the quiz). It said "监测到你未绑定手机号，暂时无法答题" with a 去绑定 (bind phone) button. The only alternative is an invite code, which needs an LV5 user.
+5. The creator center pages (member.bilibili.com/platform/...) only showed loading skeletons.
+
+I did not bind a phone number: the rules say not to use phone numbers and no skip or email option was offered.
+
+Recipe, which stops at the same gate for another brand:
+1. Open https://www.bilibili.com/ and click 登录.
+2. Click the Google icon, choose {brand.email}, type the Google password, then click Continue.
+3. Open https://member.bilibili.com/read/editor/#/web and click 前往 to reach /york/read-editor.
+4. The editor shows "转正答题后才能发布专栏". The quiz at /v/newbie/entry needs a bound phone number or an invite code.

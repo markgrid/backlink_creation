@@ -1,0 +1,45 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/podia
+Run folder: /root/offpage-runner/out/signup/roshan/podia-20261119-033752
+b3d69e50882c4df5d62d4c154f1ace0bf6538e2ac6a0124422d4686cae8e8792
+Opened https://www.podia.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1814
+page-text 110
+page-shot 166
+page-text 1511
+page-shot 166
+page-text 131
+page-text 227
+page-text 135
+page-text 136
+page-text 139
+page-text 286
+page-text 227
+page-text 135
+page-text 136
+page-text 139
+page-text 286
+page-text 70
+page-text 226
+page-text 143
+page-text 133
+page-text 203
+recipe saved → /root/offpage-runner/out/recipes/podia
+blocked_challenge  user=  url=
+Blocked at Podia's signup verification. No account or profile was created, so there is no public URL, no username, and no website link.
+
+What I tried:
+1. Opened https://www.podia.com/ and clicked Confirm on the cookie banner.
+2. Clicked "Start free trial". This went to https://app.podia.com/signup, which has Name, Email and Password fields and no Google sign-in.
+3. Filled Name=Roshan, Email=r.osha.n.187323@gmail.com and a password, then clicked "Create account". The page returned "Verification failed. Please refresh the page and try again."
+4. Reloaded the signup page and repeated step 3, then clicked "Create account" a third time. It failed the same way each time.
+5. Tried https://app.podia.com/login with the same email and clicked Continue. It showed the same "Verification failed" message.
+
+Podia also has no free plan. The signup page offers a 14-day free trial with no credit card required, then paid plans. A permanent free profile might not be possible even if the verification passed.
+
+Recipe, for another brand if verification passes:
+1. Open https://app.podia.com/signup.
+2. Fill Name={brand.name}, Email={brand.email} and a password.
+3. Click "Create account".
+4. Complete onboarding on the trial with no card.
+5. Set the profile name, bio, logo and website link {brand.url} with the text "roshan.af".

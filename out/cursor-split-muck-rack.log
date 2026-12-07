@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/muck-rack
+Run folder: /root/offpage-runner/out/signup/roshan/muck-rack-20261117-022405
+80a4bb4d0764944f70e7cc5a99e23f7fd4632d63e8567f032d5d54e3fa1e0803
+agent=agent-c011c73f-e005-4643-8983-4d43cb60c374 run=run-93fec670-585f-4c4b-ab74-2673b8936fa8
+(node:3421850) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not reach Muck Rack signup. Every navigation to https://muckrack.com/account/signup (and https://muckrack.com/) stopped on Cloudflare "Performing security verification" with Turnstile "Verify you are human" checkbox. Automated text/selector clicks timed out; coordinate clicks and Tab+Space did not change the page. No path past the bot check to Google sign-in or profile setup.

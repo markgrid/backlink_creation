@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/linkedin-articles
+Run folder: /root/offpage-runner/out/signup/roshan/linkedin-articles-20261116-214500
+3596bfab9410c25f7047cda00b8a1005f8a7fdde203e73fdbdafc2a5f1eb77d3
+agent=agent-29ee2a78-1b08-4a19-a9e9-43d1ab3c4c62 run=run-e6248657-a105-4862-a483-6866e4fdc828
+(node:2734599) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Signed in to Google as r.osha.n.187323@gmail.com via Continue with Google on LinkedIn login, but LinkedIn showed a "Quick security check" modal with Google reCAPTCHA ("I'm not a robot"). Multiple click attempts on the checkbox and navigation retries did not complete the challenge; feed and article publishing were unreachable.

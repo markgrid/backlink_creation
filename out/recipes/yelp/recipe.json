@@ -1,0 +1,38 @@
+{
+  "platform": "yelp",
+  "client": "roshan",
+  "saved_at": "2026-11-18T13:56:34.462Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No Yelp account or listing was created, so there is no public URL, no username, and no website link. The claim flow stops at the business phone step, which only accepts supported country codes.\n\nWhat I tried:\n1. The script's URL had a trailing period (https://biz.yelp.com/signup.) and returned a 404. The clean https://biz.yelp.com/signup first showed \"Verifying the device...\", then \"You have been blocked\" (bot check, ID e2f85c9d-51f7-53cf-7742-9eb32293f1f5).\n2. https://biz.yelp.com/ redirected to business.yelp.com, which loaded fine. I clicked \"Verify my free listing\", which opened biz.yelp.com/claim.\n3. I typed {brand.name} into \"Your business name\" and clicked \"Add business with this name\".\n4. At \"Now, let's add your business email\" I typed {brand.email} and clicked Continue.\n5. At \"Add your business phone number\" I typed the local part of {brand.phone} (799971333) and clicked Continue. The page said \"Sorry, the phone number you provided is not supported.\" The country-code dropdown shows only about 45 codes (+54, +61, +1, +91 and so on) and I did not see +93 for Afghanistan.\n6. I found no skip option on that page.\n\nI did not use a different country's number. That would put a false phone number on the listing, and the task says not to invent facts. The new listing was also defaulting to Mumbai, MH 400017, not Kabul. A person could retry from a different network and try the claim flow with a supported business phone.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/yelp-20261118-135507",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

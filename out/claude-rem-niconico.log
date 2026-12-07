@@ -1,0 +1,76 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/niconico
+Run folder: /root/offpage-runner/out/signup/roshan/niconico-20261118-074036
+3cd30be6126b00c5863e2f3fb9af504e779aaca1858a2efaca91cda2d683acf1
+Opened https://account.nicovideo.jp/register.
+model=claude-sonnet-5-5 effort=medium
+page-text 181
+page-shot 114
+page-shot 147
+page-text 314
+page-shot 249
+page-shot 250
+page-text 127
+page-shot 297
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-text 127
+page-shot 183
+page-text 127
+page-shot 183
+page-shot 183
+page-shot 209
+page-text 127
+page-shot 189
+page-text 234
+page-text 185
+page-text 234
+page-text 210
+page-text 207
+page-shot 137
+page-text 209
+page-text 1067
+page-text 210
+page-text 206
+page-text 208
+page-shot 1039
+page-text 979
+page-text 1086
+page-shot 231
+page-text 175
+page-shot 231
+page-text 175
+page-shot 231
+page-text 156
+page-shot 212
+recipe saved → /root/offpage-runner/out/recipes/niconico
+blocked_challenge  user=roshan  url=https://www.nicovideo.jp/user/145923283
+The niconico account exists, but I could not add the website link or upload any item. Link visible: no.
+
+Account: username "roshan" (the nickname field was pre-filled; the user ID is 145923283). Profile page: https://www.nicovideo.jp/user/145923283. That page has no bio, no website link and no avatar.
+
+What blocked me:
+- The profile editor (my page ⋮ menu > プロフィール設定) redirects to account.nicovideo.jp/my/profile/register. That page shows a Cloudflare Turnstile widget that reads "Verification failed", error code 600010. It stayed failed after two reloads and a click on Troubleshoot. The "Add" button stays disabled, so the profile form can't be submitted.
+- The image upload page https://seiga.nicovideo.jp/illust/upload redirects to /region_restriction ("not available from your current country/region").
+- Video upload needs a video file, and only images and documents were provided.
+- Not tried: the "Add" button was never clicked, and I didn't test the video upload page directly.
+
+Recipe (reusable):
+1. Open https://account.nicovideo.jp/register. Use the exact URL with no trailing period, which gives a 404.
+2. Click "Googleで登録". The Google account is already signed in, so it goes straight to the profile form with the email pre-filled.
+3. Nickname: {brand.name}. Set a birth year, month and day with the keyboard (focus the select and press digit keys, Tab between selects). Choose gender "回答しない" (rather not say).
+4. Scroll down, tick the 規約/プライバシーポリシー agreement checkbox, then click "登録する".
+5. This lands on the premium upsell page (premium.nicovideo.jp/...). Skip it by going to https://www.nicovideo.jp/my.
+6. The public page is https://www.nicovideo.jp/user/{id}.
+7. Profile edit: my page ⋮ > プロフィール設定 leads to account.nicovideo.jp/my/profile/register, which is gated by Cloudflare Turnstile. It failed here (error 600010), so a retry from a different network or proxy may get through.
+8. Put {brand.bio} and {brand.url} with the anchor text "{brand.name}" in the bio. Upload {files.logo_square} as the avatar.

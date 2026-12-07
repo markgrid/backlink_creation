@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/beacons
+Run folder: /root/offpage-runner/out/signup/roshan/beacons-20261116-145644
+db90319e7ffe17a4bda27b52c249adb5d22e757c07bd1023d38402b7dc317114
+blocked_challenge  user=  url=
+The Cloudflare check on beacons.ai passed at first, and I reached the homepage. Clicking "Start for free" then sent me to account.beacons.ai/signup, which showed a Cloudflare "Sorry, you have been blocked" page (Ray ID a5b758b66ceec053). Reloading the signup URL and the homepage gave the same block page (Ray IDs a5b758ca9c63c053 and a5b758d6cd740058). I did not create an account, a profile or a website link.

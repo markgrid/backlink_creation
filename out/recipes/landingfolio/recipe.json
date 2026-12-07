@@ -1,0 +1,40 @@
+{
+  "platform": "landingfolio",
+  "client": "roshan",
+  "saved_at": "2026-11-18T13:28:25.165Z",
+  "status": "blocked_paid",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "No public profile or website link was created. Landingfolio's only way to add a site is \"Submit a design\", and the /submit page says \"Submissions are a member perk\" ($49/year or $59 forever). I stayed on the free plan. I could not tell whether the account is active. The login form sent me to the homepage, but the header still showed \"Log in\" on later pages. I did not confirm that the Roshan account exists. /account is a 404, and /profile and /settings showed no profile or settings page. Nothing was published, so there is no public URL, and no username was set. The website link is not visible anywhere. The account password I set, if the account exists, is Rsh!Lf2026#qx7.\n\nSteps tried:\n1. Opened the homepage, then clicked Log in. The page has only an email/password form and no Google option.\n2. Clicked \"Create a free account\" and filled Email = {brand.email}, Password, and Repeat password. Ticked the terms checkbox and clicked Sign up. The page showed no confirmation.\n3. Went to /login and entered {brand.email} and the password. Clicked Log in and landed on the homepage.\n4. Opened /submit, which is paywalled. Also tried /account (404), /profile and /settings, which showed no profile fields.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/landingfolio-20261118-132726",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,141 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/porch
+Run folder: /root/offpage-runner/out/signup/roshan/porch-20261118-144425
+3d8566fb19871d894c434c99dc79d24b25bf0242ec5cf32deea55ff596a06c96
+Opened https://pro.porch.com/how-it-works
+model=claude-sonnet-5-5 effort=medium
+page-text 1212
+page-text 800
+page-shot 256
+page-shot 255
+page-shot 258
+page-shot 259
+page-shot 261
+page-shot 262
+page-text 130
+page-text 197
+page-text 130
+page-text 197
+page-text 130
+page-text 197
+page-text 130
+page-text 197
+page-text 130
+page-text 197
+page-text 130
+page-text 197
+page-text 177
+page-text 177
+page-text 419
+page-text 759
+page-text 775
+page-shot 180
+page-shot 247
+page-text 124
+page-text 191
+page-text 808
+page-text 124
+page-text 191
+page-text 124
+page-text 191
+page-text 814
+page-text 759
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 762
+page-text 172
+page-text 652
+page-text 633
+page-text 633
+page-text 716
+page-text 162
+page-text 184
+page-text 716
+page-shot 770
+page-text 631
+page-text 633
+page-text 182
+page-text 188
+page-text 188
+page-text 631
+page-text 115
+page-text 115
+page-shot 171
+page-text 759
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 762
+page-text 156
+page-text 763
+page-text 89
+page-text 137
+page-text 650
+page-text 633
+page-text 1472
+page-text 759
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 762
+page-text 156
+page-text 763
+page-text 137
+page-text 652
+page-text 1545
+page-text 740
+page-text 89
+page-text 194
+page-text 759
+page-text 1726
+page-text 740
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 779
+recipe saved → /root/offpage-runner/out/recipes/porch
+blocked_other  user=  url=
+The account was not created, so there is no profile, no public URL and no website link. Signup on porch.com needs an emailed one-time code, and I could not enter a valid one with only one browser tab.
+
+What I tried:
+1. The script stopped on pro.porch.com/how-it-works, which is a consumer page with no business listing form. Its "Sign Up" link went to porch.com/signup. Later, pro.porch.com/ returned a 502 Server Error.
+2. The form (First name, Last name, Phone, Email, Password, Confirm password) only took input when I clicked each field by coordinates and then typed. Selector and label clicks timed out. I used first name "Roshan", last name "Team", phone +93 79 997 1333, email r.osha.n.187323@gmail.com and the given password, then clicked SIGN UP.
+3. A modal then asked for a code emailed to r.osha.n.187323@gmail.com. Porch emailed a code ("Sign in to Porch") each time I submitted the form, and only the newest code works.
+4. I had to leave the page to read the code in Gmail, because I only have one tab (Ctrl+T and links did not give me a second one). Leaving closed the modal. Resubmitting the form sent a new code that replaced the one I had just read. Codes 415319 and 241226 were rejected as "Invalid OTP code". I did not try the newest code, 017807. I went round this loop three times.
+5. Logging in with the email and password failed with "The username or password is incorrect", so the account was never created.
+
+Reusable recipe, if a second tab or an inbox that can be read without leaving the page is available:
+1. Open https://porch.com/signup.
+2. Click each field by coordinates, then type {brand.name}, a last name, {brand.phone}, {brand.email}, the password and the password again.
+3. Click SIGN UP.
+4. In a second tab, open Gmail and read the newest "Sign in to Porch" code.
+5. Type the code in the modal and click VERIFY.
+6. Continue to the profile and website link, which I did not see. I also did not find any pro/business listing form.

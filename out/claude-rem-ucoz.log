@@ -1,0 +1,41 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ucoz
+Run folder: /root/offpage-runner/out/signup/roshan/ucoz-20261117-193100
+86a2d252ae4179f6506016ad81c39b22f7360d605283b652fe66eac5e0ad6c93
+Opened https://www.ucoz.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1320
+page-shot 145
+page-text 252
+page-text 88
+page-text 88
+page-shot 211
+page-text 1551
+page-text 1750
+page-text 1611
+page-text 1371
+page-shot 381
+page-text 387
+page-text 157
+page-text 460
+page-text 387
+page-text 157
+page-text 460
+page-text 543
+page-text 1316
+page-text 387
+page-text 157
+page-text 543
+recipe saved → /root/offpage-runner/out/recipes/ucoz
+blocked_challenge  user=roshan  url=
+I created the uCoz account but could not create the site, so there is no public page and no website link. Site creation is rate-limited. I tried it 4 times, with the addresses roshan, roshanaf and roshanofficial, spread across several page reloads. The page showed "Too many attempts. Please try again in a few minutes" and then "Forbidden. You sent forms too often. Please wait a few minutes. Private list deny."
+
+What I did:
+1. Opened https://www.ucoz.com/ and clicked "Create for free", which goes to /register.
+2. Clicked the "Google" button and picked {brand.email}.
+3. Typed the Google password and clicked Next. The login succeeded and redirected to /createsite, so the account exists.
+4. On /createsite I typed a subdomain ({brand.username}) into "Website address" and clicked "Create a website". The domain is selectable (.usite.pro, .ucoz.site, and others) and the terms checkbox was already ticked. It was rejected each time with the rate-limit message above.
+
+Remaining steps, once the block lifts:
+5. Retry "Create a website" with the next username.
+6. Use the site editor to create one page titled {brand.name}, with the 2-4 paragraphs from {brand.bio}, the logo, and a single link to {brand.url} with the anchor text "roshan.af".
+7. Publish it on the free subdomain.

@@ -1,0 +1,42 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pressbox
+Run folder: /root/offpage-runner/out/signup/roshan/pressbox-20261116-195512
+2af37d30265abaaedfe01e3f4077f24a0e8b8599870d714293e05ceb41f4ad27
+Opened https://pressbox.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1399
+page-text 1858
+page-text 178
+page-text 177
+page-text 182
+page-text 190
+page-shot 166
+page-text 177
+page-text 178
+page-text 183
+page-text 188
+page-text 110
+page-shot 280
+page-text 110
+page-text 110
+page-text 110
+page-text 110
+page-text 110
+page-text 1838
+page-text 930
+page-text 131
+page-text 697
+page-text 722
+page-text 676
+page-text 930
+page-text 106
+page-text 137
+page-text 712
+page-text 158
+page-text 162
+page-text 930
+page-text 1881
+page-text 136
+page-text 171
+page-text 171
+blocked_other  user=Roshan  url=https://pressbox.com/workspace/newsroom?org=roshan
+Pressbox is a press-release site, not a profile site, and the profile and logo steps need a verified email. I submitted a release draft, but the quality check scored it 37/100 (minimum 70) because it has no concrete news event, and I didn't invent one. Submitting it created a free Roshan workspace (https://pressbox.com/workspace) and a newsroom link (https://pressbox.com/workspace/newsroom?org=roshan). The logo upload there is limited to a verified owner. The verification email never arrived at r.osha.n.187323@gmail.com. I pressed resend and checked the inbox and a Gmail search for "pressbox". The spam folder didn't load. No logo was uploaded and no website link was added, so the link is not visible.

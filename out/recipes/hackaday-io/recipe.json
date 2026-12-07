@@ -1,0 +1,32 @@
+{
+  "platform": "hackaday-io",
+  "client": "roshan",
+  "saved_at": "2026-11-19T04:10:23.544Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "I couldn't create a Hackaday.io account, so no profile exists and no website link was added. There is no public URL or username.\n\nHackaday.io only offers signup through \"Sign up with Github\" or \"Sign up with X\". There is no email or Google signup. Using either would mean connecting or creating a GitHub or X account. The task forbids connecting other apps or social accounts, so I stopped.\n\nWhat I tried:\n1. Opened https://hackaday.io/ and clicked \"Join Hackaday.io\". That went to /signup, which shows only the Github and X buttons.\n2. Typed the email into the form field on /signup and pressed Enter. Nothing happened.\n3. Clicked \"Sign up\". That went to the GitHub OAuth login page (Username/Password, Continue with Google, Continue with Apple). I did not sign in there.\n4. Opened /login, which returned \"Page Not Found\".\n\nRecipe (for a brand that already has a GitHub or X account it may use):\n1. Go to {site.url}/signup.\n2. Choose \"Sign up with Github\" and authorise.\n3. Set the username to {brand.name} and the bio to {brand.bio}.\n4. Upload the logo.\n5. Add {brand.url} with the anchor \"{brand.name}\".",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/hackaday-io-20261119-040929",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

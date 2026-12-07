@@ -1,0 +1,71 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/webmasterworld
+Run folder: /root/offpage-runner/out/signup/roshan/webmasterworld-20261118-145507
+cb450f529c6002c053a50adc2c286812f8b23b53398a1aec6b479fc9896eb99b
+Opened https://www.webmasterworld.com/register.php.
+model=claude-sonnet-5-5 effort=medium
+page-shot 120
+page-shot 116
+page-text 1791
+page-text 1630
+page-text 1875
+page-text 127
+page-text 1297
+page-shot 256
+page-shot 254
+page-shot 253
+page-shot 258
+page-text 129
+page-text 196
+page-text 129
+page-text 196
+page-text 129
+page-text 129
+page-text 196
+page-text 129
+page-text 196
+page-text 129
+page-text 129
+page-text 129
+page-text 196
+page-text 1203
+page-text 345
+page-text 460
+page-text 434
+page-text 383
+page-text 383
+page-shot 694
+page-text 161
+page-text 281
+page-text 189
+page-text 258
+page-text 638
+page-text 114
+page-text 863
+page-text 170
+page-text 292
+page-text 1630
+page-text 149
+page-text 153
+page-text 118
+page-text 170
+recipe saved → /root/offpage-runner/out/recipes/webmasterworld
+blocked_other  user=  url=
+The account was registered, but the activation email never reached Gmail, so I could not activate it, set up the profile or add the link. No public profile URL exists and the website link is not visible.
+
+The username "roshan" was accepted. The site said "registration accepted... activation email with a link you MUST CLICK is on its way". I checked Gmail's inbox, spam, and searches for "webmasterworld", "from:webmasterworld.com" and "activation" over several minutes. Nothing from WebmasterWorld turned up. I set the account password to Rosh2026ok. WebmasterWorld says you cannot post until you activate. I did not get as far as the profile page, so I did not check whether it has a website field.
+
+The script's starting URL /register.php returned 404. The working path is login.htm, then "need to register?".
+
+Recipe:
+1. Open https://www.webmasterworld.com/login.htm and click "need to register?" (goes to reg-v6.cgi).
+2. Click the Submit button (input[type=submit]) to accept the Terms of Service (goes to register.htm).
+3. Fill the form. The label-based typing timed out, so click each field by coordinates and then type.
+   - Member Name: {brand.username}
+   - Real Name: {brand.name}
+   - Password: a 6–12 character password
+   - Email Address: {brand.email}
+   - Tick "Agree to Terms of Service?"
+   - Answer the spam sum (for example 3+1 = 4)
+4. Click Submit. The page says to click the activation link in the email.
+5. In Gmail, sign in with the Google password if asked, then open the WebmasterWorld activation email and click its link. If it is not in the inbox, check spam and wait.
+6. Log in, open My Profile / Control Panel, and add the bio, {brand.url} and the logo.

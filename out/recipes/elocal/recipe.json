@@ -1,0 +1,25 @@
+{
+  "platform": "elocal",
+  "client": "roshan",
+  "saved_at": "2026-11-18T13:59:00.123Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "I couldn't create a listing on eLocal, so no profile or website link exists. eLocal is a paid pay-per-call lead service for US home-service businesses. It has no free public business profile, and I did not fill in any signup fields.\n\nSteps tried:\n1. Opened https://www.elocal.com/. The page offers \"Get Started\", \"Pro Sign Up\" and \"Sign In\". It has no Google sign-in and no profile or listing creation.\n2. Clicked \"Get Started\", which opened /signup/step1/. That form asks for a service category and a US zip code, then goes to \"Continue to Final Step\" (step 2).\n3. Opened the category dropdown. It only shows US home-service searches such as Appliance Repair, Dentist, Electrician, HVAC, Pest Control, Lawyer, Locksmiths, Plumbing and Roofing. There is no Telecommunications option.\n4. Roshan is in Kabul, Afghanistan, so there is no valid US zip code to enter.\n\nThe signup is for buying call leads, and the site advertises setting \"pricing\" for the program. I judged that it would lead to a paid advertiser account, and I found no free profile path with a public page.\n\nRecipe (not reusable here): 1. Open {brand.url}. 2. Click Get Started. 3. Pick a category. 4. Enter a US zip. This only works for US local-service brands, and only if the site offers a free tier.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/elocal-20261118-135831",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

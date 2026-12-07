@@ -1,0 +1,45 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/joomla-extensions-directory
+Run folder: /root/offpage-runner/out/signup/roshan/joomla-extensions-directory-20261119-024053
+ae22645bc2b8177b89e325636a47cf4580e78ee797c06e13ba1118ddcf50b4cf
+Opened https://extensions.joomla.org/
+model=claude-sonnet-5-5 effort=medium
+page-text 741
+page-shot 1360
+page-shot 210
+page-shot 214
+page-shot 213
+page-shot 213
+page-shot 213
+page-shot 146
+page-shot 146
+page-shot 146
+page-shot 146
+page-shot 146
+page-shot 146
+page-shot 146
+page-shot 146
+page-shot 136
+page-text 356
+page-text 457
+page-text 431
+page-text 380
+page-shot 469
+page-text 629
+page-shot 302
+page-text 1527
+page-text 1117
+page-text 1095
+page-text 150
+page-text 1171
+page-text 1711
+page-text 1171
+page-shot 1293
+page-text 74
+page-shot 130
+page-text 981
+page-text 148
+page-text 1210
+page-text 1309
+recipe saved → /root/offpage-runner/out/recipes/joomla-extensions-directory
+blocked_other  user=roshan  url=
+The account is created and activated, but I could not put the website link on any public page, so the link is not visible anywhere. The site has no public company profile and no website field. The account has username "roshan", name "Roshan" and email r.osha.n.187323@gmail.com. The site password is RoshanAf#2026xyz1. There is no public profile URL. The only place for a listing is "Submit extension" (https://extensions.joomla.org/add-an-extension/). It requires a Joomla extension file upload, a version number and a category. Roshan has no Joomla extension, so I did not submit a fake one. The Account tab on /profile/ has only a "Developer Name" field, which I set to Roshan. The Edit Profile page (/users-edit-user-profile/) has no website field either. Recipe: 1. Open https://extensions.joomla.org/users-registration-form/. 2. Fill Name={brand.name}, Username={brand.username} (the first handle choice, "roshan", was accepted), Password and Confirm Password (a strong password of 10+ characters with a digit and an uppercase letter), and Email={brand.email}. 3. Select the "I agree" radio under Privacy Policy. 4. Tick the hCaptcha "I am human" box and solve the image challenge (the prompt was "click every animal that appears calm and resting"), click Verify, then click Register. 5. In Gmail, open "Account Details - Joomla! Extensions Directory" and open the activation link (/users-registration-form?task=registration.activate&token=...). Google asked for the Google password during Gmail sign-in; I typed it. 6. Log in at /users-login-form/ with the username and password. 7. Go to /profile/, open the Account tab, fill Developer Name={brand.name}, and click Save. 8. "Submit extension" (/add-an-extension/) asks for an extension zip, version, category and description, so it only works for brands that have a real Joomla extension.

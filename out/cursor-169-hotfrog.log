@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/hotfrog
+Run folder: /root/offpage-runner/out/signup/roshan/hotfrog-20261116-223945
+a6bed3d957da2b24b9a21bc6591ef96d6d5bdf6d77be615d3f02130527dc3382
+agent=agent-9626dd45-a183-4136-8d6a-9c8fbacb1ecf run=run-db70c779-6531-42dd-9ead-5c2728d053c1
+(node:2876602) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

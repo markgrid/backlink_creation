@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/raindrop-io
+Run folder: /root/offpage-runner/out/signup/roshan/raindrop-io-20261116-231021
+f4568b7a7fc543025783e08b41664f74ba54ffd54b9975784477d9fa549a5215
+agent=agent-7a77d196-a904-45d3-a753-61e8702acc28 run=run-72ed91ed-97f0-4342-bdaf-710701acec57
+(node:2955714) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

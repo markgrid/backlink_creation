@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tripod
+Run folder: /root/offpage-runner/out/signup/roshan/tripod-20261116-235404
+29e54c3e648eaf75c54fc1480b1bd4611bf914b88581500087f791b129066a1b
+agent=agent-a8aa5cd7-f74f-4779-8486-ffe202bc2894 run=run-ff862ecd-1d16-4655-8d06-9a1ceedcd09a
+(node:3082819) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+failed  user=  url=
+https://www.tripod.com/ and variants (tripod.com, http://www.tripod.com/, tripod.lycos.com, members.tripod.com) all failed to load with Chrome error DNS_PROBE_FINISHED_NXDOMAIN ("This site can't be reached"). No signup, login, or Google sign-in page was reachable, so account creation and publishing could not proceed.

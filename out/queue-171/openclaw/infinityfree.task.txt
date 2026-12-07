@@ -1,0 +1,7 @@
+Create a Roshan backlink on one website only. Site id: infinityfree.
+Catalog file: /root/offpage-runner/catalog/platforms-171.yaml (use that site's home and signup URL).
+Brand facts: /root/offpage-runner/identity/roshan.yaml. Do not invent facts.
+The browser profile "roshan" is already attached and is signed in to Roshan's Google account.
+Open the signup page, finish the free account, and put https://www.roshan.af/ on the public profile or listing.
+Stay on the free plan. Never type a card number. Do not change the Google account.
+When finished, write the public URL and what the page showed.

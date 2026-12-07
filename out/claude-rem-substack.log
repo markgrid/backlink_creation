@@ -1,0 +1,52 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/substack
+Run folder: /root/offpage-runner/out/signup/roshan/substack-20261117-204436
+1ec33e337bd69217e042c29b66999923d7191f5cf17a4888e21f856e2d3017f7
+Opened https://substack.com/sign-in.
+model=claude-sonnet-5-5 effort=medium
+page-text 639
+page-text 207
+page-text 76
+page-text 141
+page-shot 284
+page-shot 131
+page-text 195
+page-text 361
+page-text 376
+page-text 376
+page-text 376
+page-text 1798
+page-text 121
+page-text 60
+page-shot 116
+page-text 127
+page-text 60
+page-shot 198
+page-shot 115
+page-text 282
+page-text 131
+page-text 469
+page-text 308
+page-text 617
+page-text 507
+page-text 456
+page-text 456
+page-shot 792
+page-text 155
+page-text 180
+page-text 282
+page-text 154
+page-text 158
+page-text 207
+page-text 143
+page-shot 284
+recipe saved → /root/offpage-runner/out/recipes/substack
+blocked_other  user=  url=
+No account or article was created, so there is no public URL, no username, and no website link. Substack returned "Something went wrong." every time I tried to sign in or sign up with r.osha.n.187323@gmail.com. The page never reached the code or link step, and nothing could be published.
+
+What I tried:
+1. Opened https://substack.com/sign-in. It shows only an email field and Continue, with no Google button.
+2. Typed {brand.email} and clicked Continue. Result: "Something went wrong." I repeated this on a fresh page load with the same result.
+3. Clicked "Create an account". This led to onboarding (interests, 3 topics, "Subscribe to a few Substacks"), then a "Sign up to subscribe" form. I entered {brand.email}, ticked the terms box and clicked "Sign up and Subscribe". Result: "Something went wrong." I retried once with the same result.
+4. Opened https://substack.com/sign-in?email={brand.email}. It showed "Check your email". I logged into Gmail with the provided password and searched for mail from Substack, both before and after a second request. No Substack email ever arrived.
+
+An untested path is "Sign in with password". It may need an existing account, and none was ever created.

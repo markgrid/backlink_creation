@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/vocal-media
+Run folder: /root/offpage-runner/out/signup/roshan/vocal-media-20261117-210820
+8abd61dc03302460af3be27e570a79ed97a32c6abf5ba9a5ba4a6a699163faa0
+Opened https://vocal.media/
+model=claude-sonnet-5-5 effort=medium
+page-text 230
+page-text 87
+recipe saved → /root/offpage-runner/out/recipes/vocal-media
+blocked_other  user=  url=
+Vocal blocks access by location. https://vocal.media/ showed "Service Not Available in Your Location / Vocal is not available in your country". I tried: 1) the page the script had already opened, 2) reloading the URL with goto. Both gave the same message. I could not reach signup, so no account, profile or article was created. Link visible: no.

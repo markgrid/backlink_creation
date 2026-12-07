@@ -1,0 +1,85 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/futurepedia
+Run folder: /root/offpage-runner/out/signup/roshan/futurepedia-20261118-135016
+aad640bb1a0d629340af58c6a8039c2cbf2c5e3471ed1c5294f1de2cbfe610d2
+Opened https://www.futurepedia.io/
+model=claude-sonnet-5-5 effort=medium
+page-text 1769
+page-text 105
+page-text 974
+page-text 71
+page-text 141
+page-text 140
+page-text 136
+page-text 139
+page-shot 127
+page-text 928
+page-text 71
+page-text 138
+page-text 71
+page-text 71
+page-text 928
+page-text 71
+page-shot 127
+page-text 71
+page-text 71
+page-text 71
+page-text 928
+page-text 928
+page-shot 127
+page-text 71
+page-shot 127
+page-shot 241
+page-text 71
+page-text 138
+page-text 71
+page-text 71
+page-shot 127
+page-text 71
+page-text 928
+page-text 71
+page-text 71
+page-text 71
+page-shot 127
+page-text 71
+page-text 928
+page-text 71
+page-text 71
+page-text 71
+page-text 1776
+page-shot 111
+page-text 828
+page-text 68
+page-shot 898
+page-text 2016
+page-text 1649
+page-text 1874
+page-text 1631
+page-shot 1707
+page-shot 138
+page-text 1776
+page-shot 96
+page-shot 111
+page-text 828
+page-text 133
+page-text 136
+page-shot 898
+page-text 874
+page-text 2005
+page-text 1663
+page-shot 138
+page-shot 950
+page-text 150
+page-text 154
+page-shot 111
+recipe saved → /root/offpage-runner/out/recipes/futurepedia
+blocked_other  user=  url=
+No Futurepedia profile or listing was created, so there is no public URL and the website link is not visible. The site never let me into an account. Futurepedia also has no public company-profile page to add a link to; the only user features are an AI-tool-stack personalisation flow. No username was set.
+
+What I tried:
+1. On https://www.futurepedia.io/register I declined cookies. I filled First Name {brand.name}, Last Name Team, Email {brand.email}, a password, Website {brand.url}, and Number of employees (a native select; I set it with the arrow keys).
+2. The Phone field was required and the country defaulted to US. I clicked the flag, pressed Home and Enter to switch it to Afghanistan (+93), and typed the company's public phone {brand.phone}. I clicked "Create free account" several times. The page gave no confirmation or error afterwards, and no email arrived in Gmail.
+3. On /login I tried "Sign In with Google" twice: I chose the account, typed the Google password, and clicked Continue on the consent screen. The Google popup closed, but the Futurepedia page showed "Something went wrong" and "Couldn't sign you in, please try again later". The homepage still showed "Sign In" afterwards.
+4. Email and password sign-in on /login returned the same "Couldn't sign you in, please try again later." A search of Gmail for "futurepedia" found nothing, so there was no confirmation mail to open.
+5. /submit-tool returns a 404.
+
+Both sign-in methods fail with the same site error. I can't tell whether the registration in step 2 created an account.

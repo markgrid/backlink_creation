@@ -1,0 +1,21 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/baidu-maps
+Run folder: /root/offpage-runner/out/signup/roshan/baidu-maps-20261118-144105
+4529f3286fd4fa541c3fafb329e2e28e6614fab68d893dca079922b0bf30b805
+Opened https://map.baidu.com/@11590057.96,4489812.75,4z
+model=claude-sonnet-5-5 effort=medium
+page-text 109
+page-shot 137
+page-text 141
+page-text 81
+page-text 81
+page-text 81
+page-text 81
+page-text 107
+page-text 119
+recipe saved → /root/offpage-runner/out/recipes/baidu-maps
+blocked_phone  user=  url=
+Baidu Maps has no Google sign-in and no public self-serve company listing. The only way to get an account is a Baidu passport, and that needs a mainland-style phone number. The Baidu app QR scan, QQ, Weibo and WeChat are the other logins, and none of them can be used here. No account, profile or website link was created, so there is no public URL or username.
+
+What I tried:
+1. On https://map.baidu.com/ I clicked the avatar icon at the top right. The menu showed "登录建立您的地图档案" (log in to build your map profile) and a 登录 (login) item. I clicked the login item a few times and no login dialog opened.
+2. I opened https://passport.baidu.com/v2/?login directly. It offers only a QR code (Baidu app), 用户名登录 (username login), QQ, Weibo, WeChat, and 立即注册 (register now). I did not start registration because it needs a phone number or an existing Baidu account.

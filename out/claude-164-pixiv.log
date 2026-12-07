@@ -1,0 +1,112 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pixiv
+Run folder: /root/offpage-runner/out/signup/roshan/pixiv-20261118-211244
+aeaa6a8f9e77f77a0123e279022968a06a99afa8c46850164dc09197b0b0c6a4
+Opened https://accounts.pixiv.net/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 223
+page-shot 116
+page-text 2039
+page-text 1746
+page-text 1965
+page-text 1728
+page-text 1728
+page-shot 1693
+page-shot 210
+page-shot 446
+page-shot 236
+page-shot 483
+page-shot 236
+page-shot 236
+page-shot 236
+page-shot 236
+page-shot 236
+page-shot 688
+page-text 186
+page-text 184
+page-text 170
+page-text 201
+page-text 616
+page-text 616
+page-text 660
+page-text 1379
+page-shot 210
+page-shot 450
+page-shot 236
+page-shot 236
+page-shot 485
+page-shot 236
+page-shot 236
+page-shot 236
+page-shot 685
+page-shot 693
+page-shot 236
+page-shot 236
+page-shot 303
+page-shot 691
+page-shot 236
+page-shot 303
+page-shot 236
+page-shot 236
+page-shot 236
+page-shot 236
+page-shot 236
+page-shot 689
+page-shot 236
+page-shot 236
+page-shot 689
+page-shot 236
+page-shot 236
+page-shot 236
+page-shot 689
+page-shot 236
+page-shot 236
+page-shot 689
+page-shot 689
+page-shot 695
+page-shot 236
+page-shot 695
+page-shot 236
+page-shot 221
+page-text 174
+page-text 70
+page-shot 221
+page-text 174
+page-text 70
+page-text 70
+page-text 1087
+page-shot 226
+page-text 860
+page-text 97
+page-text 861
+page-text 97
+page-text 863
+page-text 97
+page-text 164
+page-text 861
+page-text 1050
+page-shot 153
+page-text 97
+page-text 97
+page-text 97
+page-text 97
+page-text 97
+page-shot 153
+page-text 97
+page-text 97
+page-text 97
+page-text 97
+node:events:502
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: ENOSPC: no space left on device, write
+Emitted 'error' event on WriteStream instance at:
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  errno: -28,
+  code: 'ENOSPC',
+  syscall: 'write'
+}
+
+Node.js v20.20.2

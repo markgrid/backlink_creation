@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/snapchat
+Run folder: /root/offpage-runner/out/signup/roshan/snapchat-20261117-031459
+3016dadd0e8f86115c7ae575148f1862fab8392505e5a8608d7ad899b0d9a254
+agent=agent-c90c83ef-1bc4-45c9-a793-415b4fba3368 run=run-44a15992-c5aa-4ae4-a1e6-829152fc7b8c
+(node:3549637) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not create or access a Snapchat account for r.osha.n.187323@gmail.com. Log in with that email returned 'accountNotFound'. Sign-up via Google OAuth succeeded through Google (password entered, consent granted) and the form showed 'Connected with Google' for r.osha.n.187323@gmail.com, but every submission showed a red banner: 'We couldn't create your account. If you're using a VPN or proxy, turn it off and try again.' Manual sign-up hit the same error after filling name, birthday, username, and password. Step 2/2 ('Find all your friends' / Connect contacts) appeared once but account creation never completed; Skip was not reliably clickable and web.snapchat.com still showed the public marketing page (not logged in). profile.snapchat.com redirected to login with no existing session. No brand profile, username, or https://www.roshan.af/ link could be added.

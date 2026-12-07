@@ -1,0 +1,40 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/archive-of-our-own
+Run folder: /root/offpage-runner/out/signup/roshan/archive-of-our-own-20261119-033250
+b19564355928e5e054069f0476232897e1a79279ae50ef21075bb5b371674296
+Opened https://archiveofourown.org/users/login.
+model=claude-sonnet-5-5 effort=medium
+page-text 594
+page-text 691
+page-text 1540
+page-shot 400
+page-shot 233
+page-text 112
+page-text 112
+page-text 1293
+page-shot 233
+page-text 112
+page-text 112
+page-text 179
+page-text 227
+page-text 88
+page-text 88
+page-text 1293
+page-text 65
+page-text 79
+page-text 79
+recipe saved → /root/offpage-runner/out/recipes/archive-of-our-own
+blocked_other  user=  url=
+Not finished. AO3 has no open signup and no Google sign-in. A new account needs an emailed invitation from a waiting list, which the site said had 173,046 people on it, with 4,000 invitations sent every 8 hours. A profile and website link cannot be created until that invitation arrives. I could not confirm that my own queue request went through. The final submit hit a Cloudflare "Just a moment… Shields are up" check, and the invite status page then loaded blank. No account, username or public URL exists, and the website link is not visible anywhere.
+
+Steps tried:
+1. The script's login URL had a trailing period and returned a 404. I opened https://archiveofourown.org/users/login instead. It showed only a login form with the text "Don't have an account? Request an invitation to join."
+2. I clicked "Request an invitation to join", which opens /invite_requests. A Terms of Service page came first. I ticked both checkboxes (by coordinates, because text clicks timed out) and clicked "I agree/consent to these Terms".
+3. On the Invitation Requests page I typed r.osha.n.187323@gmail.com into the Email field and clicked "Add me to the list". The page then showed the Cloudflare check.
+4. I reloaded /invite_requests and clicked "check your position on the waiting list". /invite_requests/status loaded blank, twice.
+
+Recipe for another brand once an invitation exists:
+1. Go to https://archiveofourown.org/invite_requests, accept the terms, enter {brand.email} and click "Add me to the list".
+2. Wait for the invitation email in Gmail, open the link, and register with the username {brand.username} (try "roshan" first), the email {brand.email} and a password.
+3. Confirm the account from the activation email.
+4. Open the profile editor at /users/{username}/profile/edit. Put {brand.bio} in "About Me" and add the link as <a href="{brand.url}">{brand.name}</a>. Save.
+5. Check the public profile at /users/{username}/profile for the link.

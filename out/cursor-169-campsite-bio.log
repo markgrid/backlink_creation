@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/campsite-bio
+Run folder: /root/offpage-runner/out/signup/roshan/campsite-bio-20261116-200901
+e468d9ced9e015de2d3d1f7ff7e5a006f5a22e71257674c0c48e7e4109f229b8
+agent=agent-19f7282f-3422-46ef-8361-ddea25e0ba67 run=run-2b0c2ad3-1c4c-4916-970c-e86d34cedeb5
+(node:2479257) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=  url=
+Marketing site https://campsite.bio/ loads, but every signup/login path (Sign Up Free, Log in, Sign up, https://app.campsite.bio/login, https://app.campsite.bio/create-account) lands on app.campsite.bio with message: "Campsite.bio can't be opened from this network" (VPN/proxy/work network). No Google sign-in, email form, or account access was available. Profile and website link could not be created.

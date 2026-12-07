@@ -1,0 +1,27 @@
+{
+  "platform": "mapquest",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:42:31.495Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "MapQuest never loaded, so no account, profile or link was created. Link visible: no. Public URL: none. Username: none.\n\nWhat I tried:\n1. Opened https://www.mapquest.com/ with browser_goto. It returned HTTP ERROR 429 (\"This page isn't working\"), the same error the script hit.\n2. Retried the same URL twice more, clicked Reload once, and tried https://www.mapquest.com/business-listing. Every attempt returned 429.\n\nThe site is rate-limiting or blocking this browser's IP. It needs a different IP or proxy, or a retry after a wait. If it loads, the planned recipe is:\n1. Open {signup_url}.\n2. Sign in with Google as {brand.email}.\n3. Open the business listing / add-business flow.\n4. Fill name {brand.name}, category Telecommunications, address, phone, website {brand.url} (anchor \"roshan.af\") and description {brand.bio}.\n5. Choose the free plan.\n6. Open the public listing and confirm the link is visible.",
+  "tool_sequence": [
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/mapquest-20261118-144204",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

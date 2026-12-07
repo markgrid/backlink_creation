@@ -1,0 +1,40 @@
+{
+  "platform": "lemmy",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:11:28.892Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No account or profile was created, so there is no public URL and no website link. Two things blocked it: an unreadable captcha and a manual admin-approval gate.\n\njoin-lemmy.org is only a directory of Lemmy servers, with no signup of its own. I tried two servers:\n- thelemmy.club/signup is application-only. It wants a written answer, an email link, and admin approval within about 48 hours. I did not submit that form.\n- lemmy.world/signup also needs an application and admin approval, plus an image captcha.\n\nOn lemmy.world I filled username \"roshan\", the Gmail address, a password, and an answer starting \"I agree to the TOS\". My first read of the captcha (\"2TYk\") returned captcha_incorrect. The refreshed captcha was a noisy, distorted image I could not read reliably. I did not try again. Even a correct captcha would only submit an application that waits for admin approval.\n\nRecipe for another brand:\n1. Open {signup_url} (join-lemmy.org) and click a \"Join <server>\" link, or go to https://lemmy.world/signup.\n2. Fill Username {brand.handle}, Email {brand.email}, Password and Verify Password.\n3. In the Answer box write \"I agree to the TOS. I manage the official {brand.name} profile.\"\n4. Read the captcha image, type it into the Enter Code field, and click Sign Up.\n5. After admin approval, log in and open the user settings. Set the display name to {brand.name}, the bio to {brand.bio} with a [{brand.name}]({brand.url}) link, and upload the avatar and banner.\nSteps 1-4 were tried. Step 4 failed on the captcha, and step 5 was never reached.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/lemmy-20261118-010900",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

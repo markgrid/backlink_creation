@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sharechat
+Run folder: /root/offpage-runner/out/signup/roshan/sharechat-20261118-011334
+1426ee09ac9b950a6b203ee1caad464996764134e763a7b1c2889806987c411d
+Opened https://sharechat.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 162
+page-text 588
+recipe saved → /root/offpage-runner/out/recipes/sharechat
+blocked_phone  user=  url=
+ShareChat sign-in (https://sharechat.com/signin) accepts only a mobile number with an OTP. It has no Google or email option and no skip. No account or profile was created and no link was added. Steps tried: 1. Opened https://sharechat.com/. 2. Clicked "Profile", which redirected to /signin?redirect_uri=/profile. 3. The page showed only a country-code selector, a phone field and an "OTP प्राप्त करें" (get OTP) button.

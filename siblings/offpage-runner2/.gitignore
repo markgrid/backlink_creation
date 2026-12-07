@@ -1,0 +1,9 @@
+out/
+profiles/
+vault/
+.env
+*.json.secret
+google-oauth-desktop-client.json
+.tumblr_oauth_state.json
+__pycache__/
+*.pyc

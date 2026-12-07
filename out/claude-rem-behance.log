@@ -1,0 +1,101 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/behance
+Run folder: /root/offpage-runner/out/signup/roshan/behance-20261117-224545
+b9c758e15033c291ef167b6defd8173b0237ee28234e90507793d807c5eefe7d
+Opened https://www.behance.net/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <button tabindex="-1" data-axe="creator-pro-badge" class="CreatorProBadge-pill-lJL" aria-label="Pro Membership Badge. Learn more about Behance PRO.">…</button>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1341
+page-shot 158
+page-text 2319
+page-text 1637
+page-text 1838
+page-text 1702
+page-text 1661
+page-text 1886
+page-text 1058
+page-text 1058
+page-text 1063
+page-text 111
+page-text 111
+page-shot 167
+page-text 1149
+page-shot 167
+page-shot 234
+page-text 1063
+page-text 111
+page-text 178
+page-text 1243
+page-shot 1374
+page-text 1063
+page-text 1243
+page-text 1250
+page-text 909
+page-text 111
+page-text 111
+page-text 111
+page-text 1334
+page-text 2403
+page-text 1967
+page-text 1059
+page-text 1059
+page-text 1064
+page-text 1150
+page-text 1064
+page-text 111
+page-text 178
+page-text 111
+page-text 1334
+page-text 2403
+page-text 1996
+page-shot 738
+page-shot 231
+page-text 887
+page-text 79
+page-text 407
+page-text 168
+page-shot 157
+page-text 887
+page-text 1486
+page-text 1473
+page-shot 144
+page-text 155
+page-text 1478
+page-text 155
+page-shot 219
+page-text 1320
+page-text 1485
+page-text 87
+page-shot 143
+page-text 154
+page-text 1477
+page-shot 1539
+page-text 1347
+page-text 87
+page-shot 143
+page-text 1498
+page-text 1484
+page-text 154
+page-text 1477
+page-shot 1233
+page-text 87
+page-text 154
+page-text 1177
+page-text 1395
+recipe saved → /root/offpage-runner/out/recipes/behance
+done  user=roshanteam  url=https://www.behance.net/roshanteam
+Profile https://www.behance.net/roshanteam (username roshanteam, auto-assigned by Behance; I did not try the requested handles). The website link "Afghanistan's fastest 4G network" -> https://www.roshan.af/ is visible under LINKS on the public profile. Not done: the cover banner (no slot found), social profiles, and the exact display name "Roshan" (profile shows "Roshan Team", Adobe needs a last name). Side effects: onboarding put the account in hirer mode, and my stray clicks typed "1990" into a job-creation prompt. No job was posted.
+Recipe:
+1. On the Behance home page, click Sign In, then Continue with Google, and pick {brand.email}. If asked, type the Google password.
+2. On the Adobe "Welcome to Adobe" form, fill First name {brand.name} and Last name "Team", choose a birth month, type a birth year, and click Create account. The form has no country field by default (country defaulted to India).
+3. Onboarding opens, then a hirer dashboard. Click Edit Profile.
+4. Basic Information: Headline {brand.author_title}, Company {brand.name}. Change Location to {brand.country}, click Save, then type City {brand.city}. Upload the logo with the avatar Replace link, then click Crop & Save. Changes autosave.
+5. About Me: type {brand.long_bio} in the Description box.
+6. Links: Link Title "{brand.link_anchor}", Url {brand.url}, click Add.
+7. Open https://www.behance.net/{username} and confirm the link shows under LINKS.

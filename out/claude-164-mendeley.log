@@ -1,0 +1,45 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mendeley
+Run folder: /root/offpage-runner/out/signup/roshan/mendeley-20261119-035347
+39ca72b52ea47d297206cfee9b75018e6b246d7e425e2d020c3d0be92f93bc20
+Opened https://www.mendeley.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1598
+page-shot 129
+page-text 1625
+page-text 800
+page-text 533
+page-text 468
+page-text 468
+page-text 468
+page-shot 524
+page-text 514
+page-text 231
+page-text 232
+page-text 521
+page-text 161
+page-text 161
+page-shot 217
+page-text 161
+page-text 800
+page-text 533
+page-text 514
+page-text 231
+page-text 232
+page-text 521
+page-text 310
+page-text 1523
+page-text 685
+page-shot 150
+page-text 315
+recipe saved → /root/offpage-runner/out/recipes/mendeley
+blocked_other  user=r.osha.n.187323@gmail.com  url=
+The account was created, but Mendeley has no public profile page, so no public page or website link could be set up. Mendeley retired Profiles. https://www.mendeley.com/profiles/ returns a 404 that says "Looking for Feed, Profiles or Suggest?". The signed-in web app (Reference Manager) only has a private library, notebook and groups. I did not explore its account settings, so I can't rule out a profile or website field there. No public URL, no username, and the website link is not visible anywhere.
+
+Account details: Elsevier account for r.osha.n.187323@gmail.com, given name Roshan, family name Team. I set the password to Rsh!Mdly-7391-Kbl. It is not the Google password.
+
+Recipe:
+1. Open https://www.mendeley.com/ and click "Accept only necessary cookies".
+2. Click "Sign In". On id.elsevier.com, enter {brand.email} and click Continue (the button was only reachable by clicking its coordinates).
+3. On the Register form, fill Given name {brand.name}, Family name "Team" and a new password, then submit with button:has-text("Register").
+4. Click Continue on "You now have an Elsevier account". You land back on mendeley.com signed in.
+5. Open /profiles/ and get a 404. /reference-manager/library/all-references shows only a private library.

@@ -1,0 +1,27 @@
+{
+  "platform": "jianshu",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:27:11.728Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Jianshu signup (https://www.jianshu.com/sign_up) only offers nickname + mobile phone number + password, or WeChat/QQ social signup. There is no Google or email option and no phone skip. No account was created and no article was published, so there is no public URL, no username, and no website link on a page.\n\nWhat I tried:\n1. The stopped URL had a trailing dot and returned a 404. I reopened https://www.jianshu.com/sign_up, which loaded normally.\n2. The form showed fields for nickname, phone number and password, plus WeChat and QQ icons. I did not fill any of them.\n3. Typing the email into the form's input timed out, because the form has no email field.\n\nRecipe for another brand: 1. Open the signup URL. 2. Check whether an email or Google option exists. 3. If only phone, WeChat or QQ is offered, stop with blocked_phone.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/jianshu-20261118-202615",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

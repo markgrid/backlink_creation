@@ -1,0 +1,10 @@
+playwright>=1.58
+openpyxl
+pyyaml
+requests
+requests-oauthlib
+markdown
+blake3
+browser-use==1.0.5
+python-docx==1.2.0
+python-pptx==1.0.2

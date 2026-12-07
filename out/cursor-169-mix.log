@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mix
+Run folder: /root/offpage-runner/out/signup/roshan/mix-20261116-215119
+43326cca8a95c3093bdeaa5a5af048ed7490237df4c352f25788c6c022569156
+agent=agent-1c736c48-efbe-4507-af8f-4609a5d80e17 run=run-e7a22687-15fc-4861-a129-c41b8cf94f5c
+(node:2752763) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshanaf  url=https://mix.com/roshanaf/collection/roshan
+Account was already logged in. Public profile @roshanaf has display name Roshan, short bio, and collection "Roshan" with one bookmark post (Fastest 4G Network in Afghanistan) linking to https://www.roshan.af/ with visible anchor text "roshan.af" ("Showing the original page on roshan.af" / "Open roshan.af" on https://mix.com/!1439576943942042624). No profile edits or additional changes were made. Public collection URL: https://mix.com/roshanaf/collection/roshan

@@ -1,0 +1,60 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/openstreetmap
+Run folder: /root/offpage-runner/out/signup/roshan/openstreetmap-20261118-141703
+8f64c839be628248c4a025f293cc9ae5761072502fa78f7b77f17da210543555
+Opened https://www.openstreetmap.org/user/new.
+model=claude-sonnet-5-5 effort=medium
+page-text 178
+page-text 586
+page-shot 146
+page-text 1587
+page-text 1451
+page-text 1587
+page-text 1433
+page-text 1433
+page-shot 834
+page-text 310
+page-text 243
+page-text 243
+page-text 243
+page-text 586
+page-text 778
+page-text 310
+page-text 243
+page-text 243
+page-text 243
+page-shot 299
+page-text 243
+page-shot 299
+page-text 243
+page-text 243
+page-text 243
+page-text 243
+page-shot 299
+page-text 243
+page-shot 299
+page-text 243
+page-text 310
+page-shot 299
+page-text 243
+page-shot 299
+recipe saved → /root/offpage-runner/out/recipes/openstreetmap
+blocked_challenge  user=  url=
+No account was created, so there is no profile or link. The Cloudflare Turnstile checkbox ("Verify you are human") on the OpenStreetMap signup page never registered a click, so the form could not be submitted.
+
+The starting URL had a trailing dot (user/new.) and returned a 404, so I reopened the correct URL.
+
+Steps tried:
+1. Opened https://www.openstreetmap.org/user/new and clicked the Google sign-in link.
+2. Picked r.osha.n.187323@gmail.com in the Google account chooser, typed the password and continued.
+3. OpenStreetMap returned to /user/new?auth_provider=google... with "Your ID is not associated with a OpenStreetMap account yet." The page showed a Display Name field and the Turnstile widget.
+4. Typed "roshan" into Display Name.
+5. Clicked the Turnstile checkbox about six times, by coordinates and by label text, and also tried Tab then Space. I reloaded the page once and tried again. Every screenshot showed the box still unchecked.
+6. I did not try the other usernames (roshanaf and so on), upload the logo, or edit the profile, because the signup never went through.
+
+Recipe for another brand (it stalls at the Turnstile step):
+1. Open https://www.openstreetmap.org/user/new.
+2. Click the Google sign-in link and choose {brand.email}.
+3. Type the Google password and press Next.
+4. On the "Welcome to OpenStreetMap" form, fill Display Name with {brand.username}.
+5. Tick the Cloudflare "Verify you are human" box. This is where it failed.
+6. Submit the form, confirm the email if asked, then edit the profile at /account/edit with {brand.bio}, {brand.url} and the logo.

@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/infogram
+Run folder: /root/offpage-runner/out/signup/roshan/infogram-20261116-125552
+2bb52e9b4bb1629c68ef22d113f1a922497dfde0d199a6fabc9a74a70df9ff6d
+blocked_challenge  user=  url=
+The Google button on Infogram's signup and login pages does nothing. I clicked it about 8 times across /signup and /login, by text and by coordinates, and also after accepting the cookie banner. No Google account chooser or popup appeared and the URL never changed. No account was created, so there is no username, no public URL and no website link. The email/password form would need a password for the client's account, so I did not use it. I did not complete any of the goal steps.

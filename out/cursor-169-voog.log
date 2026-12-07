@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/voog
+Run folder: /root/offpage-runner/out/signup/roshan/voog-20261116-211109
+d18964c549790e078419c173ccbfbbbdfcb319b62957db9e1a0f3af47cdfb190
+agent=agent-3fa7d7e9-ab59-441f-964c-743a075fd208 run=run-93648c8b-d112-4be8-9122-27196645e22e
+(node:2649694) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+cursor run error
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

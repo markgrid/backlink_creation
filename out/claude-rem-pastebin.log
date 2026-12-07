@@ -1,0 +1,41 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/pastebin
+Run folder: /root/offpage-runner/out/signup/roshan/pastebin-20261118-124542
+bff8d2f49e190cedc75daad33faba75c4ad323f4b7d76d9c787fc8877aece057
+Opened https://pastebin.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 863
+page-text 777
+page-text 157
+page-text 157
+page-text 169
+page-text 66
+page-text 66
+page-text 1306
+page-text 777
+page-text 157
+page-text 157
+page-text 108
+page-text 777
+page-text 157
+page-text 157
+page-text 169
+page-text 66
+page-text 1306
+page-text 777
+page-text 157
+page-text 157
+page-text 169
+page-text 66
+page-text 66
+recipe saved → /root/offpage-runner/out/recipes/pastebin
+blocked_challenge  user=roshanaf  url=https://pastebin.com/u/roshanaf
+The account exists and I'm logged in as roshanaf, but I couldn't publish the paste. Cloudflare "Just a moment… Performing security verification" appeared every time I submitted the new-paste form. I tried 3 times and waited on the page between tries. It never cleared and showed no checkbox. https://pastebin.com/u/roshanaf shows 0 pastes, so no public page with the Roshan link exists. The website link is not visible.
+
+Recipe:
+1. Open https://pastebin.com/signup. If the account already exists, the header shows the username (roshanaf here).
+2. Go to https://pastebin.com/.
+3. Type the title into #postform-name: "{brand.name}: how {brand.name} keeps Afghanistan connected".
+4. Type 3-4 short paragraphs from the brand facts into #postform-text. End with "visit {brand.name}: {brand.url}".
+5. Click the Create New Paste button (button.btn.-big). Don't use the search button, which is also a submit button.
+6. If Cloudflare appears, wait and retry. This failed here.
+7. Check https://pastebin.com/u/{username} for the paste.

@@ -1,0 +1,26 @@
+{
+  "platform": "lobsters",
+  "client": "roshan",
+  "saved_at": "2026-11-18T13:05:26.467Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Lobsters is invite-only, so I couldn't create an account. I made no profile and added no link.\n\nWhat I tried:\n1. Opened https://lobste.rs/signup. It shows only the heading \"Create an Account\" and has no form. The earlier URL with a trailing period returned a 404.\n2. Opened /invitations/request. It redirected to /login with the message \"Public invitation requests are not allowed.\" The login form only takes an existing email or username and password, and there is no Google sign-in.\n\nAn account needs an invitation from an existing member. Once someone provides an invite link, the recipe would be:\n1. Open {invite_url}.\n2. Fill username {brand.username}, email {brand.email} and a password.\n3. Confirm the email through Gmail.\n4. Open /settings and fill in {brand.bio} and the homepage {brand.url}.\n5. Save and check that the link is visible on /~{username}.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/lobsters-20261118-130452",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

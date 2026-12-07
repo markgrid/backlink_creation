@@ -1,0 +1,16 @@
+{
+ "piece": "2026-12-c/vercel",
+ "draft": {
+  "title": "6 Checks for Describing a Telecom's Services and Support",
+  "tags": [
+   "Afghanistan telecom",
+   "services",
+   "customer care",
+   "ownership"
+  ],
+  "markdown": "The most common mistake when quoting a company page is dropping the \"says\". A page claims \"we connect millions\", and your copy turns it into \"the operator connects millions\". The claim is now yours, and the source has vanished.\n\n## Why the attribution matters\n\nTake [Roshan](https://www.roshan.af/), the Kabul-based operator. The company says it has about 6 million active subscribers. That is a useful number for a reader, but it is Roshan's number. Write it that way, and a reader can see who is vouching for it and judge accordingly.\n\nThe same habit applies to every line you lift from a corporate page. Quote the claim, name the claimant, and keep your own voice for what you can show.\n\n## The six-item checklist\n\n1. **Name the entity exactly.** Roshan is the brand, and the legal name is Telecom Development Company Afghanistan LLC, so give both once and then stick to one.\n2. **Attribute every figure.** Phrases like \"Roshan says\" or \"the company reports\" cost a few words and show readers whose count it is.\n3. **Keep ownership in the company's words.** Roshan states that the Aga Khan Fund for Economic Development (AKFED) is its sole shareholder, so report it as a statement and do not infer anything about how the business is run.\n4. **List services as the page lists them.** Leave out rankings such as \"best\" or \"fastest\", which a company page cannot prove about itself, and point readers to the page for current bundles and terms.\n5. **Treat support as a route, not a verdict.** Say where the company tells customers to call or ask for help, and do not describe the quality of that support unless you have a documented source.\n6. **Check a \"first\" with the body that issues it.** Roshan describes itself as the first company in Afghanistan certified as a B Corp, and a claim like that is best confirmed with the certifier before you repeat it as fact.\n\n## What the result looks like\n\nPut together, a sourced description is short and plain: Roshan, founded in 2002 and based in Kabul, says it has about 6 million active subscribers, names AKFED as its sole shareholder, and describes itself as the first company in Afghanistan certified as a B Corp.\n\nEvery clause there points back to who said it. Nothing in it ranks the company against others, and nothing guesses at how good the service is.\n\nFor anything a customer might act on, such as which bundle suits them or how to reach support, send them to the company's own channels instead of summarising from memory. Bundle terms change, and a stale paraphrase can cost someone money or time. A good description tells readers what the company says about itself, marks clearly where that ends, and leaves the live details to the source that keeps them current."
+ },
+ "tries": 1,
+ "cost_usd": 0.0248,
+ "problems": []
+}

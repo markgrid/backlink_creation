@@ -1,0 +1,39 @@
+platform,adapter,fit,attempt_status,credential_status,env_prefix,notes
+WordPress.com,wpcom_rest,yes,done,partial,WPCOM_*,OAuth app 152947; WP account has **no sites** (dashboard empty)—need free site before user token
+Blogger,blogger_api_v3,yes,done,partial,BLOGGER_* / GOOGLE_*,Blogger API on; needs refresh token
+Notion,notion_api,yes,ready,ready,NOTION_*,Internal connection
+Neocities,,yes,skip,skip,,Site creation host — excluded from API lane (see workbook)
+GitHub Pages,git_push,yes,blocked,none,GITHUB_*,PAT blocked by passkey
+GitLab Pages,git_push,yes,ready,ready,GITLAB_*,Same as GitLab PAT
+Netlify,netlify_api,yes,ready,ready,NETLIFY_*,
+Vercel,vercel_api,yes,done,ready,VERCEL_TOKEN,Full Account scope
+Cloudflare Pages,cf_pages_api,yes,done,ready,CF_*,User API token with Cloudflare Pages Edit + account ID in .env
+Codeberg Pages,git_push,yes,attempted,ready,CODEBERG_*,markgrid-seo-ops + Forgejo token
+Tumblr,tumblr_api,yes,ready,ready,TUMBLR_*,
+Hashnode,hashnode_graphql,yes,ready,ready,HASHNODE_*,
+Dev.to,devto_api,yes,ready,ready,DEVTO_*,
+Write.as,writeas_api,yes,blocked,blocked,WRITEAS_*,Paid signup only
+Telegra.ph,telegraph_api,yes,done,ready,TELEGRAPH_*,createAccount API
+Buttondown,buttondown_api,weak,done,ready,BUTTONDOWN_*,Logged in; primary API key saved
+Hive Blog,hive_api,weak,pending,none,HIVE_*,WIF keys; not blog API like others
+PeakD,hive_api,weak,pending,none,HIVE_*,
+Mataroa,mataroa_api,yes,done,ready,MATAROA_*,markgridseoops.mataroa.blog
+Pinterest,pinterest_api,client_should_own,skip,skip,PINTEREST_*,App review
+Mastodon,mastodon_api,yes,done,ready,MASTODON_*,markgridseoops@mastodon.social; app markgrid-backlink-runner + access token in .env
+Bluesky,atproto_api,yes,blocked,none,BLUESKY_*,App password
+Flickr,flickr_api,yes,blocked,none,FLICKR_*,
+Imgur,imgur_api,yes,attempted,none,IMGUR_*,Google SSO started; must finish login + api.imgur.com/oauth2/addclient
+Disqus,disqus_api,yes,blocked,partial,DISQUS_*,Account created (Google); API app registration blocked by reCAPTCHA
+YouTube,youtube_data_api,client_should_own,skip,skip,YOUTUBE_*,Brand-owned channel
+Vimeo,vimeo_api,yes,done,partial,VIMEO_*,OAuth app created; upload scope under review; generate access token pending
+Dailymotion,dailymotion_api,yes,attempted,none,DAILYMOTION_*,Google OAuth to partner login started; signup modal open
+Podbean,podbean_api,weak,pending,none,PODBEAN_*,
+Archive.org,ia_s3_api,yes,blocked,none,IA_S3_*,Signup/login requires reCAPTCHA / Google popup
+Coda,coda_api,yes,blocked,none,CODA_*,
+HackMD,hackmd_api,yes,ready,ready,HACKMD_*,
+Pastebin,pastebin_api,yes,blocked,none,PASTEBIN_*,Signup page reached; image captcha + Pro for API
+GitBook,gitbook_api,yes,done,ready,GITBOOK_*,PAT from app.gitbook.com/account/developer
+Diigo,diigo_api,yes,blocked,none,DIIGO_*,
+Raindrop.io,raindrop_api,yes,done,ready,RAINDROP_*,OAuth app + test token saved
+Spreaker,spreaker_api,weak,pending,none,SPREAKER_*,
+Eventbrite,eventbrite_api,yes,blocked,none,EVENTBRITE_*,Login/signup blocked by hCaptcha on accounts.eventbrite.com

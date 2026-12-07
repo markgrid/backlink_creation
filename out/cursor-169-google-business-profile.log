@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/google-business-profile
+Run folder: /root/offpage-runner/out/signup/roshan/google-business-profile-20261116-214041
+a3de655a360f4e505b9ad9e27a7e39f397f6ee1845fb2f1eb28e2dcdada279f3
+agent=agent-fb2ec738-361d-4cd4-af3b-152610912a81 run=run-32463b72-830f-4044-a5e7-5d3d9d481d75
+(node:2722876) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=Roshan  url=https://business.google.com/locations (store code 16089937569898397889); logged-in dashboard: https://www.google.com/search?q=my+business&authuser=0 (See all → Roshan manager card)
+Signed in as r.osha.n.187323@gmail.com and confirmed an existing Google Business Profile for Roshan (Telecommunications service provider) at Across Shahr-e-Naw Park, PD10, Kabul 1001, Afghanistan with phone 079 997 1333. Website https://www.roshan.af/ is set in Business information (Contact/About) and is visible on the logged-in manager dashboard (Edit profile → Website field matches). Profile is NOT PUBLICLY VISIBLE until verification; Google only offered business video verification (Verify Later used). No separate public Maps URL for this unverified listing yet. Existing public Maps place for the brand: https://www.google.com/maps/place/Telecom+Development+Company+Afghanistan+Corp/@34.5326375,69.1701471,17z (maps short link from brief: https://maps.app.goo.gl/odmeN67xe5gpUb2j8). GBP does not use social-style usernames; business display name is Roshan. Google shows website as URL link text, not custom anchor "Roshan".

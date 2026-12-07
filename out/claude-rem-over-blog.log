@@ -1,0 +1,75 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/over-blog
+Run folder: /root/offpage-runner/out/signup/roshan/over-blog-20261117-211659
+4ac48c8fda5ed56722cd18535aa8affeceada2e9882dad2dad0d7385f8f17bdc
+page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://www.over-blog.com/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+Bright Data / CDP connect failed (try 1/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 2/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 3/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 1/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 2/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 3/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 1/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 2/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 3/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+Bright Data / CDP connect failed (try 1/3): browserType.connectOverCDP: Timeout 30000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9300
+  - <ws connecting> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+  - <ws connected> ws://127.0.0.1:9300/devtools/browser/2f4b414a-494e-400c-b3a2-981a31d3258e
+
+page-shot 78
+page-shot 300
+page-shot 96
+recipe saved → /root/offpage-runner/out/recipes/over-blog
+failed  user=  url=
+The site did not load, so no account, article or link was created. Tries: 1) browser_look failed on the CDP connection (timeout). 2) goto https://www.over-blog.com/ timed out after 90s. 3) goto https://www.over-blog.com/ again returned chrome-error ERR_TIMED_OUT ("www.over-blog.com took too long to respond"). 4) goto https://over-blog.com/ timed out after 90s. The cause is likely network, proxy or Cloudflare. It needs a proxy or a retry later. Recipe once the site loads: 1. Open {signup_url}. 2. Sign in with Google as {brand.email}, or fill the signup form. 3. Confirm by email if asked. 4. Pick a username from {brand.username_options}, with display name {brand.name} and the free plan. 5. Upload {brand.logo}. 6. Create one article titled "{topic}: how {brand.name} keeps Afghanistan connected" with a body of 300-500 words and one link {brand.url} with anchor text {brand.name}. 7. Publish and check the link on the public page.
+Terminated

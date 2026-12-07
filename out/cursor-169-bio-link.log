@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bio-link
+Run folder: /root/offpage-runner/out/signup/roshan/bio-link-20261116-231253
+d49c393f317ecb88f5e3b4103223095f1180732e72f0752e1a213ad879ab4b35
+agent=agent-1a38c347-f347-4557-9bc6-11ed409135b6 run=run-0676a471-342a-4c04-8b2d-eb7fde85adf6
+(node:2964411) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not reach bio.link signup or login. Every navigation to https://bio.link/, https://app.bio.link/signup, and https://app.bio.link/login stalled on Cloudflare with title "Just a moment...", heading "Performing security verification", and text that the site uses a security service to verify you are not a bot (Ray IDs e.g. a5ba33458dae5677). Waited 90+ seconds and retried navigation, refresh, and clicks; the page never advanced to Sign up, Log in, or Google sign-in. Profile, logo, and website link were not created.

@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/blogger
+Run folder: /root/offpage-runner/out/signup/roshan/blogger-20261116-144248
+ee09667dc23a7a5985cb7cb3766b6d82cd36012c673f2630eb8751983da0f134
+blocked_other  user=  url=
+Blogger redirected to Google's "Verify it's you" page for r.osha.n.187323@gmail.com and asked for the account password. I wasn't given a password, so I couldn't sign in. Opening blogger.com/home afterwards showed the signed-out landing page. No blog was created, so there is no public URL, no username, and no website link. I didn't try to bypass the check or change the Google account. To continue, the client needs to sign in or verify the account in this browser, or give a password the task allows me to use.

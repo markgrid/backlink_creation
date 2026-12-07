@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sitejabber
+Run folder: /root/offpage-runner/out/signup/roshan/sitejabber-20261117-001220
+09c8060f656c1aed2c03b0c7b99b3d77ab7856f0723f4a4a1e430bb3b66d3c8b
+agent=agent-74884121-42a7-4938-8bde-070312c6fe95 run=run-4e27c3e6-7626-4e7d-9b73-d259c3c44591
+(node:3125479) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshan  url=https://www.smartcustomer.com/reviews/roshan.af
+SiteJabber now redirects to SmartCustomer. Consumer Google sign-in succeeded (welcome roshan / Roshan G.). Roshan’s business review page already exists at https://www.smartcustomer.com/reviews/roshan.af (Unclaimed); the site shows a visible website link “roshan.af” and a Visit Business button (not custom anchor text “Roshan”). Free business signup at biz.smartcustomer.com reached step 2 but gmail r.osha.n.187323@gmail.com was rejected as already registered; biz login and Log in with Google failed (no business account); password reset produced no SmartCustomer mail in Gmail; a duplicate registration with media.relations@roshan.af showed “Thank you for registering” but that inbox isn’t available. Logo upload failed (file path ENOENT). Could not claim or complete the company profile without biz dashboard access.

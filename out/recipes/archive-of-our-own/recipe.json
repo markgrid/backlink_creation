@@ -1,0 +1,41 @@
+{
+  "platform": "archive-of-our-own",
+  "client": "roshan",
+  "saved_at": "2026-11-19T03:36:50.365Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Not finished. AO3 has no open signup and no Google sign-in. A new account needs an emailed invitation from a waiting list, which the site said had 173,046 people on it, with 4,000 invitations sent every 8 hours. A profile and website link cannot be created until that invitation arrives. I could not confirm that my own queue request went through. The final submit hit a Cloudflare \"Just a moment… Shields are up\" check, and the invite status page then loaded blank. No account, username or public URL exists, and the website link is not visible anywhere.\n\nSteps tried:\n1. The script's login URL had a trailing period and returned a 404. I opened https://archiveofourown.org/users/login instead. It showed only a login form with the text \"Don't have an account? Request an invitation to join.\"\n2. I clicked \"Request an invitation to join\", which opens /invite_requests. A Terms of Service page came first. I ticked both checkboxes (by coordinates, because text clicks timed out) and clicked \"I agree/consent to these Terms\".\n3. On the Invitation Requests page I typed r.osha.n.187323@gmail.com into the Email field and clicked \"Add me to the list\". The page then showed the Cloudflare check.\n4. I reloaded /invite_requests and clicked \"check your position on the waiting list\". /invite_requests/status loaded blank, twice.\n\nRecipe for another brand once an invitation exists:\n1. Go to https://archiveofourown.org/invite_requests, accept the terms, enter {brand.email} and click \"Add me to the list\".\n2. Wait for the invitation email in Gmail, open the link, and register with the username {brand.username} (try \"roshan\" first), the email {brand.email} and a password.\n3. Confirm the account from the activation email.\n4. Open the profile editor at /users/{username}/profile/edit. Put {brand.bio} in \"About Me\" and add the link as <a href=\"{brand.url}\">{brand.name}</a>. Save.\n5. Check the public profile at /users/{username}/profile for the link.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/archive-of-our-own-20261119-033250",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/local-chamber-of-commerce-sites
+Run folder: /root/offpage-runner/out/signup/roshan/local-chamber-of-commerce-sites-20261117-021307
+fe4d8eaee5aa65e58bb4fef3f8d71c2d2154b5d1b6298e197a2cbe7ccd0ad45d
+agent=agent-40d08925-e398-4bb6-83b5-03aa811d01c4 run=run-65a24da8-f286-4537-a326-412f0031fa2f
+(node:3375623) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Opened https://www.chamberofcommerce.com/register and the signup path (/members/add-business via ADD YOUR BUSINESS). The site homepage loads, but every registration/login/member URL shows Cloudflare “Performing security verification” (no checkbox or CAPTCHA to complete). Waited multiple times (30–60s); the page never advances past the Ray ID interstitial. Could not reach Google sign-in, account creation, or business listing forms.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wellfound
+Run folder: /root/offpage-runner/out/signup/roshan/wellfound-20261116-233725
+32bfb587c1f84b23677ba6cb612d93da411588973ed51d4c09c8eb53f90e7d64
+agent=agent-7e10d9ac-8b9d-46e2-8dd8-fccdc399a2bd run=run-4b0eb3ce-4754-4089-8d79-2d2e705e8ac9
+(node:3037284) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=https://wellfound.com/company/roshan-telecommunication
+Signed up via Google as r.osha.n.187323@gmail.com and completed Wellfound recruiter account password onboarding. Wellfound recognizes roshan.af as existing company "Roshan Telecommunication." Joining/claiming that profile requires either (1) a 6-digit code emailed to an @roshan.af address (we sent to media.relations@roshan.af but cannot read that inbox from the provided Gmail), or (2) Google work-email verification that stays on @gmail.com, or (3) a manual "Submit claim" awaiting Wellfound approval. Creating a separate new company profile blocks on required logo upload (all provided logo paths returned ENOENT in the browser environment) and on completing the employee-size dropdown plus terms fields. The public community page already shows Website www.roshan.af/ (not anchor text "Roshan"). No official recruiter-owned listing was created; SWITCH TO RECRUITER MODE still routes to unfinished onboarding.

@@ -1,0 +1,25 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/mozello
+Run folder: /root/offpage-runner/out/signup/roshan/mozello-20261117-193008
+7f4e17f03bbe3c0b0b4de98d654458a8a82a0661766631a6569af43947a14e13
+Opened https://www.mozello.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1832
+page-text 246
+page-text 161
+page-text 161
+page-text 84
+page-text 84
+page-text 84
+page-text 84
+page-text 227
+page-text 196
+page-text 110
+page-text 110
+page-shot 334
+page-text 265
+page-text 110
+page-text 110
+page-text 110
+recipe saved → /root/offpage-runner/out/recipes/mozello
+blocked_challenge  user=  url=
+Mozello has no Google button, so I used the email form. Steps tried: 1) Clicked Sign up, which opened /session/signup/. 2) Filled {brand.email} and a new password, then submitted, which went to /session/signup-brandname/. 3) Typed {brand.name} as the brand name and ticked the terms box. 4) Clicked Done. The page showed "Please complete the drag captcha verification first". The captcha asks you to drag a ball onto a target circle. I only have click and key tools, no drag. Clicking the ball and then the target, and arrow keys, returned "Try again - drag to the target circle". No account was created, no page was published, and there is no public URL, username or website link.

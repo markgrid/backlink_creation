@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/padlet
+Run folder: /root/offpage-runner/out/signup/roshan/padlet-20261116-130115
+5d42965e8363c94ce76e1c6de0173bba5b2cacfab98f3073f27d47252dcf46c5
+blocked_challenge  user=  url=
+Padlet (/auth/signup and the homepage) only showed a Cloudflare "Security check - We need to verify that you're human" page. I reloaded it several times and clicked the "Verify you are human" checkbox twice. The widget kept cycling between "Verifying..." and the unticked checkbox and never loaded the site. I never reached the signup form, so no account, profile, board or link was created.

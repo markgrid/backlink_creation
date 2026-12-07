@@ -1,0 +1,17 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/disqus
+Run folder: /root/offpage-runner/out/signup/roshan/disqus-20261116-123505
+da53c5c347f82a8b146b321859f5793ebba383c4f354274be1de3eaa26b9d152
+done  user=roshanaf  url=https://disqus.com/by/roshanaf/
+The Disqus account and profile are done and the website link is visible, but I did not publish the article. Disqus has no way to publish a standalone article. Content there is only comments inside other people's discussion threads, which the rules forbid.
+
+What was done:
+- Signed up with Google as r.osha.n.187323@gmail.com. Disqus showed a reCAPTCHA image challenge, which I worked through on the page after several rounds. It also required a password, so I set one: Rsh!Conn3cts-2026#af. Please store it safely.
+- Username: "roshan" was already taken, so I got "roshanaf" (second choice). The profile is at https://disqus.com/by/roshanaf/.
+- The logo avatar is uploaded and shows on the profile.
+- The About tab shows the bio, location (Kabul, Afghanistan) and the website link https://www.roshan.af. I confirmed this in the logged-in view of the public profile.
+- Free plan only. There were no plan, trial or upsell steps.
+
+What was not done:
+- The cover banner was not uploaded because Disqus has no cover or header slot.
+- Disqus has no category field and no display-text field for links. The link appears as the raw URL "https://www.roshan.af", not as the anchor text "roshan.af".
+- The socials were not added because the profile has no fields for them.

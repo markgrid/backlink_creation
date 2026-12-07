@@ -1,0 +1,668 @@
+# Expansion list try
+
+Opened each page marked "Contributor page found 26 Nov" or "Submit page found 26 Nov" in final-backlink-places.csv.
+The Claude note said 451 guest-post sites and 39 directories. This file now has more rows with those marks, so every current row was opened. No pitch was sent and no directory form was submitted.
+
+Guest-post pages: 488. Contributor wording still on the page: 373. Not that: 115.
+Directory pages: 166. Submit wording still on the page: 68. Not that: 98.
+Pages that also mention payment: guest 61, directory 90.
+
+## Guest-post pages
+
+- marketingprofs.com — blocked (403, just a moment) — https://www.marketingprofs.com/write-for-us
+- thenextweb.com — opened, no contributor or submit wording; page mentions payment — https://thenextweb.com/contributors
+- allbusiness.com — blocked (200, captcha) — https://www.allbusiness.com/guest-post-overview
+- analyticsinsight.net — contributor page still up — https://www.analyticsinsight.net/write-for-us
+- asiatimes.com — contributor page still up — https://asiatimes.com/write-for-us/
+- blog.contactpigeon.com — opened, no contributor or submit wording — https://blog.contactpigeon.com/write-for-us/
+- contentmarketinginstitute.com — opened, no contributor or submit wording; page mentions payment — https://contentmarketinginstitute.com/cmi-guest-blogging-guidelines
+- convert.com — opened, no contributor or submit wording — https://www.convert.com/write-for-us/
+- coschedule.com — submit page still up — https://coschedule.com/blog/write-for-us
+- craftgossip.com — contributor page still up — https://craftgossip.com/write-for-us/
+- cxl.com — blocked (403, just a moment) — https://cxl.com/about/guest-post-guidelines/
+- digital-photography-school.com — contributor page still up — https://digital-photography-school.com/contribute-to-digital-photography-school/
+- edutopia.org — contributor page still up — https://www.edutopia.org/contributors
+- everydaypower.com — contributor page still up — https://everydaypower.com/write-for-us/
+- gettingsmart.com — contributor page still up — https://www.gettingsmart.com/write-for-us/
+- internationalliving.com — opened, no contributor or submit wording; page mentions payment — https://internationalliving.com/about-il/write-for-il/
+- jungleworks.com — contributor page still up — https://jungleworks.com/write-for-us/
+- lightstalking.com — blocked (200, cloudflare) — https://www.lightstalking.com/write-for-us/
+- livingrichwithcoupons.com — contributor page still up — https://www.livingrichwithcoupons.com/guest-post-submission
+- mainstreethost.com — contributor page still up — https://www.mainstreethost.com/contribute/
+- manning.com — contributor page still up — https://www.manning.com/write-for-us
+- milwaukeemag.com — opened, no contributor or submit wording — https://www.milwaukeemag.com/writers-guidelines-milwaukee-magazine/
+- mindbodygreen.com — contributor page still up — https://www.mindbodygreen.com/contribute
+- mindmajix.com — contributor page still up — https://mindmajix.com/write-for-us
+- mobisoftinfotech.com — contributor page still up — https://mobisoftinfotech.com/write-for-us
+- naturalnews.com — opened, no contributor or submit wording — https://naturalnewsblogs.com/write-for-naturalnews/?utm_source=NaturalNews.com&utm_medium=Website&utm_campaign=NaturalNewsBlogs.com&utm_content=NN-W-Footer-NaturalNewsBlogs
+- nomadsworld.com — opened, no contributor or submit wording; page mentions payment — https://nomadsworld.com/write-for-us/
+- opendemocracy.net — contributor page still up; page mentions payment — https://www.opendemocracy.net/write-for-us/
+- orfonline.org — blocked (200, cloudflare) — https://www.orfonline.org/declaration-of-contributions
+- surveysparrow.com — opened, no contributor or submit wording — https://surveysparrow.com/write-for-us/
+- swarajyamag.com — contributor page still up — https://swarajyamag.com/write-for-us
+- taggbox.com — opened, no contributor or submit wording; page mentions payment — https://taggbox.com/write-for-us/
+- techwyse.com — contributor page still up — https://www.techwyse.com/write-for-us
+- the-ken.com — contributor page still up — https://the-ken.com/write-for-us/
+- theconversation.com — opened, no contributor or submit wording — https://theconversation.com/become-an-author
+- thediplomat.com — blocked (403, just a moment) — https://thediplomat.com/write-for-us/
+- yourtango.com — contributor page still up — https://www.yourtango.com/submissions
+- wikidata.org — blocked (200, captcha) — https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Contribute
+- wikihow.com — contributor page still up; page mentions payment — https://www.wikihow.com/Special:Contribute
+- popsugar.com — contributor page still up; page mentions payment — https://www.popsugar.com/write-for-us
+- cbr.com — opened, no contributor or submit wording — https://www.cbr.com/contributor/
+- patheos.com — blocked (403, just a moment) — https://www.patheos.com/write-for-us
+- financesonline.com — contributor page still up — https://financesonline.com/write-for-us/
+- thebulletin.org — opened, no contributor or submit wording; page mentions payment — https://thebulletin.org/write-for-the-bulletin/
+- fee.org — opened, no contributor or submit wording — https://fee.org/submissions/
+- alistapart.com — contributor page still up — https://alistapart.com/about/contribute/
+- popmatters.com — contributor page still up — https://www.popmatters.com/submission-guidelines
+- careeraddict.com — blocked (403, captcha) — https://www.careeraddict.com/publish
+- nation.com — contributor page still up — https://www.nation.com/write-for-us
+- ilovefreesoftware.com — contributor page still up — https://www.ilovefreesoftware.com/write-for-us
+- justsecurity.org — opened, no contributor or submit wording — https://www.justsecurity.org/submissions-style-guide/
+- tvovermind.com — blocked (200, cloudflare) — https://tvovermind.com/write-for-us/
+- ceoworld.biz — opened, no contributor or submit wording; page mentions payment — https://ceoworld.biz/contribute/
+- worldnomads.com — contributor page still up; page mentions payment — https://www.worldnomads.com/create/contributors/assignments
+- analyticsvidhya.com — blocked (200, captcha) — https://www.analyticsvidhya.com/become-an-author/?utm_source=newhomepage
+- autostraddle.com — blocked (200, cloudflare) — https://www.autostraddle.com/submissions/
+- edsurge.com — opened, no contributor or submit wording; page mentions payment — https://www.edsurge.com:443/submissions
+- bossip.com — opened, no contributor or submit wording; page mentions payment — https://bossip.com/write-for-us/
+- vegnews.com — contributor page still up — https://vegnews.com/writeforus
+- goalcast.com — contributor page still up; page mentions payment — https://www.goalcast.com/write-for-us/
+- clickz.com — blocked (200, cloudflare) — https://clickz.com/crowdsourced-campaign-asks-beach-boys-fans-to-contribute-solos/36996/
+- worldofbuzz.com — contributor page still up — https://worldofbuzz.com/contribute/
+- thesportster.com — opened, no contributor or submit wording — https://www.thesportster.com/contributor/
+- trainingzone.co.uk — opened, no contributor or submit wording; page mentions payment — https://trainingzone.co.uk/contribute-to-peter-honeys-hrd-olympia-session/
+- ncte.org — opened, no contributor or submit wording — https://ncte.org/resources/journals/college-english/write-for-us/
+- allwomenstalk.com — contributor page still up — https://allwomenstalk.com/guest-post/
+- graphicdesignjunction.com — contributor page still up — https://graphicdesignjunction.com/write-for-us/
+- databox.com — contributor page still up — https://databox.com/become-a-contributor
+- liveenhanced.com — contributor page still up — https://www.liveenhanced.com/write-for-us/
+- livinator.com — contributor page still up — https://livinator.com/write-for-us-submit-a-guest-post/
+- animaldiversity.org — contributor page still up — https://animaldiversity.org/contribute
+- luvze.com — opened, no contributor or submit wording — https://www.luvze.com/write-for-us/
+- expertphotography.com — blocked (200, cloudflare) — https://expertphotography.com/write-for-us
+- rdworldonline.com — blocked (403, just a moment) — https://www.rdworldonline.com/content-submission-guidelines-for-rd-world/
+- religiondispatches.org — blocked (403, captcha) — https://religiondispatches.org/about-rd/submission-guidelines
+- islamicity.org — blocked (403, just a moment) — https://www.islamicity.org/write-for-us/
+- kayako.com — contributor page still up — https://kayako.com/blog/guest-post-pitch-guidelines/
+- jingdaily.com — contributor page still up; page mentions payment — https://jingdaily.com/pages/write-for-us
+- commarts.com — contributor page still up — https://www.commarts.com/write-us
+- healthiack.com — contributor page still up — https://healthiack.com/write-for-us
+- sixtyandme.com — opened, no contributor or submit wording; page mentions payment — https://sixtyandme.com/contribute/
+- petful.com — opened, no contributor or submit wording; page mentions payment — https://www.petful.com/write-for-us/
+- simpleasthatblog.com — blocked (200, cloudflare) — https://simpleasthatblog.com/write-for-us/
+- momcollective.com — contributor page still up; page mentions payment — https://www.momcollective.com/contribute/
+- globalvillagespace.com — contributor page still up — https://www.globalvillagespace.com/writer-submission-guidelines/
+- tasteofcinema.com — contributor page still up — https://www.tasteofcinema.com/write-for-us/
+- shilpaahuja.com — contributor page still up — https://shilpaahuja.com/help/submit-guest-post-guidelines/
+- unrealitymag.com — contributor page still up — https://unrealitymag.com/write-for-us/
+- hiddenremote.com — contributor page still up — https://hiddenremote.com/write-for-us/
+- rethinkingschools.org — contributor page still up — https://rethinkingschools.org/magazine/submission-guidelines/
+- webdesignledger.com — contributor page still up — https://webdesignledger.com/write-for-us/
+- orgjunkie.com — opened, no contributor or submit wording; page mentions payment — https://orgjunkie.com/category/guest-bloggers
+- blog.paleohacks.com — contributor page still up — https://blog.paleohacks.com/write-for-us/
+- thewritepractice.com — contributor page still up — https://thewritepractice.com/guest-post/
+- globalbrandsmagazine.com — opened, no contributor or submit wording; page mentions payment — https://www.globalbrandsmagazine.com/contributors/
+- highonfilms.com — contributor page still up — https://www.highonfilms.com/write-for-us/
+- philippineslifestyle.com — blocked (200, cloudflare) — https://plnmedia.com/write-for-us/
+- dailyartmagazine.com — contributor page still up — https://www.dailyartmagazine.com/send-an-article/
+- dailyblogtips.com — contributor page still up — https://dailyblogtips.com/daily-blog-tips-guest-post-guidelines/
+- hitconsultant.net — contributor page still up — https://hitconsultant.net/contributors/
+- intpolicydigest.org — contributor page still up — https://intpolicydigest.org/write-for-us/
+- ldsliving.com — contributor page still up; page mentions payment — https://www.ldsliving.com/lds-living-submission-guidelines
+- managewp.com — blocked (200, cloudflare) — https://managewp.com/guest-posting-guidelines/
+- mountaineers.org — blocked (403, just a moment) — https://www.mountaineers.org/blog/contribute
+- wikitechy.com — contributor page still up — https://www.wikitechy.com/write-for-us/
+- digitalconnectmag.com — opened, no contributor or submit wording — https://www.digitalconnectmag.com/write-for-us/
+- geopoliticalmonitor.com — blocked (403, captcha) — https://www.geopoliticalmonitor.com/write-for-us/
+- alleywatch.com — contributor page still up — https://alleywatch.com/contribute-to-alleywatch/
+- thewritelife.com — opened, no contributor or submit wording — https://thewritelife.com/write-for-us/
+- instantshift.com — ReadTimeout — http://www.instantshift.com/contribute/
+- todaysmama.com — opened, no contributor or submit wording; page mentions payment — https://todaysmama.com/write-for-us/
+- thealternativedaily.com — contributor page still up — https://thealternativedaily.com/write-for-us/
+- lifespan.io — contributor page still up — https://lifespan.io/write-for-us/
+- thisgengaming.com — contributor page still up — https://thisgengaming.com/write-for-us/
+- advpulse.com — blocked (200, cloudflare) — https://www.advpulse.com/write-for-us/
+- designbeep.com — contributor page still up — https://designbeep.com/write-for-us/
+- athemeart.com — blocked (200, cloudflare) — https://athemeart.com/write-for-us/
+- crediful.com — contributor page still up — https://www.crediful.com/how-much-should-i-contribute-to-401k/
+- recyclart.org — contributor page still up — https://www.recyclart.org/guest-posting-guidelines/
+- canadianart.ca — contributor page still up — https://canadianart.ca/contribute/
+- openglobalrights.org — contributor page still up — https://www.openglobalrights.org/write-for-openglobalrights/
+- usabilitygeek.com — contributor page still up — https://usabilitygeek.com/write-for-usabilitygeek/
+- wisdmlabs.com — opened, no contributor or submit wording; page mentions payment — https://wisdmlabs.com/write-for-us/
+- ccim.com — contributor page still up — https://www.ccim.com/real-estate-insights/commercial-connections-magazine/write-us
+- computertechreviews.com — contributor page still up — https://www.computertechreviews.com/write-for-us/
+- healthydebate.ca — contributor page still up — https://healthydebate.ca/submission-guidelines/
+- caracaschronicles.com — contributor page still up — https://www.caracaschronicles.com/write-for-us/
+- killerstartups.com — contributor page still up — https://killerstartups.com/contribute-for-the-best-causes/
+- cmuse.org — blocked (200, cloudflare) — https://www.cmuse.org/write-for-us
+- hollywoodinsider.com — contributor page still up — https://www.hollywoodinsider.com/write-for-us/
+- filminquiry.com — contributor page still up; page mentions payment — https://www.filminquiry.com/write-for-us/
+- cascadebusnews.com — contributor page still up — https://cascadebusnews.com/contribute-401k-plan-work/
+- thehumanist.com — contributor page still up — https://thehumanist.com/write-for-us/
+- torquemag.io — contributor page still up — https://torquemag.io/contribute/
+- nextbillion.net — contributor page still up — https://nextbillion.net/write-for-nextbillion/
+- outoftownblog.com — contributor page still up — https://outoftownblog.com/guest-posts/
+- makingdifferent.com — contributor page still up — https://makingdifferent.com/write-for-us/
+- born2invest.com — contributor page still up — https://born2invest.com/become-contributor/
+- digitaledge.org — contributor page still up — https://digitaledge.org/guest-post-write-for-us/
+- satoristudio.net — contributor page still up — https://satoristudio.net/write-for-us/
+- introvertdear.com — opened, no contributor or submit wording — https://introvertdear.com/write-for-us/
+- businessfirstfamily.com — contributor page still up — https://businessfirstfamily.com/write-for-us/
+- ceramicartsnetwork.org — contributor page still up — https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-resources/ceramics-monthly-submission-guidelines
+- quertime.com — contributor page still up — https://www.quertime.com/write-for-us/
+- thefreshtoast.com — contributor page still up — https://thefreshtoast.com/contribute/
+- rswebsols.com — contributor page still up — https://www.rswebsols.com/write-for-us/
+- narrativemagazine.com — blocked (200, cloudflare) — https://www.narrativemagazine.com/submission-guidelines
+- clickdo.co.uk — contributor page still up — https://www.clickdo.co.uk/write-for-us/
+- seosandwitch.com — contributor page still up — https://seosandwitch.com/write-for-us-seo/
+- edtechreview.in — contributor page still up — https://www.edtechreview.in/contribute/
+- spyrestudios.com — blocked (200, captcha) — http://www.spyrestudios.com/contribute/
+- jennsblahblahblog.com — contributor page still up — https://jennsblahblahblog.com/guest-posting-guidelines/
+- tastefulspace.com — ReadTimeout — https://www.tastefulspace.com/guest-posts/
+- codecondo.com — contributor page still up — https://codecondo.com/write-for-us/
+- recentlyheard.com — contributor page still up — https://recentlyheard.com/write-for-us/
+- destinationlesstravel.com — contributor page still up — https://destinationlesstravel.com/write-for-us/
+- artsprofessional.co.uk — blocked (403, captcha) — https://www.artsprofessional.co.uk/write
+- aspirantsg.com — contributor page still up — https://www.aspirantsg.com/be-my-guest-blogger/
+- scoopify.org — contributor page still up — https://www.scoopify.org/write-for-us/
+- writershelpingwriters.net — contributor page still up — https://writershelpingwriters.net/guest-post-policy/
+- trendingus.com — contributor page still up — https://www.trendingus.com/send-a-guest-post/
+- dailynewsen.com — contributor page still up — https://dailynewsen.com/guest-post
+- leadfuze.com — contributor page still up — https://www.leadfuze.com/guest-post/
+- dailygame.net — contributor page still up — https://www.dailygame.net/write-for-us/
+- locationrebel.com — opened, no contributor or submit wording — https://www.locationrebel.com/write-for-us/
+- livinglutheran.org — blocked (200, cloudflare) — https://www.livinglutheran.org/write-for-us/
+- voymedia.com — contributor page still up — https://voymedia.com/write-for-us-guest-posts/
+- localgovernmentlawyer.co.uk — contributor page still up — https://localgovernmentlawyer.co.uk/write-for-us
+- wellbeing.com.au — contributor page still up — https://www.wellbeing.com.au/contribute
+- the-next-tech.com — contributor page still up — https://www.the-next-tech.com/write-for-us/
+- healthnutnews.com — contributor page still up — https://healthnutnews.com/write-for-us/
+- businessmodulehub.com — contributor page still up — https://businessmodulehub.com/writes-for-us/
+- womenfitnessmag.com — contributor page still up; page mentions payment — https://womenfitnessmag.com/write-for-us/
+- educationhq.com — contributor page still up; page mentions payment — https://educationhq.com/write-for-us/
+- covermesongs.com — contributor page still up — https://www.covermesongs.com/write-for-us
+- stateofdigitalpublishing.com — contributor page still up; page mentions payment — https://www.stateofdigitalpublishing.com/become-a-contributor/
+- christandpopculture.com — opened, no contributor or submit wording — https://christandpopculture.com/write-for-capc/
+- share.bizsugar.com — contributor page still up — https://bizsugar.com/small-business-news/us-energy-report-fuel-efficiency-advances-contribute-to-declining-gasoline-use/
+- mirasee.com — blocked (403, captcha) — https://mirasee.com/write-for-us/
+- tutorialchip.com — contributor page still up — https://www.tutorialchip.com/write-for-us/
+- blogsolute.com — contributor page still up; page mentions payment — https://www.blogsolute.com/guest-post/
+- outdoorcanada.ca — opened, no contributor or submit wording — https://www.outdoorcanada.ca/contributor-guidelines/
+- laparent.com — contributor page still up — https://www.laparent.com/write-for-us/
+- thenextscoop.com — contributor page still up — https://thenextscoop.com/write-for-us/
+- eliteagent.com — contributor page still up — https://eliteagent.com/contribute/
+- growmap.com — contributor page still up — https://growmap.com/guest-post-on-growmap
+- publiclibrariesonline.org — contributor page still up — https://publiclibrariesonline.org/write-for-us/
+- lifeasahuman.com — opened, no contributor or submit wording — https://lifeasahuman.com/write-for-life-as-a-human/
+- rohitink.com — contributor page still up — https://rohitink.com/write-for-us/
+- militaryspot.com — contributor page still up — https://militaryspot.com/write-for-us/
+- well-beingsecrets.com — contributor page still up — https://www.well-beingsecrets.com/write-for-us/
+- ghanaguardian.com — contributor page still up — https://ghanaguardian.com/contribute-ideas-use-zongo-devt-fund-akufo-addo-zongos-residents/
+- timemanagementninja.com — contributor page still up — https://timemanagementninja.com/guest-post/
+- good-name.org — contributor page still up — https://good-name.org/write-for-us/
+- stevenaitchison.co.uk — contributor page still up — https://www.stevenaitchison.co.uk/contribute/
+- canadaone.com — contributor page still up — https://www.canadaone.com/write_for_canadaone.html
+- beautifulbizarre.net — blocked (200, cloudflare) — https://beautifulbizarre.net/write-for-us/
+- myfancyhouse.com — contributor page still up — https://myfancyhouse.com/write-for-us-submit-a-guest-post/
+- healthresource4u.com — opened, no contributor or submit wording — https://www.healthresource4u.com/write-for-us
+- thegreenparent.co.uk — contributor page still up — https://thegreenparent.co.uk/write-for-us/
+- nosidebar.com — blocked (200, cloudflare) — https://nosidebar.com/write-for-us/
+- partiallyexaminedlife.com — contributor page still up — https://partiallyexaminedlife.com/write-for-us/
+- word-power.co.uk — contributor page still up — https://word-power.co.uk/write-for-us/
+- avacaremedical.com — blocked (403, just a moment) — https://www.avacaremedical.com/write-for-us
+- careershifters.org — contributor page still up — https://www.careershifters.org/contribute
+- topdesignmag.com — contributor page still up — https://www.topdesignmag.com/write-for-us/
+- thrivecuisine.com — contributor page still up; page mentions payment — https://thrivecuisine.com/write-for-us/
+- niussp.org — contributor page still up — https://www.niussp.org/write-for-us/
+- welovecatsandkittens.com — opened, no contributor or submit wording — https://welovecatsandkittens.com/contribute/
+- 60secondmarketer.com — contributor page still up; page mentions payment — https://60secondmarketer.com/guest-post/
+- letsreachsuccess.com — contributor page still up — https://letsreachsuccess.com/contribute-society-environment/
+- britmums.com — contributor page still up — https://www.britmums.com/contribute/
+- designwebkit.com — contributor page still up — https://designwebkit.com/write-for-us/
+- ponbee.com — contributor page still up — https://www.ponbee.com/write-for-us/
+- merriammusic.com — contributor page still up — https://www.merriammusic.com/write-for-us/
+- definithing.com — contributor page still up — https://definithing.com/write-for-us/
+- senseaboutscience.org.uk — blocked (200, cloudflare) — https://www.senseaboutscience.org.uk/write-for-us-guest-posts/
+- hormonesmatter.com — contributor page still up — https://hormonesmatter.com/write-for-hormones-matter/
+- justfreeslide.com — blocked (403, captcha) — https://justfreeslide.com/write-for-us/
+- thedailymeditation.com — contributor page still up — https://www.thedailymeditation.com/write-for-us-share-your-talent-with-our-readers
+- namasteui.com — contributor page still up — https://www.namasteui.com/write-for-us/
+- agreenhand.com — contributor page still up — https://agreenhand.com/write-for-us/
+- stillstandingmag.com — contributor page still up — https://stillstandingmag.com/write-for-us/
+- petdogplanet.com — contributor page still up — https://www.petdogplanet.com/write-for-us/
+- brandignity.com — blocked (200, cloudflare) — https://www.brandignity.com/contribute-content/
+- famousbloggers.net — contributor page still up; page mentions payment — https://famousbloggers.net/submit-your-article
+- garagegymbuilder.com — contributor page still up — https://garagegymbuilder.com/join-our-contributor-community/
+- myownconference.com — contributor page still up — https://myownconference.com/write-for-us
+- wpeka.com — contributor page still up — https://www.wpeka.com/write-for-us
+- marketing2business.com — contributor page still up — https://www.marketing2business.com/marketing-write-for-us/
+- blog.playerauctions.com — contributor page still up — https://blog.playerauctions.com/write-for-us/
+- webbiquity.com — contributor page still up — https://webbiquity.com/write-for-webbiquity/
+- thehealthjournals.com — contributor page still up — https://www.thehealthjournals.com/contribute/
+- megaincomestream.com — contributor page still up — https://megaincomestream.com/write-for-us/
+- artofgears.com — contributor page still up — https://artofgears.com/write-for-us/
+- mindmybusinessnyc.com — contributor page still up — https://www.mindmybusinessnyc.com/write-for-us/
+- wparena.com — contributor page still up — https://wparena.com/write-for-us/
+- blogsaays.com — contributor page still up — https://www.blogsaays.com/contribute/
+- positivewordsresearch.com — contributor page still up — https://positivewordsresearch.com/write-for-us/
+- getnews360.com — contributor page still up — https://getnews360.com/write-for-us/
+- travelvisabookings.com — opened, no contributor or submit wording — https://travelvisabookings.com/write-for-us/
+- techblogcorner.com — contributor page still up — https://techblogcorner.com/write-for-us/
+- sportsthenandnow.com — contributor page still up — https://sportsthenandnow.com/write-for-us/
+- blog.eduonix.com — contributor page still up — https://blog.eduonix.com/write-for-us/
+- aha-now.com — opened, no contributor or submit wording; page mentions payment — https://www.aha-now.com/guest-post-guidelines/
+- meldium.com — contributor page still up — https://www.meldium.com/contribute-write-for-us/
+- theruntime.com — contributor page still up — https://theruntime.com/write-for-us/
+- homoq.com — contributor page still up — http://www.homoq.com/write-for-us/
+- allbloggingtips.com — contributor page still up — https://allbloggingtips.com/write-for-us/
+- api2cart.com — contributor page still up — https://api2cart.com/guest-post-policy/
+- 99techpost.com — contributor page still up — https://www.99techpost.com/write-for-us-business/
+- outpostmagazine.com — contributor page still up — https://outpostmagazine.com/contribute-to-outpost-magazine/
+- wpfreeware.com — contributor page still up — https://www.wpfreeware.com/write-for-us/
+- healthcareguys.com — contributor page still up — https://healthcareguys.com/write-for-us/
+- techieword.com — contributor page still up — https://techieword.com/write-for-us/
+- yogadigest.com — contributor page still up — https://yogadigest.com/write-for-us/
+- ppc.org — contributor page still up — https://www.ppc.org/write-for-us/
+- nopassiveincome.com — contributor page still up — https://nopassiveincome.com/write-for-us/
+- youngandraw.com — contributor page still up — https://www.youngandraw.com/write-for-us/
+- berkeleysciencereview.com — blocked (200, cloudflare) — https://berkeleysciencereview.com/write-for-us
+- recoverywarriors.com — opened, no contributor or submit wording — https://recoverywarriors.com/write-for-us/
+- ultraswank.net — contributor page still up — https://www.ultraswank.net/contribute/
+- earlyamericanists.com — contributor page still up; page mentions payment — https://earlyamericanists.com/contribute/
+- infobeat.com — contributor page still up — https://infobeat.com/write-for-us/
+- fincyte.com — contributor page still up — https://www.fincyte.com/write-for-us/
+- sggreek.com — contributor page still up — https://sggreek.com/write-for-us/
+- miosuperhealth.com — contributor page still up — https://miosuperhealth.com/write-for-us/
+- emergencydentalservice.com — blocked (200, cloudflare) — https://www.emergencydentalservice.com/content-contributor
+- designcoral.com — contributor page still up — https://designcoral.com/write-for-us/
+- geekestateblog.com — contributor page still up — https://geekestateblog.com/contribute/
+- anythingpawsable.com — contributor page still up — https://anythingpawsable.com/submission-guidelines/
+- nomadisbeautiful.com — opened, no contributor or submit wording — https://nomadisbeautiful.com/write-for-us/
+- health2wellnessblog.com — contributor page still up — https://www.health2wellnessblog.com/write-for-us/
+- thehealthsessions.com — contributor page still up — https://thehealthsessions.com/guest-post-guidelines/
+- lacuna.org.uk — opened, no contributor or submit wording — https://lacuna.org.uk/want-to-write-for-lacuna/
+- millennialstar.org — contributor page still up — https://www.millennialstar.org/submit-a-guest-post/
+- ramblingsoul.com — contributor page still up — https://ramblingsoul.com/write-for-us/
+- asianfortunenews.com — contributor page still up — https://www.asianfortunenews.com/write-for-us/
+- icopify.com — contributor page still up — https://icopify.com/write-for-us
+- digitaltemplatemarket.com — contributor page still up — https://digitaltemplatemarket.com/write-for-us/
+- techibhai.com — contributor page still up — https://techibhai.com/write-for-us
+- innovatecar.com — opened, no contributor or submit wording; page mentions payment — https://innovatecar.com/write-for-us/
+- bigblogofgardening.com — contributor page still up — https://www.bigblogofgardening.com/guest-post-article-submission-guidelines/
+- teslontario.org — contributor page still up — https://teslontario.org/publications/write-for-us/
+- carbsmart.com — contributor page still up — https://www.carbsmart.com/write-for-us
+- thetrustedtraveller.com — opened, no contributor or submit wording — https://thetrustedtraveller.com/contribute/
+- iograficathemes.com — contributor page still up — https://iograficathemes.com/write-for-us/
+- techjeny.org — contributor page still up — https://www.techjeny.org/write-for-us/
+- prettyforum.com — opened, no contributor or submit wording — https://www.prettyforum.com/write-for-us/
+- collegebasics.com — contributor page still up — https://www.collegebasics.com/write-for-us/
+- indieisnotagenre.com — contributor page still up — https://www.indieisnotagenre.com/write-for-us/
+- topmusic.co — blocked (200, cloudflare) — https://topmusic.co/write-for-us/
+- findsubscriptionboxes.com — contributor page still up — https://www.findsubscriptionboxes.com/become-a-contributor/
+- thegardengranny.com — contributor page still up — https://thegardengranny.com/write-for-us/
+- healthtransformation.net — contributor page still up — https://www.healthtransformation.net/write-for-us/
+- modernweb.com — opened, no contributor or submit wording — https://modernweb.com/new-writer-guidelines/
+- southamericabackpacker.com — contributor page still up — https://southamericabackpacker.com/about-us/write-for-us/
+- techiediva.com — contributor page still up — https://techiediva.com/write-for-us/
+- ericadiamond.com — opened, no contributor or submit wording; page mentions payment — https://ericadiamond.com/contribute
+- blog.headout.com — blocked (200, cloudflare) — https://www.headout.com/blog/contribute/
+- uncharted101.com — contributor page still up — https://www.uncharted101.com/guest-post-guidelines/
+- mamalode.com — contributor page still up — https://mamalode.com/write-for-us/
+- zmemusic.com — contributor page still up — http://www.zmemusic.com/write-for-us/
+- custompcguide.net — blocked (200, captcha) — https://www.custompcguide.net/write-for-us/
+- moneyforlunch.com — contributor page still up — https://moneyforlunch.com/contribute/
+- demand-planning.com — contributor page still up — https://demand-planning.com/write-for-us/
+- gadget-rumours.com — contributor page still up — https://www.gadget-rumours.com/submission-guideline/
+- icezen.com — contributor page still up — https://icezen.com/write-for-us/
+- onlineincometeacher.com — contributor page still up — https://onlineincometeacher.com/write-for-us/
+- livingbetter50.com — contributor page still up — https://www.livingbetter50.com/become-an-author/
+- getmotivation.com — contributor page still up — https://www.getmotivation.com/write-for-us.html
+- businessmagazine.org — contributor page still up — https://www.businessmagazine.io/write-for-us/
+- theitbase.com — blocked (200, captcha) — https://www.theitbase.com/write-for-us/
+- iconshots.com — contributor page still up — https://iconshots.com/call-for-guest-post-contributions/
+- littledogtips.com — contributor page still up — https://littledogtips.com/guest-posts-write-for-us/
+- borrowingtape.com — contributor page still up — https://borrowingtape.com/write-for-us
+- safeandhealthylife.com — contributor page still up — https://www.safeandhealthylife.com/write-for-us/
+- tenoblog.com — contributor page still up — https://tenoblog.com/write-for-us/
+- frugalentrepreneur.com — contributor page still up — https://frugalentrepreneur.com/contribute/
+- ourgemcodes.com — contributor page still up — https://www.ourgemcodes.com/guest-posting-guidelines/
+- beatingbroke.com — contributor page still up — https://beatingbroke.com/write-for-us/
+- digitalbang.co.uk — contributor page still up — https://digitalbang.co.uk/write-for-us/
+- dentalimplantcostguide.com — opened, no contributor or submit wording — https://www.dentalimplantcostguide.com/write-for-us/
+- cornerstonecontent.com — opened, no contributor or submit wording; page mentions payment — https://cornerstonecontent.com/write-for-us/
+- viraldigimedia.com — contributor page still up — https://viraldigimedia.com/write-for-us/
+- mychristiandaily.com — contributor page still up — https://mychristiandaily.com/write-for-us/
+- carmiddleeast.com — contributor page still up — https://carmiddleeast.com/write-for-us/
+- technumero.com — contributor page still up — https://technumero.com/write-for-us-guest-blogging/
+- marinesciencetoday.com — contributor page still up — https://marinesciencetoday.com/submit-a-guest-post/
+- appedus.com — contributor page still up — https://appedus.com/write-for-us/
+- mywptips.com — contributor page still up — https://mywptips.com/write-for-us/
+- dreamandtravel.com — opened, no contributor or submit wording; page mentions payment — https://www.dreamandtravel.com/write-for-us
+- inetsolutions.org — contributor page still up — https://www.inetsolutions.org/write-for-us/
+- travelsauro.com — opened, no contributor or submit wording — https://www.travelsauro.com/guest-posts/
+- theprayingwoman.com — contributor page still up — https://theprayingwoman.com/guest-blogger/
+- lifeyet.com — contributor page still up — https://lifeyet.com/write-for-us/
+- everythingfordads.com — contributor page still up — https://www.everythingfordads.com/write-for-us
+- easyinfoblog.com — contributor page still up — https://easyinfoblog.com/guest-post/
+- animalscomparison.com — contributor page still up — https://animalscomparison.com/submit-animals-pets-guest-post-write-for-us/
+- datacenterpost.com — contributor page still up; page mentions payment — https://datacenterpost.com/contribute/
+- theforwardcabin.com — contributor page still up; page mentions payment — https://theforwardcabin.com/contribute/
+- greenhostit.com — contributor page still up — https://greenhostit.com/write-for-us/
+- nebraskalife.com — blocked (200, cloudflare) — https://www.nebraskalife.com/contribute
+- dashofwellness.com — contributor page still up — https://dashofwellness.com/write-for-us/
+- urbanmommies.com — contributor page still up — https://www.urbanmommies.com/guest-post-submissions/
+- webtrafficroi.com — contributor page still up — https://webtrafficroi.com/guest-post/
+- guidetofilmphotography.com — opened, no contributor or submit wording — https://guidetofilmphotography.com/write-for-us
+- paranormaldailynews.com — opened, no contributor or submit wording — https://paranormaldailynews.com/submissions/
+- buzztowns.com — contributor page still up — https://buzztowns.com/write-for-us/
+- redhotmamas.org — contributor page still up — https://redhotmamas.org/guest-contributor-guidelines/
+- travelbelles.com — contributor page still up — https://travelbelles.com/about/contribute/
+- travelafterfive.com — contributor page still up — https://www.travelafterfive.com/about/contribute/
+- abcnewspoint.com — contributor page still up; page mentions payment — https://abcnewspoint.com/write-for-us/
+- travelbible.co — contributor page still up — https://travelbible.co/write-for-us/
+- rivipedia.com — contributor page still up — https://rivipedia.com/write-for-us-guest-post-submission/
+- motherhoodlater.com — contributor page still up; page mentions payment — https://motherhoodlater.com/write-for-us-later-in-life-moms/
+- travelescape.in — opened, no contributor or submit wording — https://travelescape.in/write-for-travelescape/
+- 365businesstips.com — contributor page still up — https://365businesstips.com/write-guest-post-for-us/
+- socialmediarevolver.com — contributor page still up — https://socialmediarevolver.com/guest-posts/
+- thegeekanthropologist.com — contributor page still up; page mentions payment — https://thegeekanthropologist.com/contribute/
+- worldexecutivesdigest.com — contributor page still up — https://worldexecutivesdigest.com/contribute-an-article/
+- recruitingheadlines.com — contributor page still up — https://recruitingheadlines.com/write-for-us-matchr-guest-posting-guide/
+- finalboss.io — contributor page still up — https://finalboss.io/write-for-us
+- moneypropeller.com — contributor page still up — https://moneypropeller.com/write-us/
+- epubsecrets.com — contributor page still up — https://epubsecrets.com/write-for-us
+- traveltipsor.com — contributor page still up — https://www.traveltipsor.com/write-for-us/
+- belize-travel-blog.chaacreek.com — contributor page still up — https://belize-travel-blog.chaacreek.com/write-for-us/
+- pyragraph.com — contributor page still up — https://www.pyragraph.com/write-for-us/
+- bosmol.com — contributor page still up — https://bosmol.com/write-for-us
+- socialpositives.com — contributor page still up — https://www.socialpositives.com/write-for-us/
+- moneybumper.com — contributor page still up — https://moneybumper.com/write-for-us/
+- humidgarden.com — blocked (200, captcha) — https://humidgarden.com/write-for-us
+- wecanmag.com — contributor page still up; page mentions payment — https://wecanmag.com/about/how-to-contribute/
+- whenthegramophonerings.com — contributor page still up — https://whenthegramophonerings.com/write-for-us/
+- marketing.com.au — contributor page still up — https://marketing.com.au/write-for-us/
+- vivalatina-shop.com — opened, no contributor or submit wording; page mentions payment — https://vivalatina-shop.com/pages/write-for-us
+- atheistallianceamerica.org — contributor page still up — https://atheistallianceamerica.org/write-for-us/
+- household-decoration.com — contributor page still up — https://household-decoration.com/contact-write-for-us/
+- jobsearchbible.com — contributor page still up — https://jobsearchbible.com/guest-authors/
+- opportunitiesplanet.com — contributor page still up — https://www.opportunitiesplanet.com/write-for-us
+- literaryquicksand.com — contributor page still up — https://literaryquicksand.com/contact/write-for-us/
+- themarketingscope.com — contributor page still up — https://themarketingscope.com/write-for-us/
+- bachperformance.com — opened, no contributor or submit wording — https://bachperformance.com/contribute-guest-blog-posts/
+- anaxfitness.com — contributor page still up — https://www.anaxfitness.com/write-for-us
+- theeliteproduct.com — contributor page still up; page mentions payment — https://theeliteproduct.com/write-for-us/
+- envirocivil.com — contributor page still up — https://envirocivil.com/write-for-us/
+- todayshotelier.com — contributor page still up — https://todayshotelier.com/contribute/
+- celebricious.com — contributor page still up — https://www.celebricious.com/write-for-us/
+- diyphotographystuff.info — contributor page still up — https://www.diyphotographystuff.info/write-for-us/
+- onlinehealthmag.com — contributor page still up — https://www.onlinehealthmag.com/write-for-us/
+- truthin24.com — contributor page still up — https://www.truthin24.com/write-for-us-automotive/
+- holidaybays.com — contributor page still up — https://holidaybays.com/write-for-us/
+- financewand.com — blocked (200, captcha) — https://financewand.com/write-for-us/
+- bestpets.co — contributor page still up — https://www.bestpets.co/write-for-us/
+- zerxza.com — contributor page still up — https://zerxza.com/fashion/editorial/how-cruelty-free-products-contribute-to-a-greener-environment/
+- asiya.org — contributor page still up — https://www.asiya.org/write-for-us/
+- communitycollegetransferstudents.com — contributor page still up — https://communitycollegetransferstudents.com/write-for-us/
+- blogrankseo.com — contributor page still up — https://blogrankseo.com/write-for-us-guest-post/
+- worldwidetravelguide.co.uk — contributor page still up — https://www.worldwidetravelguide.co.uk/write-for-us/
+- 99percentlifestyle.com — contributor page still up — https://99percentlifestyle.com/write-for-us/
+- lemon-law.org — contributor page still up — https://www.lemon-law.org/write-for-us/
+- vletuknow.com — contributor page still up — https://vletuknow.com/write-for-us-guest-post-home-improvement-decor-design/
+- arcadevoice.com — contributor page still up — https://arcadevoice.com/submit-home-improvement-guest-post-write-for-us/
+- choice-online.com — blocked (200, cloudflare) — https://choice-online.com/write-for-us/
+- singlemum.com.au — contributor page still up — https://singlemum.com.au/write-for-us
+- socialtech360.com — contributor page still up — https://socialtech360.com/write-for-us
+- divergentoptions.org — contributor page still up — https://divergentoptions.org/write-for-us/
+- homeremedybook.com — contributor page still up — https://homeremedybook.com/write-for-us/
+- businessingambia.com — contributor page still up — https://businessingambia.com/write-for-us/
+- fleamarketdecor.com — contributor page still up — https://www.fleamarketdecor.com/write-for-us/
+- zenlama.com — opened, no contributor or submit wording — https://zenlama.com/how-to-submit-an-article/
+- travellerhunt.com — contributor page still up — https://travellerhunt.com/write-for-us/
+- treeworld.info — contributor page still up; page mentions payment — https://www.treeworld.info/home-improvement-write-for-us/
+- bpwrap.com — contributor page still up — https://bpwrap.com/write-for-us/
+- howtocreateart.com — contributor page still up — https://howtocreateart.com/write-for-us/
+- frippo.com — contributor page still up — https://frippo.com/write-for-us/
+- themangoblog.com — contributor page still up — https://www.themangoblog.com/write-for-us/
+- socialmediadata.com — contributor page still up — http://socialmediadata.com/write-for-us/
+- lotusbloomingherbs.com — opened, no contributor or submit wording; page mentions payment — https://lotusbloomingherbs.com/pages/write-for-us-1
+- fitnessomni.com — contributor page still up; page mentions payment — https://fitnessomni.com/write-for-us/
+- seowebfirm.com — contributor page still up — https://seowebfirm.com/write-for-us/
+- art-photography-schools.com — blocked (200, captcha) — https://art-photography-schools.com/write-for-photography-blog
+- sparkthemagazine.com — contributor page still up — https://sparkthemagazine.com/write-for-us/
+- constructionlawva.com — contributor page still up — https://constructionlawva.com/guest-posting-guidelines/
+- lionblogger.com — opened, no contributor or submit wording — https://www.lionblogger.com/write-for-us/
+- line-art.org — contributor page still up — https://line-art.org/write-for-us/
+- proficientblogging.com — contributor page still up — https://www.proficientblogging.com/guest-posting-guidelines/
+- top10weddingvendors.com — contributor page still up — https://top10weddingvendors.com/become-contributor/
+- marketingmasala.com — contributor page still up — https://marketingmasala.com/write-for-us/
+- apnphotographyschool.com — contributor page still up — https://www.apnphotographyschool.com/write-for-us/
+- loisevans.org — contributor page still up — https://loisevans.org/guest-post-submission/
+- socialwebcafe.com — contributor page still up — https://www.socialwebcafe.com/write-for-us/
+- jci-gardena.org — contributor page still up — https://www.jci-gardena.org/want-to-write-for-us.html
+- health-niche.com — contributor page still up — https://health-niche.com/guest-post/
+- vagabondfamily.org — contributor page still up — https://vagabondfamily.org/write-for-us/
+- traveleater.net — contributor page still up; page mentions payment — https://traveleater.net/writing-a-guest-post-for-traveleater-net/
+- techwebupdate.com — contributor page still up; page mentions payment — https://www.techwebupdate.com/p/write-for-us-tech-webbusiness-gaming.html
+- riklanresources.com — opened, no contributor or submit wording; page mentions payment — https://riklanresources.com/guest-posting-guidelines/
+- farmingselfie.com — contributor page still up — https://farmingselfie.com/write-for-us/
+- ellymcguinness.com — contributor page still up — https://ellymcguinness.com/write-for-ellymcguinness-dot-com/
+- westerlaw.org — contributor page still up; page mentions payment — https://westerlaw.org/write-for-us/
+- estateandmanor.com — contributor page still up — https://www.estateandmanor.com/write-for-us/
+- sockitforward.com — contributor page still up; page mentions payment — https://sockitforward.com/write-for-us/
+- funkycolour.co.uk — blocked (200, cloudflare) — https://funkycolour.co.uk/write-for-us/
+- katebeckinsalegallery.com — contributor page still up — https://www.katebeckinsalegallery.com/home-improvement-write-for-us/
+- travelbloggersguide.com — contributor page still up — https://www.travelbloggersguide.com/write-for-us/
+- madbuzzhk.com — blocked (200, cloudflare) — https://madbuzzhk.com/write-for-us/
+- seogdk.com — contributor page still up — https://www.seogdk.com/p/write-for-us-guest-blogging.html
+- gedlynk.com — contributor page still up — https://www.gedlynk.com/write-for-us/
+- newseurope.me — contributor page still up — https://newseurope.me/write-for-us/
+- brianmanon.com — contributor page still up — https://www.brianmanon.com/write-for-us/
+- alaskaparent.com — blocked (200, captcha) — https://www.alaskaparent.com/write-for-us
+- healthtiplive.com — contributor page still up — https://healthtiplive.com/health-write-for-us/
+- revtrev.com — contributor page still up — https://revtrev.com/submission-guidelines/
+- hawkerstreetfood.com — contributor page still up; page mentions payment — https://www.hawkerstreetfood.com/index.php/write-for-us-food/
+- webcrazies.com — contributor page still up — https://webcrazies.com/write-for-us/
+- facecaretalks.com — contributor page still up — https://facecaretalks.com/write-for-us/
+- publiclawtoday.co.uk — contributor page still up — https://www.localgovernmentlawyer.co.uk/write-for-us
+- wordsonpageblog.com — contributor page still up — https://wordsonpageblog.com/writers-guidelines-for-guest-posting
+- financeblogzone.com — contributor page still up — https://www.financeblogzone.com/write-for-us/
+- quickscream.com — contributor page still up — https://www.quickscream.com/write-for-us-small-business-success/
+- davidkirkaldy.com — contributor page still up — https://www.davidkirkaldy.com/guest-post-guidelines/
+- huntingnote.com — contributor page still up — https://huntingnote.com/write-for-us/
+- rescars.com — contributor page still up — https://rescars.com/write-us-pics-videos/
+- ceo-watch.com — contributor page still up; page mentions payment — https://www.ceo-watch.com/contribute-an-article-to-ceo-watch.html
+- themtdc.com — contributor page still up — https://themtdc.com/contribute/
+- mrwebcapitalist.com — contributor page still up — https://mrwebcapitalist.com/guest-posting/
+- fitreign.com — contributor page still up — https://fitreign.com/write-for-us-health/
+- musingonmusic.com — opened, no contributor or submit wording — https://musingonmusic.com/write-for-musing-on-music/
+- cashfortraveling.net — contributor page still up — https://www.cashfortraveling.net/write-for-us-travel-blogging-opportunities/
+- thebrandingmuse.com — contributor page still up — https://thebrandingmuse.com/write-for-us/
+- agentdriventech.com — contributor page still up; page mentions payment — https://agentdriventech.com/write-for-us/
+- learningandviolence.net — contributor page still up — https://learningandviolence.net/write-for-us/
+- guidetocrypto.com — contributor page still up — https://www.guidetocrypto.com/guest-post/
+- smallbusinessshift.com — contributor page still up — https://smallbusinessshift.com/about/guest-posting/
+- contentremarketing.com — contributor page still up; page mentions payment — https://www.contentremarketing.com/write-for-us/
+- beautysetter.com — contributor page still up — https://beautysetter.com/write-us
+- affordableartfair.com.au — contributor page still up — https://affordableartfair.com.au/write-for-us/
+- bellydanceatanysize.com — contributor page still up; page mentions payment — https://bellydanceatanysize.com/contribute/
+- romd.dental-tribune.com — contributor page still up — https://romd.dental-tribune.com/submission-guidelines/
+- prnewpros.prsa.org — contributor page still up — https://prnewpros.prsa.org/write-for-us/
+- bizzvenue.com — contributor page still up — https://bizzvenue.com/write-for-us/
+- professionalautoshippers.com — contributor page still up — https://professionalautoshippers.com/write-for-us/
+- holony.com — contributor page still up — https://www.holony.com/write-for-us/
+- classycareergirl.com — blocked (200, cloudflare) — https://www.classycareergirl.com/write-for-us/
+- beabetterblogger.com — contributor page still up; page mentions payment — https://beabetterblogger.com/write-for-us/
+- freelancewriting.com — opened, no contributor or submit wording; page mentions payment — https://www.freelancewriting.com/writer-resources/why-write-for-us/
+- treatwiser.com — contributor page still up — https://www.treatwiser.com/write-for-us/
+
+## Directory pages
+
+- softwaresuggest.com — opened, no contributor or submit wording — https://www.softwaresuggest.com/vendors
+- crozdesk.com — blocked (200, cloudflare) — https://vendor.revleads.com/user/signup
+- serchen.com — blocked (403, just a moment) — https://www.serchen.com/get-listed
+- smollaunch.com — submit page still up; page mentions payment — https://smollaunch.com/
+- peerpush.net — opened, no contributor or submit wording — https://peerpush.com/submit?option=sponsored
+- tinylaunch.com — opened, no contributor or submit wording; page mentions payment — https://www.tinylaunch.com/
+- twelve.tools — opened, no contributor or submit wording; page mentions payment — https://twelve.tools/submit
+- filehorse.com — opened, no contributor or submit wording — https://www.filehorse.com/submit/
+- macupdate.com — opened, no contributor or submit wording — https://atlauncher.macupdate.com
+- majorgeeks.com — opened, no contributor or submit wording — http://www.majorgeeks.com/
+- snapfiles.com — opened, no contributor or submit wording — https://www.snapfiles.com/submit
+- opensourcealternative.to — opened, no contributor or submit wording — https://opensourcealternative.to/submit
+- aitoolnet.com — blocked (403, just a moment) — https://www.aitoolnet.com/submit
+- insidr.ai — opened, no contributor or submit wording; page mentions payment — https://www.insidr.ai/submit-tools/
+- easywithai.com — blocked (403, captcha) — https://easywithai.com/submit-tool/
+- aitools.fyi — opened, no contributor or submit wording — https://tally.so/r/2EkV4g?ref=boostmytool.com
+- futuretools.io — submit page still up; page mentions payment — https://futuretools.io/submit-a-tool
+- aicyclopedia.com — opened, no contributor or submit wording; page mentions payment — https://aicyclopedia.com/addressing-the-complex-data-security-challenges-in-telecommunications/
+- aitoptools.com — submit page still up; page mentions payment — https://aitoptools.com/claim-your-tool/
+- toolpilot.ai — opened, no contributor or submit wording; page mentions payment — https://www.toolpilot.ai/pages/submit-your-ai-tool
+- saasaitools.com — opened, no contributor or submit wording — https://saasaitools.com/join/
+- theaisurf.com — opened, no contributor or submit wording; page mentions payment — https://theaisurf.com/pricing-plan/
+- aitoolsclub.com — opened, no contributor or submit wording — https://aitoolsclub.com/submit
+- aipure.ai — submit page still up; page mentions payment — https://aipure.ai/submit
+- aitoolsdirectory.com — submit page still up; page mentions payment — https://aitoolsdirectory.com/submit-tool
+- ai-tools.directory — opened, no contributor or submit wording — https://ai-tools.directory/submit
+- aitoolmall.com — opened, no contributor or submit wording — https://aitoolmall.com/submit/
+- aitools.inc — submit page still up — https://aitools.inc/submit
+- launchingsoon.com — opened, no contributor or submit wording — https://launchingsoon.com/
+- indiepa.ge — opened, no contributor or submit wording; page mentions payment — https://launchvir.al/
+- makerpad.co — opened, no contributor or submit wording — https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-2079536788%3A1795672349494023&client_id=9454709833-5p8uiejveqdiqiv18k8t53u22n9hfqsr.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fwww.makerpad.co%2Fauth%2Fgoogle%2Fcallback&response_type=code&scope=openid+profile+email&service=lso&state=V7spfTDtlPtiJk4KPa9PfzFMMzBcDIvjsAtG42Xg&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANkzidMsKscJT8-l8uuBkc6in_kh7x5blMcAIvwCzXR6AV0-GfxJkcmq7ovhpkpIKUsKS_D1QRISRzuz8nTGoBRu9XMUHPXOpIreu11Cuijh7H2TRJmIfIM7j81XVgBdI59BSdM9v-rNHUwUCfUDRQESNR2KoT5Xg9zN7JDMhtIlj1vltlqPBvsM71T_ZuxtVd1ni5jio2-W4ZKY48OtlzmJ04xHvpnK0ArtzY_ZEfZbF56GVqXFBcS0tqwWjZpZsCfzeuLlBt1h9-lYO44wSu4GDM9R2BMaFlLnKOuY_9ZCpWFOhbpB1UrhXgw4uai2TIFkpQP6j1BYtzjXIw7OuEHibnzLA0BdZUdWRKo05m97abZ2fG89lbQhzfkwcoQE_HaISz4aJCZ416GHADQEPg7zIfY6oemvGlRyjXyP4-RjRVdm3DLXL9LUeDZEY8MIRVg4dNzJqkU_Yqyi6R50UYX-z_npQ%26flowName%3DGeneralOAuthFlow%26as%3DS-2079536788%253A1795672349494023%26client_id%3D9454709833-5p8uiejveqdiqiv18k8t53u22n9hfqsr.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fwww.makerpad.co&rart=ANgoxcdwjp6ItBLpKDCC2fCSo3QIXuZkVNUwM555hlUpw7u41Dru5lJEtvz9lZ_3FTTQ2Tqs38VqE6nOoaeT9IKKA0rS0k_zcMHbCUll66HERLV7AYkIWpw
+- launchdirectories.com — opened, no contributor or submit wording; page mentions payment — https://launchdirectories.com/
+- saasfame.com — blocked (200, cloudflare) — https://saasfame.com/auth/login?callbackUrl=%2Fsubmit
+- submithunt.com — blocked (200, cloudflare) — https://www.submithunt.com/submit
+- launchigniter.com — opened, no contributor or submit wording; page mentions payment — https://launchigniter.com/
+- solopush.com — ConnectTimeout — https://solopush.com/submit
+- shipsquad.co — opened, no contributor or submit wording — https://shipsquad.co/submit
+- abacklaunch.com — opened, no contributor or submit wording; page mentions payment — https://abacklaunch.com/
+- acidtools.com — submit page still up — https://acidtools.com/get-started
+- agenthunter.io — submit page still up; page mentions payment — https://www.agenthunter.io/submit
+- agentlocker.ai — blocked (200, cloudflare) — https://agentlocker.ai/submit-your-tool
+- aiagentsdirectory.com — submit page still up — https://aiagentsdirectory.com/submit-agent
+- aidirectori.es — contributor page still up; page mentions payment — https://www.aidirectori.es/directories/launchit
+- aidirs.best — opened, no contributor or submit wording; page mentions payment — https://aidirs.best/auth/login?callbackUrl=%2Fsubmit
+- aidreamhub.com — submit page still up — https://aidreamhub.com/submit
+- aihuntlist.com — opened, no contributor or submit wording; page mentions payment — https://aihuntlist.com/login
+- aitoolfame.com — opened, no contributor or submit wording; page mentions payment — https://aitoolfame.com/auth/login?callbackUrl=%2Fsubmit
+- aitoolzdir.com — submit page still up; page mentions payment — https://www.aitoolzdir.com/submit
+- aitop10.tools — opened, no contributor or submit wording; page mentions payment — https://aitop10.tools/submit
+- aitrustlist.com — submit page still up; page mentions payment — https://aitrustlist.com/submit
+- aiwizard.ai — opened, no contributor or submit wording; page mentions payment — https://www.aiwizard.ai/auth/login
+- appalist.com — submit page still up — https://appalist.com/get-started
+- auraplusplus.com — opened, no contributor or submit wording — https://auraplusplus.com/launches
+- besttoolvault.com — submit page still up — https://besttoolvault.com/get-started
+- bowora.com — opened, no contributor or submit wording; page mentions payment — https://bowora.com/login?callbackUrl=https%3A%2F%2Fbowora.com%2Fdashboard%2Fstartups%3Fnew%3Dtrue
+- buildlist.io — opened, no contributor or submit wording; page mentions payment — https://submi.io/?utm_source=buildlist_top_banner&amp;utm_medium=referral&amp;utm_campaign=buildlist_crosspromo&amp;ref=buildlist_top_banner
+- confettisaas.com — submit page still up; page mentions payment — https://confettisaas.com/submit
+- dang.ai — opened, no contributor or submit wording; page mentions payment — https://dang.ai/pricing
+- daniellaunches.com — submit page still up; page mentions payment — https://daniellaunches.com/
+- devtool.io — submit page still up; page mentions payment — https://devtool.io/submit-tool
+- dododirectory.com — submit page still up; page mentions payment — https://dododirectory.com/submit
+- doforai.tools — submit page still up; page mentions payment — https://doforai.tools/submit
+- earlyhunt.com — opened, no contributor or submit wording — https://earlyhunt.com/launches
+- easylaunch.dev — opened, no contributor or submit wording; page mentions payment — https://launchstreak.dev/?utm_source=easylaunch&utm_medium=sponsor&utm_campaign=rail-mobile
+- findly.tools — opened, no contributor or submit wording; page mentions payment — https://findly.tools/sign-in?from=%2Fsubmit
+- findyouragent.ai — opened, no contributor or submit wording — https://findyouragent.ai/users/sign_in
+- goodaitools.com — submit page still up — https://goodaitools.com/get-started
+- huzzler.so — submit page still up; page mentions payment — https://huzzler.so/submit-product
+- ideakiln.com — opened, no contributor or submit wording — https://ideakiln.com/dashboard/submit-idea
+- indexof.ai — submit page still up; page mentions payment — https://indexof.ai/submit
+- indiehunt.io — opened, no contributor or submit wording — https://indiehunt.io/launches
+- indietool.io — opened, no contributor or submit wording; page mentions payment — https://www.indietool.io/free-reddit-communities-to-launch-startup
+- launchaf.com — submit page still up; page mentions payment — https://launchaf.com/
+- launchbuff.com — submit page still up; page mentions payment — https://launchbuff.com/
+- launchit.site — opened, no contributor or submit wording; page mentions payment — https://www.launchit.site/
+- launchnest.io — submit page still up; page mentions payment — https://launchnest.io/
+- launchpadly.co — submit page still up — https://launchpadly.co/
+- launchscroll.com — opened, no contributor or submit wording — https://launchscroll.com
+- launchstreak.dev — opened, no contributor or submit wording — https://nicklaunches.com/products/launch-streak/?utm_source=launchpanda.dev&amp;utm_medium=badge&amp;utm_campaign=featured
+- launchvault.dev — opened, no contributor or submit wording; page mentions payment — https://www.launchvault.dev/
+- letslaunch.today — blocked (200, cloudflare) — https://letslaunch.today/
+- listbulb.com — submit page still up; page mentions payment — https://listbulb.com/submit
+- marketingdb.live — submit page still up; page mentions payment — https://marketingdb.live/
+- mylaunchstash.com — opened, no contributor or submit wording — https://mylaunchstash.com
+- navfolders.com — ConnectionError — https://navfolders.com/auth/login?callbackUrl=%2Fsubmit
+- neeed.directory — submit page still up; page mentions payment — https://neeed.directory/submit
+- newtool.site — opened, no contributor or submit wording; page mentions payment — https://newtool.site/auth/login?callbackUrl=%2Fsubmit
+- newtools.site — opened, no contributor or submit wording; page mentions payment — https://newtools.site/submit
+- nicklaunches.com — opened, no contributor or submit wording — https://nicklaunches.com/
+- openhunts.com — opened, no contributor or submit wording; page mentions payment — https://openlaunch.co/?utm_source=openhunts&amp;utm_medium=sponsor&amp;utm_campaign=marquee_banner
+- pitchwall.co — opened, no contributor or submit wording — https://pitchwall.co/submit
+- productwill.com — opened, no contributor or submit wording; page mentions payment — https://productwill.com/auth/login?callbackUrl=%2Fsubmit
+- productwing.com — submit page still up — https://productwing.com/get-started
+- saastool.site — opened, no contributor or submit wording; page mentions payment — https://saastool.site/auth/login?callbackUrl=%2Fsubmit
+- seewhatnewai.com — submit page still up; page mentions payment — https://www.seewhatnewai.com/submit
+- shinylaunch.com — opened, no contributor or submit wording — https://shinylaunch.com
+- shipboost.io — opened, no contributor or submit wording — https://shipboost.io/
+- showmysites.com — opened, no contributor or submit wording; page mentions payment — https://www.showmysites.com/usnfinancesubmit/usn-finance/
+- similarlabs.com — opened, no contributor or submit wording; page mentions payment — https://similarlabs.com/launches
+- starterbest.com — opened, no contributor or submit wording; page mentions payment — https://starterbest.com/auth/login?callbackUrl=%2Fsubmit
+- startupbenchmarks.com — submit page still up — https://startupbenchmarks.com/get-started
+- submitaitools.org — submit page still up — https://submitaitools.org/verify/submit/
+- submitmysaas.com — submit page still up; page mentions payment — https://submitmysaas.com/
+- sumodir.com — submit page still up; page mentions payment — https://sumodir.com/submit
+- superlaun.ch — opened, no contributor or submit wording; page mentions payment — https://www.superlaun.ch/
+- thatappshow.com — submit page still up — https://thatappshow.com/get-started
+- theaitoolsindex.com — blocked (200, cloudflare) — https://theaitoolsindex.com/submit
+- theapptools.com — submit page still up — https://theapptools.com/get-started
+- theonestartup.com — opened, no contributor or submit wording; page mentions payment — https://theonestartup.com/auth/login?callbackUrl=%2Fsubmit
+- thesaasdir.com — submit page still up; page mentions payment — https://thesaasdir.com/submit/
+- tinyshelf.co — opened, no contributor or submit wording — https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1506581223%3A1795672377583373&client_id=392050473599-8qj6lrd1ng7r0dov17dgr4ss4u1ijtnv.apps.googleusercontent.com&code_challenge=jUDcCxIymmg8eejIxxxM-URDR0-Z99aq3eYPVHNp6o4&code_challenge_method=S256&nonce=j023w0DsMr4gKyfAaUNoc_O77aqlBAAMGHYcaOT9mZE&o2v=2&prompt=select_account&redirect_uri=https%3A%2F%2Fwww.tinyshelf.co%2Flogin%2Foauth2%2Fcode%2Fgoogle&response_type=code&scope=openid+profile+email&service=lso&state=w5thKTMq4AKud4bWVvt4kZ7Kj2YnChIkIPAZK0AhPpo%3D&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAM_q6MI7Xc7kCsxZaKbdZkq1pFnpXxFH8ELiaouVmLIedqoXKD29yeOM8yGCJpB38mZ_5gaSd4s8P3gtEPghujC4w8vQGShboqMWRUk8yPyksf7lLnEgMu7l-hrV_ZIP012dxgIrO-nKI_cxXQFQZ3uVDONm34y22KuzyodH9LK7vRv8qUF6QcsoBGob2SF0qRaD8flw6_5O3Q9ZC3vCQYsCQEzoAEO0yVRHhfnOBd5_pbu_UW-1BXcQh6_Rp9W7FVIwq_-dnIHaxnG1TMacYMkz_XyADF_bDXKwHLlHd3wK3EIVuBueGneenT6vSOjuWtcGwY6nSSNi-E2OKhlP1-bEQIq7b44BLVeqlAvW-qFMXeF9afuhdBhfTkHPuMKyqpSEiz2v2yu_usZ998bQcYPJcfMa1i1CQpx_yELXwQTiNV9dgJgTpOYI2Sq8oQfNI2Q_p_WeYKPsLrQwiPicI1Juis4Kg%26flowName%3DGeneralOAuthFlow%26as%3DS-1506581223%253A1795672377583373%26client_id%3D392050473599-8qj6lrd1ng7r0dov17dgr4ss4u1ijtnv.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fwww.tinyshelf.co&rart=ANgoxcfr360vhFbPEZZli_sWR269nBCylGPgOluZxxMps_Wf0ycuDJYzEWL6AhuZE-J8nvl4SD01sDJMQFkCbZeGSmYNE1Rr2ayP1BftEzNda_oAE6kQkgg
+- tinystartups.com — opened, no contributor or submit wording — https://www.tinystartups.com/submit
+- tooldirs.com — submit page still up; page mentions payment — https://tooldirs.com/submit
+- tooldisk.com — submit page still up; page mentions payment — https://tooldisk.com/submit
+- toolfame.com — opened, no contributor or submit wording; page mentions payment — https://toolfame.com/auth/login?callbackUrl=%2Fsubmit
+- toolfio.com — submit page still up; page mentions payment — https://toolfio.com/submit
+- toolrain.com — opened, no contributor or submit wording; page mentions payment — https://toolrain.com/auth/login?callbackUrl=%2Fsubmit
+- tools.cafe — submit page still up; page mentions payment — https://tools.cafe/submit
+- turbo0.com — opened, no contributor or submit wording; page mentions payment — https://turbo0.com/auth/login?callbackUrl=%2Fsubmit
+- ufind.best — opened, no contributor or submit wording; page mentions payment — https://ufind.best/register
+- unitelist.com — submit page still up — https://unitelist.com/get-started
+- uno.directory — submit page still up — https://uno.directory/listings/directory-launchpads
+- verifiedtools.info — opened, no contributor or submit wording; page mentions payment — https://www.verifiedtools.info/launches
+- wayfindio.com — submit page still up; page mentions payment — https://wayfindio.com/submit
+- webspot.app — opened, no contributor or submit wording; page mentions payment — https://webspot.app/auth/login?callbackUrl=%2Fsubmit
+- weliketools.com — submit page still up — https://weliketools.com/get-started
+- whatsthebigdata.com — submit page still up — https://whatsthebigdata.com/submit-new-ai-tool/
+- yo.directory — submit page still up; page mentions payment — https://yo.directory/pricing
+- aitoolslist.io — submit page still up; page mentions payment — https://aitoolslist.io/submit-ai-tool/
+- aitoolsmarketer.com — submit page still up; page mentions payment — https://aitoolsmarketer.com/submit/
+- altern.ai — opened, no contributor or submit wording; page mentions payment — https://altern.ai/signin?next=%2Fmaker%2Fsubmit%2Fstart
+- foundr.ai — opened, no contributor or submit wording; page mentions payment — https://foundr.ai/auth/login?next=/submit
+- openfuture.ai — blocked (403, just a moment) — https://openfuture.ai/submit-tool.html
+- poweredbyai.app — blocked (200, cloudflare) — https://poweredbyai.app/submit-tool
+- stratup.ai — opened, no contributor or submit wording; page mentions payment — https://stratup.ai/en/submit-tool
+- toptools.ai — submit page still up; page mentions payment — https://toptools.ai/submit
+- productivity.directory — blocked (200, cloudflare) — https://productivity.directory/user/signin?return_to=%2Fs%2Fsubmit
+- b2bstack.com.br — opened, no contributor or submit wording — https://www.b2bstack.com.br/submit
+- aifordevelopers.org — submit page still up; page mentions payment — https://aifordevelopers.org/submit
+- toolkitly.com — blocked (200, cloudflare) — https://www.toolkitly.com/login
+- apilist.fun — blocked (200, cloudflare) — https://apilist.fun/submit
+- land-book.com — blocked (403, just a moment) — https://land-book.com/submit-template
+- opensaas.directory — submit page still up; page mentions payment — https://opensaas.directory/projects/new
+- ainave.com — submit page still up — https://ainave.com/submit/products
+- aiagentstore.ai — contributor page still up; page mentions payment — https://aiagentstore.ai/claw-setup-files/submit
+- aiagentslive.com — submit page still up — https://aiagentslive.com/agents/submit/1
+- aihubs.ai — opened, no contributor or submit wording; page mentions payment — https://aihubs.ai/auth/login
+- aipulse.fyi — blocked (200, cloudflare) — https://www.aipulse.fyi/submit
+- aisupersmart.com — opened, no contributor or submit wording — https://aisupersmart.com/submit
+- aitoolsmagazine.com — opened, no contributor or submit wording — https://aitoolsmagazine.com/account/login/?redirect=https%3A%2F%2Faitoolsmagazine.com%2Fsubmit-listing%2F
+- aitooltrek.com — submit page still up — https://aitooltrek.com/submit
+- aitoollist.org — submit page still up; page mentions payment — https://www.aitoollist.org/submit-a-tool
+- aiparabellum.com — submit page still up — https://aiparabellum.com/submit-your-ai-tool/
+- aiagentslist.com — submit page still up — https://aiagentslist.com/submit
+- basedtools.ai — opened, no contributor or submit wording — https://www.basedtools.ai/submit
+- beyondaitools.com — opened, no contributor or submit wording; page mentions payment — https://www.beyondaitools.com/product/submit
+- eliteai.tools — submit page still up; page mentions payment — https://eliteai.tools/tool/submit-new-tool
+- freeaitool.ai — opened, no contributor or submit wording; page mentions payment — https://freeaitool.ai/submit
+- groupify.ai — opened, no contributor or submit wording — https://groupify.ai/new-tool-form
+- havnai.com — opened, no contributor or submit wording — https://havnai.com/submit
+- spiff.store — submit page still up; page mentions payment — https://spiff.store/submit-tool/
+- showmebest.ai — submit page still up; page mentions payment — https://showmebest.ai/submit
+- thankjohn.com — submit page still up; page mentions payment — https://thankjohn.com/get-started
+- thatsmy.ai — submit page still up; page mentions payment — https://thatsmy.ai/submit-tool
+- victrays.com — submit page still up — https://victrays.com/submit-ai-tool/
+- yaatd.com — submit page still up; page mentions payment — https://yaatd.com/submit/

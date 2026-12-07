@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/growth-org
+Run folder: /root/offpage-runner/out/signup/roshan/growth-org-20261116-201859
+fb240337a7bc27247b16ef5343f5e9dbbc92320fc008531b4106b524b3b8c273
+agent=agent-638d69e9-c210-4299-b8be-347a70d0dca9 run=run-b2e18149-847a-4930-a2ec-7ef9b4eafc87
+(node:2510764) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+https://growth.org/ redirects to HubSpot (hubspot.com). The forum is HubSpot Community at community.hubspot.com. Sign-up for r.osha.n.187323@gmail.com via Google OAuth reached onboarding (name, role, company https://www.roshan.af/) but stalled at HubSpot reCAPTCHA (“Verify that you're human” / “I'm not a robot”) before “Create my account”; email signup hits the same CAPTCHA. Sign-in with Google returns “That email address doesn't exist” until signup completes. community.hubspot.com also showed Cloudflare “Performing security verification.” No HubSpot/Community account or public profile was created; website link not added.

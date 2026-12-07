@@ -1,0 +1,25 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/waze
+Run folder: /root/offpage-runner/out/signup/roshan/waze-20261118-144224
+ce9ebb5ce157b9bd9db21ded8fa8c86c13fc4ae72e4e421997cb700cd367a017
+Opened https://www.waze.com/
+locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for getByLabel(/bio|about|description/i).first()
+    - locator resolved to <a href="/about" target="_self" class="glue-footer__link" aria-label="About Us link opens in same tab or window" data-tracking="{"event":"footer_select","eventParams":{"footerSection":"About Waze","linkText":"About Us","linkType":"internal","navName":"About Us"}}"> About Us </a>
+    - fill("Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces.")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+model=claude-sonnet-5-5 effort=medium
+page-text 1692
+page-text 290
+page-text 2064
+page-text 2036
+page-text 1897
+page-text 1657
+page-text 947
+page-text 346
+page-text 1169
+recipe saved → /root/offpage-runner/out/recipes/waze
+blocked_other  user=  url=
+Waze has no web signup or public brand profile with a bio or website field. I couldn't create a listing, so there is no public URL, no username, and the website link is not visible. What I tried: 1. Opened waze.com. The script had stopped because the "bio" locator matched the footer "About Us" link. The page has no profile form. 2. Clicked Login, then Sign in with Google, then chose r.osha.n.187323@gmail.com and typed the password. 3. Google sign-in succeeded, but Waze returned to the sign-in page with "Your Google account isn't connected to Waze". Waze accounts are created in the mobile app, and no web account creation was offered. 4. /signup returned a 404. Business listings go through the Waze Ads or Partners programs, which are separate from a free profile. Recipe for another brand: 1. Open {site}. 2. Click Login. 3. Click "Sign in with Google". 4. Choose {brand.email}. 5. Enter the Google password. 6. If the page says the Google account isn't connected, there is no web signup, so stop.

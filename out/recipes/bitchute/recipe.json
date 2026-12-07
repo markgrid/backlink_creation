@@ -1,0 +1,35 @@
+{
+  "platform": "bitchute",
+  "client": "roshan",
+  "saved_at": "2026-11-18T16:11:04.952Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Signup on BitChute did not complete. The Cloudflare \"Verify you are human\" checkbox in the signup modal never ticked. I clicked it three times, by coordinates and by text, and it stayed unticked, so \"I Agree - Create account\" stayed disabled. No account was created, so there is no public URL, no username and no website link. The site has no Google sign-in; it only offers a form.\nSteps tried:\n1. Open {signup url}, then click \"Sign up\" in the header to open the registration modal.\n2. Fill Username ({brand.username}), Email ({brand.email}), Password and Confirm password.\n3. Tick \"Yes, I do.\" for the policies.\n4. Click the Cloudflare Turnstile checkbox, which did not tick.\n5. \"I Agree - Create account\" stayed greyed out and could not be clicked.\nI did not continue to the upload step because it needs an account.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/bitchute-20261118-160852",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

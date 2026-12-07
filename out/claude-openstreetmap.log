@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/openstreetmap
+Run folder: /root/offpage-runner/out/signup/roshan/openstreetmap-20261116-130032
+9a300092bca4d406b8b260b81ffbeb0dea1cd0d794cb6fb767e0d6bf7631a86c
+blocked_challenge  user=  url=
+Google sign-in worked (r.osha.n.187323@gmail.com chosen, consent given) and OpenStreetMap sent me to its sign-up form, which asked for a Display Name ("roshan", entered) and a "Verify you're a human" Cloudflare Turnstile check. I tried the check three times, each on a freshly loaded page. Each time it showed "Verifying…", then "Verify you are human", and after I ticked the box it showed "Verification failed" (Error Code 600010). I did not use any captcha-solving workaround. No OSM account was created, so there is no profile, no username, no uploaded images and no website link. Also, OSM has no company listing or free-plan flow; the website link would only go in the user profile description after sign-up.

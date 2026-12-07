@@ -1,0 +1,132 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/venngage
+Run folder: /root/offpage-runner/out/signup/roshan/venngage-20261118-125351
+1a0487a9ec520c9b82da6b24a1ced6b076d26d0cfc9ab4c520a804214d31743a
+Opened https://venngage.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1745
+page-text 237
+page-text 1628
+page-text 1466
+page-text 1688
+page-text 1448
+page-text 158
+page-text 158
+page-text 158
+page-text 615
+page-text 158
+page-text 158
+page-shot 214
+page-shot 214
+page-text 158
+page-text 158
+page-text 182
+page-text 237
+page-text 158
+page-text 237
+page-text 88
+page-text 88
+page-shot 211
+page-shot 211
+page-shot 211
+page-shot 211
+page-text 88
+page-text 155
+page-text 88
+page-text 237
+page-text 88
+page-text 237
+page-text 88
+page-text 237
+page-text 88
+page-text 302
+page-text 323
+page-text 290
+page-text 414
+page-text 284
+page-text 481
+page-text 285
+page-text 251
+page-text 297
+page-text 281
+page-text 87
+page-text 87
+page-text 87
+page-shot 143
+page-text 260
+page-text 155
+page-text 87
+page-text 155
+page-text 155
+page-text 150
+page-text 150
+page-text 135
+page-text 225
+page-text 1400
+page-text 1409
+page-text 146
+page-shot 147
+page-shot 147
+page-shot 147
+page-shot 147
+page-text 290
+page-shot 1421
+page-text 161
+page-text 161
+page-text 228
+page-text 138
+page-text 1349
+page-text 138
+page-text 138
+page-text 1349
+page-text 1349
+page-shot 194
+page-text 1349
+page-text 138
+page-text 138
+page-text 1310
+page-text 138
+page-shot 194
+page-text 1310
+page-shot 194
+page-text 1314
+page-text 1310
+page-text 1310
+page-text 1314
+page-shot 1366
+page-text 1310
+page-text 1539
+page-text 1474
+page-text 1501
+page-shot 194
+page-text 1514
+page-text 1424
+page-text 1316
+page-text 1310
+page-text 138
+page-text 1310
+page-text 1354
+page-text 1310
+page-text 138
+page-shot 117
+page-text 184
+recipe saved → /root/offpage-runner/out/recipes/venngage
+done  user=Roshan Team  url=https://infograph.venngage.com/ps/ab4Jb9tx9E
+Account created and one design published to the web. The public page loads at https://infograph.venngage.com/ps/ab4Jb9tx9E, but its text is not readable.
+
+- **Link:** The https://www.roshan.af/ link is in the design's footer text as plain text with the short bio. I could not see it in the public page's text because the design draws on a canvas.
+- **Title:** The public page title showed as "- by Roshan Team [Infographic]", so the title "Roshan: Company Overview" may not have carried over to the public page. The editor title is "Roshan: Company Overview".
+- **Anchor text:** The anchor text is the bare URL, not "Roshan".
+- **Heading text:** The heading ("Roshan Company Overview") is tiny.
+- **Not done:** No PDF upload (Venngage has no file upload for this), no username step, no profile picture or cover image. The site showed none of these.
+- **Username:** "Roshan Team" (first name "Roshan", last name "Team").
+- **Password:** I set the password Roshan#Venn2026x for the email signup.
+
+**Recipe:**
+1. On {brand.url}, click "Sign up for free". This goes to infograph.venngage.com/signup. "Sign up with Google" bounced back to /signin without creating an account, so use the email form.
+2. Click the First Name field, type {brand.first}, then Tab and type {brand.last}, Tab, {brand.email}, Tab, a password. Press Enter.
+3. Survey: pick purpose "Work", organization "Enterprise(>500)", role "Communications", then Continue. Click "Skip personalization" on the brand kit step.
+4. Click "Customize a template". Pick Infographic, then Continue. Click any 3 template designs, then Continue.
+5. On the templates page, click Create on a free template, then "Edit manually".
+6. Click the title box at the top of the editor and type "{brand.name}: Company Overview", then Enter.
+7. Double-click a heading and a footer text box, select all, and type {brand.bio} plus the {brand.url} link. Set the text colour to white for readability on dark areas.
+8. Click the share icon at the top right, go to the Publish tab, and click Publish ("Publish to web"). Click "Copy link". Paste into a text box to read the public URL (https://infograph.venngage.com/ps/{id}), then undo the paste.

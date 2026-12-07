@@ -1,0 +1,30 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ambitionbox
+Run folder: /root/offpage-runner/out/signup/roshan/ambitionbox-20261118-143459
+7a536e84c038a588d14ebcda7ddeddcc46cbe9a90c784e28ba75999183fe3a4f
+Opened https://www.ambitionbox.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1082
+page-text 1728
+page-text 178
+page-text 785
+page-shot 273
+page-text 808
+page-text 128
+page-text 785
+page-text 823
+page-shot 366
+page-text 2087
+page-text 1830
+page-text 2075
+page-text 1812
+page-shot 939
+page-text 1672
+recipe saved → /root/offpage-runner/out/recipes/ambitionbox
+blocked_other  user=  url=
+No Roshan listing was created and no public URL exists. AmbitionBox only lets companies create or claim a profile through its employer portal, and that portal accepts work email addresses only.
+1. I opened https://www.ambitionbox.com/ and clicked "For Employers", then "Get started for FREE". That led to employer.ambitionbox.com/login.
+2. I typed r.osha.n.187323@gmail.com into "Enter your work email address" and submitted. The page showed "Only official email addresses allowed".
+3. I clicked "Google Workspace" and picked r.osha.n.187323@gmail.com in the Google account chooser. I entered the password at Google's prompt. The popup closed, and the login page again showed "Only official email addresses allowed". I was not logged in.
+4. The other options were "Naukri Recruiter Account" and "Office 365". Both need an account or domain I don't have, so I did not try them.
+The consumer side of AmbitionBox has no company-creation form. It only offers reviews, salaries and discussions, and I was told not to write reviews. To finish this, someone needs a Roshan domain email such as media.relations@roshan.af to sign up on the employer portal.
+Link added: no. Username: none.

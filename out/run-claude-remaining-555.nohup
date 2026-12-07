@@ -1,0 +1,4 @@
+Terminated
+environment: line 1: 2997567 Killed                  ./claude-signup.sh roshan "$p" > "out/claude-rem-$p.log" 2>&1
+environment: line 1: 4014554 Killed                  ./claude-signup.sh roshan "$p" > "out/claude-rem-$p.log" 2>&1
+environment: line 1: 4109259 Killed                  ./claude-signup.sh roshan "$p" > "out/claude-rem-$p.log" 2>&1

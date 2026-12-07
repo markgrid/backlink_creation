@@ -1,0 +1,56 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/reverbnation
+Run folder: /root/offpage-runner/out/signup/roshan/reverbnation-20261118-155655
+a061c4c6e4b23706136a14a7b9513d5161ae6078f044729170baa1198cf7d684
+Opened https://www.reverbnation.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 110
+page-text 616
+page-text 323
+page-text 120
+page-text 616
+page-text 799
+page-text 1058
+page-text 77
+page-shot 213
+page-text 1113
+page-text 1246
+page-shot 133
+page-text 77
+page-shot 133
+page-text 77
+page-text 77
+page-text 799
+page-text 1058
+page-text 1113
+page-text 1246
+page-shot 133
+page-text 77
+page-text 77
+page-text 77
+page-text 921
+page-text 1028
+page-text 933
+page-text 957
+page-shot 966
+page-text 143
+page-text 77
+page-text 932
+page-text 77
+page-text 77
+page-shot 247
+page-text 1208
+page-text 532
+recipe saved → /root/offpage-runner/out/recipes/reverbnation
+done  user=roshanaf  url=https://www.reverbnation.com/roshanaf
+Public profile https://www.reverbnation.com/roshanaf is live and the username is roshanaf. "roshan" was already taken by another artist. The website link is visible in two places. The bio text on the public page contains https://www.roshan.af/. The profile's External Links "Website" button also exists, and clicking it opened https://www.roshan.af/. The "Roshan" anchor text could not be set because the button is labelled "Website". The account, logo and cover were already in place before this run. I did not do the separate public-item upload from the goal, because ReverbNation has no such item type. The profile bio and cover image serve as the item. I did not check that the bio's Kabul/1001 location came from the earlier script. The free plan was used throughout.
+
+Recipe:
+1. Open https://www.reverbnation.com/signup. If already signed in, it redirects to /dashboard, so continue from there.
+2. Click Public Profile, then click "Add one..." under Bio. A modal "Edit Artist Information" opens.
+3. Upload {brand.logo_square} to the Profile Picture file input.
+4. Type "{brand.short_bio} Website: {brand.url}" into the trix-editor.
+5. The modal's Save button is below the visible area. Click inside the editor, press Tab, then press Enter to save. Reload to confirm the bio saved.
+6. Click "Add one..." under Cover Image and upload {brand.cover_banner}. It saves automatically.
+7. Type {brand.handle} into the Handle field and press Enter. Try the handles in order until one is accepted.
+8. Open the External Links "Website" button and confirm it points to {brand.url}. If it is empty, use the pencil icon to add {brand.url}.
+9. Open https://www.reverbnation.com/{handle} to confirm the bio and link are visible.

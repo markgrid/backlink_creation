@@ -1,0 +1,65 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/journoportfolio
+Run folder: /root/offpage-runner/out/signup/roshan/journoportfolio-20261117-215914
+5dc8aeb6e9c7ccbdeb90bf994a5b238e681ae0dbe829d94bcd2020440845ee8f
+Opened https://www.journoportfolio.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1754
+page-text 1742
+page-text 1861
+page-text 1742
+page-shot 153
+page-text 97
+page-text 97
+page-text 1732
+page-text 1933
+page-text 1775
+page-text 1527
+page-text 1527
+page-shot 1717
+page-text 511
+page-text 920
+page-text 603
+page-shot 885
+page-text 157
+page-text 828
+page-text 826
+page-text 946
+page-shot 1256
+page-text 1157
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 90
+page-text 1176
+page-text 1194
+page-text 155
+page-shot 146
+page-text 1157
+page-text 1117
+page-text 1211
+page-text 1120
+page-text 808
+page-text 963
+page-text 931
+recipe saved → /root/offpage-runner/out/recipes/journoportfolio
+blocked_paid  user=roshan2  url=https://roshan2.journoportfolio.com/
+The account and profile are set up on the free plan, but the site cannot be viewed publicly without a paid plan. The page shows "Your portfolio is currently unpublished. Upgrade to publish →", and the public URL https://roshan2.journoportfolio.com/ returned "404 Page not found" in my last check. The website link is in the profile bio and visible only in the logged-in editor. I did not confirm it renders as a clickable link, and it is not public. Username/subdomain: roshan2 (assigned by the site; no handle prompt appeared).
+
+Recipe:
+1. Open {site}/register/, tick "I agree to the Terms of Service and Privacy Policy" in the "Legal Stuff" popup after clicking "Signup with Google", then click Continue.
+2. Choose the {brand.email} account, type the Google password if asked, then click Continue on the consent page.
+3. On the theme picker, click "Use this theme" on the first theme.
+4. In the "Setup your profile" wizard, fill Portfolio Title = {brand.name} and Main Heading = a short tagline. Type {brand.bio} plus "Website: roshan.af" into the Profile Bio.
+5. Select the text "roshan.af" with Ctrl+End and Shift+Left, click the link icon, enter {brand.url} (text "roshan.af"), and click Insert.
+6. Upload the logo file to the Profile Image input and click Save.
+7. Click Next through Pages, Fonts and Colors, then click Skip on the portfolio items step.
+8. Publishing needs a paid plan (Get Pro), so the site stays unpublished on free.

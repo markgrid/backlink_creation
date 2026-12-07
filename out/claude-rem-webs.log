@@ -1,0 +1,9 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/webs
+Run folder: /root/offpage-runner/out/signup/roshan/webs-20261117-193351
+9d93c23b0df535e3b2d24d4e229edb273f34ffb822ee0b4836ae79879e392640
+Opened https://www.vistaprint.com/digital-marketing/webs-shutdown
+model=claude-sonnet-5-5 effort=medium
+page-text 990
+recipe saved → /root/offpage-runner/out/recipes/webs
+blocked_other  user=  url=
+Webs.com is retired. https://webs.com/ redirects to https://www.vistaprint.com/digital-marketing/webs-shutdown, which says "Webs is retired" and only promotes a new Vista x Wix website builder. There is no Webs signup or profile page, so I created no account, page or link. Steps tried: 1. Opened the signup URL, which landed on the shutdown page. 2. Read the page and found no signup, login or profile option for Webs. The Vista x Wix offer is a different service from the one assigned, so I did not use it.

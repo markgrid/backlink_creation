@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/gravatar
+Run folder: /root/offpage-runner/out/signup/roshan/gravatar-20261116-212222
+cd292027ac67c37fb9eb28f22fbe1f8e2e3b44c9866443c81fbdc41694669592
+agent=agent-103c0a54-5468-4034-8cb0-1ca12c16c053 run=run-e69ace8f-8e5a-4de1-8bb8-e7d87bacdb37
+(node:2676275) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshan187323  url=https://gravatar.com/roshan187323
+Account was already signed in (Google). Profile had bio, location, and title set. Added website link with title "Afghanistan's fastest 4G network" pointing to https://www.roshan.af/; confirmed on logged-in preview and public page https://gravatar.com/roshan187323 where the link is visible under Links. Logo upload failed: file path /app/out/signup/roshan/gravatar-20261116-212222/roshan-logo-square-512.png not found on disk; avatar remains default letter R.

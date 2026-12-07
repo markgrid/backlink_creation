@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/crunchbase
+Run folder: /root/offpage-runner/out/signup/roshan/crunchbase-20261116-213445
+20a9d15bcdeaf92702c9d0613b5137336876e3f8d45a542a869d424fb0fcc4df
+agent=agent-80beccc6-7607-4a73-b93d-6ae4c02c9e73 run=run-e5d5803b-eb23-4248-800d-f9e299755793
+(node:2707885) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not complete Crunchbase account login or signup. Google OAuth with r.osha.n.187323@gmail.com succeeded at Google, but every completion hit https://www.crunchbase.com/redirect and showed Cloudflare "Sorry, you have been blocked" (Ray IDs e.g. a5b9a0393bb3128b, a5b9a0a09f07128b), so no authenticated session was created. Direct navigation to /register sometimes blocked; /login and homepage worked intermittently. Email registration returned "An unexpected error occurred"; email/password login returned "The username or password you entered is incorrect"; magic login and Gmail search found no Crunchbase emails. Search/discover and /organization/* URLs also triggered Cloudflare blocks. Company profile and website link (https://www.roshan.af/) were never created.

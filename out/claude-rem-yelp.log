@@ -1,0 +1,34 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/yelp
+Run folder: /root/offpage-runner/out/signup/roshan/yelp-20261118-135507
+d0b7cfdbf50a68ef6a571b5fbdc47e9e6d51c57582a2e49dfc9dc1e62b6616c3
+Opened https://biz.yelp.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 487
+page-shot 93
+page-shot 93
+page-shot 93
+page-text 2135
+page-shot 2191
+page-text 491
+page-text 512
+page-text 547
+page-text 587
+page-text 608
+page-text 480
+page-text 228
+page-text 480
+page-text 691
+page-text 228
+recipe saved → /root/offpage-runner/out/recipes/yelp
+blocked_other  user=  url=
+No Yelp account or listing was created, so there is no public URL, no username, and no website link. The claim flow stops at the business phone step, which only accepts supported country codes.
+
+What I tried:
+1. The script's URL had a trailing period (https://biz.yelp.com/signup.) and returned a 404. The clean https://biz.yelp.com/signup first showed "Verifying the device...", then "You have been blocked" (bot check, ID e2f85c9d-51f7-53cf-7742-9eb32293f1f5).
+2. https://biz.yelp.com/ redirected to business.yelp.com, which loaded fine. I clicked "Verify my free listing", which opened biz.yelp.com/claim.
+3. I typed {brand.name} into "Your business name" and clicked "Add business with this name".
+4. At "Now, let's add your business email" I typed {brand.email} and clicked Continue.
+5. At "Add your business phone number" I typed the local part of {brand.phone} (799971333) and clicked Continue. The page said "Sorry, the phone number you provided is not supported." The country-code dropdown shows only about 45 codes (+54, +61, +1, +91 and so on) and I did not see +93 for Afghanistan.
+6. I found no skip option on that page.
+
+I did not use a different country's number. That would put a false phone number on the listing, and the task says not to invent facts. The new listing was also defaulting to Mumbai, MH 400017, not Kabul. A person could retry from a different network and try the claim flow with a supported business phone.

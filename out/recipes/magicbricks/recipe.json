@@ -1,0 +1,36 @@
+{
+  "platform": "magicbricks",
+  "client": "roshan",
+  "saved_at": "2026-11-19T02:57:13.508Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Not finished: no Roshan listing or website link was created on Magicbricks. 1) Opened the homepage, clicked Login, then Login/Sign Up, which goes to accounts.magicbricks.com/userauth/login. That page offers only a mobile-number login (with an image captcha) and \"Sign in with Google\". 2) Clicked Sign in with Google and chose r.osha.n.187323@gmail.com. Google asked for the password, which I typed and submitted. The Google popup then closed, and the browser reported the page or context as closed. 3) Reloaded the homepage and it still showed \"Login\", so the sign-in did not complete. A second Google attempt did nothing visible. 4) Even with a login, Magicbricks only has property listings (Post Property, Buyer/Owner or Agent/Builder). These need an Indian mobile number and are for real estate. There is no company or brand profile and no place for a website link, so the Roshan goal cannot be met. Recipe for another brand: 1. Open the login page. 2. Click Sign in with Google. 3. Pick {brand.email}. 4. Enter the Google password. 5. Look for a profile or brand field for {brand.url}. None exists on this site.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/magicbricks-20261119-025618",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

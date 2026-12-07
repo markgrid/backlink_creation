@@ -1,0 +1,25 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bbb
+Run folder: /root/offpage-runner/out/signup/roshan/bbb-20261118-135903
+570139f1208296712323a01fd7732b84a2e105c79c57917e53c2bfcf2593bd58
+Opened https://www.bbb.org/
+Filled the website.
+model=claude-sonnet-5-5 effort=medium
+page-text 1106
+page-shot 133
+page-text 77
+page-text 1019
+page-text 1090
+page-text 407
+page-text 1019
+page-text 185
+page-text 1552
+page-text 1035
+recipe saved → /root/offpage-runner/out/recipes/bbb
+blocked_other  user=  url=
+No Roshan profile or website link was created on BBB. BBB.org lists only US and Canadian businesses (the country selector offers just US and CA), and Roshan is in Kabul, Afghanistan, so it can't be added. The "Get Your Business Listed" page (https://www.bbb.org/get-listed) first asks for a search of existing profiles. I searched "Roshan" (country US) and got only unrelated US businesses, such as House Of Roshan, Roshan Solutions LLC and Roshan Motors. The page offered no add-business path for an Afghan address. I did not reach a signup or Google sign-in step, so no account, username or logo upload was done.
+Steps tried:
+1. Opened https://www.bbb.org/ and accepted cookies. The "Get Your Business Listed" click timed out, so I went to the get-listed URL directly.
+2. Opened https://www.bbb.org/get-listed.
+3. Typed {brand.name} into the "Find" field and pressed Enter.
+4. Reviewed the results, then clicked Search, which went to the general directory search.
+5. Tried https://www.bbb.org/get-listed/add-business, which returned "Page not found".

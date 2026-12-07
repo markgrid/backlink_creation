@@ -1,0 +1,22 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tistory
+Run folder: /root/offpage-runner/out/signup/roshan/tistory-20261118-200745
+4ed6383324451f76b403ab56dcddfd77e532a8e394d56718736d418816b971da
+Opened https://www.tistory.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 870
+page-text 870
+page-text 133
+page-shot 619
+page-text 851
+page-text 967
+page-text 1650
+page-text 660
+page-text 660
+page-text 660
+page-text 660
+page-text 660
+page-text 660
+page-text 660
+recipe saved → /root/offpage-runner/out/recipes/tistory
+blocked_other  user=  url=
+No Tistory account or article was created. Tistory has no Google sign-in or email signup. The only login is "카카오계정으로 로그인" (Kakao Account), and the client has no Kakao account. I started a Kakao signup instead. After "I have an email account." the page showed a terms-agreement step (14+ confirmation, required Kakao terms, optional items, an "Agree" button). My clicks on the checkboxes, "Agree to All Terms" and "Agree" were accepted but the page never changed (same #confirmTerm). I stopped there without finishing the Kakao account. Kakao signup normally also verifies by phone or email, so it would likely have run into a phone requirement even if the terms step had worked. Steps tried: 1. Open https://www.tistory.com/auth/login. 2. Click 카카오계정으로 로그인. 3. Click Sign Up on the Kakao page. 4. Click "I have an email account." 5. Click the terms items and Agree (no response). Username and public URL: none. Website link visible: no.

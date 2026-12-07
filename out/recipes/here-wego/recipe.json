@@ -1,0 +1,26 @@
+{
+  "platform": "here-wego",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:42:55.194Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "No listing or profile was created. https://wego.here.com/ stayed completely blank (title \"HERE WeGo\", no visible text, no buttons) after 4 tries: look, goto the same URL, look again, and goto with a ?map= parameter. I could not see a sign-in, signup or listing form. HERE WeGo is a consumer map and navigation app, and I know of no public brand profile or website-link field on it. The task said to continue from this page, so I did not try other URLs. 1. Opened https://wego.here.com/ and read the page: blank. 2. Reloaded it: blank. 3. Read it again: blank. 4. Opened https://wego.here.com/?map=0,0,3,normal: blank. No account was made and no website link was added.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/here-wego-20261118-144233",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

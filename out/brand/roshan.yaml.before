@@ -1,0 +1,27 @@
+# Client pack: everything the runner may say about this client. No secrets here.
+#
+# approved: the runner refuses every real API call (even drafts) for this client until this is true.
+#   Set it once the account identity is settled and the texts below are filled in and approved.
+# Fill the TODO fields from MarkGrid prod Supabase, job 3aafa254-ed4a-415a-bcb3-3cc15c3e1c23
+#   (tables analysis_brand_foundation, analysis_brand_positioning). The runner refuses to run while any TODO is left.
+
+client: roshan
+approved: true
+
+brand:
+  name: Roshan
+  target_url: https://www.roshan.af/
+  anchor_text: Roshan
+  bio_short: TODO one line, under 160 characters
+  bio_long: TODO two or three sentences
+
+# One entry per article. `key` must never change once published: it is how reruns know a post already exists.
+# Use {brand.name}, {brand.target_url}, {brand.anchor_text} in the text; [[link]] becomes a link to target_url with anchor_text.
+# overrides: per-platform title/body, so each platform gets unique text.
+articles:
+  - key: intro-2026-11
+    title: TODO
+    tags: [telecom, afghanistan, mobile]
+    body: |
+      TODO article body in Markdown. Put the link somewhere natural, e.g. "... [[link]] ...".
+    overrides: {}

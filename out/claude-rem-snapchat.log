@@ -1,0 +1,93 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/snapchat
+Run folder: /root/offpage-runner/out/signup/roshan/snapchat-20261118-002836
+dfc3a16d0b9bfc8aa91254491e3d579754d809426cb5ee07ceef679c3e645dbc
+Opened https://accounts.snapchat.com/accounts/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 140
+page-shot 115
+page-text 263
+page-shot 308
+page-text 2554
+page-text 1044
+page-text 276
+page-text 86
+page-shot 212
+page-shot 142
+page-text 86
+page-shot 142
+page-shot 256
+page-text 86
+page-text 86
+page-text 86
+page-text 86
+page-text 86
+page-shot 142
+page-text 86
+page-text 86
+page-text 86
+page-text 276
+page-text 86
+page-text 86
+page-text 86
+page-text 86
+page-text 86
+page-shot 142
+page-text 276
+page-text 276
+page-text 153
+page-text 86
+page-shot 142
+page-text 153
+page-text 276
+page-shot 142
+page-text 364
+page-text 86
+page-shot 142
+page-text 276
+page-text 86
+page-text 268
+page-shot 151
+page-text 472
+page-shot 515
+page-text 2554
+page-text 2317
+page-text 1044
+page-text 953
+page-text 475
+page-text 652
+page-text 291
+page-text 686
+page-shot 115
+page-text 2554
+page-text 1044
+page-text 953
+page-text 276
+page-text 153
+page-text 153
+page-text 153
+page-text 153
+page-text 86
+page-text 86
+page-text 86
+page-shot 142
+page-text 364
+page-shot 142
+page-text 386
+page-shot 142
+page-text 86
+page-text 153
+page-text 86
+page-shot 142
+recipe saved → /root/offpage-runner/out/recipes/snapchat
+blocked_challenge  user=  url=
+Snapchat refused to create the account, so there is no profile and no website link. Each attempt ended with "We couldn't create your account. If you're using a VPN or proxy, turn it off and try again." Snapchat appears to block this network or browser. No public URL and no username were obtained. Login with the same Google account also fails ("accountNotFound"), so nothing was created. Nothing was done in a way that would change the Google account.
+
+Steps tried:
+1. Opened https://accounts.snapchat.com/v2/signup. The script's URL had a trailing period and gave a 404, so I dropped the period.
+2. Clicked the "Sign in as {brand.name}" Google button, picked {brand.email}, and was returned to Step 1 of 2 with the email locked.
+3. Filled First name={brand.name}, Month=January (click the field, press ArrowDown, press Enter), Day=15 (a text input), Year=1990 (a text input), Username={username candidate}, and a password.
+4. Clicked "Agree and Continue". A "Find all your friends" dialog appeared, and I clicked "Skip".
+5. Tried usernames "roshan", "roshanaf" and "roshanofficial". Each time the form showed the VPN/proxy error. For "roshan" the first run showed no error text, but a later login showed no account existed.
+6. The public page snapchat.com/@roshan belongs to a different user, "Roshan_singh_6565". It is not Roshan's.
+
+This needs a different network or IP, or a manual signup. Details for the retry: the Day and Year fields are plain inputs, the Month dropdown only responds to keyboard input, and the signup page loads blank for several seconds.

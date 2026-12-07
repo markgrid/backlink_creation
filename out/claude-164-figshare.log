@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/figshare
+Run folder: /root/offpage-runner/out/signup/roshan/figshare-20261119-034605
+89ff8560a80593d6b62ef21ceec8988ce2209e0e2f2b8b4a4748e3e66b95fd37
+Opened https://figshare.com/account/register.
+model=claude-sonnet-5-5 effort=medium
+page-shot 122
+page-shot 121
+page-shot 105
+recipe saved → /root/offpage-runner/out/recipes/figshare
+blocked_challenge  user=  url=
+figshare.com returned a bare "403 Forbidden" page for every request. I tried https://figshare.com/account/register twice and the homepage https://figshare.com/ once, and all three gave the same result. The signup form never loaded, so no account, profile or website link was created. No username was obtained and the link is not visible. Recipe attempted: 1. Open {signup_url}. 2. Look for the Google sign-in or the form. 3. Fill the name, email and bio. Only step 1 was reached, and it was blocked by the 403, which looks like an IP or WAF block. It probably needs a different network or proxy, as described in LOCAL-HANDOFF.md.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/foursquare
+Run folder: /root/offpage-runner/out/signup/roshan/foursquare-20261116-211447
+d2c452d6b0894b9a56a349f1a7af7ba7f6dd827a1b98b22d54e7d3bf5cd735e3
+agent=agent-c8fe344d-c445-4fb4-813d-4af9cffd1ccd run=run-df45aa96-6493-4462-8191-2b3ddfe82a5a
+(node:2657942) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Signed into Google for Placemaker Tools (r.osha.n.187323@gmail.com) via Developer/Placemaker OAuth, but step-2 profile signup cannot complete: checking the terms box shows “Please open and read both policies before continuing” even after opening Placemaker Terms and Consumer Privacy from the form (same-tab navigation does not satisfy the gate; browser back does not work). For Foursquare City Guide / consumer listing, email OTP login works (codes from Gmail) but account creation at app.foursquare.com/oauth2/signup requires Google reCAPTCHA (“I’m not a robot”); the widget shows “This site is exceeding reCAPTCHA Enterprise free quota” and Continue stays disabled—no business profile, place listing, or roshan.af link was created. foursquare.com main site is B2B (Log In → product consoles only; no traditional brand profile signup).

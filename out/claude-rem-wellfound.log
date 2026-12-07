@@ -1,0 +1,66 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wellfound
+Run folder: /root/offpage-runner/out/signup/roshan/wellfound-20261117-230003
+2dc62b6cb66903e7a3103f84dd5d2619a21fabf13211529350ef733bb7c4815f
+Opened https://wellfound.com/join.
+model=claude-sonnet-5-5 effort=medium
+page-text 194
+page-text 465
+page-shot 214
+page-shot 147
+page-text 288
+page-text 333
+page-text 289
+page-text 394
+page-text 699
+page-text 164
+page-shot 225
+page-shot 218
+page-text 674
+page-text 708
+page-text 92
+page-text 92
+page-shot 215
+page-text 92
+page-text 159
+page-text 890
+page-text 727
+page-text 92
+page-text 159
+page-text 753
+page-text 727
+page-text 836
+page-text 746
+page-text 92
+page-text 92
+page-text 92
+page-text 837
+page-text 92
+page-text 92
+page-text 92
+page-text 92
+page-shot 215
+recipe saved → /root/offpage-runner/out/recipes/wellfound
+blocked_other  user=  url=
+I did not create a public Wellfound profile, so there is no public URL, no username and no visible website link. Wellfound's company setup needs a work email on the company's own domain (roshan.af), and I only have r.osha.n.187323@gmail.com. I did not try the Gmail address in the form, so I haven't confirmed Wellfound would reject it.
+
+What I tried:
+1. The page the script left open, https://wellfound.com/join., had a trailing dot and returned a 404. I opened https://wellfound.com/join instead, which went to /onboarding/recruit (the recruiter/company flow). It already had a signed-in session.
+2. I dismissed the "Let's get started" modal, typed https://www.roshan.af/ into Website and clicked Continue.
+3. Wellfound said "Roshan Telecommunication is already on Wellfound". To join it, I would have to verify media.relations@roshan.af, which I can't access, so I clicked "Create a new one" instead.
+4. On the company details form I filled the following:
+   - Company Name: Roshan.
+   - Logo: uploaded from /root/offpage-runner/out/signup/roshan/wellfound-20261117-230003/roshan-logo-square-512.png. The /app/... path did not exist.
+   - One-line pitch: "Afghanistan's leading total communications provider".
+   - Location: Kabul, Afghanistan.
+   - Markets: typed "Telecommunications".
+5. The form is still incomplete: Number of employees, Work Email, Name, Role and the terms checkbox are empty. The dropdown and email fields timed out on clicks, and I never got past them.
+6. The Work Email field says "Work email should match company domain". Nothing was submitted, and no company page, profile or website link exists.
+
+Recipe for another brand (it would still need a work email on {brand.url}'s domain):
+1. Open https://wellfound.com/join.
+2. Type {brand.url} into Website and click Continue.
+3. If the company already exists, click "Create a new one".
+4. Fill Company Name with {brand.name} and upload the logo.
+5. Fill the one-line pitch with {brand.bio}, then set Location and Markets.
+6. Set Number of employees, then enter a work email on the brand's own domain (not {brand.email} if that is a Gmail address).
+7. Fill your name and role, tick the terms box, and click Next.

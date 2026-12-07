@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/feedspot
+Run folder: /root/offpage-runner/out/signup/roshan/feedspot-20261116-124613
+e5937ff1cc0c25c1dd6feddc44f66106e0e9ac870d47a35763798f4b11221ff1
+blocked_challenge  user=  url=
+The Feedspot home page loaded once. After I clicked Login, every Feedspot page I tried showed a Cloudflare "Sorry, you have been blocked" page. I tried /login, then / again, three attempts in all, and the block stayed each time. The Ray IDs were a5b6998d38802e56, a5b699a189c52e56 and a5b699ab0e302e56. The page has no captcha or button I could use to get past it. No account or profile was created and no article was published, so no public URL or username exists and the website link is not visible anywhere. Someone needs to unblock this IP address or try from a different network.

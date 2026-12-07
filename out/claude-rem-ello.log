@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ello
+Run folder: /root/offpage-runner/out/signup/roshan/ello-20261118-010122
+7c5c6a45b8659a4f46f07a1b55ea5cb02926753e9661659384e304a88f7309f1
+Opened https://bestnotgamscasinos.co/
+model=claude-sonnet-5-5 effort=medium
+page-text 2303
+page-text 117
+page-text 117
+page-text 117
+recipe saved → /root/offpage-runner/out/recipes/ello
+blocked_other  user=  url=
+Could not reach Ello. Three goto attempts (https://ello.co/join, https://ello.co/, https://ello.co/join) all left the browser on https://bestnotgamscasinos.co/. That is an unrelated non-GamStop casino affiliate page with no signup form. I did not create an account or add a link, and I did not interact with that site. Steps tried: 1) browser_look on the stopped page, which showed the casino site. 2) browser_goto to the ello.co URLs, each returning "page unchanged" on the casino site. Public URL: none. Username: none. Link visible: no. The ello.co domain appears to redirect to that site, or the browser session is stuck on it. It needs a manual check of the correct Ello URL, or a different network or proxy.

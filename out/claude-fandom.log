@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/fandom
+Run folder: /root/offpage-runner/out/signup/roshan/fandom-20261116-124438
+80283834445c850daf86821cf3a1c4dd1c41d294bf3ee134b1bfcd43b3805c8e
+blocked_challenge  user=  url=
+Fandom account was not created. Cloudflare's "Performing security verification / Verify you are human" check on auth.fandom.com and www.fandom.com never let me through. The Google step worked: I picked r.osha.n.187323@gmail.com and clicked Continue. Fandom then went back to the Cloudflare page. I ticked the "Verify you are human" checkbox about four times across three loads. Each time it showed "Verifying you are human…" and then restarted with a new Ray ID (the latest was a5b6985d28d83849). No account, username, page or link exists. I did not use any captcha-solving or spoofing workaround.

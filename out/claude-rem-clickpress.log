@@ -1,0 +1,39 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/clickpress
+Run folder: /root/offpage-runner/out/signup/roshan/clickpress-20261118-151319
+5d7a6579ef754544e5ef420567af2a6c56e04614ed54f3df707992b605f7bb01
+Opened https://www.clickpress.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 250
+page-text 1244
+page-text 567
+page-text 154
+page-text 157
+page-text 605
+page-text 89
+page-text 89
+page-text 89
+page-text 89
+page-text 567
+page-text 154
+page-text 157
+page-text 89
+page-text 605
+recipe saved → /root/offpage-runner/out/recipes/clickpress
+blocked_challenge  user=  url=
+I couldn't create the account, so there is no profile, no public URL and no website link. Registration is stuck on a security check that I can't see or answer.
+
+1. https://www.clickpress.com/ only shows "New site is coming soon". Its "here" link goes to the archive at https://archive.clickpress.com/releases/.
+2. From the archive I clicked Register (https://archive.clickpress.com/register). The form has only Email and Username fields and a newsletter checkbox.
+3. I filled Email with r.osha.n.187323@gmail.com and Username with "roshan", then clicked "Register »". I did this on two separate loads of the page.
+4. Each time the page returned "Please complete the security question". No question or captcha widget appears in the page text, and the tool gave me no screenshot, so I could not see or answer it. Pressing Enter and clicking Register again changed nothing.
+5. I did not try the other usernames, because the username was never the problem.
+6. I toggled the newsletter checkbox off once by mistake while looking for the security field. It was not turned back on.
+
+The archive has no Google sign-in. I never reached email confirmation, onboarding or any profile fields, so the logo and the "Roshan 4G network" link were never added.
+
+Reusable recipe, for a site like this:
+1. Open {brand.url_signup}. If it only shows a coming-soon page, follow the "archive" link.
+2. Click Register.
+3. Fill Email with {brand.email} and Username with {brand.username}.
+4. Click "Register »".
+5. Answer the security question if one is shown. This is the step that blocked me.

@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tildes
+Run folder: /root/offpage-runner/out/signup/roshan/tildes-20261118-011130
+2d3643bf57ea8652e2b815418c4f105e20fe148f87cdac3903a7e2a21a0f7757
+Opened https://tildes.net/
+model=claude-sonnet-5-5 effort=medium
+page-text 993
+page-text 1149
+recipe saved → /root/offpage-runner/out/recipes/tildes
+blocked_other  user=  url=
+Tildes registration is invite-only. https://tildes.net/register says "Registration is currently invite-only. You must have a valid invite code." The form has only Invite Code, Username, Password, Confirm password and a Terms checkbox. There is no Google button and no email signup, and I have no invite code, so I could not create an account. Steps tried: 1. Opened https://tildes.net/. 2. Opened /register and read the form. No profile or website link was created.

@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/skyrock
+Run folder: /root/offpage-runner/out/signup/roshan/skyrock-20261117-214352
+4c369bfda15ae6d35866439b0498408783e2ad58b295d6f9cb7cfbc709280c59
+Opened https://skyrock.fm/?orig=skyrock.com
+model=claude-sonnet-5-5 effort=medium
+page-text 1387
+page-text 341
+page-text 72
+page-text 76
+recipe saved → /root/offpage-runner/out/recipes/skyrock
+blocked_other  user=  url=
+No signup or blog platform is reachable. 1) Opened https://skyrock.com/signup.php. It redirected to https://skyrock.fm/?orig=skyrock.com, a French radio site (menu: Accueil, Radios, Podcasts, Vidéos, Actus, and so on). 2) Tried https://skyrock.com/m/account/signup and https://www.skyrock.com/signup.php. Both redirected to the same radio homepage. 3) The page has no login, account creation or blog publishing feature, only a newsletter signup. No account, profile or article was created and no website link was placed.

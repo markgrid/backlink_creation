@@ -1,0 +1,32 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/landingfolio
+Run folder: /root/offpage-runner/out/signup/roshan/landingfolio-20261118-132726
+95fa7031950706dbc9d7c76c0e16aad3277503d048cc57f86f227a310cecc5fc
+Opened https://www.landingfolio.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1117
+page-text 710
+page-text 795
+page-text 160
+page-text 163
+page-text 170
+page-text 95
+page-text 795
+page-text 788
+page-text 209
+page-text 696
+page-text 696
+page-text 148
+page-text 1113
+page-text 1426
+page-text 585
+page-text 82
+page-text 1117
+recipe saved → /root/offpage-runner/out/recipes/landingfolio
+blocked_paid  user=  url=
+No public profile or website link was created. Landingfolio's only way to add a site is "Submit a design", and the /submit page says "Submissions are a member perk" ($49/year or $59 forever). I stayed on the free plan. I could not tell whether the account is active. The login form sent me to the homepage, but the header still showed "Log in" on later pages. I did not confirm that the Roshan account exists. /account is a 404, and /profile and /settings showed no profile or settings page. Nothing was published, so there is no public URL, and no username was set. The website link is not visible anywhere. The account password I set, if the account exists, is Rsh!Lf2026#qx7.
+
+Steps tried:
+1. Opened the homepage, then clicked Log in. The page has only an email/password form and no Google option.
+2. Clicked "Create a free account" and filled Email = {brand.email}, Password, and Repeat password. Ticked the terms checkbox and clicked Sign up. The page showed no confirmation.
+3. Went to /login and entered {brand.email} and the password. Clicked Log in and landed on the homepage.
+4. Opened /submit, which is paywalled. Also tried /account (404), /profile and /settings, which showed no profile fields.

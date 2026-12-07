@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/podbean
+Run folder: /root/offpage-runner/out/signup/roshan/podbean-20261116-204128
+0715976eab2ed0083e77eab7254e29bde827b6f285a96d7e9e4ac566ba8ff927
+agent=agent-d58cfc9f-bbc4-49a9-b17a-cd659e4bc24c run=run-710452e4-9dc8-4d6a-8501-3dd953b5fd80
+(node:2572167) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Podbean.com is behind Cloudflare bot protection. After loading the homepage successfully once, every navigation (Log in, register, refresh, homepage) shows “Performing security verification” / “This website uses a security service to protect against malicious bots” with only a loading spinner—no checkbox, Google sign-in, or email form ever appeared despite ~2+ minutes of waiting, F5 refresh, and click attempts. Could not reach signup/login to use Google (r.osha.n.187323@gmail.com) or create Roshan profile. Public URL and username not obtained; website link not added.

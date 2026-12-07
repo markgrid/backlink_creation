@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sitepoint-forums
+Run folder: /root/offpage-runner/out/signup/roshan/sitepoint-forums-20261117-030810
+f1fdf9aa9a365989ddf14f837a0c39c64f6b48df71cd7ed1e67500a774590119
+agent=agent-a791a721-83b6-4df7-b304-95fcbd1fa18b run=run-adae50cc-7906-4dbe-bd40-c1f11d9df2f7
+(node:3533611) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshan187323  url=https://www.sitepoint.com/community/u/roshan187323
+Signed into SitePoint Community via Google (r.osha.n.187323@gmail.com); /community/register does not exist so used existing SSO-linked account. Filled profile About me (short + long bio), Location (Kabul, Afghanistan), and Web Site (https://www.roshan.af/). Public summary (Expand) shows bio and visible text "roshan.af" with https://www.roshan.af/. Username remains roshan187323 (Discourse username edit did not open; preferred handles unavailable). Logo upload failed: provided logo file path not found on disk. No paid wall; free Discourse profile only. Default avatar unchanged.

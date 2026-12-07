@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/publish0x
+Run folder: /root/offpage-runner/out/signup/roshan/publish0x-20261117-025036
+9a27666baa576bbb8b1ba40b786c0ccdeb66fa28862e36c3c156d4c1baacf4d8
+agent=agent-f7676739-5562-4418-ae4f-511e2dfd7d47 run=run-07573c73-c90d-4efa-a995-60c9a41cb711
+blocked_challenge  user=  url=
+Publish0x is behind Cloudflare. The homepage loaded once, but clicking Sign Up opened /register and showed Cloudflare "Sorry, you have been blocked" / "You are unable to access publish0x.com". Retrying the homepage and /login returned the same block page (Ray IDs a5bb6e4bed228ee8, a5bb6e7588078ee8, a5bb6e96c9e88ee8). No Google sign-in, registration, or article publishing was possible.

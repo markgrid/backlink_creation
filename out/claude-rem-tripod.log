@@ -1,0 +1,14 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tripod
+Run folder: /root/offpage-runner/out/signup/roshan/tripod-20261117-202216
+5e365897d90757aa234808f6a662c7cce70a03710d900af6fa7536e53a48a50c
+page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tripod.com/
+Call log:
+  - navigating to "https://www.tripod.com/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-shot 243
+page-shot 249
+page-shot 230
+recipe saved → /root/offpage-runner/out/recipes/tripod
+failed  user=  url=
+Tripod did not load, so no account, page or link was created. I tried: 1) goto https://www.tripod.com/, 2) goto http://tripod.com/, 3) goto https://tripod.lycos.com/. All three failed with ERR_NAME_NOT_RESOLVED (DNS_PROBE_FINISHED_NXDOMAIN, "This site can't be reached"). I did not reach any signup form, so there is no recipe to give. Username: none. Public URL: none. Website link visible: no.

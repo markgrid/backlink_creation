@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/weibo
+Run folder: /root/offpage-runner/out/signup/roshan/weibo-20261118-203554
+05e47db56feed2f10935c22b2eb385fa93a30147abcb8e172d6b40e179006c71
+Opened https://weibo.com/newlogin?url=https%3A%2F%2Fweibo.com%2Fsignup.
+model=claude-sonnet-5-5 effort=medium
+page-text 800
+page-text 346
+recipe saved → /root/offpage-runner/out/recipes/weibo
+blocked_phone  user=  url=
+Weibo sign-in/sign-up requires a phone number (+86 SMS code), a QR scan with the Weibo mobile app, or WeChat login. There is no Google or email signup option. Steps tried: 1) Opened https://weibo.com/newlogin?url=.../signup. 2) Clicked 登录/注册, which went to passport.weibo.com/sso/signin. 3) The page showed only QR login, SMS code login (+86 phone), account login and WeChat login. No article was published and no link was added. Recipe: open {signup url}, click login/register, and the site demands a phone number, so it is blocked.

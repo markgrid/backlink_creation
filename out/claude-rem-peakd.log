@@ -1,0 +1,19 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/peakd
+Run folder: /root/offpage-runner/out/signup/roshan/peakd-20261117-215340
+895b312fd5026228c5dd10ced283c1e41fb2d7dde0d224c3545e9187c212d7d9
+Opened https://signup.hive.io/
+model=claude-sonnet-5-5 effort=medium
+page-text 1258
+page-text 188
+page-text 87
+page-shot 238
+page-text 188
+page-shot 221
+page-text 171
+page-text 1247
+page-text 67
+page-text 188
+page-text 87
+recipe saved → /root/offpage-runner/out/recipes/peakd
+blocked_challenge  user=  url=
+Could not create a Hive account, so nothing was posted on peakd. Steps tried: 1) Opened https://signup.hive.io/. It offers only Ecency (free, email), Hivedex ($ paid), HiveDapps (free, delayed, needs a community member to create the account) and Actifit ($2). There is no Google button. 2) Clicked Sign up under Ecency, the free email route. It went to https://ecency.com/signup?referral=ecency&, which stayed on a Cloudflare "Just a moment... Performing security verification" page with no checkbox. 3) Reloaded ecency.com/signup directly and re-entered from signup.hive.io, three attempts in all. Each time it stayed on the same Cloudflare check. No account, username, profile or article was created, and the website link is not visible anywhere.

@@ -1,0 +1,25 @@
+{
+  "platform": "iheartradio",
+  "client": "roshan",
+  "saved_at": "2026-11-18T16:06:51.220Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "No public profile or link could be created on iHeart. 1) Opened https://www.iheart.com/. The page is a listening site, and no sign-up or login control could be clicked (a click on \"Sign up\" timed out). 2) Opened the podcast submission portal https://podcasters.iheart.com/. It said \"The iHeartRadio Podcasters Portal is currently unavailable. Please check back later.\" No account was created, nothing was uploaded, and no website link is public. The podcast route would also need an existing podcast RSS feed, which Roshan does not have.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/iheartradio-20261118-160556",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,29 @@
+{
+  "platform": "github-gist",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:55:02.190Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "GitHub's signup page blocked access, so no account, profile or link was created. Link visible: no. Gist has no Google sign-in, so signup needs github.com/signup. 1) The script opened https://gist.github.com/starred, where the user was signed out. 2) I clicked \"Sign up\", which went to https://github.com/signup?return_to=... . It showed \"Access is temporarily restricted - We detected unusual activity from your device or network\", citing the IP 72.60.221.59. 3) I reloaded https://github.com/signup twice. The first reload showed \"Verification Required\" with the same unusual-activity text and no captcha or form. The second showed the same \"Access is temporarily restricted\" page. No signup form ever appeared. Next step: retry from a different IP or proxy (see LOCAL-HANDOFF.md), then replay: 1. Open {brand.url_signup}=https://github.com/signup. 2. Enter {brand.email}, a password and the username roshan (fallbacks roshanaf, roshanafghanistan, roshanofficial). 3. Enter the emailed code from Gmail. 4. Choose the free plan. 5. On the profile settings page, set Name={brand.name}, Bio={brand.bio} and URL={brand.url}, and upload the logo as the avatar. 6. Create a public gist containing a [Roshan]({brand.url}) link to confirm it is visible.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/github-gist-20261118-205359",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

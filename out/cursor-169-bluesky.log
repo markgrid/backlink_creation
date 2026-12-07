@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bluesky
+Run folder: /root/offpage-runner/out/signup/roshan/bluesky-20261116-222207
+154e7bf5ff28c25b429cd94a7bb0508896d2f85090140504990749373dbb2eab
+agent=agent-cc299bc0-5ef3-4a3a-ac0d-f185c4ef0d37 run=run-df3746b4-defd-450b-863d-953e54ff79b8
+(node:2831754) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=roshanofficial.bsky.social (not created)  url=
+Opened https://bsky.app/, started Create account (no Google sign-in offered). Completed Step 1 with r.osha.n.187323@gmail.com, password, and birth date (1990-01-15). Step 2: handles roshan and roshanaf were unavailable; roshanofficial.bsky.social was accepted. Step 3 shows hCaptcha (“Complete the challenge” — “I am human” checkbox in iframe). Many click attempts (text, selectors, iframe, click_xy at varied coordinates, keyboard Tab/Space) did not activate or pass the challenge. Sign-in with the Gmail address failed (account not created). Verified https://bsky.app/profile/roshanaf.bsky.social — “Unable to resolve handle.” Profile, bio, logo, and website link were not set.

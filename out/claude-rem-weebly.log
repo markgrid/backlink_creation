@@ -1,0 +1,22 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/weebly
+Run folder: /root/offpage-runner/out/signup/roshan/weebly-20261117-192734
+9284b67f3de65f8d98d58d416cb05ec4bcd086d6b8c44c847258dda2a8698da6
+Opened https://www.weebly.com/signup.
+model=claude-sonnet-5-5 effort=medium
+page-text 169
+page-shot 975
+page-shot 364
+page-shot 363
+page-shot 370
+page-shot 371
+page-shot 295
+page-shot 294
+page-shot 1063
+page-shot 975
+page-shot 1063
+page-shot 975
+page-shot 294
+page-shot 1063
+recipe saved → /root/offpage-runner/out/recipes/weebly
+blocked_challenge  user=  url=
+Weebly signup could not be completed, so no account, page or link exists. The URL the script left (https://www.weebly.com/signup.) had a trailing dot and returned 404. https://www.weebly.com/signup redirects to the Square signup form (app.squareup.com/signup?app=weebly...), which has no Google sign-in option. Steps tried: 1. Filled First name {Roshan}, Last name {Team}, email {brand.email}, a new password, and left Locale at India. 2. Ticked the Terms checkbox. 3. Clicked CONTINUE four times, including after closing the dialog each time. Every attempt showed the modal 'Sorry, something went wrong. If this message persists, visit https://squareup.com/help.' The form says it is protected by reCAPTCHA Enterprise, which is the likely cause. I did not try the 'Sign in' path or a different locale, and I did not check Gmail for a confirmation.

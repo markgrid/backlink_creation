@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/fandom
+Run folder: /root/offpage-runner/out/signup/roshan/fandom-20261116-213627
+4335ef1a36c800eea8ec0f95e0505060225aa1322c23b7c88040ea48be88d199
+agent=agent-99aa4ea4-1b2c-4fb5-af79-b79d3c156949 run=run-c733b08b-796c-4d9b-84e3-9caa412b326f
+(node:2711998) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Fandom (auth.fandom.com and www.fandom.com) shows Cloudflare "Performing security verification" / "Just a moment..." and never advances to the registration or sign-in UI. Retried register URL and homepage, waited ~90+ seconds total, and clicked the page center; no checkbox or login form appeared. Automated browser cannot complete Cloudflare bot check.

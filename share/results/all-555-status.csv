@@ -1,0 +1,556 @@
+#,platform_id,platform,category,type,fit,fit_reason,probe_route,status
+1,wix,Wix,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_google,tried
+2,weebly,Weebly,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,form_invisible_check,tried
+3,strikingly,Strikingly,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+4,jimdo,Jimdo,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+5,webnode,Webnode,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+6,site123,Site123,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+7,webflow,Webflow,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+8,carrd,Carrd,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,form_invisible_check,tried
+9,mozello,Mozello,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+10,ucoz,uCoz,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_google,tried
+11,yola,Yola,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_google,tried
+12,webs,Webs,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,dead_site,tried
+13,ucraft,Ucraft,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+14,tilda,Tilda,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,form_clean,tried
+15,google-sites,Google Sites,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,google_account,tried
+16,wordpress-com,WordPress.com,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_google,tried
+17,blogger,Blogger,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,google_account,tried
+18,notion,Notion,Website builders & free hosting,Public page,yes,Good fit for brand content or a branded page,api_ready,tried
+19,voog,Voog,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+20,im-creator,IM Creator,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,needs_review,tried
+21,neocities,Neocities,Website builders & free hosting,Static site hosting,yes,Good fit for brand content or a branded page,(not probed),NOT_TRIED
+22,github-pages,GitHub Pages,Website builders & free hosting,Static site hosting,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+23,gitlab-pages,GitLab Pages,Website builders & free hosting,Static site hosting,yes,Good fit for brand content or a branded page,api_ready,tried
+24,netlify,Netlify,Website builders & free hosting,Static site hosting,yes,Good fit for brand content or a branded page,api_ready,tried
+25,vercel,Vercel,Website builders & free hosting,Static site hosting,yes,Good fit for brand content or a branded page,api_ready,tried
+26,cloudflare-pages,Cloudflare Pages,Website builders & free hosting,Static site hosting,yes,Good fit for brand content or a branded page,api_ready,tried
+27,firebase-hosting,Firebase Hosting,Website builders & free hosting,Static site hosting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+28,surge-sh,Surge.sh,Website builders & free hosting,Static site hosting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+29,render,Render,Website builders & free hosting,Static site hosting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+30,replit,Replit,Website builders & free hosting,Free hosting site,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+31,infinityfree,InfinityFree,Website builders & free hosting,Free hosting site,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+32,awardspace,AwardSpace,Website builders & free hosting,Free hosting site,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+33,byethost,ByetHost,Website builders & free hosting,Free hosting site,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+34,x10hosting,x10Hosting,Website builders & free hosting,Free hosting site,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+35,freehostia,FreeHostia,Website builders & free hosting,Free hosting site,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+36,wikidot,Wikidot,Website builders & free hosting,Wiki page,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+37,fandom,Fandom,Website builders & free hosting,Wiki page,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+38,bravenet,Bravenet,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+39,angelfire,Angelfire,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,dead_site,tried
+40,tripod,Tripod,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,dead_site,tried
+41,webador,Webador,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+42,simdif,Simdif,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_google,tried
+43,simplesite,SimpleSite,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+44,webstarts,WebStarts,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,needs_review,tried
+45,zoho-sites,Zoho Sites,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_google,tried
+46,deno-deploy,Deno Deploy,Website builders & free hosting,Static site hosting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+47,koyeb,Koyeb,Website builders & free hosting,Static site hosting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+48,codeberg-pages,Codeberg Pages,Website builders & free hosting,Static site hosting,yes,Good fit for brand content or a branded page,api_ready,tried
+49,sourcehut-pages,SourceHut Pages,Website builders & free hosting,Static site hosting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+50,bubble,Bubble,Website builders & free hosting,Web 2.0 site,weak,"Possible, low value or heavy moderation; do after the yes rows",unreachable,tried
+51,softr,Softr,Website builders & free hosting,Web 2.0 site,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+52,glide,Glide,Website builders & free hosting,Web 2.0 site,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+53,framer,Framer,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+54,webwave,Webwave,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+55,ukit,uKit,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,form_clean,tried
+56,dorik,Dorik,Website builders & free hosting,Web 2.0 site,yes,Good fit for brand content or a branded page,sso_other,tried
+57,appy-pie,Appy Pie,Website builders & free hosting,Web 2.0 site,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+58,hubspot-free-cms,HubSpot Free CMS,Website builders & free hosting,Landing page,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+59,mailchimp-landing-pages,Mailchimp Landing Pages,Website builders & free hosting,Landing page,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+60,looker-studio-public-reports,Looker Studio public reports,Website builders & free hosting,Report publishing,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+61,gamma,Gamma,Website builders & free hosting,PPT submission,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+62,medium,Medium,Blogging & publishing,Article submission,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+63,substack,Substack,Blogging & publishing,Newsletter submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+64,tumblr,Tumblr,Blogging & publishing,Web 2.0 site,yes,Good fit for brand content or a branded page,api_ready,tried
+65,hashnode,Hashnode,Blogging & publishing,Article submission,yes,Good fit for brand content or a branded page,api_ready,tried
+66,dev-to,Dev.to,Blogging & publishing,Article submission,yes,Good fit for brand content or a branded page,api_ready,tried
+67,hackernoon,HackerNoon,Blogging & publishing,Article submission,yes,Good fit for brand content or a branded page,sso_other,tried
+68,write-as,Write.as,Blogging & publishing,Blog submission,yes,Good fit for brand content or a branded page,paid_only,tried
+69,telegra-ph,Telegra.ph,Blogging & publishing,Blog submission,yes,Good fit for brand content or a branded page,api_ready,tried
+70,bear-blog,Bear Blog,Blogging & publishing,Blog submission,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+71,livejournal,LiveJournal,Blogging & publishing,Blog submission,weak,"Possible, low value or heavy moderation; do after the yes rows",unreachable,tried
+72,beehiiv,Beehiiv,Blogging & publishing,Newsletter submission,weak,"Possible, low value or heavy moderation; do after the yes rows",blocked_botwall,tried
+73,buttondown,Buttondown,Blogging & publishing,Newsletter submission,weak,"Possible, low value or heavy moderation; do after the yes rows",api_ready,tried
+74,linkedin-articles,LinkedIn Articles,Blogging & publishing,Article submission,yes,Good fit for brand content or a branded page,sso_google,tried
+75,vocal-media,Vocal Media,Blogging & publishing,Article submission,weak,"Possible, low value or heavy moderation; do after the yes rows",blocked_botwall,tried
+76,hubpages,HubPages,Blogging & publishing,Article submission,weak,"Possible, low value or heavy moderation; do after the yes rows",unreachable,tried
+77,steemit,Steemit,Blogging & publishing,Blog submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+78,minds,Minds,Blogging & publishing,Blog submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+79,over-blog,Over-blog,Blogging & publishing,Blog submission,weak,"Possible, low value or heavy moderation; do after the yes rows",unreachable,tried
+80,edublogs,Edublogs,Blogging & publishing,Blog submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+81,wattpad,Wattpad,Blogging & publishing,Article submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+82,skyrock,Skyrock,Blogging & publishing,Blog submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+83,blog-hu,Blog.hu,Blogging & publishing,Blog submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+84,dreamwidth,Dreamwidth,Blogging & publishing,Blog submission,weak,"Possible, low value or heavy moderation; do after the yes rows",blocked_botwall,tried
+85,mirror-xyz,Mirror.xyz,Blogging & publishing,Blog submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+86,paragraph,Paragraph,Blogging & publishing,Blog submission,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+87,hive-blog,Hive Blog,Blogging & publishing,Blog submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+88,peakd,PeakD,Blogging & publishing,Blog submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+89,publish0x,Publish0x,Blogging & publishing,Blog submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+90,read-cash,Read.cash,Blogging & publishing,Blog submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+91,bloglovin,Bloglovin,Blogging & publishing,Blog directory,weak,"Possible, low value or heavy moderation; do after the yes rows",dead_site,tried
+92,feedspot,Feedspot,Blogging & publishing,Blog directory,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+93,bizsugar,BizSugar,Blogging & publishing,Content submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+94,growthhackers,GrowthHackers,Blogging & publishing,Content submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+95,diaryland,Diaryland,Blogging & publishing,Blog submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+96,newsbreak,NewsBreak,Blogging & publishing,Article submission,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+97,mataroa,Mataroa,Blogging & publishing,Blog submission,yes,Good fit for brand content or a branded page,api_ready,tried
+98,journoportfolio,Journoportfolio,Blogging & publishing,Portfolio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+99,muck-rack,Muck Rack,Blogging & publishing,Portfolio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+100,clippings-me,Clippings.me,Blogging & publishing,Portfolio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+101,authory,Authory,Blogging & publishing,Portfolio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+102,lemon8,Lemon8,Blogging & publishing,Image submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+103,linkedin-newsletters,LinkedIn Newsletters,Blogging & publishing,Article submission,yes,Good fit for brand content or a branded page,sso_google,tried
+104,hatena-blog,Hatena Blog,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+105,note-com,note.com,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+106,seesaa,Seesaa,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+107,livedoor-blog,Livedoor Blog,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+108,fc2,FC2,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+109,ameba-blog,Ameba Blog,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+110,tistory,Tistory,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+111,naver-blog,Naver Blog,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+112,qiita,Qiita,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+113,zenn,Zenn,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+114,velog,Velog,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+115,habr,Habr,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+116,juejin,Juejin,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+117,csdn,CSDN,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+118,jianshu,Jianshu,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+119,zhihu,Zhihu,Blogging & publishing (regional),Article submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+120,douban,Douban,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+121,baidu-tieba,Baidu Tieba,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+122,pikabu,Pikabu,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+123,dzen,Dzen,Blogging & publishing (regional),Article submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+124,liveinternet,LiveInternet,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+125,taringa,Taringa,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+126,wykop,Wykop,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+127,dailyhunt,Dailyhunt,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+128,pratilipi,Pratilipi,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+129,yourstory,YourStory,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+130,weibo,Weibo,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+131,wechat-official-accounts,WeChat Official Accounts,Blogging & publishing (regional),Blog submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+132,xiaohongshu,Xiaohongshu,Blogging & publishing (regional),Image submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+133,bilibili,Bilibili,Blogging & publishing (regional),Video submission,no,Wrong language/market (JP/CN/KR/RU/IN),(not probed),skipped_by_fit
+134,linkedin,LinkedIn,"Social, profile & creator",Profile creation,client_owned,Roshan already has this account (from MarkGrid brand job),(not probed),skipped_by_fit
+135,facebook,Facebook,"Social, profile & creator",Profile creation,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",form_clean,tried
+136,x,X,"Social, profile & creator",Profile creation,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_google,tried
+137,instagram,Instagram,"Social, profile & creator",Image submission,client_owned,Roshan already has this account (from MarkGrid brand job),(not probed),skipped_by_fit
+138,tiktok,TikTok,"Social, profile & creator",Video submission,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",unreachable,tried
+139,pinterest,Pinterest,"Social, profile & creator",Image submission,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",form_clean,tried
+140,mastodon,Mastodon,"Social, profile & creator",Profile creation,yes,Good fit for brand content or a branded page,api_ready,tried
+141,bluesky,Bluesky,"Social, profile & creator",Profile creation,yes,Good fit for brand content or a branded page,needs_review,tried
+142,threads,Threads,"Social, profile & creator",Profile creation,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",form_clean,tried
+143,vk,VK,"Social, profile & creator",Social channel / group,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",phone_only,tried
+144,telegram,Telegram,"Social, profile & creator",Social channel / group,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",phone_only,tried
+145,flickr,Flickr,"Social, profile & creator",Image submission,yes,Good fit for brand content or a branded page,form_invisible_check,tried
+146,500px,500px,"Social, profile & creator",Image submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+147,imgur,Imgur,"Social, profile & creator",Image submission,yes,Good fit for brand content or a branded page,sso_google,tried
+148,giphy,Giphy,"Social, profile & creator",Image submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+149,behance,Behance,"Social, profile & creator",Portfolio submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+150,dribbble,Dribbble,"Social, profile & creator",Portfolio submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+151,gravatar,Gravatar,"Social, profile & creator",Profile creation,yes,Good fit for brand content or a branded page,sso_other,tried
+152,about-me,About.me,"Social, profile & creator",Profile creation,yes,Good fit for brand content or a branded page,form_clean,tried
+153,linktree,Linktree,"Social, profile & creator",Link-in-bio page,yes,Good fit for brand content or a branded page,sso_google,tried
+154,bio-link,Bio.link,"Social, profile & creator",Link-in-bio page,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+155,beacons,Beacons,"Social, profile & creator",Link-in-bio page,yes,Good fit for brand content or a branded page,form_clean,tried
+156,lnk-bio,Lnk.bio,"Social, profile & creator",Link-in-bio page,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+157,taplink,Taplink,"Social, profile & creator",Link-in-bio page,yes,Good fit for brand content or a branded page,sso_other,tried
+158,campsite-bio,Campsite.bio,"Social, profile & creator",Link-in-bio page,yes,Good fit for brand content or a branded page,sso_other,tried
+159,disqus,Disqus,"Social, profile & creator",Blog commenting,yes,Good fit for brand content or a branded page,sso_google,tried
+160,crunchbase,Crunchbase,"Social, profile & creator",Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_google,tried
+161,wellfound,Wellfound,"Social, profile & creator",Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",blocked_botwall,tried
+162,glassdoor,Glassdoor,"Social, profile & creator",Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",blocked_botwall,tried
+163,goodreads,Goodreads,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+164,last-fm,Last.fm,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+165,letterboxd,Letterboxd,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+166,strava,Strava,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+167,twitch,Twitch,"Social, profile & creator",Video submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+168,rumble,Rumble,"Social, profile & creator",Video submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+169,youtube,YouTube,"Social, profile & creator",Video submission,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",google_account,tried
+170,vimeo,Vimeo,"Social, profile & creator",Video submission,yes,Good fit for brand content or a branded page,sso_google,tried
+171,dailymotion,Dailymotion,"Social, profile & creator",Video submission,yes,Good fit for brand content or a branded page,needs_review,tried
+172,soundcloud,SoundCloud,"Social, profile & creator",Audio submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+173,mixcloud,Mixcloud,"Social, profile & creator",Audio submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+174,bandcamp,Bandcamp,"Social, profile & creator",Music / artist profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+175,spotify-for-podcasters,Spotify for Podcasters,"Social, profile & creator",Podcast submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+176,podbean,Podbean,"Social, profile & creator",Podcast submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+177,archive-org,Archive.org,"Social, profile & creator",File upload submission,yes,Good fit for brand content or a branded page,sso_google,tried
+178,gumroad,Gumroad,"Social, profile & creator",Creator profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+179,ko-fi,Ko-fi,"Social, profile & creator",Creator profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+180,patreon,Patreon,"Social, profile & creator",Creator profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+181,foursquare,Foursquare,"Social, profile & creator",Business listing,yes,Good fit for brand content or a branded page,sso_other,tried
+182,snapchat,Snapchat,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+183,discord,Discord,"Social, profile & creator",Social channel / group,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+184,gab,Gab,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+185,mewe,MeWe,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+186,diaspora,Diaspora,"Social, profile & creator",Profile creation,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+187,ello,Ello,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+188,care2,Care2,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+189,xing,Xing,"Social, profile & creator",Profile creation,yes,Good fit for brand content or a branded page,sso_google,tried
+190,vero,Vero,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+191,truth-social,Truth Social,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+192,clubhouse,Clubhouse,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+193,lemmy,Lemmy,"Social, profile & creator",Profile creation,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+194,tildes,Tildes,"Social, profile & creator",Profile creation,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+195,kick,Kick,"Social, profile & creator",Video submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+196,sharechat,ShareChat,"Social, profile & creator",Profile creation,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+197,viber,Viber,"Social, profile & creator",Social channel / group,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+198,line,LINE,"Social, profile & creator",Social channel / group,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+199,wechat,WeChat,"Social, profile & creator",Social channel / group,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+200,peerlist,Peerlist,"Social, profile & creator",Portfolio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+201,polywork,Polywork,"Social, profile & creator",Portfolio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+202,contra,Contra,"Social, profile & creator",Portfolio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+203,credly,Credly,"Social, profile & creator",Course / instructor profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+204,pixelfed,Pixelfed,"Social, profile & creator",Profile creation,weak,"Possible, low value or heavy moderation; do after the yes rows",blocked_botwall,tried
+205,peertube,PeerTube,"Social, profile & creator",Profile creation,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+206,niconico,Niconico,"Social, profile & creator",Video submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+207,slideshare,SlideShare,Documents & presentations,PPT submission,yes,Good fit for brand content or a branded page,sso_google,tried
+208,scribd,Scribd,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,sso_other,tried
+209,issuu,Issuu,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,sso_google,tried
+210,calameo,Calameo,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,form_clean,tried
+211,prezi,Prezi,Documents & presentations,PPT submission,yes,Good fit for brand content or a branded page,sso_google,tried
+212,speaker-deck,Speaker Deck,Documents & presentations,PPT submission,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+213,yumpu,Yumpu,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,sso_other,tried
+214,academia-edu,Academia.edu,Documents & presentations,Research profile,yes,Good fit for brand content or a branded page,sso_google,tried
+215,researchgate,ResearchGate,Documents & presentations,Research profile,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+216,google-docs-slides-published,Google Docs/Slides (published),Documents & presentations,Document / PPT submission,yes,Good fit for brand content or a branded page,google_account,tried
+217,canva-published-sites,Canva (published sites),Documents & presentations,One-page site,yes,Good fit for brand content or a branded page,sso_google,tried
+218,figma-community,Figma Community,Documents & presentations,Resource submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+219,slides-com,Slides.com,Documents & presentations,PPT submission,yes,Good fit for brand content or a branded page,sso_google,tried
+220,genially,Genially,Documents & presentations,PPT submission,yes,Good fit for brand content or a branded page,sso_other,tried
+221,padlet,Padlet,Documents & presentations,Board / collection,yes,Good fit for brand content or a branded page,sso_google,tried
+222,flipboard,Flipboard,Documents & presentations,Content curation,yes,Good fit for brand content or a branded page,form_invisible_check,tried
+223,scoop-it,Scoop.it,Documents & presentations,Content curation,yes,Good fit for brand content or a branded page,sso_other,tried
+224,authorstream,AuthorSTREAM,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,unreachable,tried
+225,coda,Coda,Documents & presentations,Public page / paste,yes,Good fit for brand content or a branded page,unreachable,tried
+226,airtable-universe,Airtable Universe,Documents & presentations,Public page / paste,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+227,evernote-public-notes,Evernote public notes,Documents & presentations,Public page / paste,yes,Good fit for brand content or a branded page,sso_google,tried
+228,hackmd,HackMD,Documents & presentations,Public page / paste,yes,Good fit for brand content or a branded page,api_ready,tried
+229,rentry,Rentry,Documents & presentations,Public page / paste,yes,Good fit for brand content or a branded page,form_clean,tried
+230,pastebin,Pastebin,Documents & presentations,Public page / paste,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+231,gitbook,GitBook,Documents & presentations,Public page / paste,yes,Good fit for brand content or a branded page,api_ready,tried
+232,readme,ReadMe,Documents & presentations,Public page / paste,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+233,read-the-docs,Read the Docs,Documents & presentations,Public page / paste,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+234,bit-ai,Bit.ai,Documents & presentations,Public page / paste,yes,Good fit for brand content or a branded page,form_invisible_check,tried
+235,dropbox-paper,Dropbox Paper,Documents & presentations,Public page / paste,yes,Good fit for brand content or a branded page,sso_google,tried
+236,google-drive-shared-files,Google Drive shared files,Documents & presentations,File sharing,yes,Good fit for brand content or a branded page,google_account,tried
+237,onedrive-shared-files,OneDrive shared files,Documents & presentations,File sharing,yes,Good fit for brand content or a branded page,sso_other,tried
+238,overleaf,Overleaf,Documents & presentations,Public page / paste,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+239,docdroid,Docdroid,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,form_clean,tried
+240,joomag,Joomag,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,sso_other,tried
+241,fliphtml5,FlipHTML5,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,sso_other,tried
+242,pubhtml5,PubHTML5,Documents & presentations,PDF / document submission,yes,Good fit for brand content or a branded page,needs_review,tried
+243,pitch,Pitch,Documents & presentations,PPT submission,yes,Good fit for brand content or a branded page,sso_google,tried
+244,visme,Visme,Documents & presentations,Infographic submission,yes,Good fit for brand content or a branded page,sso_other,tried
+245,piktochart,Piktochart,Documents & presentations,Infographic submission,yes,Good fit for brand content or a branded page,sso_google,tried
+246,infogram,Infogram,Documents & presentations,Infographic submission,yes,Good fit for brand content or a branded page,sso_google,tried
+247,venngage,Venngage,Documents & presentations,Infographic submission,yes,Good fit for brand content or a branded page,sso_google,tried
+248,miro-public-boards,Miro public boards,Documents & presentations,Board / collection,yes,Good fit for brand content or a branded page,sso_google,tried
+249,mix,Mix,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+250,pearltrees,Pearltrees,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+251,diigo,Diigo,"Bookmarking, communities & launch",Social bookmarking,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+252,raindrop-io,Raindrop.io,"Bookmarking, communities & launch",Social bookmarking,yes,Good fit for brand content or a branded page,api_ready,tried
+253,folkd,Folkd,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",blocked_botwall,tried
+254,digg,Digg,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+255,slashdot,Slashdot,"Bookmarking, communities & launch",Forum / community posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+256,fark,Fark,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",blocked_botwall,tried
+257,plurk,Plurk,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+258,hacker-news,Hacker News,"Bookmarking, communities & launch",Forum / community posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+259,lobsters,Lobsters,"Bookmarking, communities & launch",Forum / community posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+260,reddit,Reddit,"Bookmarking, communities & launch",Forum / community posting,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+261,quora,Quora,"Bookmarking, communities & launch",Q&A submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+262,stack-exchange,Stack Exchange,"Bookmarking, communities & launch",Q&A submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+263,product-hunt,Product Hunt,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+264,indie-hackers,Indie Hackers,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+265,betalist,BetaList,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+266,alternativeto,AlternativeTo,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+267,saashub,SaaSHub,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+268,stackshare,StackShare,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+269,slant,Slant,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+270,sourceforge,SourceForge,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+271,f6s,F6S,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+272,crozdesk,Crozdesk,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+273,launching-next,Launching Next,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+274,instapaper,Instapaper,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+275,start-me,Start.me,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",blocked_botwall,tried
+276,symbaloo,Symbaloo,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+277,bibsonomy,BibSonomy,"Bookmarking, communities & launch",Social bookmarking,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+278,designer-news,Designer News,"Bookmarking, communities & launch",Forum / community posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+279,css-design-awards,CSS Design Awards,"Bookmarking, communities & launch",Website showcase submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+280,siteinspire,SiteInspire,"Bookmarking, communities & launch",Website showcase submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+281,land-book,Land-book,"Bookmarking, communities & launch",Website showcase submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+282,lapa-ninja,Lapa Ninja,"Bookmarking, communities & launch",Website showcase submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+283,landingfolio,Landingfolio,"Bookmarking, communities & launch",Website showcase submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+284,godly,Godly,"Bookmarking, communities & launch",Website showcase submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+285,uneed,Uneed,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+286,startup-stash,Startup Stash,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+287,fazier,Fazier,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+288,tinylaunch,TinyLaunch,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+289,microlaunch,MicroLaunch,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+290,dang-ai,Dang.ai,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+291,there-s-an-ai-for-that,There's An AI For That,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+292,futurepedia,Futurepedia,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+293,toolify,Toolify,"Bookmarking, communities & launch",Product / startup listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+294,google-business-profile,Google Business Profile,Business directories & citations,Map listing,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_google,tried
+295,bing-places,Bing Places,Business directories & citations,Map listing,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_google,tried
+296,apple-business-connect,Apple Business Connect,Business directories & citations,Map listing,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",apple_account,tried
+297,yelp,Yelp,Business directories & citations,Venue listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+298,yellow-pages,Yellow Pages,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+299,manta,Manta,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+300,hotfrog,Hotfrog,Business directories & citations,Business listing,yes,Good fit for brand content or a branded page,needs_review,tried
+301,cylex,Cylex,Business directories & citations,Business listing,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+302,brownbook,Brownbook,Business directories & citations,Business listing,yes,Good fit for brand content or a branded page,form_clean,tried
+303,superpages,Superpages,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+304,merchantcircle,MerchantCircle,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+305,elocal,eLocal,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+306,bbb,BBB,Business directories & citations,Business profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+307,trustpilot,Trustpilot,Business directories & citations,Review site profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_other,tried
+308,g2,G2,Business directories & citations,Review site profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+309,capterra,Capterra,Business directories & citations,Review site profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+310,clutch,Clutch,Business directories & citations,Review site profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+311,goodfirms,GoodFirms,Business directories & citations,Review site profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+312,sitejabber,Sitejabber,Business directories & citations,Review site profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_google,tried
+313,nextdoor,Nextdoor,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+314,alignable,Alignable,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+315,thumbtack,Thumbtack,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+316,angi,Angi,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+317,houzz,Houzz,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+318,tripadvisor,Tripadvisor,Business directories & citations,Venue listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+319,openstreetmap,OpenStreetMap,Business directories & citations,Map listing,yes,Good fit for brand content or a branded page,sso_google,tried
+320,yell-com,Yell.com,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+321,freeindex,FreeIndex,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+322,thomson-local,Thomson Local,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+323,kompass,Kompass,Business directories & citations,B2B directory,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+324,thomasnet,ThomasNet,Business directories & citations,B2B directory,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+325,europages,Europages,Business directories & citations,B2B directory,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+326,justdial,Justdial,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+327,sulekha,Sulekha,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+328,indiamart,IndiaMART,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+329,tradeindia,TradeIndia,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+330,exportersindia,ExportersIndia,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+331,alibaba,Alibaba,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+332,local-chamber-of-commerce-sites,Local Chamber of Commerce sites,Business directories & citations,Chamber / member listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+333,insider-pages,Insider Pages,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+334,chamberofcommerce-com,ChamberofCommerce.com,Business directories & citations,Chamber / member listing,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+335,ezlocal,EZlocal,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+336,whitepages,Whitepages,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+337,opendi,Opendi,Business directories & citations,Website directory,yes,Good fit for brand content or a branded page,needs_review,tried
+338,dun-bradstreet,Dun & Bradstreet,Business directories & citations,Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",form_clean,tried
+339,zoominfo,ZoomInfo,Business directories & citations,Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",form_clean,tried
+340,owler,Owler,Business directories & citations,Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_other,tried
+341,craft-co,Craft.co,Business directories & citations,Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_other,tried
+342,indeed-company-pages,Indeed Company Pages,Business directories & citations,Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",blocked_botwall,tried
+343,comparably,Comparably,Business directories & citations,Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",blocked_botwall,tried
+344,ambitionbox,AmbitionBox,Business directories & citations,Company profile,client_should_own,"Official brand profile: Roshan must own or claim it, not the agency",sso_google,tried
+345,yellow-pages-canada,Yellow Pages Canada,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+346,yellow-pages-australia,Yellow Pages Australia,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+347,true-local,True Local,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+348,pages-jaunes,Pages Jaunes,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+349,gelbe-seiten,Gelbe Seiten,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+350,das-oertliche,Das Oertliche,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+351,paginas-amarillas,Paginas Amarillas,Business directories & citations,Business listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+352,yandex-business,Yandex Business,Business directories & citations,Map listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+353,2gis,2GIS,Business directories & citations,Map listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+354,baidu-maps,Baidu Maps,Business directories & citations,Map listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+355,naver-place,Naver Place,Business directories & citations,Map listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+356,tabelog,Tabelog,Business directories & citations,Venue listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+357,mapquest,MapQuest,Business directories & citations,Map listing,yes,Good fit for brand content or a branded page,needs_review,tried
+358,waze,Waze,Business directories & citations,Map listing,yes,Good fit for brand content or a branded page,form_invisible_check,tried
+359,here-wego,HERE WeGo,Business directories & citations,Map listing,yes,Good fit for brand content or a branded page,needs_review,tried
+360,wikimapia,Wikimapia,Business directories & citations,Map listing,yes,Good fit for brand content or a branded page,form_clean,tried
+361,mapcarta,Mapcarta,Business directories & citations,Map listing,yes,Good fit for brand content or a branded page,blocked_botwall,tried
+362,zomato,Zomato,Business directories & citations,Venue listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+363,opentable,OpenTable,Business directories & citations,Venue listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+364,upcity,UpCity,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+365,designrush,DesignRush,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+366,sortlist,Sortlist,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+367,the-manifest,The Manifest,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+368,bark,Bark,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+369,porch,Porch,Business directories & citations,Service provider listing,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+370,github,GitHub,Developer & technical,Code repository,no,Needs a real code project,(not probed),skipped_by_fit
+371,gitlab,GitLab,Developer & technical,Code repository,no,Needs a real code project,(not probed),skipped_by_fit
+372,bitbucket,Bitbucket,Developer & technical,Code repository,no,Needs a real code project,(not probed),skipped_by_fit
+373,npm,npm,Developer & technical,Package listing,no,Needs a real code project,(not probed),skipped_by_fit
+374,pypi,PyPI,Developer & technical,Package listing,no,Needs a real code project,(not probed),skipped_by_fit
+375,docker-hub,Docker Hub,Developer & technical,Package listing,no,Needs a real code project,(not probed),skipped_by_fit
+376,codepen,CodePen,Developer & technical,Project submission,no,Needs a real code project,(not probed),skipped_by_fit
+377,stackblitz,StackBlitz,Developer & technical,Project submission,no,Needs a real code project,(not probed),skipped_by_fit
+378,jsfiddle,JSFiddle,Developer & technical,Project submission,no,Needs a real code project,(not probed),skipped_by_fit
+379,github-gist,GitHub Gist,Developer & technical,Code snippet,no,Needs a real code project,(not probed),skipped_by_fit
+380,observable,Observable,Developer & technical,Project submission,no,Needs a real code project,(not probed),skipped_by_fit
+381,kaggle,Kaggle,Developer & technical,Project submission,no,Needs a real code project,(not probed),skipped_by_fit
+382,hugging-face,Hugging Face,Developer & technical,Project submission,no,Needs a real code project,(not probed),skipped_by_fit
+383,itch-io,itch.io,Developer & technical,Game / asset listing,no,Needs a real code project,(not probed),skipped_by_fit
+384,open-hub,Open Hub,Developer & technical,Project listing,no,Needs a real code project,(not probed),skipped_by_fit
+385,packagist,Packagist,Developer & technical,Package listing,no,Needs a real code project,(not probed),skipped_by_fit
+386,rubygems,RubyGems,Developer & technical,Package listing,no,Needs a real code project,(not probed),skipped_by_fit
+387,crates-io,crates.io,Developer & technical,Package listing,no,Needs a real code project,(not probed),skipped_by_fit
+388,wordpress-org-plugin-directory,WordPress.org plugin directory,Developer & technical,Package listing,no,Needs a real code project,(not probed),skipped_by_fit
+389,digital-point,Digital Point,Forums & webmaster communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+390,sitepoint-forums,SitePoint Forums,Forums & webmaster communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+391,webmasterworld,WebmasterWorld,Forums & webmaster communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+392,warrior-forum,Warrior Forum,Forums & webmaster communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+393,spiceworks,Spiceworks,Forums & webmaster communities,Forum posting,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+394,biggerpockets,BiggerPockets,Forums & webmaster communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+395,growth-org,Growth.org,Forums & webmaster communities,Forum posting,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+396,prlog,PRLog,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+397,openpr,OpenPR,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+398,pr-com,PR.com,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",blocked_challenge,tried
+399,clickpress,ClickPress,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+400,prfree,PRFree,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+401,pressbox,Pressbox,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+402,i-newswire,i-Newswire,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+403,free-press-release-com,Free-Press-Release.com,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",dead_site,tried
+404,newswiretoday,NewsWireToday,Free press release sites,Press release submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+405,deviantart,DeviantArt,Creative communities,Image submission,no,"Art communities, no fit for a telecom",(not probed),skipped_by_fit
+406,artstation,ArtStation,Creative communities,Image submission,no,"Art communities, no fit for a telecom",(not probed),skipped_by_fit
+407,pixiv,Pixiv,Creative communities,Image submission,no,"Art communities, no fit for a telecom",(not probed),skipped_by_fit
+408,newgrounds,Newgrounds,Creative communities,Image submission,no,"Art communities, no fit for a telecom",(not probed),skipped_by_fit
+409,sketchfab,Sketchfab,Creative communities,3D model submission,no,"Art communities, no fit for a telecom",(not probed),skipped_by_fit
+410,getapp,GetApp,Software directories & app stores,Review site profile,no,Needs a real software listing,(not probed),skipped_by_fit
+411,software-advice,Software Advice,Software directories & app stores,Review site profile,no,Needs a real software listing,(not probed),skipped_by_fit
+412,trustradius,TrustRadius,Software directories & app stores,Review site profile,no,Needs a real software listing,(not probed),skipped_by_fit
+413,saasworthy,SaaSworthy,Software directories & app stores,Software listing,no,Needs a real software listing,(not probed),skipped_by_fit
+414,financesonline,FinancesOnline,Software directories & app stores,Software listing,no,Needs a real software listing,(not probed),skipped_by_fit
+415,softpedia,Softpedia,Software directories & app stores,Software listing,no,Needs a real software listing,(not probed),skipped_by_fit
+416,softwaresuggest,SoftwareSuggest,Software directories & app stores,Software listing,no,Needs a real software listing,(not probed),skipped_by_fit
+417,techjockey,Techjockey,Software directories & app stores,Software listing,no,Needs a real software listing,(not probed),skipped_by_fit
+418,firefox-add-ons,Firefox Add-ons,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+419,microsoft-edge-add-ons,Microsoft Edge Add-ons,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+420,microsoft-store,Microsoft Store,Software directories & app stores,App listing,no,Needs a real software listing,(not probed),skipped_by_fit
+421,atlassian-marketplace,Atlassian Marketplace,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+422,slack-app-directory,Slack App Directory,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+423,hubspot-app-marketplace,HubSpot App Marketplace,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+424,zapier-integrations,Zapier Integrations,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+425,vs-code-marketplace,VS Code Marketplace,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+426,jetbrains-marketplace,JetBrains Marketplace,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+427,joomla-extensions-directory,Joomla Extensions Directory,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+428,drupal-org,Drupal.org,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+429,prestashop-addons,PrestaShop Addons,Software directories & app stores,Extension / plugin listing,no,Needs a real software listing,(not probed),skipped_by_fit
+430,unity-asset-store,Unity Asset Store,Software directories & app stores,Game / asset listing,no,Needs a real software listing,(not probed),skipped_by_fit
+431,unreal-engine-marketplace,Unreal Engine Marketplace,Software directories & app stores,Game / asset listing,no,Needs a real software listing,(not probed),skipped_by_fit
+432,game-jolt,Game Jolt,Software directories & app stores,Game / asset listing,no,Needs a real software listing,(not probed),skipped_by_fit
+433,avvo,Avvo,"Vertical directories (legal, health, real estate)",Professional directory,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+434,justia,Justia,"Vertical directories (legal, health, real estate)",Professional directory,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+435,healthgrades,Healthgrades,"Vertical directories (legal, health, real estate)",Professional directory,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+436,vitals,Vitals,"Vertical directories (legal, health, real estate)",Professional directory,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+437,ratemds,RateMDs,"Vertical directories (legal, health, real estate)",Professional directory,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+438,realtor-com,Realtor.com,"Vertical directories (legal, health, real estate)",Agent / dealer profile,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+439,zillow,Zillow,"Vertical directories (legal, health, real estate)",Agent / dealer profile,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+440,trulia,Trulia,"Vertical directories (legal, health, real estate)",Agent / dealer profile,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+441,urban-company,Urban Company,"Vertical directories (legal, health, real estate)",Professional directory,no,Not legal/health/real-estate business,(not probed),skipped_by_fit
+442,yellow-pages-india,Yellow Pages India,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+443,quikr,Quikr,India & global B2B / trade directories,Classified ad,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+444,olx,OLX,India & global B2B / trade directories,Classified ad,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+445,99acres,99acres,India & global B2B / trade directories,Classified ad,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+446,magicbricks,MagicBricks,India & global B2B / trade directories,Classified ad,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+447,housing-com,Housing.com,India & global B2B / trade directories,Classified ad,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+448,tradekey,TradeKey,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+449,go4worldbusiness,Go4WorldBusiness,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+450,made-in-china,Made-in-China,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+451,ec21,EC21,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+452,exporthub,ExportHub,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+453,tradewheel,Tradewheel,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+454,dhgate,DHgate,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+455,globalspec,GlobalSpec,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+456,mfg-com,MFG.com,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+457,industrystock,Industrystock,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+458,wlw-wer-liefert-was,wlw (Wer liefert was),India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+459,ecplaza,ECPlaza,India & global B2B / trade directories,B2B directory,no,Not an Indian or trade-export business,(not probed),skipped_by_fit
+460,fiverr,Fiverr,"Marketplaces, freelance & learning",Marketplace profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+461,upwork,Upwork,"Marketplaces, freelance & learning",Marketplace profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+462,freelancer-com,Freelancer.com,"Marketplaces, freelance & learning",Marketplace profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+463,peopleperhour,PeoplePerHour,"Marketplaces, freelance & learning",Marketplace profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+464,99designs,99designs,"Marketplaces, freelance & learning",Marketplace profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+465,guru,Guru,"Marketplaces, freelance & learning",Marketplace profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+466,toptal,Toptal,"Marketplaces, freelance & learning",Marketplace profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+467,redbubble,Redbubble,"Marketplaces, freelance & learning",Marketplace shop profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+468,society6,Society6,"Marketplaces, freelance & learning",Marketplace shop profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+469,zazzle,Zazzle,"Marketplaces, freelance & learning",Marketplace shop profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+470,threadless,Threadless,"Marketplaces, freelance & learning",Marketplace shop profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+471,creative-market,Creative Market,"Marketplaces, freelance & learning",Marketplace shop profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+472,envato-market,Envato Market,"Marketplaces, freelance & learning",Marketplace shop profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+473,themeforest,ThemeForest,"Marketplaces, freelance & learning",Marketplace shop profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+474,amazon-author-central,Amazon Author Central,"Marketplaces, freelance & learning",Author profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+475,smashwords,Smashwords,"Marketplaces, freelance & learning",Author profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+476,draft2digital,Draft2Digital,"Marketplaces, freelance & learning",Author profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+477,royal-road,Royal Road,"Marketplaces, freelance & learning",Author profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+478,archive-of-our-own,Archive of Our Own,"Marketplaces, freelance & learning",Author profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+479,fanfiction-net,FanFiction.net,"Marketplaces, freelance & learning",Author profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+480,inkitt,Inkitt,"Marketplaces, freelance & learning",Author profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+481,scribophile,Scribophile,"Marketplaces, freelance & learning",Author profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+482,udemy,Udemy,"Marketplaces, freelance & learning",Course / instructor profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+483,coursera,Coursera,"Marketplaces, freelance & learning",Course / instructor profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+484,skillshare,Skillshare,"Marketplaces, freelance & learning",Course / instructor profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+485,teachable,Teachable,"Marketplaces, freelance & learning",Course / instructor profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+486,thinkific,Thinkific,"Marketplaces, freelance & learning",Course / instructor profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+487,podia,Podia,"Marketplaces, freelance & learning",Course / instructor profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+488,payhip,Payhip,"Marketplaces, freelance & learning",Creator profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+489,buy-me-a-coffee,Buy Me a Coffee,"Marketplaces, freelance & learning",Creator profile,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+490,open-collective,Open Collective,"Marketplaces, freelance & learning",Crowdfunding / campaign page,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+491,liberapay,Liberapay,"Marketplaces, freelance & learning",Crowdfunding / campaign page,no,"Not a freelancer, seller, author or course",(not probed),skipped_by_fit
+492,podchaser,Podchaser,"Podcast, audio & video",Podcast submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+493,listen-notes,Listen Notes,"Podcast, audio & video",Podcast submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+494,castbox,Castbox,"Podcast, audio & video",Podcast submission,weak,"Possible, low value or heavy moderation; do after the yes rows",needs_review,tried
+495,spreaker,Spreaker,"Podcast, audio & video",Podcast submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+496,buzzsprout,Buzzsprout,"Podcast, audio & video",Podcast submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+497,audioboom,Audioboom,"Podcast, audio & video",Podcast submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+498,podomatic,PodOmatic,"Podcast, audio & video",Podcast submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_invisible_check,tried
+499,audiomack,Audiomack,"Podcast, audio & video",Audio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+500,audius,Audius,"Podcast, audio & video",Audio submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+501,reverbnation,ReverbNation,"Podcast, audio & video",Music / artist profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+502,genius,Genius,"Podcast, audio & video",Artist profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+503,musixmatch,Musixmatch,"Podcast, audio & video",Artist profile,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+504,iheartradio,iHeartRadio,"Podcast, audio & video",Podcast submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+505,apple-podcasts,Apple Podcasts,"Podcast, audio & video",Podcast submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+506,odysee,Odysee,"Podcast, audio & video",Video submission,weak,"Possible, low value or heavy moderation; do after the yes rows",form_clean,tried
+507,bitchute,BitChute,"Podcast, audio & video",Video submission,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+508,wistia,Wistia,"Podcast, audio & video",Video submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+509,moz-community,Moz Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+510,google-search-central-community,Google Search Central Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+511,webflow-forum,Webflow Forum,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+512,shopify-community,Shopify Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+513,wordpress-org-forums,WordPress.org Forums,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+514,microsoft-tech-community,Microsoft Tech Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+515,atlassian-community,Atlassian Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+516,hubspot-community,HubSpot Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+517,salesforce-trailblazer-community,Salesforce Trailblazer Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+518,apple-support-communities,Apple Support Communities,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+519,adobe-community,Adobe Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+520,figma-forum,Figma Forum,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+521,airtable-community,Airtable Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+522,zapier-community,Zapier Community,Product & company communities,Forum posting,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),tried
+523,tapatalk,Tapatalk,Product & company communities,Forum posting,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_other,tried
+524,ask-fm,Ask.fm,Product & company communities,Q&A submission,weak,"Possible, low value or heavy moderation; do after the yes rows",dead_site,tried
+525,answers-com,Answers.com,Product & company communities,Q&A submission,weak,"Possible, low value or heavy moderation; do after the yes rows",sso_google,tried
+526,zenodo,Zenodo,"Research, academic & maker",Research upload,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+527,figshare,Figshare,"Research, academic & maker",Research upload,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+528,ssrn,SSRN,"Research, academic & maker",Research upload,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+529,osf,OSF,"Research, academic & maker",Research upload,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+530,mendeley,Mendeley,"Research, academic & maker",Research profile,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+531,orcid,ORCID,"Research, academic & maker",Research profile,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+532,semantic-scholar,Semantic Scholar,"Research, academic & maker",Research profile,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+533,google-scholar,Google Scholar,"Research, academic & maker",Research profile,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+534,preprints-org,Preprints.org,"Research, academic & maker",Research upload,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+535,cran,CRAN,"Research, academic & maker",Package listing,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+536,hackster-io,Hackster.io,"Research, academic & maker",Project submission,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+537,instructables,Instructables,"Research, academic & maker",Project submission,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+538,thingiverse,Thingiverse,"Research, academic & maker",3D model submission,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+539,printables,Printables,"Research, academic & maker",3D model submission,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+540,hackaday-io,Hackaday.io,"Research, academic & maker",Project submission,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+541,arduino-project-hub,Arduino Project Hub,"Research, academic & maker",Project submission,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+542,codesandbox,CodeSandbox,"Research, academic & maker",Code repository,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+543,codeberg,Codeberg,"Research, academic & maker",Code repository,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+544,sourcehut,SourceHut,"Research, academic & maker",Code repository,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+545,gitee,Gitee,"Research, academic & maker",Code repository,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+546,launchpad,Launchpad,"Research, academic & maker",Code repository,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+547,nuget,NuGet,"Research, academic & maker",Package listing,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+548,maven-central,Maven Central,"Research, academic & maker",Package listing,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+549,hex-pm,Hex.pm,"Research, academic & maker",Package listing,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+550,snapcraft,Snapcraft,"Research, academic & maker",Package listing,no,Research/package/maker sites need real research or code,(not probed),skipped_by_fit
+551,eventbrite,Eventbrite,Events & fundraising,Event listing,yes,Good fit for brand content or a branded page,sso_google,tried
+552,allevents,AllEvents,Events & fundraising,Event listing,yes,Good fit for brand content or a branded page,sso_google,tried
+553,kickstarter,Kickstarter,Events & fundraising,Crowdfunding / campaign page,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+554,indiegogo,Indiegogo,Events & fundraising,Crowdfunding / campaign page,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit
+555,gofundme,GoFundMe,Events & fundraising,Crowdfunding / campaign page,no,No real fit for an Afghan telecom; a link here looks fake,(not probed),skipped_by_fit

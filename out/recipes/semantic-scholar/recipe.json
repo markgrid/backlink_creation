@@ -1,0 +1,38 @@
+{
+  "platform": "semantic-scholar",
+  "client": "roshan",
+  "saved_at": "2026-11-19T03:58:26.220Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "Account created via Google and website saved in private account settings (Academic Website). The site has no public company profile, bio or logo field, and author pages need a claimed paper, so no public link exists. Recipe: 1. Create Free Account, tick terms, Sign Up With Google with {brand.email}, enter password, Continue. 2. Open /me/account/manage. 3. Fill Given Name {brand.name}, Family Name, Academic Website {brand.url}, Submit (Successfully saved).",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/semantic-scholar-20261119-035655",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,7 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sitejabber
+Run folder: /root/offpage-runner/out/signup/roshan/sitejabber-20261116-215512
+a8f6d1af2ed0ddc859712ed8158589ea259399d31bf72894b30518eb11582860
+agent=agent-315acdcf-d78d-4cc1-bb6e-e392095ffd26 run=run-9fd02b41-f2fb-4baf-93d5-7af9fb6dc4f0
+(node:2764225) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Cursor finished without browser_finish. See cursor-max.log in the run folder.

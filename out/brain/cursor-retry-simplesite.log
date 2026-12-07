@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/simplesite
+Run folder: /root/offpage-runner/out/signup/roshan/simplesite-20261116-221224
+802d43270869f92937fe1df92535dd245e0dac30a8ceac3701762a904b32f468
+agent=agent-e6becd03-d534-4d60-ba3c-ecbf0ac8111e run=run-aec764a4-d93e-40a8-a849-2fc70f77eeda
+(node:2809266) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=wsb20-3ed5998b-3efc-4455-8a5e-808fc1abffb9  url=https://wsb20-3ed5998b-3efc-4455-8a5e-808fc1abffb9.preview.aida.one/
+simplesite.com redirects to one.com; session was already signed in to Aida AI Website Builder (trial) for this project. Roshan multi-page site exists (title Roshan, logo, Home/Services/About/Contact with 2–4 short factual paragraphs on About and rich homepage). Public preview URL loads without login but editor still shows Not published yet (14-day free trial; Publish opens device preview only; upgrade banner for permanent/public publish). Multiple attempts via Aida chat and Manual edit (element Ask for changes / Describe your idea + submit) did not add a visible anchor text Roshan linking to https://www.roshan.af/; visible text has no roshan.af URL. Logo upload path was missing on disk. Google sign-in was not required this session. Account email assumed r.osha.n.187323@gmail.com from existing one.com login.

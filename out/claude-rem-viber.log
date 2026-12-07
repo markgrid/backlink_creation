@@ -1,0 +1,9 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/viber
+Run folder: /root/offpage-runner/out/signup/roshan/viber-20261118-011409
+16a74d045a1358b2bff5f26478777586cc905340b99b31c253352a8a0ca19598
+Opened https://www.viber.com/en/
+model=claude-sonnet-5-5 effort=medium
+page-text 1186
+recipe saved → /root/offpage-runner/out/recipes/viber
+blocked_phone  user=  url=
+viber.com/en/ is only a marketing and download page. It has no web signup, login, Google sign-in or public profile editor. It only offers "Download Viber". An account needs the mobile or desktop app and phone-number verification. Business and Communities pages also need the app or a partner application. Steps tried: 1. Opened https://www.viber.com/en/. 2. Read the page and checked the nav (Download, Features, Communities, Security, Viber Out, Blog, Business). I found no account form. No profile or website link could be created.

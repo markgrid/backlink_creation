@@ -1,0 +1,32 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/write-as
+Run folder: /root/offpage-runner/out/signup/roshan/write-as-20261117-210054
+86a4f882b3cc07e44dcc10867beb0f672e033c8a22ae8ccedc30056f40884621
+Opened https://write.as/
+model=claude-sonnet-5-5 effort=medium
+page-shot 119
+page-text 382
+page-text 1540
+page-text 411
+page-text 389
+page-text 388
+page-text 389
+page-shot 117
+page-shot 117
+page-shot 117
+page-shot 132
+page-text 611
+recipe saved → /root/offpage-runner/out/recipes/write-as
+done  user=roshanaf  url=https://write.as/roshanaf/network-coverage-how-roshan-keeps-afghanistan-connected
+The article is published and the "Roshan" link to https://www.roshan.af/ shows in the post text. I checked that on the live post page. I did not check the blog home page, the profile picture or the cover image. The account and blog "Roshan" already existed under username roshanaf, signed in by the script. The pricing page says the free plan is "Closed for now", but this account already had a free blog, so I stayed on it and bought nothing.
+
+Public URL: https://write.as/roshanaf/network-coverage-how-roshan-keeps-afghanistan-connected
+Username: roshanaf
+Post length: 322 words by the editor's count.
+
+The tags line sits in the post body as plain text rather than as site tags.
+
+Recipe:
+1. Open https://write.as/me/c/ and confirm the blog {brand.name} exists. If it does not, the account and blog have to be created first.
+2. Click "New Post" next to the blog.
+3. Click into the editor and type the whole post in Markdown. Start with "# {topic}: how {brand.name} keeps {country} connected", then the body written from the facts, with one link "[{brand.name}]({brand.url})". Add a tags line at the end.
+4. Click Publish at the top right. The public post URL then loads.

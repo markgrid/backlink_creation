@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/imgur
+Run folder: /root/offpage-runner/out/signup/roshan/imgur-20261116-125048
+e91c86136b9095e33c666e85405ed28f4e75b8622f426f7decc5e44b4f9e394f
+blocked_other  user=  url=
+Account not created and no profile, upload or link. On imgur.com/register I chose "Continue with Google" with r.osha.n.187323@gmail.com and clicked Continue on the Google consent screen. I did this twice. Each time the Google popup closed and imgur.com/register still showed the signed-out register screen. The imgur.com home page also still showed "Sign in / Sign up". After that the browser stopped responding: goto, look and press all failed with page.screenshot timeouts (30s). No username was set. No public URL exists and the website link is not visible.

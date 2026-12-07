@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/academia-edu
+Run folder: /root/offpage-runner/out/signup/roshan/academia-edu-20261116-212541
+66fdd127be4d512890b6c5701411791b9be11be7ecaa73953abb7da31ddc4015
+agent=agent-595d4237-0afa-499a-97ce-caeff7afcd71 run=run-420af143-7219-490e-84c7-07cd48a22bed
+(node:2683882) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Academia.edu is behind Cloudflare Turnstile. The page showed "Performing security verification" with a "Verify you are human" widget; automated clicks on the checkbox timed out (likely inside an iframe). After one mis-click on the Cloudflare branding link, subsequent requests to www.academia.edu failed with ERR_BLOCKED_BY_RESPONSE (site refused to connect). Could not reach signup, Google login, or profile setup. No username or public profile URL.

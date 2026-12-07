@@ -1,0 +1,47 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/google-scholar
+Run folder: /root/offpage-runner/out/signup/roshan/google-scholar-20261119-035828
+38252c2080248fa085447c3fdd51f4031136c447faf0b152af004675ed0e860e
+Opened https://scholar.google.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 143
+page-shot 126
+page-text 365
+page-text 510
+page-text 428
+page-text 294
+page-text 294
+page-shot 228
+page-text 524
+page-text 169
+page-text 176
+page-text 187
+page-text 182
+page-text 184
+page-shot 161
+page-text 105
+page-text 1726
+page-text 118
+page-shot 174
+page-text 118
+page-text 118
+page-text 118
+page-text 118
+page-text 524
+page-text 254
+page-text 524
+recipe saved → /root/offpage-runner/out/recipes/google-scholar
+blocked_other  user=  url=
+No Google Scholar profile was created, so there is no public URL, no username and no visible website link. Scholar's profile wizard can't be completed for a company with no published papers, and I stopped there.
+
+What I tried:
+1. On scholar.google.com I clicked SIGN IN, chose r.osha.n.187323@gmail.com and typed the account password. This worked.
+2. I opened the profile setup at /citations?view_op=new_profile. I filled Name "Roshan", Affiliation "Telecom Development Company Afghanistan LLC (Roshan)", verification email media.relations@roshan.af, Areas of interest "Afghanistan telecom, 4G Afghanistan, mobile network Afghanistan", and Homepage https://www.roshan.af/. I clicked NEXT and it went to step 2.
+3. Step 2 is "Add articles you wrote." It showed only articles by other people named Roshan (Roshan Cools, Roshan Bastani, Roshan Joshi and others). The next arrow stays disabled while "Selected: 0", and there is no skip option. Opening the settings step directly sent me back to step 1.
+4. I did not select any articles. They would be other people's work and would misrepresent Roshan.
+
+Recipe for another brand, which will likely stop at the same step:
+1. Sign in to Google Scholar with {brand.email}.
+2. Open /citations?view_op=new_profile.
+3. Fill Name {brand.name}, Affiliation {brand.legal_name}, Email {brand.public_email}, Interests {brand.tags}, Homepage {brand.url}.
+4. Click NEXT.
+5. On the Articles step you must select at least one article you authored before you can continue. A brand with no publications is blocked here.

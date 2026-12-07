@@ -1,0 +1,47 @@
+time 2026-11-17T02:12:10Z
+mem_available_gi 19.7
+load 1.59
+cursor_queue_alive False
+cursor_chrome 1 offpage-cursor-peertube
+cursor_begun 155 ended 155 open -
+claude_queue_alive False
+claude_chrome -
+claude_open - finished pressbox brownbook wikimapia wikidot flickr bit-ai
+claude_session_limit no
+openclaw_alive False chrome -
+pages 18
+page pearltrees https://www.pearltrees.com/roshanaf
+page gravatar https://gravatar.com/roshan187323
+page jimdo https://roshan-1.jimdosite.com/
+page listen-notes https://www.listennotes.com/@roshan28/
+page minds https://www.minds.com/roshanofficial/
+page owler https://www.owler.com/company/roshan
+page podchaser https://www.podchaser.com/users/r.osha.n.187323
+page simplesite https://wsb20-3ed5998b-3efc-4455-8a5e-808fc1abffb9.preview.aida.one/
+page site123 https://6afb6dc6b1eff.site123.me/
+page taplink https://taplink.cc/roshanafghanistan
+page google-business-profile https://business.google.com/locations (store code 16089937569898397889); logged-in dashboard: https://www.google.com/search?q=my+business&authuser=0 (See all → Roshan manager card)
+page miro-public-boards https://miro.com/app/board/uXjVEN-exbM=/
+page mix https://mix.com/roshanaf/collection/roshan
+page diaspora https://diaspo.it/u/roshan
+page bubble https://roshan187323.bubbleapps.io/version-test
+page pressbox https://pressbox.com/workspace/newsroom?org=roshan
+page brownbook https://www.brownbook.net/business/56119470/roshan
+page wikimapia https://wikimapia.org/43714093/
+cap_ready 13
+cap growthhackers at 600 status -
+cap castbox at 600 status -
+cap symbaloo at 250 status -
+cap webstarts at 250 status -
+cap codeberg-pages at 250 status -
+cap gitlab-pages at 250 status -
+cap raindrop-io at 250 status -
+cap europages at 250 status -
+cap glassdoor at 250 status -
+cap pr-com at 250 status -
+cap coda at 250 status -
+cap livejournal at 250 status -
+cap write-as at 250 status -
+claude_turn_cap 0 
+actions started cursor retry symbaloo cap=400
+

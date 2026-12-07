@@ -1,0 +1,33 @@
+{
+  "platform": "pages-jaunes",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:37:32.243Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "pagesjaunes.fr never got past a Cloudflare \"Just a moment...\" / \"Sécurité\" check with a \"Verify you are human\" checkbox. I tried 1) reloading the URL several times, 2) clicking the checkbox at its coordinates (41,226) twice, and 3) re-looking at the page after each try. The page stayed on the challenge or showed empty content, so no signup, profile or listing was reached. No account was created and no website link was added. Public URL: none; username: none; link visible: no. Recipe for another brand: 1. Open {brand.signup_url}. 2. Pass the Cloudflare check, which needs a proxy or a different browser session here. 3. Sign in with Google as {brand.email}. 4. Fill the listing with {brand.name}, {brand.bio} and {brand.url}.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click_xy",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/pages-jaunes-20261118-143625",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

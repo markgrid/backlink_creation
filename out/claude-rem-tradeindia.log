@@ -1,0 +1,34 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tradeindia
+Run folder: /root/offpage-runner/out/signup/roshan/tradeindia-20261118-142621
+27eb203de74ecc4b1eabe11086f9e952cc2fbf2289cc0a4057515ca4c05a4cd9
+Opened https://www.tradeindia.com/free-listing/
+model=claude-sonnet-5-5 effort=medium
+page-text 1137
+page-text 363
+page-shot 259
+page-shot 263
+page-shot 262
+page-shot 258
+page-text 134
+page-text 201
+page-text 134
+page-text 201
+page-text 134
+page-text 201
+page-text 134
+page-text 201
+page-text 427
+recipe saved → /root/offpage-runner/out/recipes/tradeindia
+blocked_phone  user=  url=
+TradeIndia needs an Indian mobile number and pin code, so I could not create the account. The listing and website link were not created.
+
+What I tried:
+1. The start URL https://www.tradeindia.com/free-listing/ returned a 404 page.
+2. I clicked "Join Free", which opened https://www.tradeindia.com/join_now/verification.html. That form asks for Full Name, Email, a +91 mobile number, Company Name and Pin Code. There is no Google sign-in option.
+3. I filled Full Name "Roshan", Email r.osha.n.187323@gmail.com, Company "Roshan" and Pin "1001", then clicked "Continue to Sign Up".
+4. The form rejected it with "Please enter a valid 10 digit mobile number" and "Pin code not valid". The mobile field is mandatory and takes a +91 number, and the pin code has to be an Indian one. I have no Indian mobile number to receive the verification, and I did not use throwaway numbers.
+
+Recipe for another brand:
+1. Open https://www.tradeindia.com and click Join Free.
+2. Fill Full Name {brand.name}, Email {brand.email}, Mobile {indian 10-digit phone}, Company {brand.name}, Pin Code {valid Indian pin}.
+3. Click Continue to Sign Up and finish the mobile OTP.

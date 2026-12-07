@@ -1,0 +1,40 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/lemmy
+Run folder: /root/offpage-runner/out/signup/roshan/lemmy-20261118-010900
+b7a504887c73d8d9faff4a665a89d6bc948462458064543d6b0cfb6100768b2a
+Opened https://join-lemmy.org/
+model=claude-sonnet-5-5 effort=medium
+page-text 1452
+page-shot 1152
+page-text 908
+page-text 919
+page-text 141
+page-text 926
+page-text 143
+page-shot 198
+page-text 143
+page-text 76
+page-text 76
+page-text 76
+page-text 76
+page-shot 132
+page-text 143
+page-shot 999
+page-shot 131
+page-shot 982
+recipe saved → /root/offpage-runner/out/recipes/lemmy
+blocked_challenge  user=  url=
+No account or profile was created, so there is no public URL and no website link. Two things blocked it: an unreadable captcha and a manual admin-approval gate.
+
+join-lemmy.org is only a directory of Lemmy servers, with no signup of its own. I tried two servers:
+- thelemmy.club/signup is application-only. It wants a written answer, an email link, and admin approval within about 48 hours. I did not submit that form.
+- lemmy.world/signup also needs an application and admin approval, plus an image captcha.
+
+On lemmy.world I filled username "roshan", the Gmail address, a password, and an answer starting "I agree to the TOS". My first read of the captcha ("2TYk") returned captcha_incorrect. The refreshed captcha was a noisy, distorted image I could not read reliably. I did not try again. Even a correct captcha would only submit an application that waits for admin approval.
+
+Recipe for another brand:
+1. Open {signup_url} (join-lemmy.org) and click a "Join <server>" link, or go to https://lemmy.world/signup.
+2. Fill Username {brand.handle}, Email {brand.email}, Password and Verify Password.
+3. In the Answer box write "I agree to the TOS. I manage the official {brand.name} profile."
+4. Read the captcha image, type it into the Enter Code field, and click Sign Up.
+5. After admin approval, log in and open the user settings. Set the display name to {brand.name}, the bio to {brand.bio} with a [{brand.name}]({brand.url}) link, and upload the avatar and banner.
+Steps 1-4 were tried. Step 4 failed on the captcha, and step 5 was never reached.

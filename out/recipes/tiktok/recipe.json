@@ -1,0 +1,26 @@
+{
+  "platform": "tiktok",
+  "client": "roshan",
+  "saved_at": "2026-11-17T22:16:40.708Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "TikTok is not reachable from this browser's location. /signup and /login?lang=en both redirect to https://www.tiktok.com/in/about, a static India page. It says \"Ensuring the privacy and security of all our users in India remains our utmost priority\" and has no signup or login form. No account, profile, upload or website link was created. Link visible: no. Username: none.\nSteps tried:\n1. Opened the page the script left open (/in/about) and read it.\n2. Went to https://www.tiktok.com/signup. It showed \"Please wait...\" and then landed on /in/about.\n3. Went to https://www.tiktok.com/login?lang=en. It landed on /in/about again.\nRecipe for another brand: this only works if TikTok signup loads from a non-India region, for example through the allowed proxy from LOCAL-HANDOFF.md. Then: 1. Open /signup. 2. Choose Continue with Google using {brand.email}. 3. Set the username to {brand.handle} and the display name to {brand.name}. 4. Upload the logo and put {brand.bio} and {brand.url} in the profile bio. 5. Check the public profile.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/tiktok-20261117-221620",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

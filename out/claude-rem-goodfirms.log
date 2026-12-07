@@ -1,0 +1,207 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/goodfirms
+Run folder: /root/offpage-runner/out/signup/roshan/goodfirms-20261118-140737
+78f3f0216d028049b41e09de2533bf54ec4534a55b01df20abef4e3b6dbe9b26
+page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://www.goodfirms.co/get-listed.", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-shot 1899
+page-text 327
+page-text 83
+page-text 83
+page-text 441
+page-text 327
+page-shot 384
+page-text 327
+page-text 150
+page-text 83
+page-text 150
+page-text 83
+page-text 150
+page-text 441
+page-text 150
+page-text 83
+page-text 150
+page-text 481
+page-text 150
+page-text 83
+page-text 150
+page-text 83
+page-text 382
+page-text 415
+page-text 1583
+page-text 1784
+page-text 1633
+page-text 1392
+page-text 1392
+page-shot 1702
+page-shot 4431
+page-text 785
+page-text 90
+page-text 90
+page-text 90
+page-shot 146
+page-text 1283
+page-shot 1112
+page-text 156
+page-text 89
+page-text 1057
+page-shot 222
+page-text 156
+page-text 1084
+page-text 1122
+page-text 89
+page-shot 1113
+page-text 89
+page-text 89
+page-text 89
+page-text 89
+page-text 89
+page-shot 145
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 1057
+page-text 1057
+page-text 89
+page-shot 145
+page-text 1057
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 156
+page-text 89
+page-text 89
+page-shot 145
+page-text 1057
+page-text 89
+page-text 89
+page-shot 145
+page-text 89
+page-text 89
+page-text 89
+page-text 89
+page-text 89
+page-text 89
+page-text 89
+page-text 89
+page-shot 145
+page-text 89
+page-text 1099
+page-text 89
+page-shot 1113
+page-text 89
+page-shot 145
+page-text 1099
+page-text 89
+page-shot 1113
+page-text 89
+page-shot 145
+page-text 156
+page-text 1099
+page-text 1063
+page-text 1021
+page-shot 145
+page-text 156
+page-text 156
+page-text 156
+page-text 156
+page-text 1063
+page-text 89
+page-shot 1077
+page-text 1021
+page-text 89
+page-text 1021
+page-text 89
+page-text 1063
+page-text 1222
+page-text 1180
+page-shot 145
+page-text 89
+page-shot 145
+page-text 89
+page-text 1180
+page-shot 145
+page-text 156
+page-text 1180
+page-text 1180
+page-text 1206
+page-text 156
+page-text 642
+page-shot 343
+page-text 103
+page-text 170
+page-shot 677
+page-text 287
+page-text 103
+page-text 575
+page-text 103
+page-text 582
+page-text 655
+page-shot 658
+page-text 103
+page-text 602
+page-shot 159
+page-text 602
+page-shot 159
+page-text 602
+page-shot 159
+page-text 287
+page-shot 159
+page-text 287
+page-text 329
+page-text 103
+page-shot 343
+page-text 329
+page-text 103
+page-text 329
+page-text 1184
+page-text 1129
+page-shot 1117
+page-text 1112
+page-shot 159
+page-text 1046
+page-text 669
+page-text 1461
+page-shot 235
+page-text 191
+page-text 84
+page-shot 235
+recipe saved → /root/offpage-runner/out/recipes/goodfirms
+blocked_challenge  user=r.osha.n.187323@gmail.com (Google sign-in; company name "Roshan")  url=
+The Goodfirms company listing for Roshan is created and saved, but it is marked PENDING review. I could not open or confirm the public page: https://www.goodfirms.co/company/roshan is my guess at the URL, not a confirmed one, and it only showed a Cloudflare "Performing security verification / Just a moment..." page on two tries. So I have not seen the website link on a public page. The link https://www.roshan.af/ is saved in the dashboard Website field and is also in the Company Description text as plain text, not a clickable "Roshan" anchor.
+
+Username: Goodfirms has no username step. The account is r.osha.n.187323@gmail.com via Google sign-in, with the company name "Roshan".
+
+Gaps and judgement calls:
+- Employee count: I picked 1,000 - 9,999, which was not in the brand facts but is a required field.
+- AI tool: a required field. I entered Grammarly with "Proofreading written content". That is a placeholder, not a Roshan fact, and may need changing.
+- Service category: "IT & Networking" at 100%, since the site has no telecom category.
+- Logo: I used the 180px icon because the 512px logo was rejected for exceeding 500px. I did not upload a cover image; I saw no cover slot.
+- Tagline: "Afghanistan's leading total communications provider" (51 characters).
+- Why-choose-us reason 3: the "$" was rejected, so it reads "700 million USD invested in Afghanistan".
+
+Recipe:
+1. Open {signup_url} (goodfirms.co/get-listed) and click "List your company for free". The email form rejected the Gmail address ("Please use your business email address"), so use Google sign-in instead.
+2. Go to myaccount.goodfirms.co/users/login and click "Continue with Google". Choose {brand.email}, type the Google password if asked, and click Continue on the consent screen.
+3. On the Get Listed page, click "Get Started" under "List Your Company".
+4. Step 1, General Information:
+   - Company name: {brand.name}.
+   - Tagline: {brand.tagline}, at most 75 characters.
+   - Logo: upload an image of 500px or less.
+   - Founded: {brand.founded}.
+   - Employees and hourly rate: these selects only respond to keyboard. Click the select, press ArrowDown until the right option is highlighted, then Enter.
+   - Contact: Website {brand.url}, Phone {brand.phone}, Sales Email {brand.public_email}.
+   - Social media: LinkedIn, X, Facebook and Instagram URLs.
+   - Company Description: {brand.long_bio} plus "{brand.name}: {brand.url}".
+   - Three "why choose you" reasons, 50 characters or fewer each, with no "$".
+   - Expand "AI Tools & Purpose" and add one tool with a short purpose. This is required.
+   - Click Save & Next.
+5. Click "Continue Setup" if it appears. Step 2, Locations: type the city in the Address search and pick the result. Fill Street and Postal Code, then Save & Next.
+6. Step 3, Services: search for a category, for example "Network", and pick "IT & Networking". Set the main service percentage to 100 and the Service Focus percentage to 100, then Save & Next.
+7. Step 4, Clients & Industries: tick "Telecommunications" and set it to 100%. Click Save & Finish. The listing then shows as pending review in the dashboard.

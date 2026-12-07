@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/tilda
+Run folder: /root/offpage-runner/out/signup/roshan/tilda-20261116-192315
+0c810c0c309659cf361aaa423a4a9302bf392fd3d21e6e9c84ebe7356a049614
+agent=agent-47d86ee2-045e-47f6-b4e3-bf04724d2db5 run=run-0bac7eb4-1f28-4b85-8d17-dd4de4db9e9f
+(node:2356424) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_phone  user=Roshan  url=https://twenty-directed-pheasant.tilda.ws/
+Account for r.osha.n.187323@gmail.com already existed; login via registration page redirected to dashboard. Free plan (Your Plan: Free). Site project "Roshan" on subdomain twenty-directed-pheasant.tilda.ws with one "Blank page"/Home Page containing title "Roshan: how Roshan keeps Afghanistan connected", telecom/Afghanistan label, logo, multi-paragraph Roshan copy, and anchor text "Roshan Afghanistan" pointing to https://www.roshan.af/ (visible in logged-in editor). Publish and PUBLISH ALL PAGES fail with modal: "Please verify your phone number to publish the page." SMS verification at /identity/sms/ requires international phone + one-time code via text; email is already verified but there is no skip or email alternative. Entered +93799971333 and reached OTP step; cannot complete without the SMS code. Public URL returns 404 Page not found until publish succeeds.

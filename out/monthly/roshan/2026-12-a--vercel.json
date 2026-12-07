@@ -1,0 +1,16 @@
+{
+ "piece": "2026-12-a/vercel",
+ "draft": {
+  "title": "Treat operator coverage and subscriber figures as claims, not audits",
+  "tags": [
+   "Afghanistan telecom",
+   "coverage",
+   "network",
+   "ownership"
+  ],
+  "markdown": "The most common mistake is quoting a company page as if it were a finding. A sentence like \"the network covers the country\" turns a claim into a fact the moment the speaker is dropped. Fix that first, then work through the rest.\n\n## Start with who is speaking\n\nTake Roshan, which is based in Kabul and, as the company states it, is Telecom Development Company Afghanistan LLC, founded in 2002. Its own site, [roshan.af](https://www.roshan.af/), is the natural place to read its published coverage and subscriber statements. But a page written by the operator is the operator's account. It is not a count made by someone else.\n\n## Six checks before you quote\n\n1. **Name the speaker.** Write \"Roshan says\" or \"the company reports\", never a bare statement of fact.\n2. **Pin down what a subscriber is.** A figure might count SIM cards, recently active users or something else, and a page may not say which.\n3. **Separate coverage from experience.** Coverage describes where a signal is intended to reach, not the speed, reliability or indoor signal a person gets there.\n4. **Check the geographic unit.** A map that shades a province does not show that every village inside it is served, so do not stretch the claim.\n5. **Look for a date and a method.** A figure with no stated date or source is a snapshot of unknown age.\n6. **Look for outside corroboration.** Regulator data or independent research can support a company claim; if you cannot find any, say so in your text.\n\n## What ownership and certification tell you\n\nRoshan reports that its sole shareholder is the Aga Khan Fund for Economic Development (AKFED), and it says it was the first company in Afghanistan certified as a B Corp. Both are useful context for a reader. Ownership shows who stands behind the company. Certification is a separate assessment of business practice. Neither says anything about how many people use the network or how far the signal reaches, so keep them out of any sentence that makes those claims.\n\n## How to write it up\n\nA careful sentence has an attribution, a date and a definition: who says it, when it was published, and what was counted. If the page gives no definition, write that it does not, rather than filling the gap yourself. If you need more detail, ask the company's customer care or press contact what the figures include, and report the answer as an answer, not as verification. None of this makes operator figures worthless. They are the best available description of what the company says it does. They just belong in your article as testimony, labelled as such, with any independent check shown separately and only where one exists."
+ },
+ "tries": 1,
+ "cost_usd": 0.0222,
+ "problems": []
+}

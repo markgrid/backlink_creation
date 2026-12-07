@@ -1,0 +1,15 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/insider-pages
+Run folder: /root/offpage-runner/out/signup/roshan/insider-pages-20261118-143022
+cba983b2a34933cfa4e9c2952e06977f409a32837f29363c08e4aef5a79244cf
+Opened https://www.insiderpages.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 499
+page-shot 144
+page-text 115
+page-text 112
+page-text 113
+page-text 106
+page-shot 162
+recipe saved → /root/offpage-runner/out/recipes/insider-pages
+blocked_other  user=  url=
+No account or listing was created. insiderpages.com now shows only a search page ("Recommendations for things that matter most"). The only links are Popular Searches, About, Privacy Policy, Terms, Cityscarch and eLocal. There is no sign-up, login, claim or add-business link. I tried 1) the homepage, 2) /business, 3) /claim and 4) /signup. The last three returned blank pages with no text. The site offers no way to create an account or a profile with a website link.

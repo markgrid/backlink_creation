@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/product-hunt
+Run folder: /root/offpage-runner/out/signup/roshan/product-hunt-20261117-024848
+0b2c252a7763fe30034f6029db9a6ed49ae9a625feb582e480ebf061289ffa76
+agent=agent-04a8a29c-651c-4a8f-95f6-2515d3bc77cc run=run-05cdf420-afd0-4516-80af-194898b38f58
+(node:3483904) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Product Hunt is behind Cloudflare bot protection. After many navigations to /signup, /, /login, and /auth/google, the page stays on "Performing security verification" (Ray IDs such as a5bb6b877d99f82b, a5bb6ecb083a8730) with no checkbox or other interactive challenge—only an endless wait. One brief pass loaded the site: /signup returned 404 and the Sign in modal offered only LinkedIn, GitHub, and X (no Google or email signup), which conflicts with task rules forbidding other social OAuth. Google account r.osha.n.187323@gmail.com was signed in successfully via accounts.google.com, but returning to Product Hunt still hit Cloudflare. No account, profile, product listing, or website link could be created.

@@ -1,0 +1,23 @@
+{
+  "platform": "pixelfed",
+  "client": "roshan",
+  "saved_at": "2026-11-18T07:40:32.695Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "I did not create an account. The pixelfed.social home page lists \"No AI Agents or LLMs\" under Server Rules, so an automated signup would break the site's rules. I only opened and read the landing page, which shows Login, Sign up and Create account. I filled in no forms, set no username, and added no profile or link. The website link is not visible anywhere because no profile exists. Steps tried: 1. Opened https://pixelfed.social/. 2. Read the page text and found the rule. 3. Stopped.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/pixelfed-20261118-074000",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

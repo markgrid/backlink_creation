@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/apple-support-communities
+Run folder: /root/offpage-runner/out/signup/roshan/apple-support-communities-20261118-171019
+a5f5880d1068c6f269313146c632529ba8760e1196eaf649169a6542d8bd11bf
+Opened https://discussions.apple.com/welcome
+model=claude-sonnet-5-5 effort=medium
+page-text 1462
+page-shot 154
+recipe saved → /root/offpage-runner/out/recipes/apple-support-communities
+blocked_other  user=  url=
+Apple Support Community is closing permanently on November 20, 2026. The page banner says it no longer accepts new posts and is read-only. No sign-in or sign-up control is shown, and joining would need an Apple Account rather than Google. No profile or website link was created, so there is no public URL and no username. Steps tried: 1) Opened https://discussions.apple.com/welcome and read the page. 2) Tried to click "Sign in", but no such control exists on the page. Recipe for another brand: open the signup URL, look for a sign-in or join button, and if the site shows a read-only or closure notice, stop.

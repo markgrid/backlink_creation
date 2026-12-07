@@ -1,0 +1,26 @@
+{
+  "platform": "ello",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:01:46.877Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Could not reach Ello. Three goto attempts (https://ello.co/join, https://ello.co/, https://ello.co/join) all left the browser on https://bestnotgamscasinos.co/. That is an unrelated non-GamStop casino affiliate page with no signup form. I did not create an account or add a link, and I did not interact with that site. Steps tried: 1) browser_look on the stopped page, which showed the casino site. 2) browser_goto to the ello.co URLs, each returning \"page unchanged\" on the casino site. Public URL: none. Username: none. Link visible: no. The ello.co domain appears to redirect to that site, or the browser session is stuck on it. It needs a manual check of the correct Ello URL, or a different network or proxy.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/ello-20261118-010122",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

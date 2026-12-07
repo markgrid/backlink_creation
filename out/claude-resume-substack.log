@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/substack
+Run folder: /root/offpage-runner/out/signup/roshan/substack-20261116-172127
+d25341e79cad580c11ba171dff86ae6d1d548696e40b05d7a5f68f753b4f9a27
+blocked_challenge  user=  url=
+Substack would not let me sign in or sign up, so no account, profile or article was created. The sign-in page (https://substack.com/sign-in) has no Google sign-in button, only an email field. Entering r.osha.n.187323@gmail.com and pressing Continue or Enter gave "Something went wrong." five times, on separate loads. The "Create an account" route went through the interest and topic steps. It then stopped at "Sign up to subscribe", where Sign up and Subscribe gave the same "Something went wrong." twice. No confirmation email or code step ever appeared, so I never opened Gmail. I did not reach username, profile picture, or the article. No website link was published.

@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/orcid
+Run folder: /root/offpage-runner/out/signup/roshan/orcid-20261119-035632
+b89678aa535d4e3ec58f934d7f47073a2e662e0ce2b53659aa5ac9740a5ee242
+Opened https://orcid.org/404
+model=claude-sonnet-5-5 effort=medium
+page-text 578
+page-text 1056
+recipe saved → /root/offpage-runner/out/recipes/orcid
+blocked_other  user=  url=
+I stopped before creating an account. The script's last page was https://orcid.org/404, so I opened https://orcid.org/register. It loaded the "Create your ORCID iD" form (Step 1 of 5: given names, family names, primary email). The form says: "Per ORCID's terms of use, you may only register for an ORCID iD for yourself." ORCID iDs are for individual researchers. Roshan is a company, so registering it would break the site's terms. No account, profile or website link was created, and I filled in nothing. Steps tried: 1. Opened {signup_url}. 2. Read the form and its terms notice. 3. Stopped. If you want a presence on ORCID, a named individual at {brand.name} would have to register under their own name.

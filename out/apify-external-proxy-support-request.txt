@@ -1,0 +1,21 @@
+To: support@apify.com
+Subject: Request: enable Proxy external access for account quirky_quay (FREE trial)
+
+Hello Apify Support,
+
+Account username: quirky_quay
+Account email: kunaltomar597@gmail.com
+User ID: e9DgQzskDiYNgKCiV
+Plan: FREE ($5 credits)
+
+We need Apify Proxy external access so our off-platform Chrome / Playwright clients can CONNECT to proxy.apify.com:8000 (datacenter group BUYPROXIES94952 and optionally RESIDENTIAL).
+
+Currently PROXY_EXTERNAL_ACCESS is disabled with:
+"The Proxy external access feature isn't enabled for your account. Please upgrade your plan or contact support@apify.com"
+
+Per your docs, free-plan users can contact support to test external Proxy before subscribing. Please enable Proxy external access for a short trial on this account, or advise the fastest path to Starter so we can use external proxy immediately.
+
+Use case: interactive signup automation against Cloudflare-protected sites (session-sticky HTTP proxy in front of local Chrome).
+
+Thank you,
+K T / quirky_quay

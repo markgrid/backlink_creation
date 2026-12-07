@@ -1,0 +1,27 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/financesonline
+Run folder: /root/offpage-runner/out/signup/roshan/financesonline-20261119-022258
+93835ffed713a54474a561cd15ae188f7ee6e156a58d0833284b8b9d8546598c
+Opened https://financesonline.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1673
+page-text 980
+page-text 1619
+page-text 128
+page-shot 251
+page-text 1571
+page-text 128
+page-text 1535
+recipe saved → /root/offpage-runner/out/recipes/financesonline
+blocked_other  user=  url=
+No account or public profile can be created on financesonline.com, so no listing or website link exists. I did not submit the form.
+
+The site has no signup or login. "GET LISTED" leads to https://financesonline.com/add-product/. That page is a "Suggest your product" lead form with these fields: category, monthly advertising budget, Skype ID, time zone, a reCAPTCHA "I'm not a robot" box, and a consent checkbox. Submitting it sends a request to the site's sales team for review. It creates no account and no public page. Listings are editorial and tied to advertising, so I did not submit it.
+
+What I tried:
+1. Opened https://financesonline.com/ and clicked GET LISTED.
+2. On /add-product/, clicked "I AGREE" on the cookie banner.
+3. Typed {brand.name} into the first text field.
+
+Public URL: none. Username: none. Website link visible: no.
+
+Recipe for another brand: open the homepage, click GET LISTED, then fill the lead form with {brand.name}, {brand.email} and {brand.url}. It needs manual sales follow-up, so it can't be used for a self-serve listing.

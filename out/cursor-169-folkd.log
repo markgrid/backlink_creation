@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/folkd
+Run folder: /root/offpage-runner/out/signup/roshan/folkd-20261116-232157
+aa791d0041dd99c953960a6fbb90b443c67bd9d638221b6165c99137e467071a
+agent=agent-2fc640cb-75ad-42d5-b185-ef81a538cd87 run=run-2919b322-fcd8-418d-9bfd-e45687f1c9fd
+(node:2990576) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+folkd.com is behind Cloudflare Turnstile. Every URL (/, /login/, /page/register.html) shows “Performing security verification” with a “Verify you are human” checkbox. Checkbox could be triggered via browser_click_xy (~422,338) and the page briefly shows “Verifying you are human. This may take a few seconds.” but verification never completes—the page stays on that message or resets to the challenge. Text-based and iframe selector clicks time out. Could not reach signup, login, or any folkd content, so no account, board, or bookmark was created.

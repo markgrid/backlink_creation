@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/x
+Run folder: /root/offpage-runner/out/signup/roshan/x-20261117-003228
+c4dc3344ebdb5bf7493436b7b962f8f862f8d924694a0c09bbfc10a9c7c04287
+agent=agent-ee0ea799-74db-4aa4-a584-89033bae1429 run=run-8dc3d1fd-e2ae-4053-842a-4360ac1f37c0
+(node:3166715) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=RoshanConnects  url=https://x.com/RoshanConnects
+Signed in with Google (r.osha.n.187323@gmail.com) and progressed through birthday (Nov 17, 2002), name “Roshan”, and username “roshanconn8ma” (only available option after roshan, roshanaf, roshanofficial, and roshanconnects were taken; roshanafghanistan exceeds 15 characters). On the final “Privacy preferences” step, X displayed: “Sorry, please try using a different method to sign up,” so the account was never created and we could not edit profile settings, upload logo, or set bio. Email-only login also routes to a required phone/SMS step. The public official profile @RoshanConnects already exists (joined Nov 2011) with website link “roshan.af” visible (display text is not “Roshan Afghanistan”). Public URL: https://x.com/RoshanConnects.

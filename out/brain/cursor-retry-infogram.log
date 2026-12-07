@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/infogram
+Run folder: /root/offpage-runner/out/signup/roshan/infogram-20261116-233914
+5b4da92a02336a2ce61ff8f47903ab3826ae566f2e4d9bf49580b98b822ce1cf
+agent=agent-4e42fd8c-f381-4bdb-ba2a-6e22e5ab1087 run=run-524b3374-34e1-4373-91dc-09c7d7752d3c
+(node:3042912) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Could not complete Infogram signup/login for r.osha.n.187323@gmail.com. Google OAuth started once via https://infogram.com/auth/google/ (account chooser + consent), but after Continue the session returned to the login page without app access. Subsequent visits to /auth/google/ only redirect to login (no Google redirect). "Log in with Google" / "Sign up with Google" open OAuth in a popup the browser tools cannot follow. Manual Google OAuth without Infogram's state token returns "Invalid state token". Email/password login fails ("Please check your email and password"); forgot-password accepts the email but no Infogram/Prezi reset message appeared in Gmail; email signup fields often failed to fill and showed "E-mail not correct" when attempted. Prezi is logged in as roshan, but Infogram remains behind login. No public Roshan document or profile link could be published.

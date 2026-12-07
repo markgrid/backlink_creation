@@ -1,0 +1,33 @@
+{
+  "platform": "tripadvisor",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:17:00.378Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "Tripadvisor blocked access with \"Access is temporarily restricted\" (unusual activity/bot detection, IP 72.60.221.59). 1) Opened /Owners: first showed the block page; a reload showed the \"Claim your free business listing\" page, but the \"Claim your listing\" and \"Log in\" clicks did nothing (no search box, no login form appeared). 2) Opened /GetListedNew, which redirected to /CreateListing.html and showed the block page again. No account, profile or link was created. Link not visible. Needs a different network or proxy (see LOCAL-HANDOFF.md).",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/tripadvisor-20261118-141623",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

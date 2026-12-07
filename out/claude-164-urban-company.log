@@ -1,0 +1,12 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/urban-company
+Run folder: /root/offpage-runner/out/signup/roshan/urban-company-20261119-025233
+179917cfd1e72e1914961403a85f1455a833052dbee0aca1a3c574841fbaa7e4
+Opened https://www.urbancompany.com/mumbai
+model=claude-sonnet-5-5 effort=medium
+page-text 1041
+page-shot 186
+page-text 396
+page-text 281
+recipe saved → /root/offpage-runner/out/recipes/urban-company
+blocked_phone  user=  url=
+Urban Company is a home-services marketplace with no public brand/company listing or profile pages. Steps tried: 1) opened urbancompany.com/mumbai; 2) clicked the account icon, then "Log in or sign up", which goes to /auth and only asks for a phone number (+91) with an SMS code, with no Google or email option; 3) the "Register as a professional" link did not respond to a click. No profile can be made without a phone number, so no public URL, username, or website link exists.

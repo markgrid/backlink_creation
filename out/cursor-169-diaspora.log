@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/diaspora
+Run folder: /root/offpage-runner/out/signup/roshan/diaspora-20261116-223206
+1e00de4a51d8905c1d97318789f12f547e5a516f809612e9d4dfbebc66f82b2c
+agent=agent-cf0aca0c-269a-478f-99d2-34b316d6ea2b run=run-003e6f61-0dcc-430c-a5ba-7253e35f9500
+(node:2856097) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshan  url=https://diaspo.it/u/roshan
+The task signup URL https://diasp.org/users/sign_up returns Apache 404; podupti.me notes diasp.org is no longer in operation. Registered on open pod diaspo.it instead (no Google sign-in; email signup with captcha). Username roshan@diaspo.it. Profile: display name Roshan, public bio with anchor text roshan.af → https://www.roshan.af/, hashtags #telecom etc. Logo upload failed (ENOENT for provided path in browser). Confirmed on https://diaspo.it/u/roshan: Bio section shows short bio and clickable roshan.af.

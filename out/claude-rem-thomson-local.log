@@ -1,0 +1,16 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/thomson-local
+Run folder: /root/offpage-runner/out/signup/roshan/thomson-local-20261118-142317
+d268d4f9e7da891847145babc4bff38e00979395aa0322e3d5415f19124beeb2
+Opened https://www.thomsonlocal.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 144
+page-text 144
+page-text 152
+recipe saved → /root/offpage-runner/out/recipes/thomson-local
+blocked_challenge  user=  url=
+Thomson Local blocked access. I tried three times: the home page at https://www.thomsonlocal.com/ twice, then /register. Each time the page title was "You are blocked." and the body said "Blocked By TLC" with a ref ID. There was no captcha and no form, so I could not create an account, listing or website link. No username was created and no public URL exists.
+
+Steps tried:
+1. Opened https://www.thomsonlocal.com/ and read the page. It showed the block message.
+2. Reloaded the same URL. Same block message.
+3. Opened /register. Same block message.

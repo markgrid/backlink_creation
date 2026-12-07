@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/podomatic
+Run folder: /root/offpage-runner/out/signup/roshan/podomatic-20261116-195430
+4e9a34c22ab21214a16cc394f580d8d2dd4f465d09192c641e987d7b2ab0a2ba
+agent=agent-61d16be2-edac-4c27-969f-96e996661570 run=run-f5f89886-8c87-411c-ae57-9347b9bb6d8e
+(node:2440201) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Podomatic homepage and signup initially loaded; signup showed Google/Facebook/Apple and email form with reCAPTCHA, but Google "Sign in" click timed out. After clicking LOG IN, Cloudflare stuck on "Just a moment..." / "Performing security verification" on all URLs (home, login, signup) for several minutes with no pass-through despite waits and retries. Could not complete sign-up, onboarding, or podcast profile.

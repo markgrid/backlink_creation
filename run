@@ -1,0 +1,68 @@
+#!/usr/bin/env bash
+# Run offpage-runner inside its own container, isolated from MarkGrid:
+# no ports, default bridge network, no compose project, capped CPU/memory.
+#
+#   ./run check-llm                       -> python -m runner check-llm
+#   ./run publish --client roshan ...     -> python -m runner publish ...
+#   ./run -m probe.probe --only dev-to    -> any other module
+#   ./run --build                         -> (re)build the image
+set -euo pipefail
+cd "$(dirname "$0")"
+IMAGE=offpage-runner:latest
+
+if [[ "${1:-}" == "--build" ]]; then
+  exec docker build -t "$IMAGE" .
+fi
+docker image inspect "$IMAGE" >/dev/null 2>&1 || docker build -t "$IMAGE" .
+
+if [[ "${1:-}" == "-m" ]]; then shift; CMD=(python -m "$@"); else CMD=(python -m runner "$@"); fi
+
+# The container sees the project at /app. Forward the 171-site catalog when this job set it.
+DOCKER_ENV=()
+if [[ -n "${OFFPAGE_CATALOG:-}" ]]; then
+  cat_in="$OFFPAGE_CATALOG"
+  [[ "$cat_in" == "$PWD/"* ]] && cat_in="/app/${cat_in#$PWD/}"
+  DOCKER_ENV+=(-e "OFFPAGE_CATALOG=$cat_in")
+fi
+# Scrape.do / ScrapingBee / Bright Data vault (proxy + HTML checks). Values also load from /app/vault inside Python.
+if [[ -f vault/scrape.env ]]; then
+  set -a
+  # shellcheck disable=SC1091
+  source vault/scrape.env
+  set +a
+fi
+if [[ -f vault/brightdata.env ]]; then
+  set -a
+  # shellcheck disable=SC1091
+  source vault/brightdata.env
+  set +a
+fi
+if [[ -f vault/apify.env ]]; then
+  set -a
+  # shellcheck disable=SC1091
+  source vault/apify.env
+  set +a
+fi
+# scrape.env sets OFFPAGE_BROWSER=local after brightdata.env — re-source scrape last so local+proxy wins.
+if [[ -f vault/scrape.env ]]; then
+  set -a
+  # shellcheck disable=SC1091
+  source vault/scrape.env
+  set +a
+fi
+for k in OFFPAGE_BROWSER OFFPAGE_HTTP_PROXY OFFPAGE_HTML_PROVIDER SCRAPE_DO_TOKEN SCRAPINGBEE_API_KEY \
+         SCRAPE_DO_PROXY_HOST SCRAPE_DO_PROXY_PORT SCRAPE_DO_PROXY_PARAMS SCRAPINGBEE_PROXY_PARAMS \
+         APIFY_PROXY_PASSWORD APIFY_PROXY_SERVER APIFY_PROXY_USERNAME \
+         BRIGHTDATA_BROWSER_WS BRIGHTDATA_PASSWORD BRIGHTDATA_USERNAME BRIGHTDATA_ZONE BRIGHTDATA_CUSTOMER \
+         BRIGHTDATA_AUTH OFFPAGE_NAV_TIMEOUT_MS OFFPAGE_ACTION_TIMEOUT_MS; do
+  if [[ -n "${!k:-}" ]]; then
+    DOCKER_ENV+=(-e "$k")
+  fi
+done
+
+exec docker run --rm --init \
+  --label project=offpage-runner --hostname offpage-runner \
+  --cpus "${OFFPAGE_CPUS:-2}" --memory "${OFFPAGE_MEM:-4g}" --shm-size 1g \
+  "${DOCKER_ENV[@]}" \
+  -v "$PWD":/app -w /app \
+  "$IMAGE" xvfb-run -a --server-args="-screen 0 1440x900x24" "${CMD[@]}"

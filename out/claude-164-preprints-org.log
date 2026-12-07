@@ -1,0 +1,71 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/preprints-org
+Run folder: /root/offpage-runner/out/signup/roshan/preprints-org-20261119-035842
+92a83949956b01db5943891b35095a2ac9fed9f607c1000a82dcc29ad2ad22ed
+Opened https://www.preprints.org/
+model=claude-sonnet-5-5 effort=medium
+page-text 1509
+page-text 372
+page-text 925
+page-shot 213
+page-shot 212
+page-shot 208
+page-shot 211
+page-shot 219
+page-text 87
+page-shot 213
+page-shot 212
+page-shot 208
+page-shot 211
+page-shot 219
+page-text 87
+page-text 154
+page-text 87
+page-text 154
+page-text 87
+page-text 154
+page-text 1137
+page-text 984
+page-text 87
+page-shot 210
+page-text 87
+page-text 87
+page-text 87
+page-text 925
+page-text 87
+page-text 154
+page-text 87
+page-text 87
+page-text 87
+page-shot 143
+page-text 87
+page-text 87
+page-shot 143
+page-text 87
+page-text 87
+page-shot 143
+page-text 87
+page-shot 143
+page-shot 143
+page-text 87
+page-shot 143
+recipe saved → /root/offpage-runner/out/recipes/preprints-org
+blocked_challenge  user=  url=
+Stopped at registration. No account or profile was created, so there is no public URL, no username and no website link. The Cloudflare "Verify you are human" widget on the form would not pass. I clicked it about four times. Each time it showed "Verifying… Stuck? Troubleshoot" and then reset to the unchecked box. The Register button stayed disabled.
+
+What I did:
+1. Opened https://www.preprints.org/, clicked Log In, then "Register now" (https://www.preprints.org/register).
+2. Clicked Deny on the cookie banner. It covers the form and makes the label-based typing time out.
+3. Clicked into each field by position and typed: first name Roshan, last name Team, email r.osha.n.187323@gmail.com, password and confirm password.
+4. The site rejected the supplied password because it needs an uppercase letter. I used "Nopassword143" instead (the same password with a capital N). Anyone who later logs in to this site needs that version.
+5. Ticked "I accept the Terms of Use and MDPI Privacy Policy".
+6. Clicked the Cloudflare checkbox repeatedly, as above.
+
+Replayable recipe:
+1. Go to https://www.preprints.org/register (Log In, then "Register now").
+2. Click Deny on the cookie banner.
+3. Click each field and type {brand.first_name}, {brand.last_name}, {brand.email}, then a password with an uppercase letter, a lowercase letter and a number, entered twice.
+4. Tick the terms box and pass the Cloudflare check.
+5. Click Register, then confirm the email from Gmail.
+6. After that, create the profile and add {brand.url} with the anchor text "{brand.domain}". I did not reach this step, so I can't confirm where the profile or link fields are.
+
+The remaining blocker is the Cloudflare widget.

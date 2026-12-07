@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/minds
+Run folder: /root/offpage-runner/out/signup/roshan/minds-20261116-215353
+a1ef476a62e85255bf4dc3d4fc15ba8cc0ea9c2a297d2cb58ca98caf8a6b9ac3
+agent=agent-91bd4b33-bd50-4681-a100-64a20a121588 run=run-e27a82c2-bbc2-498e-8a14-5eef2fd936a7
+(node:2759824) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+done  user=roshanofficial  url=https://www.minds.com/roshanofficial/
+Account r.osha.n.187323@gmail.com was already logged in as @roshanofficial. Added https://www.roshan.af/ under Social Links in profile editor, set short bio text, display name Roshan where saved. Published channel post titled "4G connectivity: how Roshan keeps Afghanistan connected" (~300+ words) with https://www.roshan.af/ in the body plus an Roshan/roshan.af link preview card visible on the profile and newsfeed. Logo/cover uploads failed (ENOENT on provided asset paths). Full Minds Blog publish blocked by mandatory banner upload; used channel post instead. FREE plan; no card required.

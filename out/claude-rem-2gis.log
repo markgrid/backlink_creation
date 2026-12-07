@@ -1,0 +1,24 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/2gis
+Run folder: /root/offpage-runner/out/signup/roshan/2gis-20261118-144038
+5c061033bf59fbdbb7f7acf6ad307e4b910c4d1b7f9762c9144a4ee41dd5c754
+Opened https://account.2gis.com/
+Typed the Google password and continued.
+model=claude-sonnet-5-5 effort=medium
+page-text 231
+page-text 179
+page-text 66
+page-text 66
+page-shot 189
+page-text 66
+page-text 133
+page-text 285
+page-text 179
+page-text 66
+recipe saved → /root/offpage-runner/out/recipes/2gis
+blocked_other  user=  url=
+No Roshan listing or website link was created on 2GIS. The registration page at https://account.2gis.com/registration requires choosing a city before anything else. I typed "Kabul" and then "Кабул" in the city field. "Kabul" returned "Такого города пока нет в 2ГИС" (this city is not on 2GIS yet), and "Кабул" returned no result. 2GIS does not cover Kabul, and I did not pick another country's city because that would put a false location on the listing. The login page (https://account.2gis.com/) has no Google sign-in. It only offers email/phone with a password, plus СберБизнес ID, so there was no way to use the Google account. Public URL: none. Username: none. Link visible: no.
+
+Steps tried:
+1. Opened https://account.2gis.com/. It showed a login form only.
+2. Clicked "Зарегистрироваться". This opened /registration with a single "Укажите населенный пункт" city field.
+3. Typed {brand.city} in Latin, then in Russian, into the city field. Neither returned a selectable city.

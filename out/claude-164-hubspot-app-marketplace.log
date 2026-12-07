@@ -1,0 +1,120 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/hubspot-app-marketplace
+Run folder: /root/offpage-runner/out/signup/roshan/hubspot-app-marketplace-20261119-023235
+cdda847eb65fd7b55f5b60a781883cbac3aa7bf278a119be71071d46da8c796a
+Opened https://app.hubspot.com/signup-hubspot.
+model=claude-sonnet-5-5 effort=medium
+page-text 247
+page-shot 124
+page-text 377
+page-text 390
+page-text 155
+page-shot 429
+page-text 2081
+page-text 2051
+page-text 1902
+page-text 1663
+page-text 1663
+page-shot 451
+page-text 516
+page-text 155
+page-text 155
+page-text 114
+page-text 294
+page-text 148
+page-text 420
+page-text 83
+page-shot 139
+page-text 1522
+page-shot 1209
+page-text 486
+page-text 188
+page-text 157
+page-text 118
+page-text 170
+page-text 205
+page-text 176
+page-text 135
+page-text 170
+page-text 170
+page-text 73
+page-text 73
+page-text 607
+page-shot 129
+page-text 1520
+page-shot 1209
+page-text 486
+page-text 164
+page-text 160
+page-shot 148
+page-text 219
+page-shot 141
+page-text 337
+page-text 352
+page-text 135
+page-shot 141
+page-text 135
+page-text 313
+page-text 261
+page-shot 263
+page-shot 188
+page-text 215
+page-text 132
+page-text 199
+page-text 391
+page-text 217
+page-text 124
+page-shot 180
+page-text 124
+page-text 124
+page-shot 180
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-shot 180
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-shot 180
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-text 124
+page-shot 180
+page-text 124
+page-text 124
+page-text 124
+page-text 203
+page-text 124
+page-text 124
+page-text 113
+page-text 215
+page-shot 134
+page-shot 160
+recipe saved → /root/offpage-runner/out/recipes/hubspot-app-marketplace
+blocked_other  user=r.osha.n.187323@gmail.com  url=
+The HubSpot account is set up, but I could not create a public marketplace listing or put the website link on a public page. Link visible: no. There is no public URL and no username, because HubSpot has no handle step.
+
+What the site requires: an Ecosystem marketplace listing is for a developer-built app. It needs a project-based app, and HubSpot reviews it before it is published. The account I reached is a regular CRM account, not a developer account. Its "Legacy Apps" page says "Legacy apps aren't available on this account" and offers only "Create a service key" or "Create a project-based app". Listing Roshan would mean inventing an app and submitting it for review, which is more than creating a profile. I did not do that, and I did not enter any information beyond the signup answers.
+
+What happened:
+1. https://app.hubspot.com/signup-hubspot loaded. The script left a trailing "." on the URL, which gave a 404, so I reopened it without the period.
+2. "Continue with Google" showed that r.osha.n.187323@gmail.com already had a HubSpot account. I signed in with Google (typing the supplied password at the Google password screen). HubSpot then asked for an emailed login code. I read the code in Gmail and entered it, which opened the accounts dashboard.
+3. The dashboard showed the existing portal "Roshan" (www.roshan.af, id 248044849).
+4. I opened the developer signup at /signup-hubspot/developers. It redirected to /signup-hubspot/crm?intent=developer. I chose "Continue with this user", then "Create a new, fresh account". I chose Employee as the role and entered www.roshan.af as the company website. The review page showed Roshan, 501+ employees, Telecommunications, and I clicked "Create my account".
+5. A reCAPTCHA appeared. I solved it after several image rounds (motorcycles, then buses). This created a second portal, 248052583, which is on the free tier. I declined every upgrade prompt.
+6. I opened /developer/248052583/applications. It redirected to /legacy-apps/248052583, which showed the "Legacy apps aren't available on this account" page described above.
+
+Reusable recipe:
+1. Open the signup URL (no trailing "."). Click "Continue with Google" and pick {brand.email}. Enter the Google password if asked.
+2. If HubSpot says the account already exists, sign in with Google at app.hubspot.com/login. Read the login code from Gmail and enter it under "Code".
+3. For a developer account, open /signup-hubspot/developers. Click "Continue with this user", then "Create a new, fresh account". Choose the role, enter {brand.url}, click "Create my account", and solve the reCAPTCHA.
+4. Check the developer page at /developer/{portalId}/applications. If it shows only "Create a project-based app", a marketplace listing needs a built app that HubSpot reviews. Stop there for a brand that has no app.

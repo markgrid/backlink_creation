@@ -1,0 +1,18 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/authorstream
+Run folder: /root/offpage-runner/out/signup/roshan/authorstream-20261118-124034
+f7fc261374784cf778cd45b9c38bee224cf6c530a6e8b713ee65ccace8485417
+page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.authorstream.com/
+Call log:
+  - navigating to "http://www.authorstream.com/", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-shot 87
+page-shot 96
+page-shot 96
+recipe saved → /root/offpage-runner/out/recipes/authorstream
+failed  user=  url=
+The site never loaded, so no account, profile or document was made and there is no public URL or username. The website link is not visible anywhere.
+1. The script's first load of http://www.authorstream.com/ failed with net::ERR_BLOCKED_BY_CLIENT.
+2. I opened https://www.authorstream.com/. It timed out after 90s and the screenshot also timed out.
+3. I opened https://authorstream.com/. It timed out after 90s and Chrome showed "This site can't be reached ... took too long to respond" (ERR_CONNECTION_TIMED_OUT).
+I did not retry further. Next time, check network access to the site, or use a proxy, before the signup steps.

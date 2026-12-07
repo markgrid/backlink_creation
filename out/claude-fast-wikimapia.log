@@ -1,0 +1,30 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wikimapia
+Run folder: /root/offpage-runner/out/signup/roshan/wikimapia-20261116-200022
+1fb9ce6eb7a22a3e3112c9cae4d38e695627efcad9c4f880fe568d56f9b2f8b8
+Opened https://wikimapia.org/#lang=en&lat=38.000000&lon=-97.000000&z=12&m=w
+model=claude-sonnet-5-5 effort=medium
+page-text 301
+page-text 370
+page-text 331
+page-text 143
+page-text 143
+page-text 143
+page-text 143
+page-text 331
+page-text 143
+page-shot 387
+page-text 543
+page-shot 599
+page-text 249
+page-text 249
+page-text 543
+page-shot 599
+page-text 674
+page-text 806
+page-shot 305
+page-shot 862
+page-text 625
+page-text 405
+page-shot 433
+done  user=roshanconnects  url=https://wikimapia.org/43714093/
+The Roshan place is created on Wikimapia and the website link is visible. The browser was already signed in as "roshanconnects", so I didn't create an account or choose a username. I drew a small square near Shahr-e-Naw Park in Kabul, titled it "Roshan", and added the directory description with the website URL. The street field has the address, and the category is office building. The link renders as the clickable text "www.roshan.af/." with a trailing period, not the anchor "Roshan", because Wikimapia descriptions only auto-link plain URLs. I did not upload a logo or cover image, because the place form had no image field. I didn't add the phone number, email or socials either. The square's position is approximate: it overlaps a road edge and may not sit on Roshan's actual building.

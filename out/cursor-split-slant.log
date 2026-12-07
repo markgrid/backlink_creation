@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/slant
+Run folder: /root/offpage-runner/out/signup/roshan/slant-20261117-031105
+6f17be4a74a9c50083fedf264322e082295f5fb700fabdab4236e2820bbc3680
+agent=agent-dd3471de-0de8-4d55-84a6-9b55c5793e9f run=run-335843ec-c680-4dc2-8542-d78255310b55
+failed  user=  url=
+slant.co does not load. Navigating to https://www.slant.co/users/sign_up, https://slant.co/users/sign_up, and https://www.slant.co/ all show Cloudflare Error 526: Invalid SSL certificate. Cloudflare edge is working but the origin host returns an SSL/certificate error, so signup, Google sign-in, and listing creation were not possible.

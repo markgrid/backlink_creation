@@ -1,0 +1,34 @@
+{
+  "platform": "x10hosting",
+  "client": "roshan",
+  "saved_at": "2026-11-17T20:14:56.378Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": null,
+  "reason": "x10hosting blocks the signup by region. The link is not placed and no account or page was created. The signup page loads at https://www.x10hosting.com/signup (the script's URL had a trailing dot, which gave a 404). Steps tried, twice with the same result: 1. Opened /signup. 2. Typed {brand.email} in Email address, \"roshan\" in Username, and a strong password in Password. All password rules showed \"Met\". 3. Pressed Enter, because no Continue button was reachable. 4. The site went to /error, titled \"Request Could Not Be Processed\", with the text \"Service unavailable in this location. x10Hosting cannot accept this request from the detected country or region.\" The error ID was E13A5FC5746BE7F35. This looks like a geo/IP block. A different exit IP or proxy, as in LOCAL-HANDOFF.md, might get past it. I did not try one.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_type",
+    "mcp__browser__browser_press",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/x10hosting-20261117-201355",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

@@ -1,0 +1,11 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/vero
+Run folder: /root/offpage-runner/out/signup/roshan/vero-20261118-010622
+8fe114b08bf0a97f077fdf67b1d96978eba72011ff5ba3838eec443d1dbe27fc
+Opened https://vero.co/
+model=claude-sonnet-5-5 effort=medium
+page-text 1332
+page-text 398
+page-text 287
+recipe saved → /root/offpage-runner/out/recipes/vero
+blocked_other  user=  url=
+VERO has no web signup. I opened https://vero.co/, clicked Log in, then clicked "Log in to VERO Web", which led to https://web.vero.co/login. That page has only an email/phone and password login form, with no Google sign-in. Its "Don't have an account?" text says to download the VERO iOS or Android app, and the site also offers a desktop beta download. No account exists for r.osha.n.187323@gmail.com, and an account can't be created in the browser. No profile or website link was created, so there is no public URL or username.

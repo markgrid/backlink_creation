@@ -1,0 +1,36 @@
+{
+  "platform": "dun-bradstreet",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:34:14.310Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "I couldn't create a Roshan listing on dnb.com, so no public URL exists and no website link was added. I did not create an account or fill in any form.\n\nD&B has no self-serve public company profile with a website field. The only free route is a D-U-N-S Number request. That request is open only to U.S. businesses, Canadian businesses, Apple developers, FDA UFI applicants and Google developers. Roshan is based in Afghanistan, so it fits none of those. Results are also not published as a profile you control.\n\nWhat I tried:\n1. Opened https://www.dnb.com/en-us/ and clicked Log In. It only opened a menu of D&B products (Business Directory, myD&B and others), with no signup form.\n2. Opened https://www.dnb.com/business-directory.html. A Cloudflare \"Just a moment… Performing security verification\" page came up and did not clear when I looked again.\n3. Tried https://www.dnb.com/en-us/duns/update.html and /en-us/duns/get-a-duns-number.html. Both returned 404.\n4. Clicked \"D-U-N-S Number\" in the top menu, which opened /en-us/smb/duns.html. The \"Get Started\" button there did nothing.\n5. Opened https://www.dnb.com/duns-number/get-a-duns.html, which redirected to /en-us/smb/duns/get-a-duns.html (\"Claim Your Free D-U-N-S Number\"). That page lists the five eligibility options above.\n\nReusable recipe, noting that this site is not suitable for this kind of task:\n1. Go to {signup_url}.\n2. Look for a public profile signup that has a website field.\n3. If the only route is the D-U-N-S request for U.S./Canada businesses, stop as blocked_other for any brand outside those countries.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/dun-bradstreet-20261118-143317",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

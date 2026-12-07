@@ -1,0 +1,6 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/feedspot
+Run folder: /root/offpage-runner/out/signup/roshan/feedspot-20261116-213915
+43e845786f0cd53f8299d3f0296c3ae8f81e65ec8fb2fc0dc2383eb21ed12d11
+agent=agent-9fb9610a-f061-4bd9-bd72-b54f3d695367 run=run-ffc085ee-aa31-4a46-b3af-1053e1732dc0
+blocked_challenge  user=  url=
+Cannot access https://www.feedspot.com/: Cloudflare shows 'Sorry, you have been blocked' / 'You are unable to access feedspot.com' (Attention Required | Cloudflare). No signup, login, or Continue with Google flow is available—IP appears fully blocked rather than a solvable human check.

@@ -1,0 +1,29 @@
+{
+  "platform": "insider-pages",
+  "client": "roshan",
+  "saved_at": "2026-11-18T14:31:21.116Z",
+  "status": "blocked_other",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "No account or listing was created. insiderpages.com now shows only a search page (\"Recommendations for things that matter most\"). The only links are Popular Searches, About, Privacy Policy, Terms, Cityscarch and eLocal. There is no sign-up, login, claim or add-business link. I tried 1) the homepage, 2) /business, 3) /claim and 4) /signup. The last three returned blank pages with no text. The site offers no way to create an account or a profile with a website link.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/insider-pages-20261118-143022",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

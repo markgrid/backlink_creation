@@ -1,0 +1,14 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/digital-point
+Run folder: /root/offpage-runner/out/signup/roshan/digital-point-20261118-145423
+dd7963f2e84a22ad4c4067e44599df4fb00e285e528f657d6e320e54d6784628
+Opened https://www.digitalpoint.com/register.
+model=claude-sonnet-5-5 effort=medium
+page-text 466
+page-text 370
+page-text 536
+page-text 158
+page-text 521
+page-text 372
+recipe saved → /root/offpage-runner/out/recipes/digital-point
+blocked_other  user=  url=
+Digital Point signup is not possible without a Facebook account. 1) Opened /register, which returned "The requested page could not be found." 2) Clicked "Sign up", which opened a login modal with only "Log in with Facebook" and an email/password box, plus "No, create an account now." 3) Chose create account with r.osha.n.187323@gmail.com and pressed Enter. 4) The site went to /login/login and said "You must sign up with your verified Facebook account." There is no Google or email signup. The rules forbid connecting social accounts, so I stopped. No account, profile or link was created. Username: none. Link visible: no.

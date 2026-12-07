@@ -1,0 +1,132 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/freelancer-com
+Run folder: /root/offpage-runner/out/signup/roshan/freelancer-com-20261119-030816
+512eb7c99383d429533c59976a7a7b6ca010b2f76b4e5ed3931133fd39179a26
+Opened https://www.freelancer.com/signup.
+Filled the bio.
+model=claude-sonnet-5-5 effort=medium
+page-text 1916
+page-text 264
+page-shot 299
+page-text 2143
+page-text 1737
+page-text 1961
+page-text 1719
+page-shot 1741
+page-shot 138
+page-text 247
+page-text 264
+page-text 2148
+page-text 1027
+page-shot 138
+page-text 247
+page-text 264
+page-text 2140
+page-text 1025
+page-text 247
+page-text 264
+page-text 243
+page-text 184
+page-text 180
+page-text 296
+page-text 243
+page-text 231
+page-text 182
+page-text 295
+page-text 182
+page-text 115
+page-text 115
+page-text 247
+page-text 226
+page-text 135
+page-text 202
+page-text 202
+page-text 265
+page-text 184
+page-text 153
+page-text 264
+page-text 243
+page-text 184
+page-text 180
+page-text 296
+page-text 243
+page-text 231
+page-text 182
+page-text 295
+page-text 182
+page-text 347
+page-text 182
+page-text 295
+page-text 182
+page-text 201
+page-text 160
+page-text 160
+page-shot 107
+page-shot 107
+page-shot 104
+page-shot 104
+page-text 1205
+page-text 156
+page-text 156
+page-text 141
+page-text 141
+page-text 685
+page-text 664
+page-text 127
+page-text 664
+page-text 679
+page-text 176
+page-text 227
+page-shot 205
+page-text 1509
+page-shot 249
+page-text 1017
+page-shot 107
+page-shot 107
+page-shot 112
+page-text 1065
+page-shot 107
+page-shot 124
+page-text 1467
+page-text 174
+page-text 178
+page-text 186
+page-text 215
+page-text 261
+page-text 287
+page-text 163
+page-text 163
+page-text 163
+page-text 163
+page-shot 107
+page-shot 107
+page-shot 107
+page-shot 124
+page-text 1588
+page-shot 1726
+page-text 1582
+page-text 1593
+page-text 1559
+page-shot 1523
+page-text 1594
+page-text 95
+page-text 1637
+page-text 1673
+page-text 162
+page-text 1637
+page-text 1680
+page-text 1637
+page-text 1868
+recipe saved → /root/offpage-runner/out/recipes/freelancer-com
+done  user=roshana465  url=https://www.freelancer.com/u/roshana465
+Account created, logo uploaded, and the profile summary with the website link saved. The link shows in the logged-in view at https://www.freelancer.com/u/roshana465. Freelancer says public updates can take up to 24 hours to show to signed-out visitors, and I did not check the signed-out view. The email address is still unverified. The cover photo needs a paid plan, so I skipped it. The link is plain text ("Roshan https://www.roshan.af/") in the summary, because there is no separate website field.
+
+Username: roshan, roshanaf and roshanofficial were taken; roshanafghanistan is over the 16-character limit. I used the suggested roshana465.
+
+Recipe:
+1. Open https://www.freelancer.com/signup. Google sign-in popup did not persist a session, so use the form instead.
+2. Fill First Name {brand.name}, Last Name (any word, e.g. Afghanistan), Email {brand.email}, Password (a new strong password). Tick the agree checkbox and click Join Freelancer.
+3. On "Choose a username", type the handle and click Next. Names must be 3–16 letters/digits and are often taken, so use a suggested one if needed.
+4. Pick "Earn money freelancing" on the account-type screen. The redirect spinner can hang; open https://www.freelancer.com/u/{username} directly and wait for it to render.
+5. Click the pencil on the avatar and upload the logo file ({brand.logo}) into the file input. Click "Set as profile picture".
+6. Click Edit profile. Set Hourly rate to 10 (the minimum is 2) and Professional headline to at most 50 characters ({brand.short_tagline}). Put the bio plus "Roshan {brand.url}" in Summary. Click Save changes.
+7. Reload /u/{username} and confirm the link text appears in the summary.

@@ -1,0 +1,10 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/freeindex
+Run folder: /root/offpage-runner/out/signup/roshan/freeindex-20261118-142247
+df33b23466d121c77624a8f24106a34db099fa00a46019ece913b63d01cd3baa
+Opened https://www.freeindex.co.uk/register.htm.
+model=claude-sonnet-5-5 effort=medium
+page-text 784
+page-text 1319
+recipe saved → /root/offpage-runner/out/recipes/freeindex
+blocked_other  user=  url=
+FreeIndex blocks registration from outside the UK. I opened https://www.freeindex.co.uk/register.htm, which redirected to /signup.htm. The page said: "It appears as though you are not currently located in the UK. You are therefore not allowed to register on the site." It showed no form, and no Google sign-in. No account or listing was created, so there is no public URL, username or website link. Steps tried: 1. Opened the signup URL (the script's version had a trailing period and gave a 404; I removed it). 2. Read the redirected signup page. Retrying won't help because the block is based on location.

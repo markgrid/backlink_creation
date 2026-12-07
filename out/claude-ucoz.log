@@ -1,0 +1,5 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/ucoz
+Run folder: /root/offpage-runner/out/signup/roshan/ucoz-20261116-132017
+5346482bec56d8dc131afc603cb9502b620caeb4665004a1fa04eb650f742bb5
+blocked_challenge  user=  url=
+The uCoz account was created through Google sign-in with r.osha.n.187323@gmail.com. The "Profile security" step took the company phone as the secret answer, and there was no SMS check. The "Website address" step then blocked site creation. I tried "roshan" and "roshanaf" on .usite.pro, including after a page reload. Each attempt returned "Too many attempts... Forbidden. You sent forms too often. Please wait a few minutes. Private list deny." The first attempt also said "Your IP belongs to a high spam risk network. Please try again without VPN." This is an IP-reputation block. I did not try to get around it, because proxies and spoofing are not allowed. No site, profile, logo upload or website link exists yet. Username: none was assigned. Public URL: none. Website link visible: no. To finish, retry from a cleaner network or wait a while, then re-run from https://www.ucoz.com/createsite while logged in.

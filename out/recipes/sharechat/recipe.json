@@ -1,0 +1,24 @@
+{
+  "platform": "sharechat",
+  "client": "roshan",
+  "saved_at": "2026-11-18T01:14:08.123Z",
+  "status": "blocked_phone",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "ShareChat sign-in (https://sharechat.com/signin) accepts only a mobile number with an OTP. It has no Google or email option and no skip. No account or profile was created and no link was added. Steps tried: 1. Opened https://sharechat.com/. 2. Clicked \"Profile\", which redirected to /signin?redirect_uri=/profile. 3. The page showed only a country-code selector, a phone field and an \"OTP प्राप्त करें\" (get OTP) button.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_click",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/sharechat-20261118-011334",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

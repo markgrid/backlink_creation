@@ -1,0 +1,22 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/byethost
+Run folder: /root/offpage-runner/out/signup/roshan/byethost-20261117-201318
+da33c55878f071704618211025c5142f61e82be0f0cb06d9abe749658f3a9efc
+page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://byet.host/signup.
+Call log:
+  - navigating to "https://byet.host/signup.", waiting until "domcontentloaded"
+
+model=claude-sonnet-5-5 effort=medium
+page-text 177
+page-shot 266
+page-text 1714
+page-text 1634
+page-text 744
+page-text 100
+page-text 100
+page-text 100
+page-text 259
+page-shot 292
+page-shot 269
+recipe saved → /root/offpage-runner/out/recipes/byethost
+blocked_other  user=  url=
+The byet.host signup is broken, so no account, page or link was made. Username: none. Public URL: none. Website link visible: no. Steps tried: 1) Opened https://byet.host/signup (the script's URL had a trailing period). It returned HTTP 404 both with and without the period. 2) Opened https://byet.host/, clicked "Start for free", then "Create my free account". That led to https://byet.host/free-hosting/news (title "Sign up for Free Hosting"). The page showed only the heading, the text "byet.host/signup" and "secure connection". No form fields rendered. I clicked the page and reloaded it, and the form never appeared. It is probably an embedded form that points at the 404 /signup URL. 3) Tried https://byet.host/free-hosting/signup and https://byethost.com/signup. Both returned 404 (byethost.com/signup ended up at byet.host/signup). 4) The "Login →" link goes to https://cpanel.byethost.com/, a cPanel login that asks for a username and password. No account exists for r.osha.n.187323@gmail.com, and there is no Google sign-in option.

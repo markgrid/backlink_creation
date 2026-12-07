@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/apple-business-connect
+Run folder: /root/offpage-runner/out/signup/roshan/apple-business-connect-20261116-235750
+8f5e1ca733378afdffcf22c141e73273238a54e8212f7f71b6a68bd73fd4a481
+agent=agent-51bb9112-6f79-4408-b20a-f011aea9fea3 run=run-5a4b46ef-4009-487f-83a8-f3d96037c299
+(node:3095400) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=  url=
+https://businessconnect.apple.com/ redirects to https://business.apple.com/ (marketing hub). The Maps listing product is Apple Business Register at https://register.apple.com/login?returnTo=/business/ui — after Sign In it goes to idmsa.apple.com Apple Account sign-in with only "Email or Phone Number", "Create Your Apple Account", and "Sign in with iPhone"; no Google or third-party sign-in. business.apple.com/signup is a separate Apple Business org signup (Business Email field, not Google OAuth) and is not the Business Connect Maps portal. Multiple attempts to enter r.osha.n.187323@gmail.com into the Apple ID iframe failed (fields stayed empty; Continue stayed disabled). No listing created; no public URL or username.

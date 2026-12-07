@@ -1,0 +1,81 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/wistia
+Run folder: /root/offpage-runner/out/signup/roshan/wistia-20261118-161106
+e29bdc5c4d39baf23b6676abdd60aeaf493c3868f93d4526adb1836004b1a3e6
+Opened https://app.wistia.com/registration/new.
+model=claude-sonnet-5-5 effort=medium
+page-text 240
+page-shot 130
+page-text 1673
+page-text 1515
+page-text 1735
+page-text 1497
+page-text 1497
+page-shot 1093
+page-text 953
+page-text 356
+page-text 356
+page-text 356
+page-shot 222
+page-text 356
+page-text 1199
+page-text 848
+page-text 736
+page-text 791
+page-shot 107
+page-shot 114
+page-text 342
+page-text 1063
+page-text 80
+page-text 80
+page-text 1240
+page-text 1298
+page-shot 201
+page-shot 207
+page-text 80
+page-text 145
+page-text 151
+page-shot 136
+page-shot 175
+page-text 930
+page-shot 118
+page-shot 125
+page-text 198
+page-text 318
+page-shot 142
+page-shot 149
+page-text 925
+page-text 1195
+page-text 1199
+page-text 176
+page-text 175
+page-text 176
+page-text 1233
+page-text 1392
+page-shot 161
+page-text 1246
+page-text 1232
+page-shot 1268
+page-text 141
+page-text 316
+page-text 1330
+page-text 129
+page-text 293
+recipe saved → /root/offpage-runner/out/recipes/wistia
+done  user=roshanofficial  url=https://fast.wistia.net/embed/channel/itck7glmv0
+The account, a public channel and the website link are done, but there are two caveats. The link is plain text, not a clickable "Roshan" anchor. Creating the podcast also started a 14-day Business trial that I did not choose. No card was entered and the trial ends 2026-12-02.
+
+Public URL: https://fast.wistia.net/embed/channel/itck7glmv0. The channel's own page is https://r-osha-n-187323.wistia.com/channels/itck7glmv0. The public page shows the title and the description "Roshan is Afghanistan's leading total communications provider, with 4G coverage in all 34 provinces. Learn more at https://www.roshan.af/". I did not confirm that the show art appears on the public page.
+
+Username: roshanofficial. Wistia assigned it at signup; the account subdomain is r-osha-n-187323.wistia.com.
+
+Wistia's media library only takes video or audio, so I could not upload the logo or banner there. Uploads in the library went only into the Wistia Agent chat attachment. I used a podcast channel as the closest public item. I used the logo as podcast show art (the page asked for 1400px or larger and the logo is 512px, but it was accepted) and did not upload the banner. I did not set a display name or profile picture.
+
+Recipe:
+1. Open https://app.wistia.com/registration/new (no trailing dot) and click "Sign up with Google".
+2. Pick {brand.email} in the account chooser and enter the Google password if asked. The account and workspace are created automatically.
+3. Close the "Meet the Wistia Agent" modal with "OK, got it".
+4. Open Podcasts in the left menu and click "Create" (top right).
+5. If a help side panel covers the form, close it with its X.
+6. Fill Title with "{brand.name}: how {brand.name} keeps {country} connected" and Description with "{brand.bio} Learn more at {brand.url}", then click Create. This opens the channel and its podcasting checklist.
+7. Open "Feed details". Upload {logo_square} as show art through the file input, choose a category (I used Business > Management), and set Author name to {author.name}, Owner name to {brand.name} and Owner email to {brand.public_email}. Click Save and wait for "Feed details saved."
+8. Open https://fast.wistia.net/embed/channel/{channel_id} to check that the description and link show publicly.

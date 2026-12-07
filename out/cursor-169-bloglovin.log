@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/bloglovin
+Run folder: /root/offpage-runner/out/signup/roshan/bloglovin-20261116-235250
+b0b435b5e359b73982be69e962dd32156b0b2e40c36582ce906ea1b8af96b5d5
+agent=agent-a2acdcfa-c011-4a6e-b9b6-ebe8008816b3 run=run-7ddfe809-3d1c-464e-be3b-2b3a31461328
+(node:3079168) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=  url=
+https://www.bloglovin.com/ and all tried paths (/login, /signup, /create-account, /blogs, app.bloglovin.com) load the same single-page site titled "Bloglovin' — Coming soon" with only the text "The blogs you love, reimagined. Coming soon" and copyright © 2026. No navigation, login, Google sign-in, signup form, or content-creation UI is available. Cannot create account, profile, or publish an article.

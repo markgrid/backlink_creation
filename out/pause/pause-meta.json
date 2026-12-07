@@ -1,0 +1,11 @@
+{
+  "paused_at": "2026-11-18T07:51:58Z",
+  "status": "paused_for_night",
+  "queue_total_original": 330,
+  "ended_this_batch": 139,
+  "remaining_to_run": 191,
+  "successful_backlinks_this_batch": 19,
+  "resume_queue": "out/queue-claude-remaining-555-RESUME.txt",
+  "how_to_resume": "bash out/run-claude-remaining-555-RESUME.sh",
+  "note": "Stopped after contra/credly/niconico. Accidental slideshare/scribd/calameo kill rolled back into resume list."
+}

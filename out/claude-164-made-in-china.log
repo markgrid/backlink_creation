@@ -1,0 +1,130 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/made-in-china
+Run folder: /root/offpage-runner/out/signup/roshan/made-in-china-20261119-025642
+345e2de91eced6cdc7d1801221e82f2f05e537e087e37e2e78516af0b648aede
+Opened https://login.made-in-china.com/join/
+Clicked Google sign-in.
+Chose the Roshan Google account.
+model=claude-sonnet-5-5 effort=medium
+page-text 711
+page-text 1604
+page-text 1805
+page-text 1646
+page-text 1397
+page-shot 1718
+page-shot 795
+page-text 449
+page-text 946
+page-text 910
+page-text 930
+page-text 864
+page-text 1409
+page-shot 1534
+page-shot 320
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 1479
+page-text 1481
+page-text 1480
+page-shot 306
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 1480
+page-text 183
+page-text 250
+page-text 1480
+page-shot 239
+page-text 183
+page-text 183
+page-text 250
+page-text 1480
+page-text 250
+page-text 183
+page-text 183
+page-shot 239
+page-text 183
+page-text 183
+page-shot 239
+page-text 183
+page-text 1480
+page-text 1480
+page-text 656
+page-text 1409
+page-text 1470
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 1430
+page-shot 305
+page-text 183
+page-shot 239
+page-text 1472
+page-text 183
+page-shot 239
+page-text 183
+page-text 250
+page-text 183
+page-text 183
+page-shot 239
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 183
+page-text 250
+page-text 1472
+page-text 183
+page-text 183
+page-shot 239
+page-text 183
+page-text 250
+page-text 1430
+page-shot 239
+page-text 183
+page-shot 239
+page-text 183
+page-shot 239
+page-text 1472
+page-text 183
+page-text 847
+recipe saved → /root/offpage-runner/out/recipes/made-in-china
+blocked_other  user=roshan  url=https://purchase.made-in-china.com/account/view?operateViewNumber=2
+The account was created and the company info with the website link is saved, but there is no public page to confirm the link on. Made-in-China only has a private buyer account area for a new free account. A public showroom needs supplier registration and approval, and the member centre said the company profile is "waiting for approval".
+
+What is saved in Company Info (account r.osha.n.187323@gmail.com, display name "roshan", no custom username on this site):
+- Company name: Roshan (Telecom Development Company Afghanistan LLC).
+- Website: https://www.roshan.af/. It shows in the private Company Info view, not on a public page.
+- Address: Across Shahr-e-Naw Park, PD10, Kabul 1001, Afghanistan.
+- Business type: Service Provider.
+- Sourcing products: Telecommunications.
+- Selling platform: Offline.
+- Business email: media.relations@roshan.af (typed in, but not shown in the saved view).
+
+Problems:
+- The "About Us" text (605 characters, written fresh for this site) did not appear in the saved view, so it may not have saved.
+- Year of Established saved as 2026-11-19 instead of 2002. The year picker would not let me change it.
+- The logo upload was rejected because the field only takes jpg, jpeg or gif and the logo is a PNG. No logo was uploaded.
+- Time zone is still the default (GMT+05:00) Bombay, New Delhi.
+
+Recipe:
+1. Open https://login.made-in-china.com/join/ and click "Continue with Google".
+2. Choose {brand.email}. If asked, enter the Google password and click Next, then click Continue on the consent screen. The site may bounce back to the join page, but the session is logged in.
+3. Open https://purchase.made-in-china.com/ and click "My Account", then "Company Info", then "Edit".
+4. Fill the English Company Name with {brand.name} and the legal name, and About Us with {brand.bio} (100 to 4,000 characters, plain text).
+5. Fill Website with {brand.url}, then the address fields (country dropdown, province, city, street, zip).
+6. Under Business Type choose "Service Provider". Fill Business Email with {brand.email}, Sourcing Products with "Telecommunications", and tick "Offline" under Platforms for Selling.
+7. Scroll down and click Save. Check that the Company Info view shows the website. The logo needs a jpg or gif file.

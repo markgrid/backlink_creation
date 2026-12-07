@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/opentable
+Run folder: /root/offpage-runner/out/signup/roshan/opentable-20261117-023559
+5cb07464f501b971d85cc65e9a12506d8d49470a2a290857767f6a2e64e60d74
+agent=agent-07b2aeba-7a75-4f44-8236-9333e9237377 run=run-370e3870-b2cb-478f-98a1-1277c0fd7146
+(node:3451747) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Reached OpenTable Restaurant Solutions (https://www.opentable.com/restaurant-solutions/) and GuestCenter login (https://guestcenter.opentable.com/login). No Google sign-in is offered—only email at restauth.opentable.com, protected by interactive hCaptcha image puzzles. After multiple attempts (some puzzles partially solved), login never advanced to password or account creation; the teal submit button stays in a loading state. The workable “Get started” path (https://www.opentable.com/restaurant-solutions/get-started/) is a 3-step sales lead form for restaurants (reCAPTCHA, address fields, optional phone on the full demo form)—not a public company profile where we could add https://www.roshan.af/ with anchor “Roshan”. The consumer site https://www.opentable.com/ returns Akamai “Access Denied” from this environment. OpenTable is restaurant reservation SaaS, not a telecom/brand directory, so the requested listing goal could not be completed.

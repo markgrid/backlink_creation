@@ -1,0 +1,29 @@
+{
+  "platform": "itch-io",
+  "client": "roshan",
+  "saved_at": "2026-11-18T20:58:12.389Z",
+  "status": "blocked_challenge",
+  "profile_url": "",
+  "username": "",
+  "link_added": false,
+  "reason": "https://itch.io/register stayed on a Cloudflare \"Just a moment... Performing security verification\" page. I tried: 1) the stopped URL, which had a stray trailing period and returned \"We couldn't find your page\"; 2) goto https://itch.io/register twice, which showed the Cloudflare check both times; 3) several looks over time, and the page never changed or showed a checkbox to click. No account, profile or link was created. Link visible: no. Public URL: none. Username: none.",
+  "tool_sequence": [
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_goto",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_look",
+    "mcp__browser__browser_finish"
+  ],
+  "run_dir": "/root/offpage-runner/out/signup/roshan/itch-io-20261118-205744",
+  "placeholders": [
+    "{brand.name}",
+    "{brand.url}",
+    "{brand.email}",
+    "{brand.bio}",
+    "{brand.logo}"
+  ],
+  "notes": "Replay for another brand: substitute placeholders in the reason/steps, reuse the same click path when the site UI is unchanged."
+}

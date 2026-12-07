@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/sortlist
+Run folder: /root/offpage-runner/out/signup/roshan/sortlist-20261117-031625
+6fa4c7a108574bb66c386b4e2397270088ad9f4a1db6af27d819648a34d4fe1c
+agent=agent-b2f75471-3b9f-4b98-834a-122a28bf9d97 run=run-f2cc6438-17f2-4ebd-861a-0a67bf2f9449
+(node:3553101) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Sortlist (www.sortlist.com) is protected by Cloudflare. The homepage initially loaded, but every path to signup/login (/join, /agencies, app.sortlist.com) shows 'Performing security verification' with a Turnstile 'Verify you are human' checkbox inside an iframe. Automated Tab/Space briefly showed 'Verifying you are human' once but verification never completed after many waits (up to 2 min), coordinate clicks, and checkbox selector attempts over ~15+ tries. Could not reach Google sign-up or agency listing creation.

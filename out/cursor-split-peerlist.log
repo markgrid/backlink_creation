@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/peerlist
+Run folder: /root/offpage-runner/out/signup/roshan/peerlist-20261117-024510
+b8ab4ab95d972b6144c937b067fb5b825bcdb59e7b9d1952ccf14cb48dd898e6
+agent=agent-48cd8c7b-bde6-40f9-90dc-3d0821599d97 run=run-8db04f1b-e6a2-4130-87be-035d31f7fe26
+(node:3474519) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_challenge  user=  url=
+Peerlist.io is behind Cloudflare bot protection. Every navigation to https://peerlist.io/signup (and /login, /) stayed on "Just a moment..." / "Performing security verification" with no interactive Turnstile checkbox and no auto-pass after many waits (30s+ each) and retries. Initial "Continue with Google" redirected to https://peerlist.io/api/auth/error with the same challenge. Could not reach signup form, Google OAuth, or any onboarding/profile UI. Username: none. Public URL: none. Website link not added.

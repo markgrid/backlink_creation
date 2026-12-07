@@ -1,0 +1,48 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/audioboom
+Run folder: /root/offpage-runner/out/signup/roshan/audioboom-20261118-154722
+f06d53565586d6114219d260cec2fa8d867d753444b1eb8c4b23d65aeec17f4e
+Opened https://audioboom.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1200
+page-text 285
+page-text 186
+page-text 113
+page-text 113
+page-text 345
+page-text 294
+page-text 434
+page-text 450
+page-text 383
+page-text 131
+page-text 131
+page-text 708
+page-text 152
+page-text 245
+page-text 140
+page-text 73
+page-shot 129
+page-text 271
+page-text 245
+page-text 73
+page-text 73
+page-text 140
+page-text 73
+page-shot 129
+page-text 271
+recipe saved → /root/offpage-runner/out/recipes/audioboom
+blocked_challenge  user=  url=
+Blocked by the Cloudflare "Verify you are human" check on the audioboom signup form. No account was created and nothing was published, so there is no public URL, no username and no website link.
+
+What I tried:
+1. Opened https://audioboom.com/ and clicked Sign up, which goes to /signup. The only option is an email form ("We'll email you a link to confirm"). There is no Google sign-in.
+2. Typed r.osha.n.187323@gmail.com and clicked Continue. Nothing visibly happened.
+3. Signed into Gmail with the provided password and searched for "audioboom". There were no results, so no confirmation mail had been sent.
+4. Reloaded /signup, re-entered the email and saw the Cloudflare Turnstile checkbox. Clicking it three times each time gave "Your request was rejected". The Continue button stayed disabled (light blue) and timed out when clicked.
+
+Recipe, if the check can be passed:
+1. Go to https://audioboom.com/signup.
+2. Fill the email field with {brand.email}.
+3. Tick the Cloudflare checkbox.
+4. Click Continue.
+5. Open the confirmation link from mail.google.com.
+6. Finish onboarding, then add the logo and the {brand.name} title, {brand.bio} and {brand.url} as the item description.

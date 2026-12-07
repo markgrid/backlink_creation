@@ -1,0 +1,61 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/dhgate
+Run folder: /root/offpage-runner/out/signup/roshan/dhgate-20261119-025843
+a69b45531f57eb87f8ebd603bb3f48cac2730dc39702d6aa012cd62e81d6d28a
+Opened https://www.dhgate.com/
+model=claude-sonnet-5-5 effort=medium
+page-text 1295
+page-shot 170
+page-text 1295
+page-text 114
+page-text 114
+page-text 1295
+page-shot 1351
+page-text 1295
+page-shot 196
+page-text 2002
+page-text 1668
+page-text 1822
+page-text 1668
+page-text 1668
+page-shot 1704
+page-shot 138
+page-text 1295
+page-shot 121
+page-text 636
+page-text 1993
+page-text 989
+page-text 636
+page-shot 1250
+page-shot 135
+page-text 1136
+page-text 79
+page-text 971
+page-shot 121
+page-text 402
+page-text 1136
+page-text 952
+page-text 750
+page-text 1051
+page-text 113
+page-shot 250
+page-text 113
+page-text 180
+page-text 113
+page-text 180
+page-text 113
+page-text 180
+page-text 905
+page-text 113
+recipe saved → /root/offpage-runner/out/recipes/dhgate
+done  user=17950572852178669  url=https://dg.dhgate.com/myaccount/account/myprofile_info.do?pagetype=company
+The website link is saved in the account's Company / Store Information, but DHgate has no public profile page, so the link is only visible when logged in. DHgate is a buyer marketplace. I found no public profile or directory listing for buyers. I did not set a username, upload images or choose a category, because the profile has no fields for them. The account display name is the auto-generated "17950572852178669", not "roshan". I didn't write a bio or article, since the form has no field for one. Anchor text "roshan.af" doesn't apply either, because the field stores the plain URL https://www.roshan.af/.
+
+Public URL: none. The saved details are only on the logged-in page https://dg.dhgate.com/myaccount/account/myprofile_info.do?pagetype=company. After saving, that page showed the name "Roshan (Telecom Development Company Afghanistan LLC)", the Kabul address and the website https://www.roshan.af/.
+
+Recipe:
+1. Open https://www.dhgate.com/signin and close any coupon pop-ups.
+2. Click the Google icon in the "Or Join with" row. In the popup choose {brand.email}, type the Google password if asked, and click Continue. The popup then closes by itself.
+3. Reload https://dg.dhgate.com/mydhgate/index.html. The account is now logged in, with an auto-generated name.
+4. Click Account Settings in the left sidebar, then the "Company / Store Information" tab, then Edit.
+5. Fill Company / Store Name with {brand.name} and its legal name, Physical Store Address with {brand.address}, and Website Address with {brand.url}.
+6. Click Submit. The tab now shows the saved values.

@@ -1,0 +1,8 @@
+Chrome profile: /root/offpage-runner/profiles/roshan.sites/looker-studio-public-reports
+Run folder: /root/offpage-runner/out/signup/roshan/looker-studio-public-reports-20261116-233914
+bedb07a81416429dc8f3e25fe1d9df4f844bf982cc59f92641926997634ee2d7
+agent=agent-da3b5d73-3a11-4e87-bd82-0d1e831c9b99 run=run-73fc0cd4-facb-4221-902e-75919aae8db1
+(node:3043010) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+blocked_other  user=roshan  url=https://datastudio.google.com/reporting/0870f876-3727-4e98-88db-9be96799d0ae/page/kCjDG
+Signed into Looker Studio (Data Studio) as r.osha.n.187323@gmail.com after Google re-auth with the provided password. Account shows handle/display name "roshan" (free tier; no paid signup). Created/owned a report named "Roshan"—the closest public presence on this product. Looker Studio has no brand-profile flow (no username onboarding, bio, logo slot, or website link fields like a directory site). Report editor text/image/URL components need click-drag placement that did not succeed in automation; connecting data sources via the modal "Add" button also timed out. Public view URL https://datastudio.google.com/reporting/0870f876-3727-4e98-88db-9be96799d0ae/page/kCjDG shows an empty report with no visible https://www.roshan.af/ anchor "Roshan". Sharing remains Restricted; switching to Public/Unlisted returned "unknown error" on Save.
